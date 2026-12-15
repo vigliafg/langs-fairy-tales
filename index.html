@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lang Fairy Books. I libri delle fate di Andrew Lang</title>
+<meta name="description" content="Thirteen Andrew Lang books in English and Italian. Thirteen libri di Andrew Lang in inglese e in italiano, con sidebar delle fiabe e lettore bilingue.">
+<link rel="icon" href="assets/covers/blue.jpg" type="image/jpeg">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip-link" href="#viewer" data-i18n="skip">Skip to reading area</a>
+<header class="topbar">
+  <button type="button" class="contents-toggle" id="contentsToggle" aria-expanded="false" aria-controls="sidebar" data-i18n="contents">Contents</button>
+  <a class="brand" href="#/" aria-label="The Lang Fairy Books, home">
+    <span class="brand-mark" aria-hidden="true">L</span>
+    <span>
+      <span class="brand-name" data-i18n="brand">The Lang Fairy Books</span><br>
+      <span class="brand-sub" data-i18n="brandSub">Andrew Lang, in English and Italian</span>
+    </span>
+  </a>
+  <nav class="topnav" aria-label="Site">
+    <a href="#/" data-nav="home" data-i18n="navHome">Books</a>
+    <a href="#/lang" data-nav="lang" data-i18n="navLang">Lang and his times</a>
+    <a href="#/guide" data-nav="guide" data-i18n="navGuide">Reading guide</a>
+  </nav>
+  <div class="lang-switch" role="group" aria-label="Language">
+    <button type="button" data-lang-choice="en" aria-pressed="true">English</button>
+    <button type="button" data-lang-choice="it" aria-pressed="false">Italiano</button>
+  </div>
+</header>
+
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar" aria-label="Books and tales">
+    <div class="sidebar-head">
+      <p class="sidebar-title" data-i18n="sidebarTitle">All the tales</p>
+      <p class="sidebar-note" data-i18n="sidebarNote">Thirteen books, in publication order. Open a book to see every tale.</p>
+      <div class="search-field">
+        <label for="taleSearch" data-i18n="searchLabel">Search tales in both languages</label>
+        <div class="search-row">
+          <input id="taleSearch" type="search" autocomplete="off" spellcheck="false" placeholder="Cinderella, Cenerentola">
+          <button type="button" class="btn btn--secondary btn--small" id="searchClear" hidden data-i18n="clear">Clear</button>
+        </div>
+      </div>
+    </div>
+    <div class="search-results" id="searchResults" hidden></div>
+    <div id="sidebarNav">
+      <nav class="side-links" aria-label="Sections">
+        <a href="#/" data-nav="home"><span data-i18n="navHome">Books</span><span aria-hidden="true">13</span></a>
+        <a href="#/lang" data-nav="lang"><span data-i18n="navLang">Lang and his times</span><span aria-hidden="true" data-i18n="sideYears">1844 to 1912</span></a>
+        <a href="#/guide" data-nav="guide"><span data-i18n="navGuide">Reading guide</span><span aria-hidden="true" data-i18n="sideGuide">How to read</span></a>
+      </nav>
+      <div id="sidebarBooks"></div>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim" hidden></div>
+
+  <main class="viewer" id="viewer" tabindex="-1" aria-label="Reading area">
+    <div id="view"></div>
+    <noscript>
+      <div class="noscript-box">
+        <h2>The Lang Fairy Books</h2>
+        <p>Thirteen books by Andrew Lang, in English and Italian. Enable scripting to open the tale reader, search and language tabs.</p>
+        <ul>
+          <li>The Blue Fairy Book, 1889. Il libro delle fate blu.</li>
+          <li>The Red Fairy Book, 1890. Il libro delle fate rosse.</li>
+          <li>The Green Fairy Book, 1892. Il libro delle fate verdi.</li>
+          <li>The Yellow Fairy Book, 1894. Il libro delle fate gialle.</li>
+          <li>The Pink Fairy Book, 1897. Il libro delle fate rosa.</li>
+          <li>The Arabian Nights Entertainments, 1898. Le mille e una notte.</li>
+          <li>The Grey Fairy Book, 1900. Il libro delle fate grigie.</li>
+          <li>The Violet Fairy Book, 1901. Il libro delle fate viola.</li>
+          <li>The Crimson Fairy Book, 1903. Il libro delle fate cremisi.</li>
+          <li>The Brown Fairy Book, 1904. Il libro delle fate marroni.</li>
+          <li>The Orange Fairy Book, 1906. Il libro delle fate arancioni.</li>
+          <li>The Olive Fairy Book, 1907. Il libro delle fate oliva.</li>
+          <li>The Lilac Fairy Book, 1910. Il libro delle fate lilla.</li>
+        </ul>
+        <p>Texts come from Project Gutenberg eBooks. Covers and title pages are Internet Archive scans of early Longmans editions. Illustrations in the Brown and Olive books are by H. J. Ford.</p>
+      </div>
+    </noscript>
+  </main>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Illustration" hidden>
+  <div class="lightbox-backdrop" data-close-lightbox></div>
+  <div class="lightbox-panel">
+    <button type="button" class="btn btn--primary lightbox-close" data-close-lightbox data-i18n="close">Close</button>
+    <img id="lightboxImg" src="assets/covers/blue.jpg" alt="">
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </div>
+</div>
+
+<script src="data/library.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
