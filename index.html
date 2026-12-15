@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Lang Fairy Books. I libri delle fate di Andrew Lang</title>
+<title>Lang’s Fairy Tales. Andrew Lang in English and Italian</title>
 <meta name="description" content="Thirteen Andrew Lang books in English and Italian. Thirteen libri di Andrew Lang in inglese e in italiano, con sidebar delle fiabe e lettore bilingue.">
 <link rel="icon" href="assets/covers/blue.jpg" type="image/jpeg">
 <link rel="stylesheet" href="assets/css/site.css">
@@ -12,10 +12,16 @@
 <a class="skip-link" href="#viewer" data-i18n="skip">Skip to reading area</a>
 <header class="topbar">
   <button type="button" class="contents-toggle" id="contentsToggle" aria-expanded="false" aria-controls="sidebar" data-i18n="contents">Contents</button>
-  <a class="brand" href="#/" aria-label="The Lang Fairy Books, home">
+  <div class="bg-picker" role="group" aria-label="Reading background">
+    <button type="button" class="bg-swatch swatch-paper" data-bg-choice="paper" aria-pressed="true" aria-label="Porcelain paper" title="Porcelain"></button>
+    <button type="button" class="bg-swatch swatch-sepia" data-bg-choice="sepia" aria-pressed="false" aria-label="Sepia" title="Sepia"></button>
+    <button type="button" class="bg-swatch swatch-sage" data-bg-choice="sage" aria-pressed="false" aria-label="Sage" title="Sage"></button>
+    <button type="button" class="bg-swatch swatch-notte" data-bg-choice="notte" aria-pressed="false" aria-label="Night" title="Night"></button>
+  </div>
+  <a class="brand" href="#/" aria-label="Lang’s Fairy Tales, home">
     <span class="brand-mark" aria-hidden="true">L</span>
     <span>
-      <span class="brand-name" data-i18n="brand">The Lang Fairy Books</span><br>
+      <span class="brand-name" data-i18n="brand">Lang’s Fairy Tales</span><br>
       <span class="brand-sub" data-i18n="brandSub">Andrew Lang, in English and Italian</span>
     </span>
   </a>
@@ -25,8 +31,8 @@
     <a href="#/guide" data-nav="guide" data-i18n="navGuide">Reading guide</a>
   </nav>
   <div class="lang-switch" role="group" aria-label="Language">
-    <button type="button" data-lang-choice="en" aria-pressed="true">English</button>
-    <button type="button" data-lang-choice="it" aria-pressed="false">Italiano</button>
+    <button type="button" data-lang-choice="en" aria-pressed="true" aria-label="English">English</button>
+    <button type="button" data-lang-choice="it" aria-pressed="false" aria-label="Italiano">Italiano</button>
   </div>
 </header>
 

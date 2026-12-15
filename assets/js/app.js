@@ -28,8 +28,17 @@
     } catch (e) { /* localStorage can be unavailable on file pages */ }
     return (navigator.language || "en").toLowerCase().indexOf("it") === 0 ? "it" : "en";
   }
+  var BG_THEMES = ["paper", "sepia", "sage", "notte"];
+  function storedBg() {
+    try {
+      var v = window.localStorage.getItem("tales-bg");
+      if (BG_THEMES.indexOf(v) !== -1) return v;
+    } catch (e) { /* ignore */ }
+    return "paper";
+  }
   var state = {
     lang: storedLang(),
+    bg: storedBg(),
     route: { name: "home" },
     expandedBook: null,
     fontStep: 1
@@ -42,7 +51,7 @@
 
   var STR = {
     en: {
-      skip: "Skip to reading area", contents: "Contents", brand: "The Lang Fairy Books",
+      skip: "Skip to reading area", contents: "Contents", brand: "Lang’s Fairy Tales", bgLabel: "Reading background", bgPaper: "Porcelain paper", bgSepia: "Sepia paper", bgSage: "Sage paper", bgNotte: "Night background",
       brandSub: "Andrew Lang, in English and Italian", navHome: "Books",
       navLang: "Lang and his times", navGuide: "Reading guide",
       sidebarTitle: "All the tales", sidebarNote: "Thirteen books, in publication order. Tap a book title to open its page. Use + to see every tale.",
@@ -68,7 +77,7 @@
       openBook: "Open", year: "Year", sourceEbook: "Project Gutenberg eBook", inText: "Interior illustrations in the reading texts"
     },
     it: {
-      skip: "Vai alla zona di lettura", contents: "Indice", brand: "I libri delle fate di Lang",
+      skip: "Vai alla zona di lettura", contents: "Indice", brand: "Lang’s Fairy Tales", bgLabel: "Sfondo di lettura", bgPaper: "Carta porcellana", bgSepia: "Carta seppia", bgSage: "Carta salvia", bgNotte: "Sfondo notte",
       brandSub: "Andrew Lang, in inglese e in italiano", navHome: "Libri",
       navLang: "Lang e i suoi tempi", navGuide: "Guida alla lettura",
       sidebarTitle: "Tutte le fiabe", sidebarNote: "Tredici libri, in ordine di pubblicazione. Tocca il titolo di un libro per aprire la sua pagina. Usa + per vedere tutte le fiabe.",
@@ -135,8 +144,36 @@
     });
     if (searchInput) searchInput.placeholder = t("searchPh");
     document.title = state.lang === "it"
-      ? "I libri delle fate di Lang. Andrew Lang in inglese e in italiano"
-      : "The Lang Fairy Books. Andrew Lang in English and Italian";
+      ? "Lang’s Fairy Tales. Andrew Lang in inglese e italiano"
+      : "Lang’s Fairy Tales. Andrew Lang in English and Italian";
+    var picker = document.querySelector(".bg-picker");
+    if (picker) picker.setAttribute("aria-label", t("bgLabel"));
+    document.querySelectorAll("[data-bg-choice]").forEach(function (btn) {
+      var name = t("bg" + btn.getAttribute("data-bg-choice").charAt(0).toUpperCase() + btn.getAttribute("data-bg-choice").slice(1));
+      btn.setAttribute("aria-label", name);
+      btn.setAttribute("title", name);
+    });
+    syncLangLabels();
+  }
+
+  function applyBg(theme) {
+    if (BG_THEMES.indexOf(theme) === -1) theme = "paper";
+    state.bg = theme;
+    if (theme === "paper") document.documentElement.removeAttribute("data-theme");
+    else document.documentElement.setAttribute("data-theme", theme);
+    document.querySelectorAll("[data-bg-choice]").forEach(function (btn) {
+      btn.setAttribute("aria-pressed", btn.getAttribute("data-bg-choice") === theme ? "true" : "false");
+    });
+    try { window.localStorage.setItem("tales-bg", theme); } catch (e) { /* ignore */ }
+  }
+
+  function syncLangLabels() {
+    var narrow = window.matchMedia("(max-width: 40rem)").matches;
+    document.querySelectorAll(".lang-switch [data-lang-choice]").forEach(function (btn) {
+      var full = btn.getAttribute("data-lang-choice") === "en" ? "English" : "Italiano";
+      btn.textContent = narrow ? full.slice(0, 2).toUpperCase() : full;
+      btn.setAttribute("aria-label", full);
+    });
   }
 
   function setLang(lang, keepScroll) {
@@ -732,6 +769,8 @@
   function initEvents() {
     window.addEventListener("hashchange", function () { renderRoute(); });
     document.addEventListener("click", function (event) {
+      var bgBtn = event.target.closest("[data-bg-choice]");
+      if (bgBtn) { applyBg(bgBtn.getAttribute("data-bg-choice")); return; }
       var langBtn = event.target.closest("[data-lang-choice]");
       if (langBtn) {
         event.preventDefault();
@@ -821,6 +860,7 @@
     if (viewer) viewer.addEventListener("scroll", updateProgress, { passive: true });
     window.addEventListener("resize", function () {
       if (!isMobileSidebar()) closeSidebar();
+      syncLangLabels();
       updateProgress();
     });
   }
@@ -830,6 +870,7 @@
       view.innerHTML = '<div class="page-home"><p class="error-note">' + esc(t("loadError")) + '</p></div>';
       return;
     }
+    applyBg(state.bg);
     applyStaticStrings();
     applyFontSize();
     initEvents();
