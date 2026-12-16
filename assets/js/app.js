@@ -58,63 +58,493 @@
   var FONT_SIZES = ["1.05rem", "1.18rem", "1.32rem", "1.48rem"];
 
   var STR = {
-    en: {docSub: "Andrew Lang in English and Italian", 
-      skip: "Skip to reading area", contents: "Contents", brand: "Lang’s Fairy Tales", bgLabel: "Reading background", bgPaper: "Porcelain paper", bgSepia: "Sepia paper", bgSage: "Sage paper", bgNotte: "Night background",
-      brandSub: "Andrew Lang, in English and Italian", navHome: "Books",
-      navLang: "Lang and his times", navGuide: "Reading guide",
-      sidebarTitle: "All the tales", sidebarNote: "Twenty-five books in two groups. Tap a book title to open its page. Use + to see every tale.",
-      searchLabel: "Search tales in both languages", searchPh: "Cinderella, Cenerentola", clear: "Clear", close: "Close", sideYears: "1844 to 1912", sideGuide: "How to read",
-      tales: "tales", tale: "tale", book: "book", books: "books", illustrations: "illustrations",
-      bookPage: "Book page", readFirst: "Read the first tale", backBooks: "All books",
-      contentsWord: "Contents", preface: "Preface", previous: "Previous tale", next: "Next tale", backToBook: "Back to the book",
-      words: "words", inThisBook: "in this book", storyOf: "Tale", figure: "illustration", figures: "illustrations",
-      decrease: "Decrease text size", increase: "Increase text size",
-      loading: "Loading the tale...", loadError: "The tale could not be loaded. Check that the data files are beside this page, then try again.",
-      retry: "Try again", notFound: "This page does not exist in the library.",
-      results: "results", noResults: "No tale matches that search in either language.",
-      searchHint: "Titles are searched in English and Italian, together with the book titles.",
-      homeHead: "Twenty-five books, one reading room.",
-      homeStand: "Andrew Lang's colour fairy books, The Arabian Nights and the nine companion story books, read side by side in English and Italian.",
-      homeNote: "Choose a book from the shelf, or open the sidebar and pick a tale. The two language tabs at the top of the reader change the tale, not the page around it.",
-      startReading: "Start reading", readGuide: "How to read this site",
-      statBooks: "books", statTales: "entries to read", statFigs: "interior illustrations", statYears: "first to last book in the series", statRange: "1889 to 1913", poem: "Poem", poems: "poems", otherHead: "Other Tales", otherNote: "Twelve companion volumes, 1891 to 1913.", openPdf: "Read the original PDF", pdfNote: "Original scan: opens in the browser PDF viewer at the tale\u2019s page.", format: "Format", pdfScan: "PDF (original scan)", sideColouredHead: "The Coloured Fairy Books", otherText: "Twelve further volumes from the same Longmans series, 1891 to 1913: poems, true stories, animal stories, romances, princes and heroes, and the posthumous Strange Story Book that closes the series. Three of them, for which no text edition exists, are presented as faithful PDF scans of the original editions, opened in the browser\u2019s PDF viewer.",
-      shelfHead: "The shelf, in publication order", shelfText: "The twelve colour books appeared between 1889 and 1910. The Arabian Nights Entertainments, published in 1898, sits between the Pink and Grey books here because that is where it belongs in time.",
-      coverHead: "The covers", coverText: "Every book shows its early cover or title page, scanned from a Longmans edition. Most volumes also carry Henry J. Ford's interior illustrations in the tales, here as in print.",
-      sourceTitle: "Sources and credits", sourceText: "English texts and illustrations come from Project Gutenberg eBooks of the Longmans editions. Covers and title pages are scans of early Longmans editions from Project Gutenberg and the Internet Archive. Italian texts are the companion translations prepared for this collection. Book years are first publication years.",
-      langCredit: "Edited by Andrew Lang, with much of the translation and adaptation credited in his prefaces to Leonora Blanche Lang.",
-      openBook: "Open", year: "Year", sourceEbook: "Project Gutenberg eBook", inText: "Interior illustrations in the reading texts"
-    },
-    it: {docSub: "Andrew Lang in inglese e italiano", 
-      skip: "Vai alla zona di lettura", contents: "Indice", brand: "Lang’s Fairy Tales", bgLabel: "Sfondo di lettura", bgPaper: "Carta porcellana", bgSepia: "Carta seppia", bgSage: "Carta salvia", bgNotte: "Sfondo notte",
-      brandSub: "Andrew Lang, in inglese e in italiano", navHome: "Libri",
-      navLang: "Lang e i suoi tempi", navGuide: "Guida alla lettura",
-      sidebarTitle: "Tutte le fiabe", sidebarNote: "Venticinque libri in due gruppi. Tocca il titolo di un libro per aprire la sua pagina. Usa + per vedere tutte le fiabe.",
-      searchLabel: "Cerca le fiabe in entrambe le lingue", searchPh: "Cenerentola, Cinderella", clear: "Pulisci", close: "Chiudi", sideYears: "dal 1844 al 1912", sideGuide: "Come leggere",
-      tales: "fiabe", tale: "fiaba", book: "libro", books: "libri", illustrations: "illustrazioni",
-      bookPage: "Pagina del libro", readFirst: "Leggi la prima fiaba", backBooks: "Tutti i libri",
-      contentsWord: "Indice", preface: "Prefazione", previous: "Fiaba precedente", next: "Fiaba successiva", backToBook: "Torna al libro",
-      words: "parole", inThisBook: "in questo libro", storyOf: "Fiaba", figure: "illustrazione", figures: "illustrazioni",
-      decrease: "Riduci il corpo del testo", increase: "Aumenta il corpo del testo",
-      loading: "Caricamento della fiaba in corso...", loadError: "La fiaba non può essere caricata. Verifica che i file dati siano accanto a questa pagina e riprova.",
-      retry: "Riprova", notFound: "Questa pagina non esiste nella biblioteca.",
-      results: "risultati", noResults: "Nessuna fiaba corrisponde alla ricerca in nessuna delle due lingue.",
-      searchHint: "La ricerca guarda i titoli in inglese e in italiano, insieme ai titoli dei libri.",
-      homeHead: "Venticinque libri, una sala di lettura.",
-      homeStand: "I libri colorati di fiabe di Andrew Lang, Le mille e una notte e gli altri nove libri di storie, letti fianco a fianco in inglese e in italiano.",
-      homeNote: "Scegli un libro dallo scaffale, oppure apri la barra laterale e scegli una fiaba. I due tab di lingua in alto al lettore cambiano la fiaba, non la pagina che la circonda.",
-      startReading: "Comincia a leggere", readGuide: "Come leggere questo sito",
-      statBooks: "libri", statTales: "voci da leggere", statFigs: "illustrazioni nel testo", statYears: "primo e ultimo libro della serie", statRange: "dal 1889 al 1913", poem: "Poesia", poems: "poesie", otherHead: "Altre storie", otherNote: "Dodici volumi compagni, dal 1891 al 1913.", openPdf: "Leggi il PDF originale", pdfNote: "Scansione originale: si apre nel visualizzatore PDF del browser alla pagina della fiaba.", format: "Formato", pdfScan: "PDF (scansione originale)", sideColouredHead: "I libri colorati delle fate", otherText: "Dodici volumi ulteriori della stessa serie Longmans, dal 1891 al 1913: poesie, storie vere, storie di animali, romanzi cavallereschi, principi ed eroi, e il postumo Il libro delle storie strane che chiude la serie. Tre di essi, per cui non esiste un\u2019edizione in testo, sono presentati come scansioni PDF fedeli delle edizioni originali, aperte nel visualizzatore PDF del browser.",
-      shelfHead: "Lo scaffale, in ordine di pubblicazione", shelfText: "I dodici libri colorati uscirono tra il 1889 e il 1910. Le mille e una notte, pubblicato nel 1898, sta qui tra il libro rosa e il libro grigio perché è questo il suo posto nel tempo.",
-      coverHead: "Le copertine", coverText: "Ogni libro mostra la sua copertina o la sua pagina del titolo antica, scansionata da un'edizione Longmans. La maggior parte dei volumi porta anche le illustrazioni interne di Henry J. Ford dentro le fiabe, qui come a stampa.",
-      sourceTitle: "Fonti e crediti", sourceText: "I testi inglesi e le illustrazioni vengono dagli eBook del Progetto Gutenberg delle edizioni Longmans. Copertine e pagine del titolo sono scansioni di edizioni Longmans antiche dal Progetto Gutenberg e dall'Internet Archive. I testi italiani sono le traduzioni compagne preparate per questa raccolta. Gli anni indicati sono gli anni di prima pubblicazione.",
-      langCredit: "Curati da Andrew Lang, con gran parte della traduzione e dell'adattamento accreditata nelle sue prefazioni a Leonora Blanche Lang.",
-      openBook: "Apri", year: "Anno", sourceEbook: "eBook del Progetto Gutenberg", inText: "Illustrazioni interne nei testi di lettura"
-    }
-  ,
-    "fr": {"skip":"Aller à la zone de lecture","contents":"Sommaire","brand":"Lang’s Fairy Tales","bgLabel":"Fond de lecture","bgPaper":"Papier porcelaine","bgSepia":"Papier sépia","bgSage":"Papier sauge","bgNotte":"Fond nuit","brandSub":"Andrew Lang, en anglais et en italien","navHome":"Livres","navLang":"Lang et son époque","navGuide":"Guide de lecture","sidebarTitle":"Tous les contes","sidebarNote":"Vingt-cinq livres en deux groupes. Appuyez sur le titre d’un livre pour ouvrir sa page. Utilisez + pour voir chaque conte.","searchLabel":"Rechercher des contes dans les deux langues","searchPh":"Cinderella, Cenerentola","clear":"Effacer","close":"Fermer","sideYears":"1844 à 1912","sideGuide":"Comment lire","tales":"contes","tale":"conte","book":"livre","books":"livres","illustrations":"illustrations","bookPage":"Page du livre","readFirst":"Lire le premier conte","backBooks":"Tous les livres","contentsWord":"Sommaire","preface":"Préface","previous":"Conte précédent","next":"Conte suivant","backToBook":"Retour au livre","words":"mots","inThisBook":"dans ce livre","storyOf":"Conte","figure":"illustration","figures":"illustrations","decrease":"Réduire la taille du texte","increase":"Augmenter la taille du texte","loading":"Chargement du conte...","loadError":"Le conte n’a pas pu être chargé. Vérifiez que les fichiers de données se trouvent à côté de cette page, puis réessayez.","retry":"Réessayer","notFound":"Cette page n’existe pas dans la bibliothèque.","results":"résultats","noResults":"Aucun conte ne correspond à cette recherche, dans l’une ou l’autre langue.","searchHint":"Les titres sont recherchés en anglais et en italien, ainsi que les titres des livres.","homeHead":"Vingt-cinq livres, une seule salle de lecture.","homeStand":"Les livres de fées en couleurs d’Andrew Lang, « The Arabian Nights » et les neuf livres de contes complémentaires, à lire côte à côte en anglais et en italien.","homeNote":"Choisissez un livre sur l’étagère, ou ouvrez le panneau latéral et choisissez un conte. Les deux onglets de langue en haut du lecteur changent la langue du conte, et non celle du reste de la page.","startReading":"Commencer la lecture","readGuide":"Comment lire ce site","statBooks":"livres","statTales":"entrées à lire","statFigs":"illustrations intérieures","statYears":"du premier au dernier livre de la série","statRange":"1889 à 1913","poem":"Poème","poems":"poèmes","otherHead":"Autres contes","otherNote":"Douze volumes complémentaires, 1891 à 1913.","openPdf":"Lire le PDF original","pdfNote":"Numérisation originale : s’ouvre dans la visionneuse PDF du navigateur à la page du conte.","format":"Format","pdfScan":"PDF (numérisation originale)","sideColouredHead":"Les livres de fées en couleurs","otherText":"Douze autres volumes de la même collection Longmans, de 1891 à 1913 : poèmes, histoires vraies, histoires d’animaux, romances, princes et héros, et le posthume « Strange Story Book » qui clôt la collection. Trois d’entre eux, pour lesquels il n’existe pas d’édition en texte, sont présentés en fidèles numérisations PDF des éditions originales, ouvertes dans la visionneuse PDF du navigateur.","shelfHead":"L’étagère, par ordre de publication","shelfText":"Les douze livres en couleurs ont paru entre 1889 et 1910. « The Arabian Nights Entertainments », publié en 1898, se place ici entre le « Pink » et le « Grey » car c’est là sa place chronologique.","coverHead":"Les couvertures","coverText":"Chaque livre est présenté avec sa couverture ou sa page de titre d’époque, numérisée d’après une édition Longmans. La plupart des volumes reprennent aussi dans les contes les illustrations intérieures d’Henry J. Ford, ici comme dans l’imprimé.","sourceTitle":"Sources et crédits","sourceText":"Les textes et illustrations en anglais proviennent des eBooks Project Gutenberg des éditions Longmans. Les couvertures et pages de titre sont des reproductions d’anciennes éditions Longmans issues de Project Gutenberg et d’Internet Archive. Les textes italiens sont les traductions d’accompagnement préparées pour cette collection. Les années des livres correspondent à leur première publication.","langCredit":"Édité par Andrew Lang, une grande partie de la traduction et de l’adaptation étant attribuée dans ses préfaces à Leonora Blanche Lang.","openBook":"Ouvrir","year":"Année","sourceEbook":"eBook Project Gutenberg","inText":"Illustrations intérieures des textes de lecture","docSub":"Andrew Lang en anglais et en italien"},
-    "de": {"skip":"Zum Lesebereich springen","contents":"Inhalt","brand":"Lang’s Fairy Tales","bgLabel":"Lesehintergrund","bgPaper":"Porzellanpapier","bgSepia":"Sepiapapier","bgSage":"Salbeipapier","bgNotte":"Nachthintergrund","brandSub":"Andrew Lang, auf Englisch und Italienisch","navHome":"Bücher","navLang":"Lang und seine Zeit","navGuide":"Leseführer","sidebarTitle":"Alle Märchen","sidebarNote":"Fünfundzwanzig Bücher in zwei Gruppen. Tippen Sie auf einen Buchtitel, um seine Seite zu öffnen. Nutzen Sie + , um jedes Märchen zu sehen.","searchLabel":"Märchen in beiden Sprachen suchen","searchPh":"Cinderella, Cenerentola","clear":"Löschen","close":"Schließen","sideYears":"1844 bis 1912","sideGuide":"Anleitung zum Lesen","tales":"Märchen","tale":"Märchen","book":"Buch","books":"Bücher","illustrations":"Illustrationen","bookPage":"Buchseite","readFirst":"Lies das erste Märchen","backBooks":"Alle Bücher","contentsWord":"Inhaltsverzeichnis","preface":"Vorwort","previous":"Vorheriges Märchen","next":"Nächstes Märchen","backToBook":"Zurück zum Buch","words":"Wörter","inThisBook":"in diesem Buch","storyOf":"Märchen","figure":"Illustration","figures":"Illustrationen","decrease":"Textgröße verkleinern","increase":"Textgröße vergrößern","loading":"Märchen wird geladen...","loadError":"Das Märchen konnte nicht geladen werden. Vergewissern Sie sich, dass die Datendateien neben dieser Seite liegen, und versuchen Sie es erneut.","retry":"Erneut versuchen","notFound":"Diese Seite existiert nicht in der Bibliothek.","results":"Ergebnisse","noResults":"Kein Märchen entspricht dieser Suche in einer der beiden Sprachen.","searchHint":"Titel werden auf Englisch und Italienisch durchsucht, zusammen mit den Buchtiteln.","homeHead":"Fünfundzwanzig Bücher, ein Lesesaal.","homeStand":"Die farbigen Märchenbücher von Andrew Lang, The Arabian Nights und die neun begleitenden Erzählbücher, Seite an Seite auf Englisch und Italienisch gelesen.","homeNote":"Wählen Sie ein Buch aus dem Regal oder öffnen Sie die Seitenleiste und wählen Sie ein Märchen aus. Die beiden Sprach-Tabs oben im Lesebereich wechseln das Märchen, nicht die Seite darum herum.","startReading":"Jetzt lesen","readGuide":"So lesen Sie diese Seite","statBooks":"Bücher","statTales":"Zu lesende Einträge","statFigs":"Innenillustrationen","statYears":"Erstes bis letztes Buch der Reihe","statRange":"1889 bis 1913","poem":"Gedicht","poems":"Gedichte","otherHead":"Andere Erzählungen","otherNote":"Zwölf Begleitbände, 1891 bis 1913.","openPdf":"Das Original-PDF lesen","pdfNote":"Originalscan: öffnet sich im PDF-Viewer des Browsers auf der Seite des Märchens.","format":"Format","pdfScan":"PDF (Originalscan)","sideColouredHead":"Die bunten Märchenbücher","otherText":"Zwölf weitere Bände aus derselben Longmans-Reihe, 1891 bis 1913: Gedichte, wahre Geschichten, Tiergeschichten, Romanzen, Prinzen und Helden sowie das posthum erschienene Strange Story Book, das die Reihe abschließt. Drei davon, für die keine Textausgabe existiert, werden als originalgetreue PDF-Scans der Originalausgaben präsentiert und im PDF-Viewer des Browsers geöffnet.","shelfHead":"Das Regal in Erscheinungsreihenfolge","shelfText":"Die zwölf Farbbücher erschienen zwischen 1889 und 1910. Die Arabian Nights Entertainments, 1898 veröffentlicht, steht hier zwischen dem rosa und dem grauen Buch, weil es dort zeitlich hingehört.","coverHead":"Die Einbände","coverText":"Jedes Buch zeigt sein frühes Cover oder seine Titelseite, gescannt aus einer Longmans-Ausgabe. Die meisten Bände enthalten zudem die Innenillustrationen von Henry J. Ford zu den Märchen, hier wie im Druck.","sourceTitle":"Quellen und Nachweise","sourceText":"Englische Texte und Illustrationen stammen aus Project Gutenberg eBooks der Longmans-Ausgaben. Umschläge und Titelseiten sind Scans früher Longmans-Ausgaben von Project Gutenberg und dem Internet Archive. Italienische Texte sind die für diese Sammlung erstellten Begleitübersetzungen. Die Buchjahre sind die Jahre der Erstveröffentlichung.","langCredit":"Herausgegeben von Andrew Lang, wobei ein Großteil der Übersetzung und Bearbeitung in seinen Vorworten Leonora Blanche Lang zugeschrieben wird.","openBook":"Öffnen","year":"Jahr","sourceEbook":"Project Gutenberg eBook","inText":"Innenillustrationen in den Lesetexten","docSub":"Andrew Lang auf Englisch und Italienisch"},
-    "es": {"skip":"Saltar a la zona de lectura","contents":"Índice","brand":"Lang’s Fairy Tales","bgLabel":"Fondo de lectura","bgPaper":"Papel porcelana","bgSepia":"Papel sepia","bgSage":"Papel salvia","bgNotte":"Fondo nocturno","brandSub":"Andrew Lang, en inglés e italiano","navHome":"Libros","navLang":"Lang y su época","navGuide":"Guía de lectura","sidebarTitle":"Todos los cuentos","sidebarNote":"Veinticinco libros en dos grupos. Pulsa el título de un libro para abrir su página. Usa + para ver todos los cuentos.","searchLabel":"Buscar cuentos en ambos idiomas","searchPh":"Cinderella, Cenerentola","clear":"Borrar","close":"Cerrar","sideYears":"1844 a 1912","sideGuide":"Cómo leer","tales":"cuentos","tale":"cuento","book":"libro","books":"libros","illustrations":"ilustraciones","bookPage":"Página del libro","readFirst":"Leer el primer cuento","backBooks":"Todos los libros","contentsWord":"Índice","preface":"Prefacio","previous":"Cuento anterior","next":"Siguiente cuento","backToBook":"Volver al libro","words":"palabras","inThisBook":"en este libro","storyOf":"Cuento","figure":"ilustración","figures":"ilustraciones","decrease":"Reducir el tamaño del texto","increase":"Aumentar el tamaño del texto","loading":"Cargando el cuento...","loadError":"El cuento no se ha podido cargar. Comprueba que los archivos de datos están junto a esta página y vuelve a intentarlo.","retry":"Intentarlo de nuevo","notFound":"Esta página no existe en la biblioteca.","results":"resultados","noResults":"Ningún cuento coincide con esa búsqueda en ninguno de los dos idiomas.","searchHint":"Los títulos se buscan en inglés e italiano, junto con los títulos de los libros.","homeHead":"Veinticinco libros, una sala de lectura.","homeStand":"Los libros de hadas de colores de Andrew Lang, The Arabian Nights y los nueve libros de cuentos complementarios, para leer en paralelo en inglés e italiano.","homeNote":"Elige un libro de la estantería o abre la barra lateral y escoge un cuento. Las dos pestañas de idioma de la parte superior del lector cambian el cuento, no el resto de la página.","startReading":"Empezar a leer","readGuide":"Cómo leer este sitio","statBooks":"libros","statTales":"entradas para leer","statFigs":"ilustraciones interiores","statYears":"del primer al último libro de la serie","statRange":"1889 a 1913","poem":"Poema","poems":"poemas","otherHead":"Otros cuentos","otherNote":"Doce volúmenes complementarios, de 1891 a 1913.","openPdf":"Leer el PDF original","pdfNote":"Escaneo original: se abre en el visor de PDF del navegador en la página del cuento.","format":"Formato","pdfScan":"PDF (escaneo original)","sideColouredHead":"Los libros de hadas de colores","otherText":"Doce volúmenes más de la misma serie de Longmans, de 1891 a 1913: poemas, historias verdaderas, historias de animales, romances, príncipes y héroes, y el póstumo Strange Story Book que cierra la serie. Tres de ellos, de los que no existe edición de texto, se presentan como fieles escaneos en PDF de las ediciones originales, que se abren en el visor de PDF del navegador.","shelfHead":"La estantería, por orden de publicación","shelfText":"Los doce libros de colores aparecieron entre 1889 y 1910. The Arabian Nights Entertainments, publicado en 1898, se sitúa aquí entre los libros Pink y Grey porque ese es el lugar que le corresponde cronológicamente.","coverHead":"Las portadas","coverText":"Cada libro muestra su portada o portadilla original, escaneada de una edición de Longmans. La mayoría de los volúmenes también incluyen en los cuentos las ilustraciones interiores de Henry J. Ford, aquí como en la edición impresa.","sourceTitle":"Fuentes y créditos","sourceText":"Los textos e ilustraciones en inglés proceden de los eBooks de Project Gutenberg de las ediciones de Longmans. Las cubiertas y portadas son escaneos de ediciones antiguas de Longmans de Project Gutenberg y de Internet Archive. Los textos en italiano son las traducciones complementarias preparadas para esta colección. Los años de los libros corresponden a la primera publicación.","langCredit":"Editado por Andrew Lang, quien en sus prefacios atribuye gran parte de la traducción y la adaptación a Leonora Blanche Lang.","openBook":"Abrir","year":"Año","sourceEbook":"Project Gutenberg eBook","inText":"Ilustraciones interiores en los textos de lectura","docSub":"Andrew Lang en inglés e italiano"},
-    "pt": {"skip":"Saltar para a área de leitura","contents":"Índice","brand":"Lang’s Fairy Tales","bgLabel":"Fundo de leitura","bgPaper":"Papel porcelana","bgSepia":"Papel sépia","bgSage":"Papel sálvia","bgNotte":"Fundo noturno","brandSub":"Andrew Lang, em inglês e italiano","navHome":"Livros","navLang":"Lang e o seu tempo","navGuide":"Guia de leitura","sidebarTitle":"Todos os contos","sidebarNote":"Vinte e cinco livros em dois grupos. Toque no título de um livro para abrir a sua página. Use + para ver todos os contos.","searchLabel":"Pesquisar contos em ambas as línguas","searchPh":"Cinderella, Cenerentola","clear":"Limpar","close":"Fechar","sideYears":"1844 a 1912","sideGuide":"Como ler","tales":"contos","tale":"conto","book":"livro","books":"livros","illustrations":"ilustrações","bookPage":"Página do livro","readFirst":"Ler o primeiro conto","backBooks":"Todos os livros","contentsWord":"Índice","preface":"Prefácio","previous":"Conto anterior","next":"Próximo conto","backToBook":"Voltar ao livro","words":"palavras","inThisBook":"neste livro","storyOf":"Conto","figure":"ilustração","figures":"ilustrações","decrease":"Diminuir o tamanho do texto","increase":"Aumentar o tamanho do texto","loading":"A carregar o conto...","loadError":"Não foi possível carregar o conto. Verifique se os ficheiros de dados estão junto a esta página e tente novamente.","retry":"Tentar novamente","notFound":"Esta página não existe na biblioteca.","results":"resultados","noResults":"Nenhum conto corresponde a essa pesquisa em qualquer dos idiomas.","searchHint":"Os títulos são pesquisados em inglês e italiano, juntamente com os títulos dos livros.","homeHead":"Vinte e cinco livros, uma sala de leitura.","homeStand":"Os livros coloridos de contos de fadas de Andrew Lang, The Arabian Nights e os nove livros companheiros de histórias, para ler lado a lado em inglês e italiano.","homeNote":"Escolha um livro da estante, ou abra a barra lateral e escolha um conto. Os dois separadores de idioma no topo do leitor mudam o conto, não a página em redor.","startReading":"Começar a ler","readGuide":"Como ler este site","statBooks":"livros","statTales":"entradas para ler","statFigs":"ilustrações interiores","statYears":"do primeiro ao último livro da série","statRange":"1889 a 1913","poem":"Poema","poems":"poemas","otherHead":"Outros Contos","otherNote":"Doze volumes complementares, 1891 a 1913.","openPdf":"Ler o PDF original","pdfNote":"Digitalização original: abre no visualizador de PDF do navegador na página do conto.","format":"Formato","pdfScan":"PDF (digitalização original)","sideColouredHead":"Os Livros de Fadas Coloridos","otherText":"Doze outros volumes da mesma série da Longmans, de 1891 a 1913: poemas, histórias verídicas, histórias de animais, romances, príncipes e heróis, e o póstumo Strange Story Book que encerra a série. Três deles, para os quais não existe edição em texto, são apresentados como digitalizações fiéis em PDF das edições originais, abertas no visualizador de PDF do navegador.","shelfHead":"A estante, por ordem de publicação","shelfText":"Os doze livros coloridos foram publicados entre 1889 e 1910. O Arabian Nights Entertainments, publicado em 1898, surge aqui entre os livros Rosa e Cinzento porque é esse o seu lugar na ordem cronológica.","coverHead":"As capas","coverText":"Cada livro apresenta a sua capa inicial ou página de rosto, digitalizada a partir de uma edição da Longmans. A maioria dos volumes inclui também nos contos as ilustrações interiores de Henry J. Ford, aqui como na edição impressa.","sourceTitle":"Fontes e créditos","sourceText":"Os textos e ilustrações em inglês provêm dos eBooks do Project Gutenberg das edições Longmans. As capas e folhas de rosto são digitalizações de antigas edições Longmans do Project Gutenberg e do Internet Archive. Os textos em italiano são as traduções complementares preparadas para esta coleção. Os anos dos livros são os anos da primeira publicação.","langCredit":"Editado por Andrew Lang, com grande parte da tradução e adaptação atribuída nos seus prefácios a Leonora Blanche Lang.","openBook":"Abrir","year":"Ano","sourceEbook":"Project Gutenberg eBook","inText":"Ilustrações interiores nos textos de leitura","docSub":"Andrew Lang em inglês e italiano"}};
+ "en": {
+  "docSub": "Andrew Lang in six languages",
+  "skip": "Skip to reading area",
+  "contents": "Contents",
+  "brand": "Lang’s Fairy Tales",
+  "bgLabel": "Reading background",
+  "bgPaper": "Porcelain paper",
+  "bgSepia": "Sepia paper",
+  "bgSage": "Sage paper",
+  "bgNotte": "Night background",
+  "brandSub": "Andrew Lang, in six languages",
+  "navHome": "Books",
+  "navLang": "Lang and his times",
+  "navGuide": "Reading guide",
+  "sidebarTitle": "All the tales",
+  "sidebarNote": "Twenty-five books in two groups. Tap a book title to open its page. Use + to see every tale.",
+  "searchLabel": "Search tales in all six languages",
+  "searchPh": "Cinderella, Cenerentola, Cendrillon",
+  "clear": "Clear",
+  "close": "Close",
+  "sideYears": "1844 to 1912",
+  "sideGuide": "How to read",
+  "tales": "tales",
+  "tale": "tale",
+  "book": "book",
+  "books": "books",
+  "illustrations": "illustrations",
+  "bookPage": "Book page",
+  "readFirst": "Read the first tale",
+  "backBooks": "All books",
+  "contentsWord": "Contents",
+  "preface": "Preface",
+  "previous": "Previous tale",
+  "next": "Next tale",
+  "backToBook": "Back to the book",
+  "words": "words",
+  "inThisBook": "in this book",
+  "storyOf": "Tale",
+  "figure": "illustration",
+  "figures": "illustrations",
+  "decrease": "Decrease text size",
+  "increase": "Increase text size",
+  "loading": "Loading the tale...",
+  "loadError": "The tale could not be loaded. Check that the data files are beside this page, then try again.",
+  "retry": "Try again",
+  "notFound": "This page does not exist in the library.",
+  "results": "results",
+  "noResults": "No tale matches that search in any of the six languages.",
+  "searchHint": "Titles are searched in all six languages, together with the book titles.",
+  "homeHead": "Twenty-five books, one reading room.",
+  "homeStand": "Andrew Lang's colour fairy books, The Arabian Nights and the twelve companion volumes, read side by side in six languages.",
+  "homeNote": "Choose a book from the shelf, or open the sidebar and pick a tale. The language tabs at the top of the reader change both the tale and the language of the site around it.",
+  "startReading": "Start reading",
+  "readGuide": "How to read this site",
+  "statBooks": "books",
+  "statTales": "entries to read",
+  "statFigs": "interior illustrations",
+  "statYears": "first to last book in the series",
+  "statRange": "1889 to 1913",
+  "poem": "Poem",
+  "poems": "poems",
+  "otherHead": "Other Tales",
+  "otherNote": "Twelve companion volumes, 1891 to 1913.",
+  "openPdf": "Read the original PDF",
+  "pdfNote": "Original scan: opens in the browser PDF viewer at the tale’s page.",
+  "format": "Format",
+  "pdfScan": "PDF (original scan)",
+  "sideColouredHead": "The Coloured Fairy Books",
+  "otherText": "Twelve further volumes from the same Longmans series, 1891 to 1913: poems, true stories, animal stories, romances, princes and heroes, and the posthumous Strange Story Book that closes the series. Three of them, for which no text edition exists, are presented as faithful PDF scans of the original editions, opened in the browser’s PDF viewer.",
+  "shelfHead": "The shelf, in publication order",
+  "shelfText": "The twelve colour books appeared between 1889 and 1910. The Arabian Nights Entertainments, published in 1898, sits between the Pink and Grey books here because that is where it belongs in time.",
+  "coverHead": "The covers",
+  "coverText": "Every book shows its early cover or title page, scanned from a Longmans edition. Most volumes also carry Henry J. Ford's interior illustrations in the tales, here as in print.",
+  "sourceTitle": "Sources and credits",
+  "sourceText": "English texts and illustrations come from Project Gutenberg eBooks of the Longmans editions. Covers and title pages are scans of early Longmans editions from Project Gutenberg and the Internet Archive. The Italian, French, German, Spanish and Portuguese texts are the companion translations prepared for this collection. Book years are first publication years.",
+  "langCredit": "Edited by Andrew Lang, with much of the translation and adaptation credited in his prefaces to Leonora Blanche Lang.",
+  "openBook": "Open",
+  "year": "Year",
+  "sourceEbook": "Project Gutenberg eBook",
+  "inText": "Interior illustrations in the reading texts"
+ },
+ "it": {
+  "docSub": "Andrew Lang in sei lingue",
+  "skip": "Vai alla zona di lettura",
+  "contents": "Indice",
+  "brand": "Lang’s Fairy Tales",
+  "bgLabel": "Sfondo di lettura",
+  "bgPaper": "Carta porcellana",
+  "bgSepia": "Carta seppia",
+  "bgSage": "Carta salvia",
+  "bgNotte": "Sfondo notte",
+  "brandSub": "Andrew Lang, in sei lingue",
+  "navHome": "Libri",
+  "navLang": "Lang e i suoi tempi",
+  "navGuide": "Guida alla lettura",
+  "sidebarTitle": "Tutte le fiabe",
+  "sidebarNote": "Venticinque libri in due gruppi. Tocca il titolo di un libro per aprire la sua pagina. Usa + per vedere tutte le fiabe.",
+  "searchLabel": "Cerca le fiabe in tutte e sei le lingue",
+  "searchPh": "Cinderella, Cenerentola, Cendrillon",
+  "clear": "Pulisci",
+  "close": "Chiudi",
+  "sideYears": "dal 1844 al 1912",
+  "sideGuide": "Come leggere",
+  "tales": "fiabe",
+  "tale": "fiaba",
+  "book": "libro",
+  "books": "libri",
+  "illustrations": "illustrazioni",
+  "bookPage": "Pagina del libro",
+  "readFirst": "Leggi la prima fiaba",
+  "backBooks": "Tutti i libri",
+  "contentsWord": "Indice",
+  "preface": "Prefazione",
+  "previous": "Fiaba precedente",
+  "next": "Fiaba successiva",
+  "backToBook": "Torna al libro",
+  "words": "parole",
+  "inThisBook": "in questo libro",
+  "storyOf": "Fiaba",
+  "figure": "illustrazione",
+  "figures": "illustrazioni",
+  "decrease": "Riduci il corpo del testo",
+  "increase": "Aumenta il corpo del testo",
+  "loading": "Caricamento della fiaba in corso...",
+  "loadError": "La fiaba non può essere caricata. Verifica che i file dati siano accanto a questa pagina e riprova.",
+  "retry": "Riprova",
+  "notFound": "Questa pagina non esiste nella biblioteca.",
+  "results": "risultati",
+  "noResults": "Nessuna fiaba corrisponde alla ricerca in nessuna delle sei lingue.",
+  "searchHint": "La ricerca guarda i titoli in tutte e sei le lingue, insieme ai titoli dei libri.",
+  "homeHead": "Venticinque libri, una sala di lettura.",
+  "homeStand": "I libri colorati di fiabe di Andrew Lang, Le mille e una notte e gli altri dodici volumi compagni, letti fianco a fianco in sei lingue.",
+  "homeNote": "Scegli un libro dallo scaffale, oppure apri la barra laterale e scegli una fiaba. I tab di lingua in alto al lettore cambiano sia la fiaba sia la lingua del sito che la circonda.",
+  "startReading": "Comincia a leggere",
+  "readGuide": "Come leggere questo sito",
+  "statBooks": "libri",
+  "statTales": "voci da leggere",
+  "statFigs": "illustrazioni nel testo",
+  "statYears": "primo e ultimo libro della serie",
+  "statRange": "dal 1889 al 1913",
+  "poem": "Poesia",
+  "poems": "poesie",
+  "otherHead": "Altre storie",
+  "otherNote": "Dodici volumi compagni, dal 1891 al 1913.",
+  "openPdf": "Leggi il PDF originale",
+  "pdfNote": "Scansione originale: si apre nel visualizzatore PDF del browser alla pagina della fiaba.",
+  "format": "Formato",
+  "pdfScan": "PDF (scansione originale)",
+  "sideColouredHead": "I libri colorati delle fate",
+  "otherText": "Dodici volumi ulteriori della stessa serie Longmans, dal 1891 al 1913: poesie, storie vere, storie di animali, romanzi cavallereschi, principi ed eroi, e il postumo Il libro delle storie strane che chiude la serie. Tre di essi, per cui non esiste un’edizione in testo, sono presentati come scansioni PDF fedeli delle edizioni originali, aperte nel visualizzatore PDF del browser.",
+  "shelfHead": "Lo scaffale, in ordine di pubblicazione",
+  "shelfText": "I dodici libri colorati uscirono tra il 1889 e il 1910. Le mille e una notte, pubblicato nel 1898, sta qui tra il libro rosa e il libro grigio perché è questo il suo posto nel tempo.",
+  "coverHead": "Le copertine",
+  "coverText": "Ogni libro mostra la sua copertina o la sua pagina del titolo antica, scansionata da un'edizione Longmans. La maggior parte dei volumi porta anche le illustrazioni interne di Henry J. Ford dentro le fiabe, qui come a stampa.",
+  "sourceTitle": "Fonti e crediti",
+  "sourceText": "I testi inglesi e le illustrazioni vengono dagli eBook del Progetto Gutenberg delle edizioni Longmans. Copertine e pagine del titolo sono scansioni di edizioni Longmans antiche dal Progetto Gutenberg e dall'Internet Archive. I testi italiani, francesi, tedeschi, spagnoli e portoghesi sono le traduzioni compagne preparate per questa raccolta. Gli anni indicati sono gli anni di prima pubblicazione.",
+  "langCredit": "Curati da Andrew Lang, con gran parte della traduzione e dell'adattamento accreditata nelle sue prefazioni a Leonora Blanche Lang.",
+  "openBook": "Apri",
+  "year": "Anno",
+  "sourceEbook": "eBook del Progetto Gutenberg",
+  "inText": "Illustrazioni interne nei testi di lettura"
+ },
+ "fr": {
+  "skip": "Aller à la zone de lecture",
+  "contents": "Sommaire",
+  "brand": "Lang’s Fairy Tales",
+  "bgLabel": "Fond de lecture",
+  "bgPaper": "Papier porcelaine",
+  "bgSepia": "Papier sépia",
+  "bgSage": "Papier sauge",
+  "bgNotte": "Fond nuit",
+  "brandSub": "Andrew Lang, en six langues",
+  "navHome": "Livres",
+  "navLang": "Lang et son époque",
+  "navGuide": "Guide de lecture",
+  "sidebarTitle": "Tous les contes",
+  "sidebarNote": "Vingt-cinq livres en deux groupes. Appuyez sur le titre d’un livre pour ouvrir sa page. Utilisez + pour voir chaque conte.",
+  "searchLabel": "Rechercher des contes dans les six langues",
+  "searchPh": "Cinderella, Cenerentola, Cendrillon",
+  "clear": "Effacer",
+  "close": "Fermer",
+  "sideYears": "1844 à 1912",
+  "sideGuide": "Comment lire",
+  "tales": "contes",
+  "tale": "conte",
+  "book": "livre",
+  "books": "livres",
+  "illustrations": "illustrations",
+  "bookPage": "Page du livre",
+  "readFirst": "Lire le premier conte",
+  "backBooks": "Tous les livres",
+  "contentsWord": "Sommaire",
+  "preface": "Préface",
+  "previous": "Conte précédent",
+  "next": "Conte suivant",
+  "backToBook": "Retour au livre",
+  "words": "mots",
+  "inThisBook": "dans ce livre",
+  "storyOf": "Conte",
+  "figure": "illustration",
+  "figures": "illustrations",
+  "decrease": "Réduire la taille du texte",
+  "increase": "Augmenter la taille du texte",
+  "loading": "Chargement du conte...",
+  "loadError": "Le conte n’a pas pu être chargé. Vérifiez que les fichiers de données se trouvent à côté de cette page, puis réessayez.",
+  "retry": "Réessayer",
+  "notFound": "Cette page n’existe pas dans la bibliothèque.",
+  "results": "résultats",
+  "noResults": "Aucun conte ne correspond à cette recherche dans aucune des six langues.",
+  "searchHint": "Les titres sont recherchés dans les six langues, ainsi que les titres des livres.",
+  "homeHead": "Vingt-cinq livres, une seule salle de lecture.",
+  "homeStand": "Les livres de fées en couleurs d’Andrew Lang, « The Arabian Nights » et les douze volumes complémentaires, à lire côte à côte en six langues.",
+  "homeNote": "Choisissez un livre sur l’étagère, ou ouvrez le panneau latéral et choisissez un conte. Les onglets de langue en haut du lecteur changent à la fois le conte et la langue du site qui l’entoure.",
+  "startReading": "Commencer la lecture",
+  "readGuide": "Comment lire ce site",
+  "statBooks": "livres",
+  "statTales": "entrées à lire",
+  "statFigs": "illustrations intérieures",
+  "statYears": "du premier au dernier livre de la série",
+  "statRange": "1889 à 1913",
+  "poem": "Poème",
+  "poems": "poèmes",
+  "otherHead": "Autres contes",
+  "otherNote": "Douze volumes complémentaires, 1891 à 1913.",
+  "openPdf": "Lire le PDF original",
+  "pdfNote": "Numérisation originale : s’ouvre dans la visionneuse PDF du navigateur à la page du conte.",
+  "format": "Format",
+  "pdfScan": "PDF (numérisation originale)",
+  "sideColouredHead": "Les livres de fées en couleurs",
+  "otherText": "Douze autres volumes de la même collection Longmans, de 1891 à 1913 : poèmes, histoires vraies, histoires d’animaux, romances, princes et héros, et le posthume « Strange Story Book » qui clôt la collection. Trois d’entre eux, pour lesquels il n’existe pas d’édition en texte, sont présentés en fidèles numérisations PDF des éditions originales, ouvertes dans la visionneuse PDF du navigateur.",
+  "shelfHead": "L’étagère, par ordre de publication",
+  "shelfText": "Les douze livres en couleurs ont paru entre 1889 et 1910. « The Arabian Nights Entertainments », publié en 1898, se place ici entre le « Pink » et le « Grey » car c’est là sa place chronologique.",
+  "coverHead": "Les couvertures",
+  "coverText": "Chaque livre est présenté avec sa couverture ou sa page de titre d’époque, numérisée d’après une édition Longmans. La plupart des volumes reprennent aussi dans les contes les illustrations intérieures d’Henry J. Ford, ici comme dans l’imprimé.",
+  "sourceTitle": "Sources et crédits",
+  "sourceText": "Les textes et illustrations en anglais proviennent des eBooks Project Gutenberg des éditions Longmans. Les couvertures et pages de titre sont des reproductions d’anciennes éditions Longmans issues de Project Gutenberg et d’Internet Archive. Les textes italiens, français, allemands, espagnols et portugais sont les traductions d’accompagnement préparées pour cette collection. Les années des livres correspondent à leur première publication.",
+  "langCredit": "Édité par Andrew Lang, une grande partie de la traduction et de l’adaptation étant attribuée dans ses préfaces à Leonora Blanche Lang.",
+  "openBook": "Ouvrir",
+  "year": "Année",
+  "sourceEbook": "eBook Project Gutenberg",
+  "inText": "Illustrations intérieures des textes de lecture",
+  "docSub": "Andrew Lang en six langues"
+ },
+ "de": {
+  "skip": "Zum Lesebereich springen",
+  "contents": "Inhalt",
+  "brand": "Lang’s Fairy Tales",
+  "bgLabel": "Lesehintergrund",
+  "bgPaper": "Porzellanpapier",
+  "bgSepia": "Sepiapapier",
+  "bgSage": "Salbeipapier",
+  "bgNotte": "Nachthintergrund",
+  "brandSub": "Andrew Lang, in sechs Sprachen",
+  "navHome": "Bücher",
+  "navLang": "Lang und seine Zeit",
+  "navGuide": "Leseführer",
+  "sidebarTitle": "Alle Märchen",
+  "sidebarNote": "Fünfundzwanzig Bücher in zwei Gruppen. Tippen Sie auf einen Buchtitel, um seine Seite zu öffnen. Nutzen Sie + , um jedes Märchen zu sehen.",
+  "searchLabel": "Märchen in allen sechs Sprachen suchen",
+  "searchPh": "Cinderella, Cenerentola, Cendrillon",
+  "clear": "Löschen",
+  "close": "Schließen",
+  "sideYears": "1844 bis 1912",
+  "sideGuide": "Anleitung zum Lesen",
+  "tales": "Märchen",
+  "tale": "Märchen",
+  "book": "Buch",
+  "books": "Bücher",
+  "illustrations": "Illustrationen",
+  "bookPage": "Buchseite",
+  "readFirst": "Lies das erste Märchen",
+  "backBooks": "Alle Bücher",
+  "contentsWord": "Inhaltsverzeichnis",
+  "preface": "Vorwort",
+  "previous": "Vorheriges Märchen",
+  "next": "Nächstes Märchen",
+  "backToBook": "Zurück zum Buch",
+  "words": "Wörter",
+  "inThisBook": "in diesem Buch",
+  "storyOf": "Märchen",
+  "figure": "Illustration",
+  "figures": "Illustrationen",
+  "decrease": "Textgröße verkleinern",
+  "increase": "Textgröße vergrößern",
+  "loading": "Märchen wird geladen...",
+  "loadError": "Das Märchen konnte nicht geladen werden. Vergewissern Sie sich, dass die Datendateien neben dieser Seite liegen, und versuchen Sie es erneut.",
+  "retry": "Erneut versuchen",
+  "notFound": "Diese Seite existiert nicht in der Bibliothek.",
+  "results": "Ergebnisse",
+  "noResults": "Kein Märchen entspricht dieser Suche in einer der sechs Sprachen.",
+  "searchHint": "Titel werden in allen sechs Sprachen durchsucht, zusammen mit den Buchtiteln.",
+  "homeHead": "Fünfundzwanzig Bücher, ein Lesesaal.",
+  "homeStand": "Die farbigen Märchenbücher von Andrew Lang, The Arabian Nights und die zwölf Begleitbände, Seite an Seite in sechs Sprachen gelesen.",
+  "homeNote": "Wählen Sie ein Buch aus dem Regal oder öffnen Sie die Seitenleiste und wählen Sie ein Märchen aus. Die Sprach-Tabs oben im Lesebereich wechseln sowohl das Märchen als auch die Sprache der Seite darum herum.",
+  "startReading": "Jetzt lesen",
+  "readGuide": "So lesen Sie diese Seite",
+  "statBooks": "Bücher",
+  "statTales": "Zu lesende Einträge",
+  "statFigs": "Innenillustrationen",
+  "statYears": "Erstes bis letztes Buch der Reihe",
+  "statRange": "1889 bis 1913",
+  "poem": "Gedicht",
+  "poems": "Gedichte",
+  "otherHead": "Andere Erzählungen",
+  "otherNote": "Zwölf Begleitbände, 1891 bis 1913.",
+  "openPdf": "Das Original-PDF lesen",
+  "pdfNote": "Originalscan: öffnet sich im PDF-Viewer des Browsers auf der Seite des Märchens.",
+  "format": "Format",
+  "pdfScan": "PDF (Originalscan)",
+  "sideColouredHead": "Die bunten Märchenbücher",
+  "otherText": "Zwölf weitere Bände aus derselben Longmans-Reihe, 1891 bis 1913: Gedichte, wahre Geschichten, Tiergeschichten, Romanzen, Prinzen und Helden sowie das posthum erschienene Strange Story Book, das die Reihe abschließt. Drei davon, für die keine Textausgabe existiert, werden als originalgetreue PDF-Scans der Originalausgaben präsentiert und im PDF-Viewer des Browsers geöffnet.",
+  "shelfHead": "Das Regal in Erscheinungsreihenfolge",
+  "shelfText": "Die zwölf Farbbücher erschienen zwischen 1889 und 1910. Die Arabian Nights Entertainments, 1898 veröffentlicht, steht hier zwischen dem rosa und dem grauen Buch, weil es dort zeitlich hingehört.",
+  "coverHead": "Die Einbände",
+  "coverText": "Jedes Buch zeigt sein frühes Cover oder seine Titelseite, gescannt aus einer Longmans-Ausgabe. Die meisten Bände enthalten zudem die Innenillustrationen von Henry J. Ford zu den Märchen, hier wie im Druck.",
+  "sourceTitle": "Quellen und Nachweise",
+  "sourceText": "Englische Texte und Illustrationen stammen aus Project Gutenberg eBooks der Longmans-Ausgaben. Umschläge und Titelseiten sind Scans früher Longmans-Ausgaben von Project Gutenberg und dem Internet Archive. Italienische, französische, deutsche, spanische und portugiesische Texte sind die für diese Sammlung erstellten Begleitübersetzungen. Die Buchjahre sind die Jahre der Erstveröffentlichung.",
+  "langCredit": "Herausgegeben von Andrew Lang, wobei ein Großteil der Übersetzung und Bearbeitung in seinen Vorworten Leonora Blanche Lang zugeschrieben wird.",
+  "openBook": "Öffnen",
+  "year": "Jahr",
+  "sourceEbook": "Project Gutenberg eBook",
+  "inText": "Innenillustrationen in den Lesetexten",
+  "docSub": "Andrew Lang in sechs Sprachen"
+ },
+ "es": {
+  "skip": "Saltar a la zona de lectura",
+  "contents": "Índice",
+  "brand": "Lang’s Fairy Tales",
+  "bgLabel": "Fondo de lectura",
+  "bgPaper": "Papel porcelana",
+  "bgSepia": "Papel sepia",
+  "bgSage": "Papel salvia",
+  "bgNotte": "Fondo nocturno",
+  "brandSub": "Andrew Lang, en seis idiomas",
+  "navHome": "Libros",
+  "navLang": "Lang y su época",
+  "navGuide": "Guía de lectura",
+  "sidebarTitle": "Todos los cuentos",
+  "sidebarNote": "Veinticinco libros en dos grupos. Pulsa el título de un libro para abrir su página. Usa + para ver todos los cuentos.",
+  "searchLabel": "Buscar cuentos en los seis idiomas",
+  "searchPh": "Cinderella, Cenerentola, Cendrillon",
+  "clear": "Borrar",
+  "close": "Cerrar",
+  "sideYears": "1844 a 1912",
+  "sideGuide": "Cómo leer",
+  "tales": "cuentos",
+  "tale": "cuento",
+  "book": "libro",
+  "books": "libros",
+  "illustrations": "ilustraciones",
+  "bookPage": "Página del libro",
+  "readFirst": "Leer el primer cuento",
+  "backBooks": "Todos los libros",
+  "contentsWord": "Índice",
+  "preface": "Prefacio",
+  "previous": "Cuento anterior",
+  "next": "Siguiente cuento",
+  "backToBook": "Volver al libro",
+  "words": "palabras",
+  "inThisBook": "en este libro",
+  "storyOf": "Cuento",
+  "figure": "ilustración",
+  "figures": "ilustraciones",
+  "decrease": "Reducir el tamaño del texto",
+  "increase": "Aumentar el tamaño del texto",
+  "loading": "Cargando el cuento...",
+  "loadError": "El cuento no se ha podido cargar. Comprueba que los archivos de datos están junto a esta página y vuelve a intentarlo.",
+  "retry": "Intentarlo de nuevo",
+  "notFound": "Esta página no existe en la biblioteca.",
+  "results": "resultados",
+  "noResults": "Ningún cuento coincide con esa búsqueda en ninguno de los seis idiomas.",
+  "searchHint": "Los títulos se buscan en los seis idiomas, junto con los títulos de los libros.",
+  "homeHead": "Veinticinco libros, una sala de lectura.",
+  "homeStand": "Los libros de hadas de colores de Andrew Lang, The Arabian Nights y los doce volúmenes complementarios, para leer en paralelo en seis idiomas.",
+  "homeNote": "Elige un libro de la estantería o abre la barra lateral y escoge un cuento. Las pestañas de idioma de la parte superior del lector cambian tanto el cuento como el idioma del sitio que lo rodea.",
+  "startReading": "Empezar a leer",
+  "readGuide": "Cómo leer este sitio",
+  "statBooks": "libros",
+  "statTales": "entradas para leer",
+  "statFigs": "ilustraciones interiores",
+  "statYears": "del primer al último libro de la serie",
+  "statRange": "1889 a 1913",
+  "poem": "Poema",
+  "poems": "poemas",
+  "otherHead": "Otros cuentos",
+  "otherNote": "Doce volúmenes complementarios, de 1891 a 1913.",
+  "openPdf": "Leer el PDF original",
+  "pdfNote": "Escaneo original: se abre en el visor de PDF del navegador en la página del cuento.",
+  "format": "Formato",
+  "pdfScan": "PDF (escaneo original)",
+  "sideColouredHead": "Los libros de hadas de colores",
+  "otherText": "Doce volúmenes más de la misma serie de Longmans, de 1891 a 1913: poemas, historias verdaderas, historias de animales, romances, príncipes y héroes, y el póstumo Strange Story Book que cierra la serie. Tres de ellos, de los que no existe edición de texto, se presentan como fieles escaneos en PDF de las ediciones originales, que se abren en el visor de PDF del navegador.",
+  "shelfHead": "La estantería, por orden de publicación",
+  "shelfText": "Los doce libros de colores aparecieron entre 1889 y 1910. The Arabian Nights Entertainments, publicado en 1898, se sitúa aquí entre los libros Pink y Grey porque ese es el lugar que le corresponde cronológicamente.",
+  "coverHead": "Las portadas",
+  "coverText": "Cada libro muestra su portada o portadilla original, escaneada de una edición de Longmans. La mayoría de los volúmenes también incluyen en los cuentos las ilustraciones interiores de Henry J. Ford, aquí como en la edición impresa.",
+  "sourceTitle": "Fuentes y créditos",
+  "sourceText": "Los textos e ilustraciones en inglés proceden de los eBooks de Project Gutenberg de las ediciones de Longmans. Las cubiertas y portadas son escaneos de ediciones antiguas de Longmans de Project Gutenberg y de Internet Archive. Los textos en italiano, francés, alemán, español y portugués son las traducciones complementarias preparadas para esta colección. Los años de los libros corresponden a la primera publicación.",
+  "langCredit": "Editado por Andrew Lang, quien en sus prefacios atribuye gran parte de la traducción y la adaptación a Leonora Blanche Lang.",
+  "openBook": "Abrir",
+  "year": "Año",
+  "sourceEbook": "Project Gutenberg eBook",
+  "inText": "Ilustraciones interiores en los textos de lectura",
+  "docSub": "Andrew Lang en seis idiomas"
+ },
+ "pt": {
+  "skip": "Saltar para a área de leitura",
+  "contents": "Índice",
+  "brand": "Lang’s Fairy Tales",
+  "bgLabel": "Fundo de leitura",
+  "bgPaper": "Papel porcelana",
+  "bgSepia": "Papel sépia",
+  "bgSage": "Papel sálvia",
+  "bgNotte": "Fundo noturno",
+  "brandSub": "Andrew Lang, em seis línguas",
+  "navHome": "Livros",
+  "navLang": "Lang e o seu tempo",
+  "navGuide": "Guia de leitura",
+  "sidebarTitle": "Todos os contos",
+  "sidebarNote": "Vinte e cinco livros em dois grupos. Toque no título de um livro para abrir a sua página. Use + para ver todos os contos.",
+  "searchLabel": "Pesquisar contos nas seis línguas",
+  "searchPh": "Cinderella, Cenerentola, Cendrillon",
+  "clear": "Limpar",
+  "close": "Fechar",
+  "sideYears": "1844 a 1912",
+  "sideGuide": "Como ler",
+  "tales": "contos",
+  "tale": "conto",
+  "book": "livro",
+  "books": "livros",
+  "illustrations": "ilustrações",
+  "bookPage": "Página do livro",
+  "readFirst": "Ler o primeiro conto",
+  "backBooks": "Todos os livros",
+  "contentsWord": "Índice",
+  "preface": "Prefácio",
+  "previous": "Conto anterior",
+  "next": "Próximo conto",
+  "backToBook": "Voltar ao livro",
+  "words": "palavras",
+  "inThisBook": "neste livro",
+  "storyOf": "Conto",
+  "figure": "ilustração",
+  "figures": "ilustrações",
+  "decrease": "Diminuir o tamanho do texto",
+  "increase": "Aumentar o tamanho do texto",
+  "loading": "A carregar o conto...",
+  "loadError": "Não foi possível carregar o conto. Verifique se os ficheiros de dados estão junto a esta página e tente novamente.",
+  "retry": "Tentar novamente",
+  "notFound": "Esta página não existe na biblioteca.",
+  "results": "resultados",
+  "noResults": "Nenhum conto corresponde a essa pesquisa em qualquer das seis línguas.",
+  "searchHint": "Os títulos são pesquisados nas seis línguas, juntamente com os títulos dos livros.",
+  "homeHead": "Vinte e cinco livros, uma sala de leitura.",
+  "homeStand": "Os livros coloridos de contos de fadas de Andrew Lang, The Arabian Nights e os doze volumes companheiros, para ler lado a lado em seis línguas.",
+  "homeNote": "Escolha um livro da estante, ou abra a barra lateral e escolha um conto. Os separadores de idioma no topo do leitor mudam tanto o conto como a língua do sítio em redor.",
+  "startReading": "Começar a ler",
+  "readGuide": "Como ler este site",
+  "statBooks": "livros",
+  "statTales": "entradas para ler",
+  "statFigs": "ilustrações interiores",
+  "statYears": "do primeiro ao último livro da série",
+  "statRange": "1889 a 1913",
+  "poem": "Poema",
+  "poems": "poemas",
+  "otherHead": "Outros Contos",
+  "otherNote": "Doze volumes complementares, 1891 a 1913.",
+  "openPdf": "Ler o PDF original",
+  "pdfNote": "Digitalização original: abre no visualizador de PDF do navegador na página do conto.",
+  "format": "Formato",
+  "pdfScan": "PDF (digitalização original)",
+  "sideColouredHead": "Os Livros de Fadas Coloridos",
+  "otherText": "Doze outros volumes da mesma série da Longmans, de 1891 a 1913: poemas, histórias verídicas, histórias de animais, romances, príncipes e heróis, e o póstumo Strange Story Book que encerra a série. Três deles, para os quais não existe edição em texto, são apresentados como digitalizações fiéis em PDF das edições originais, abertas no visualizador de PDF do navegador.",
+  "shelfHead": "A estante, por ordem de publicação",
+  "shelfText": "Os doze livros coloridos foram publicados entre 1889 e 1910. O Arabian Nights Entertainments, publicado em 1898, surge aqui entre os livros Rosa e Cinzento porque é esse o seu lugar na ordem cronológica.",
+  "coverHead": "As capas",
+  "coverText": "Cada livro apresenta a sua capa inicial ou página de rosto, digitalizada a partir de uma edição da Longmans. A maioria dos volumes inclui também nos contos as ilustrações interiores de Henry J. Ford, aqui como na edição impressa.",
+  "sourceTitle": "Fontes e créditos",
+  "sourceText": "Os textos e ilustrações em inglês provêm dos eBooks do Project Gutenberg das edições Longmans. As capas e folhas de rosto são digitalizações de antigas edições Longmans do Project Gutenberg e do Internet Archive. Os textos italianos, franceses, alemães, espanhóis e portugueses são as traduções complementares preparadas para esta coleção. Os anos dos livros são os anos da primeira publicação.",
+  "langCredit": "Editado por Andrew Lang, com grande parte da tradução e adaptação atribuída nos seus prefácios a Leonora Blanche Lang.",
+  "openBook": "Abrir",
+  "year": "Ano",
+  "sourceEbook": "Project Gutenberg eBook",
+  "inText": "Ilustrações interiores nos textos de leitura",
+  "docSub": "Andrew Lang em seis línguas"
+ }
+};
 
   function t(key) { return (STR[state.lang] && STR[state.lang][key]) || STR.en[key] || key; }
   function otherLang() { return state.lang === "en" ? "it" : "en"; }
@@ -522,225 +952,931 @@
   }
 
   var ESSAYS = {
-    en: {
-      lang: {
-        head: "Andrew Lang and his times",
-        stand: "A Scottish man of letters who treated fairy tales as serious reading, at the moment when folklore became a discipline and children's books became a shelf of their own.",
-        sections: [
-          {
-            head: "A life in outline",
-            paras: [
-              "Andrew Lang was born at Selkirk on 31 March 1844 and died at Banchory on 20 July 1912. He was educated at the University of St Andrews and at Balliol College, Oxford, after a year at Glasgow on the Snell exhibition. He took a first in classical schools at Oxford in 1868 and became a fellow of Merton College, a post he held until 1875.",
-              "In 1875 Lang moved to London, married Leonora Blanche Alleyne, and began the double career that made his name: journalism and criticism on one side, and books on mythology, history, Homer and fairy tales on the other. He translated prose versions of the Odyssey in 1879, with S. H. Butcher, and of the Iliad in 1883, with Walter Leaf and Ernest Myers. He wrote poetry, novels, essays and a history of Scotland. The fairy books are only the best known part of a very large output."
-            ]
-          },
-          {
-            head: "The colour books",
-            paras: [
-              "The Blue Fairy Book appeared in 1889, published by Longmans, Green and Co. Eleven colour books followed, ending with the Lilac Fairy Book in 1910, and The Arabian Nights Entertainments was published in 1898. Each volume gathered thirty or more tales from many countries and many earlier collections. They were edited, translated and retold for English speaking children, which is a different thing from collecting them raw from the field.",
-              "Lang said so himself. His prefaces credit his wife Leonora, herself a gifted linguist, with much of the translation and adaptation. In the preface to the Lilac Fairy Book he describes the fairy books as almost wholly her work, with his part that of superintending. That division of labour was normal in Victorian publishing, and it is also why the books read so consistently: one editorial hand, and then a growing one, holds the whole shelf together."
-            ]
-          },
-          {
-            head: "Folklore before the fairy books",
-            paras: [
-              "Lang did not invent the published fairy tale. The Grimms had collected German tales in the nineteenth century, Perrault had literary versions ready by 1697, and Madame d'Aulnoy and other French writers had made the form fashionable long before. What changed in Lang's lifetime was the claim that tales were evidence. The Folklore Society was founded in London in 1878, its journal gave collectors a place to print variants, and Lang, its president from 1888 to 1892, argued in Custom and Myth and later books that a tale told by a grandmother in one country could illuminate a custom or a belief in another.",
-              "That scholarly frame matters on this site because the source lines still show. Many tales end with a bracketed note naming a collection, a translator or a journal. The books were also for children, and the tension between footnote and fireside is part of their character."
-            ]
-          },
-          {
-            head: "Pictures, print and a wider shelf",
-            paras: [
-              "The colour in the titles was first of all a bookseller's device, a way to name a growing series in a shop or a nursery. Henry Justice Ford became its defining illustrator, and his black and white plates give the Brown and Olive books on this site their interior pictures. Other hands share the earliest volumes. Colour plates, present from the Violet book onward in the printed series, belong to the physical books and are not reproduced inside the tales here, and this site shows cover and title page scans in their place, with the text illustrations of Brown and Olive inside the tales.",
-              "The shelf widened as it grew. The Blue volume leans on Perrault, the Grimms and Madame d'Aulnoy. Later volumes reach further: Japanese tales in the Pink book, African and Native American stories in the Brown and Orange books, and a long Hungarian and Polish strain in the Yellow book. Read in order, the thirteen books move from the nursery canon of Europe toward a world collection, told in the same even voice."
-            ]
-          },
-          {
-            head: "After Lang",
-            paras: [
-              "Lang died in 1912, after the last colour book. His fairy books stayed in print, in reprints and in the memories of readers who had no idea how much editing stood behind the smooth page. In 1939 J. R. R. Tolkien gave the Andrew Lang Lecture at St Andrews, the lecture that grew into On Fairy-Stories. The honour is a fair measure of the change: tales Lang had defended as fit for serious attention had become a subject fit for a lecture."
-            ]
-          }
-        ],
-        timeline: [
-          ["1844", "Born at Selkirk", "Andrew Lang is born on 31 March, the eldest of eight children, and grows up in the Scottish Borders, close to the ballad country his later histories returned to."],
-          ["1868", "Oxford and Merton", "Lang takes a first in classical schools at Oxford and becomes a fellow of Merton College. He holds the fellowship until 1875."],
-          ["1875", "London", "Lang leaves Oxford, settles in London and marries Leonora Blanche Alleyne. Journalism, criticism and translation follow in rapid succession."],
-          ["1879", "Homer in prose", "The prose Odyssey, translated with S. H. Butcher, appears. A prose Iliad with Walter Leaf and Ernest Myers follows in 1883."],
-          ["1884", "Custom and Myth", "Lang sets out his comparative argument about myth and custom, the scholarly ground on which the fairy books would later stand."],
-          ["1888", "President of the Folklore Society", "Lang serves as president of the Folklore Society, founded ten years earlier. His own fairy tale The Gold of Fairnilee appears the same year."],
-          ["1889", "The Blue Fairy Book", "The first colour book is published by Longmans, Green and Co. It becomes the model for eleven successors."],
-          ["1898", "The Arabian Nights Entertainments", "Lang's selection from the Nights appears, with a preface that insists the tales were told for grown-ups, not only for children."],
-          ["1910", "The Lilac Fairy Book", "The twelfth and last colour book closes the series. The same year brings The World of Homer, a book Lang had been preparing in pieces for decades."],
-          ["1912", "Death", "Andrew Lang dies at Banchory on 20 July 1912. Leonora Lang survives him by more than twenty years and keeps his books before the public."]
-        ]
-      },
-      guide: {
-        head: "Reading guide",
-        stand: "One sidebar, one reading column, two languages. Everything on the site follows from that arrangement.",
-        sections: [
-          {
-            head: "Finding a tale",
-            paras: [
-              "The sidebar lists all thirteen books. Open a book and every tale in it appears in order, numbered as it stands in the book. Click a title and the tale opens in the area to the right of the sidebar. On a phone the sidebar becomes a drawer: use the Contents button at the top left, and it closes itself once you choose a tale.",
-              "The search box above the list searches tale titles and book titles in both English and Italian at once. Search for Cenerentola or Cinderella and the same tale answers. Accents do not matter, so Perche finds Perché."
-            ],
-            list: ["Book page: the cover, the year, and the full contents with word counts.", "Tale links: each title jumps straight to its reading page.", "Sidebar year and tale count: shown beside every book so the shelf scan stays quick."]
-          },
-          {
-            head: "The two language tabs",
-            paras: [
-              "At the top of every tale sit two tabs, English and Italiano. They switch the tale you are reading, and they also switch the language of the site around it. The other language is never hidden for long: the book's contents and the sidebar show the paired title, so you can compare Cinderella with Cenerentola, o la piccola scarpetta di vetro before you cross over.",
-              "Paragraphs, verse, notes and picture captions move together. If the English tale has a source line at the end, the Italian tale has the same line in Italian. The reading text itself is the same tale in both languages, aligned story by story across the two collections."
-            ]
-          },
-          {
-            head: "Reading controls",
-            paras: [
-              "The A minus and A plus buttons change the size of the reading text in four steps. The choice is remembered on this device. A thin green line at the top of the reader shows how far through the tale you are, and it moves as you scroll.",
-              "At the foot of each tale, Previous and Next carry you through the book in order. The middle button returns to the book contents. Stories that are long enough to need a pause need no saving: your place is simply where you stop, and the sidebar always shows which tale is open."
-            ]
-          },
-          {
-            head: "Pictures and notes",
-            paras: [
-              "Every book page shows its cover. Inside the tales, the Brown and Olive books carry the Henry J. Ford illustrations printed with those texts, each with its printed caption. Click or tap a picture to see it large, and close it with the Close button or the Escape key.",
-              "Footnotes inside a tale are links: the small number in the text takes you to the note at the foot of the tale. Bracketed lines at the end of a tale name the collection or journal the story was taken or adapted from. Verse interludes keep their line breaks and their indent, as printed."
-            ]
-          },
-          {
-            head: "Four ways through the shelf",
-            paras: ["There is no required order. Four routes cover most moods:"],
-            list: [
-              "In order, by publication year, from the Blue book of 1889 to the Lilac book of 1910, with the Arabian Nights of 1898 in its proper place between Pink and Grey.",
-              "The nursery canon first: Little Red Riding Hood, Cinderella, Beauty and the Beast and their neighbours in the Blue book.",
-              "The frame tale whole: begin with the introduction to The Arabian Nights, then follow the Merchant and the Genio, the fisherman, Sindbad's voyages and the tales nested inside tales.",
-              "The illustrated pair last: the Brown and Olive books, where Ford's pictures sit inside the stories and the reading slows down."
-            ]
-          },
-          {
-            head: "Counts, grouping and small print",
-            paras: [
-              "This reader holds 952 entries: the 472 of the thirteen opening books, 381 in the nine Other Tales volumes, and 99 more in the three PDF volumes that close this section. That number is a reading count, not a claim about the printed contents pages. In the Project Gutenberg Yellow eBook, fourteen tales are printed under three headings with no separate heading anchor. They are separated here under their own titles, the Donkey Cabbage, the Wizard King and the rest, so that the sidebar promises no more than it can open.",
-              "In the Arabian Nights, the seven voyages of Sindbad keep their own entries, as they are printed. Two frame discussions, a preface and a contents list, stay out of the tale count. Texts come from Project Gutenberg eBooks. Covers and title pages are Internet Archive scans of early Longmans editions, except the Blue and Red covers preserved in their eBooks. The Italian tales are the companion translations of the same English stories, tale for tale."
-            ]
-          }
-        ],
-        timeline: []
-      }
+ "en": {
+  "lang": {
+   "head": "Andrew Lang and his times",
+   "stand": "A Scottish man of letters who treated fairy tales as serious reading, at the moment when folklore became a discipline and children's books became a shelf of their own.",
+   "sections": [
+    {
+     "head": "A life in outline",
+     "paras": [
+      "Andrew Lang was born at Selkirk on 31 March 1844 and died at Banchory on 20 July 1912. He was educated at the University of St Andrews and at Balliol College, Oxford, after a year at Glasgow on the Snell exhibition. He took a first in classical schools at Oxford in 1868 and became a fellow of Merton College, a post he held until 1875.",
+      "In 1875 Lang moved to London, married Leonora Blanche Alleyne, and began the double career that made his name: journalism and criticism on one side, and books on mythology, history, Homer and fairy tales on the other. He translated prose versions of the Odyssey in 1879, with S. H. Butcher, and of the Iliad in 1883, with Walter Leaf and Ernest Myers. He wrote poetry, novels, essays and a history of Scotland. The fairy books are only the best known part of a very large output."
+     ]
     },
-    it: {
-      lang: {
-        head: "Andrew Lang e i suoi tempi",
-        stand: "Un uomo di lettere scozzese che trattò le fiabe come lettura seria, nel momento in cui il folclore diventava una disciplina e i libri per l'infanzia acquistavano uno scaffale proprio.",
-        sections: [
-          {
-            head: "Una vita in sintesi",
-            paras: [
-              "Andrew Lang nacque a Selkirk il 31 marzo 1844 e morì a Banchory il 20 luglio 1912. Studiò all'Università di St Andrews e al Balliol College di Oxford, dopo un anno a Glasgow con la Snell exhibition. Prese il massimo dei voti in classical schools a Oxford nel 1868 e divenne fellow del Merton College, carica che mantenne fino al 1875.",
-              "Nel 1875 Lang si trasferì a Londra, sposò Leonora Blanche Alleyne e iniziò la doppia carriera che lo rese noto: giornalismo e critica da un lato, libri su mito, storia, Omero e fiabe dall'altro. Tradusse in prosa l'Odissea nel 1879, con S. H. Butcher, e l'Iliade nel 1883, con Walter Leaf ed Ernest Myers. Scrisse poesie, romanzi, saggi e una storia della Scozia. I libri di fiabe sono solo la parte più nota di una produzione vastissima."
-            ]
-          },
-          {
-            head: "I libri colorati",
-            paras: [
-              "Il libro blu uscì nel 1889, pubblicato da Longmans, Green and Co. Seguono undici libri colorati, fino al libro lilla del 1910, e Le mille e una notte uscì nel 1898. Ogni volume raccoglie trenta o più fiabe da molti paesi e da molte raccolte precedenti. Furono curati, tradotti e adattati per i bambini di lingua inglese, che è cosa diversa dal raccoglierli grezzi sul campo.",
-              "Lo disse Lang stesso. Le sue prefazioni accreditano alla moglie Leonora, linguista dotata, gran parte della traduzione e dell'adattamento. Nella prefazione al libro lilla descrive i libri di fiabe come quasi interamente opera sua, con il proprio ruolo di supervisore. Quella divisione del lavoro era normale nell'editoria vittoriana, ed è anche il motivo per cui i libri scorrono con tanta uniformità: una mano editoriale, e poi una seconda in crescita, tiene insieme l'intero scaffale."
-            ]
-          },
-          {
-            head: "Il folclore prima dei libri di fiabe",
-            paras: [
-              "Lang non inventò la fiaba pubblicata. I fratelli Grimm avevano raccolto fiabe tedesche nel XIX secolo, Perrault aveva versioni letterarie pronte nel 1697, e Madame d'Aulnoy e altri scrittori francesi ne avevano reso la forma alla moda molto prima. Ciò che cambiò al tempo di Lang fu la pretesa che le fiabe fossero prove. La Folklore Society fu fondata a Londra nel 1878, la sua rivista diede ai raccoglitori un posto dove stampare le varianti, e Lang, suo presidente dal 1888 al 1892, sostenne in Custom and Myth e nei libri successivi che una fiaba raccontata da una nonna in un paese potesse illuminare un costume o una credenza in un altro.",
-              "Questa cornice scientifica conta su questo sito perché le righe di fonte restano visibili. Molte fiabe si chiudono con una nota tra parentesi che nomina una raccolta, un traduttore o una rivista. I libri erano anche per bambini, e la tensione tra nota e camino fa parte del loro carattere."
-            ]
-          },
-          {
-            head: "Immagini, stampa e uno scaffale più vasto",
-            paras: [
-              "Il colore nei titoli fu prima di tutto uno strumento dei librai, un modo per nominare una serie crescente in un negozio o in una nursery. Henry Justice Ford ne divenne l'illustratore che definisce la serie, e le sue tavole in bianco e nero danno ai libri marrone e oliva di questo sito le loro immagini interne. Altre mani condividono i primissimi volumi. Le tavole a colori, presenti dal libro viola in avanti nella serie a stampa, appartengono ai volumi fisici e non sono riprodotte dentro le fiabe qui, e questo sito mostra scansioni di copertine e pagine del titolo al loro posto, con le illustrazioni nel testo di marrone e oliva dentro le fiabe.",
-              "Lo scaffale si allargò crescendo. Il volume blu si appoggia a Perrault, ai Grimm e a Madame d'Aulnoy. I volumi successivi arrivano più lontano: fiabe giapponesi nel libro rosa, storie africane e dei nativi americani nei libri marrone e arancione, e una lunga vena ungherese e polacca nel libro giallo. Letti in ordine, i tredici libri si spostano dal canone europeo della nursery verso una raccolta mondiale, raccontata con la stessa voce piana."
-            ]
-          },
-          {
-            head: "Dopo Lang",
-            paras: [
-              "Lang morì nel 1912, dopo l'ultimo libro colorato. I suoi libri di fiabe restarono in stampa, nelle ristampe e nella memoria di lettori che non avevano idea di quanto lavoro editoriale stesse dietro la pagina scorrevole. Nel 1939 J. R. R. Tolkien tenne la Andrew Lang Lecture a St Andrews, la conferenza che crebbe fino a diventare On Fairy-Stories. L'onore misura bene il cambiamento: le fiabe che Lang aveva difeso come degne di attenzione seria erano diventate un soggetto degno di una conferenza."
-            ]
-          }
-        ],
-        timeline: [
-          ["1844", "Nascita a Selkirk", "Andrew Lang nasce il 31 marzo, il maggiore di otto figli, e cresce nelle Borders scozzesi, vicino al paese delle ballate a cui le sue storie posteriori tornarono spesso."],
-          ["1868", "Oxford e Merton", "Lang prende il massimo dei voti in classical schools a Oxford e diventa fellow del Merton College. Mantiene la carica fino al 1875."],
-          ["1875", "Londra", "Lang lascia Oxford, si stabilisce a Londra e sposa Leonora Blanche Alleyne. Giornalismo, critica e traduzione seguono in rapida successione."],
-          ["1879", "Omero in prosa", "Esce l'Odissea in prosa, tradotta con S. H. Butcher. Un'Iliade in prosa con Walter Leaf ed Ernest Myers segue nel 1883."],
-          ["1884", "Custom and Myth", "Lang espone il suo argomento comparativo su mito e costume, il terreno scientifico su cui sarebbero poi stati i libri di fiabe."],
-          ["1888", "Presidente della Folklore Society", "Lang è presidente della Folklore Society, fondata dieci anni prima. Lo stesso anno esce la sua fiaba Il tesoro di Fairnilee."],
-          ["1889", "Il libro delle fate blu", "Longmans, Green and Co. pubblica il primo libro colorato. Diventa il modello per undici successori."],
-          ["1898", "Le mille e una notte", "Esce la selezione di Lang dalle Notti, con una prefazione che insiste sul fatto che le storie furono raccontate per adulti, non solo per bambini."],
-          ["1910", "Il libro delle fate lilla", "Il dodicesimo e ultimo libro colorato chiude la serie. Lo stesso anno esce The World of Homer, libro preparato a pezzi per decenni."],
-          ["1912", "Morte", "Andrew Lang muore a Banchory il 20 luglio 1912. Leonora Lang gli sopravvive di oltre vent'anni e mantiene i suoi libri davanti al pubblico."]
-        ]
-      },
-      guide: {
-        head: "Guida alla lettura",
-        stand: "Una barra laterale, una colonna di lettura, due lingue. Tutto il sito segue da questa disposizione.",
-        sections: [
-          {
-            head: "Trovare una fiaba",
-            paras: [
-              "La barra laterale elenca tutti i tredici libri. Apri un libro e ogni fiaba appare in ordine, numerata come sta nel libro. Clicca un titolo e la fiaba si apre nella zona a destra della barra. Su un telefono la barra diventa un cassetto: usa il pulsante Indice in alto a sinistra, e il cassetto si chiude da solo quando scegli una fiaba.",
-              "La casella di ricerca sopra l'elenco cerca i titoli delle fiabe e dei libri in inglese e in italiano insieme. Cerca Cenerentola o Cinderella e risponde la stessa fiaba. Gli accenti non contano, quindi Perche trova Perché."
-            ],
-            list: ["Pagina del libro: copertina, anno e indice completo con conteggio delle parole.", "Collegamenti alle fiabe: ogni titolo porta dritto alla sua pagina di lettura.", "Anno e numero di fiabe nella barra: accanto a ogni libro, per scorrere lo scaffale in fretta."]
-          },
-          {
-            head: "I due tab di lingua",
-            paras: [
-              "In alto a ogni fiaba stanno due tab, English e Italiano. Cambiano la fiaba che stai leggendo, e cambiano anche la lingua del sito intorno. L'altra lingua non resta nascosta a lungo: l'indice del libro e la barra laterale mostrano il titolo accoppiato, così puoi confrontare Cenerentola, o la piccola scarpetta di vetro con Cinderella, or the Little Glass Slipper prima di passare dall'altra parte.",
-              "Paragrafi, versi, note e didascalie si spostano insieme. Se la fiaba inglese ha una riga di fonte alla fine, la fiaba italiana ha la stessa riga in italiano. Il testo di lettura è la stessa fiaba in entrambe le lingue, allineata storia per storia nelle due raccolte."
-            ]
-          },
-          {
-            head: "Controlli di lettura",
-            paras: [
-              "I pulsanti A meno e A più cambiano la dimensione del testo di lettura in quattro passi. La scelta viene ricordata su questo dispositivo. Una sottile linea verde in alto al lettore mostra a che punto della fiaba sei, e si muove mentre scorri.",
-              "In fondo a ogni fiaba, Precedente e Successiva ti portano attraverso il libro in ordine. Il pulsante centrale torna all'indice del libro. Le fiabe abbastanza lunghe da richiedere una pausa non hanno bisogno di essere salvate: il tuo posto è semplicemente dove ti fermi, e la barra laterale mostra sempre quale fiaba è aperta."
-            ]
-          },
-          {
-            head: "Immagini e note",
-            paras: [
-              "Ogni pagina di libro mostra la sua copertina. Dentro le fiabe, i libri marrone e oliva portano le illustrazioni di Henry J. Ford stampate con quei testi, ciascuna con la sua didascalia originale. Clicca o tocca un'immagine per vederla grande, e chiudila con il pulsante Chiudi o il tasto Esc.",
-              "Le note a piè di pagina dentro una fiaba sono collegamenti: il numeretto nel testo ti porta alla nota in fondo alla fiaba. Le righe tra parentesi alla fine di una fiaba nominano la raccolta o la rivista da cui la storia fu presa o adattata. Gli intermezzi in versi conservano le loro interruzioni di riga e il loro rientro, come a stampa."
-            ]
-          },
-          {
-            head: "Quattro strade attraverso lo scaffale",
-            paras: ["Nessun ordine è obbligatorio. Quattro percorsi coprono la maggior parte degli umori:"],
-            list: [
-              "In ordine, per anno di pubblicazione, dal libro blu del 1889 al libro lilla del 1910, con Le mille e una notte del 1898 al suo posto giusto tra rosa e grigio.",
-              "Prima il canone della nursery: Cappuccetto Rosso, Cenerentola, La bella e la bestia e le loro vicine nel libro blu.",
-              "Il racconto cornice per intero: comincia dall'introduzione a Le mille e una notte, poi segui il mercante e il Genio, il pescatore, i viaggi di Sindbad e le storie dentro le storie.",
-              "Per ultima la coppia illustrata: i libri marrone e oliva, dove le immagini di Ford stanno dentro le storie e la lettura rallenta."
-            ]
-          },
-          {
-            head: "Conteggi, raggruppamenti e caratteri piccoli",
-            paras: [
-              "Questo lettore contiene 952 voci: le 472 dei tredici libri iniziali, 381 nei nove volumi delle Altre storie e altre 99 nei tre volumi PDF che chiudono questa sezione. Quel numero è un conteggio di lettura, non una pretesa sugli indici a stampa. Nell'eBook giallo del Progetto Gutenberg, quattordici fiabe sono stampate sotto tre titoli senza un'ancora separata. Qui sono separate con i loro titoli, Il cavolo dell'asino, Il re mago e le altre, così che la barra laterale non prometta più di quanto possa aprire.",
-              "Ne Le mille e una notte, i sette viaggi di Sindbad conservano le loro voci, come sono stampati. Una prefazione e un indice restano fuori dal conteggio delle fiabe. I testi vengono dagli eBook del Progetto Gutenberg. Copertine e pagine del titolo sono scansioni dell'Internet Archive di edizioni Longmans antiche, tranne le copertine blu e rossa conservate nei loro eBook. Le fiabe italiane sono le traduzioni compagne delle stesse storie inglesi, fiaba per fiaba."
-            ]
-          }
-        ],
-        timeline: []
-      }
+    {
+     "head": "The colour books",
+     "paras": [
+      "The Blue Fairy Book appeared in 1889, published by Longmans, Green and Co. Eleven colour books followed, ending with the Lilac Fairy Book in 1910, and The Arabian Nights Entertainments was published in 1898. Each volume gathered thirty or more tales from many countries and many earlier collections. They were edited, translated and retold for English speaking children, which is a different thing from collecting them raw from the field.",
+      "Lang said so himself. His prefaces credit his wife Leonora, herself a gifted linguist, with much of the translation and adaptation. In the preface to the Lilac Fairy Book he describes the fairy books as almost wholly her work, with his part that of superintending. That division of labour was normal in Victorian publishing, and it is also why the books read so consistently: one editorial hand, and then a growing one, holds the whole shelf together."
+     ]
+    },
+    {
+     "head": "Folklore before the fairy books",
+     "paras": [
+      "Lang did not invent the published fairy tale. The Grimms had collected German tales in the nineteenth century, Perrault had literary versions ready by 1697, and Madame d'Aulnoy and other French writers had made the form fashionable long before. What changed in Lang's lifetime was the claim that tales were evidence. The Folklore Society was founded in London in 1878, its journal gave collectors a place to print variants, and Lang, its president from 1888 to 1892, argued in Custom and Myth and later books that a tale told by a grandmother in one country could illuminate a custom or a belief in another.",
+      "That scholarly frame matters on this site because the source lines still show. Many tales end with a bracketed note naming a collection, a translator or a journal. The books were also for children, and the tension between footnote and fireside is part of their character."
+     ]
+    },
+    {
+     "head": "Pictures, print and a wider shelf",
+     "paras": [
+      "The colour in the titles was first of all a bookseller's device, a way to name a growing series in a shop or a nursery. Henry Justice Ford became its defining illustrator, and his black and white plates give the Brown and Olive books on this site their interior pictures. Other hands share the earliest volumes. Colour plates, present from the Violet book onward in the printed series, belong to the physical books and are not reproduced inside the tales here, and this site shows cover and title page scans in their place, with the text illustrations of Brown and Olive inside the tales.",
+      "The shelf widened as it grew. The Blue volume leans on Perrault, the Grimms and Madame d'Aulnoy. Later volumes reach further: Japanese tales in the Pink book, African and Native American stories in the Brown and Orange books, and a long Hungarian and Polish strain in the Yellow book. Read in order, the thirteen colour books move from the nursery canon of Europe toward a world collection, told in the same even voice. Beside them stand twelve companion volumes, from The Blue Poetry Book of 1891 to The Strange Story Book of 1913, three of them preserved only as original scans; together they make the twenty-five books on this site, widening the shelf through poetry, true stories, animal stories, romance and hero tales."
+     ]
+    },
+    {
+     "head": "After Lang",
+     "paras": [
+      "Lang died in 1912, after the last colour book. His fairy books stayed in print, in reprints and in the memories of readers who had no idea how much editing stood behind the smooth page. In 1939 J. R. R. Tolkien gave the Andrew Lang Lecture at St Andrews, the lecture that grew into On Fairy-Stories. The honour is a fair measure of the change: tales Lang had defended as fit for serious attention had become a subject fit for a lecture."
+     ]
     }
-  ,
-    "fr": {"lang":{"head":"Andrew Lang et son époque","stand":"Un homme de lettres écossais qui considérait les contes de fées comme une lecture sérieuse, au moment où le folklore devenait une discipline et où les livres pour enfants devenaient un rayon à part entière.","sections":[{"head":"Une vie en bref","paras":["Andrew Lang est né à Selkirk le 31 mars 1844 et est mort à Banchory le 20 juillet 1912. Il a étudié à la University of St Andrews et au Balliol College, Oxford, après une année à Glasgow dans le cadre de la Snell exhibition. Il a obtenu un first en lettres classiques à Oxford en 1868 et est devenu fellow du Merton College, poste qu’il a occupé jusqu’en 1875.","En 1875, Lang s’installe à Londres, épouse Leonora Blanche Alleyne, et entame la double carrière qui a fait sa renommée : le journalisme et la critique d’un côté, et de l’autre des livres sur la mythologie, l’histoire, Homère et les contes de fées. Il a traduit en prose l’Odyssey en 1879, avec S. H. Butcher, et l’Iliad en 1883, avec Walter Leaf et Ernest Myers. Il a écrit de la poésie, des romans, des essais et une histoire de l’Écosse. Les fairy books ne sont que la partie la plus connue d’une œuvre très vaste."]},{"head":"Les livres couleur","paras":["The Blue Fairy Book parut en 1889, publié par Longmans, Green and Co. Onze livres couleur suivirent, jusqu’au Lilac Fairy Book en 1910, et The Arabian Nights Entertainments fut publié en 1898. Chaque volume rassemblait trente contes ou plus, venus de nombreux pays et de nombreux recueils antérieurs. Ils furent édités, traduits et adaptés pour les enfants anglophones, ce qui est bien différent de les collecter bruts sur le terrain.","Lang le dit lui-même. Ses préfaces attribuent à son épouse Leonora, elle-même linguiste douée, une grande part de la traduction et de l’adaptation. Dans la préface du Lilac Fairy Book, il décrit les fairy books comme étant presque entièrement son œuvre, son rôle à lui se limitant à la supervision. Cette répartition du travail était normale dans l’édition victorienne, et c’est aussi pourquoi ces livres se lisent avec tant de cohérence : une même main éditoriale, puis une main qui s’élargit, tient tout le rayon ensemble."]},{"head":"Le folklore avant les livres de fées","paras":["Lang n’a pas inventé le conte de fées publié. Les Grimms avaient collecté des contes allemands au XIXe siècle, Perrault avait des versions littéraires prêtes dès 1697, et Madame d’Aulnoy et d’autres écrivains français avaient rendu le genre à la mode bien avant. Ce qui changea du vivant de Lang, c’est l’idée que les contes étaient des preuves. La Folklore Society fut fondée à Londres en 1878, sa revue offrit aux collecteurs un lieu pour publier des variantes, et Lang, son président de 1888 à 1892, soutint dans Custom and Myth et dans des livres ultérieurs qu’un conte raconté par une grand-mère dans un pays pouvait éclairer une coutume ou une croyance dans un autre.","Ce cadre érudit importe sur ce site, car les mentions de source restent visibles. Beaucoup de contes s’achèvent sur une note entre crochets nommant un recueil, un traducteur ou une revue. Ces livres étaient aussi destinés aux enfants, et la tension entre la note de bas de page et le coin du feu fait partie de leur caractère."]},{"head":"Images, impression et une étagère élargie","paras":["La couleur des titres était d’abord un procédé de libraire, une façon de désigner une série en expansion dans une boutique ou une chambre d’enfant. Henry Justice Ford en est devenu l’illustrateur emblématique, et ses planches en noir et blanc fournissent à ce site les images intérieures des livres Brown et Olive. D’autres mains se partagent les premiers volumes. Les planches en couleur, présentes à partir du Violet book dans la série imprimée, appartiennent aux livres physiques et ne sont pas reproduites à l’intérieur des contes ici, et ce site montre à leur place des reproductions des couvertures et des pages de titre, avec les illustrations du texte de Brown et Olive à l’intérieur des contes.","L’étagère s’est élargie à mesure qu’elle s’étoffait. Le volume Blue s’appuie sur Perrault, les Grimm et Madame d’Aulnoy. Les volumes suivants vont plus loin : des contes japonais dans le Pink book, des récits africains et amérindiens dans les livres Brown et Orange, et une longue veine hongroise et polonaise dans le Yellow book. Lus dans l’ordre, les treize livres passent du canon européen de la chambre d’enfant à une collection mondiale, racontée de la même voix égale."]},{"head":"Après Lang","paras":["Lang est mort en 1912, après le dernier livre de couleur. Ses livres de fées sont restés disponibles, en réimpressions et dans la mémoire de lecteurs qui n’avaient aucune idée du travail éditorial dissimulé derrière la page lisse. En 1939, J. R. R. Tolkien a prononcé la conférence Andrew Lang à St Andrews, celle qui est devenue « On Fairy-Stories ». Cet honneur mesure bien le changement : des contes que Lang avait défendus comme dignes d’une attention sérieuse étaient devenus un sujet digne d’une conférence."]}],"timeline":[["1844","Né à Selkirk","Andrew Lang naît le 31 mars, aîné de huit enfants, et grandit dans les Scottish Borders, près du pays des ballades auquel ses histoires ultérieures reviendront."],["1868","Oxford et Merton","Lang obtient un first en lettres classiques à Oxford et devient fellow du Merton College. Il conserve ce poste jusqu’en 1875."],["1875","Londres","Lang quitte Oxford, s’installe à Londres et épouse Leonora Blanche Alleyne. Le journalisme, la critique et la traduction s’enchaînent rapidement."],["1879","Homère en prose","L’Odyssée en prose, traduite avec S. H. Butcher, paraît. Une Iliade en prose avec Walter Leaf et Ernest Myers suit en 1883."],["1884","Coutume et mythe","Lang expose son argument comparatif sur le mythe et la coutume, le fondement savant sur lequel reposeront plus tard ses recueils de contes de fées."],["1888","Président de la Folklore Society","Lang est président de la Folklore Society, fondée dix ans plus tôt. Son propre conte de fées The Gold of Fairnilee paraît la même année."],["1889","The Blue Fairy Book","Le premier livre de couleur est publié par Longmans, Green and Co. Il devient le modèle des onze volumes suivants."],["1898","The Arabian Nights Entertainments","Le recueil de Lang tiré des Nuits paraît, avec une préface qui insiste sur le fait que ces contes étaient racontés pour les adultes, et pas seulement pour les enfants."],["1910","The Lilac Fairy Book","Le douzième et dernier livre couleur clôt la série. La même année paraît The World of Homer, un livre que Lang préparait par fragments depuis des décennies."],["1912","Mort","Andrew Lang meurt à Banchory le 20 juillet 1912. Leonora Lang lui survit plus de vingt ans et maintient ses livres devant le public."]]},"guide":{"head":"Guide de lecture","stand":"Une barre latérale, une colonne de lecture, deux langues. Tout sur le site découle de cette disposition.","sections":[{"head":"Trouver un conte","paras":["La barre latérale énumère les treize livres. Ouvrez un livre et tous les contes qu’il contient apparaissent dans l’ordre, numérotés tels qu’ils figurent dans le livre. Cliquez sur un titre et le conte s’ouvre dans la zone à droite de la barre latérale. Sur téléphone, la barre latérale devient un tiroir : utilisez le bouton « Contents » en haut à gauche, et il se referme dès que vous choisissez un conte.","Le champ de recherche au-dessus de la liste interroge à la fois les titres de contes et les titres de livres en anglais et en italien. Cherchez « Cenerentola » ou « Cinderella » et le même conte répond. Les accents n’ont pas d’importance, ainsi « Perche » trouve « Perché »."],"list":["Page du livre : la couverture, l’année et le sommaire complet avec le nombre de mots.","Liens des contes : chaque titre mène directement à sa page de lecture.","Année et nombre de contes dans la barre latérale : affichés à côté de chaque livre pour un survol rapide de l’étagère."]},{"head":"Les deux onglets de langue","paras":["En haut de chaque conte se trouvent deux onglets, English et Italiano. Ils changent la langue du conte que vous lisez, ainsi que celle du site qui l’entoure. L’autre langue n’est jamais cachée longtemps : le sommaire du livre et la barre latérale affichent le titre correspondant, vous pouvez donc comparer « Cinderella » avec « Cenerentola, o la piccola scarpetta di vetro » avant de passer d’une langue à l’autre.","Les paragraphes, les vers, les notes et les légendes des images avancent ensemble. Si le conte anglais comporte une mention de source à la fin, le conte italien comporte la même mention en italien. Le texte de lecture lui-même est le même conte dans les deux langues, aligné histoire par histoire dans les deux collections."]},{"head":"Commandes de lecture","paras":["Les boutons A moins et A plus modifient la taille du texte de lecture en quatre étapes. Le choix est mémorisé sur cet appareil. Une fine ligne verte en haut du lecteur indique votre progression dans le conte, et elle avance au fil du défilement.","Au bas de chaque conte, Précédent et Suivant vous font parcourir le livre dans l’ordre. Le bouton central ramène au sommaire du livre. Les histoires assez longues pour nécessiter une pause n’ont besoin d’aucune sauvegarde : votre place est simplement là où vous vous arrêtez, et la barre latérale indique toujours quel conte est ouvert."]},{"head":"Images et notes","paras":["Chaque page de livre montre sa couverture. Dans les contes, les livres « Brown » et « Olive » reprennent les illustrations de Henry J. Ford imprimées avec ces textes, chacune avec sa légende imprimée. Cliquez ou touchez une image pour la voir en grand, et fermez-la avec le bouton Close ou la touche Escape.","Les notes à l’intérieur d’un conte sont des liens : le petit chiffre dans le texte vous mène à la note au bas du conte. Les lignes entre crochets à la fin d’un conte nomment le recueil ou la revue dont l’histoire a été tirée ou adaptée. Les interludes en vers conservent leurs sauts de ligne et leur retrait, comme dans l’imprimé."]},{"head":"Quatre façons de parcourir les rayons","paras":["Il n’y a pas d’ordre imposé. Quatre parcours couvrent la plupart des envies :"],"list":["Dans l’ordre, par année de publication, du « Blue book » de 1889 au « Lilac book » de 1910, avec « Arabian Nights » de 1898 à sa juste place entre « Pink » et « Grey ».","Le canon enfantin d’abord : « Little Red Riding Hood », « Cinderella », « Beauty and the Beast » et leurs voisins dans le « Blue book ».","Le récit-cadre dans son intégralité : commencez par l’introduction de « The Arabian Nights », puis suivez « the Merchant and the Genio », « the fisherman », « Sindbad's voyages » et les contes emboîtés dans les contes.","Le duo illustré pour finir : les livres « Brown » et « Olive », où les images de Ford s’insèrent dans les récits et où la lecture ralentit."]},{"head":"Chiffres, regroupement et petits caractères","paras":["Ce lecteur comprend 952 entrées : les 472 des treize livres d’ouverture, 381 dans les neuf volumes « Other Tales », et 99 de plus dans les trois volumes PDF qui ferment cette section. Ce nombre est un compte de lecture, non une affirmation sur les sommaires imprimés. Dans le livre numérique « Yellow » de Project Gutenberg, quatorze contes sont imprimés sous trois rubriques sans ancre de rubrique distincte. Ils sont ici séparés sous leurs propres titres, « Donkey Cabbage », « Wizard King » et les autres, afin que la barre latérale ne promette pas plus qu’elle ne peut ouvrir.","Dans « Les Mille et Une Nuits », les sept voyages de Sindbad conservent leurs propres entrées, comme dans l’édition imprimée. Deux discussions d’encadrement, une préface et une table des matières restent exclues du compte des contes. Les textes proviennent des livres numériques Project Gutenberg. Les couvertures et pages de titre sont des numérisations Internet Archive d’anciennes éditions Longmans, à l’exception des couvertures « Blue » et « Red » conservées dans leurs livres numériques. Les contes italiens sont les traductions d’accompagnement des mêmes histoires anglaises, conte pour conte."]}],"timeline":[]}},
-    "de": {"lang":{"head":"Andrew Lang und seine Zeit","stand":"Ein schottischer Literat, der Märchen als ernsthafte Lektüre behandelte, in dem Moment, als Folklore zu einer Disziplin wurde und Kinderbücher ein eigenes Regal erhielten.","sections":[{"head":"Ein Leben im Überblick","paras":["Andrew Lang wurde am 31. März 1844 in Selkirk geboren und starb am 20. Juli 1912 in Banchory. Er studierte an der University of St Andrews und am Balliol College, Oxford, nach einem Jahr in Glasgow mit der Snell exhibition. Er erzielte 1868 einen First in Classical Schools in Oxford und wurde Fellow des Merton College, eine Stelle, die er bis 1875 innehatte.","1875 zog Lang nach London, heiratete Leonora Blanche Alleyne und begann die Doppelkarriere, die ihn berühmt machte: Journalismus und Kritik auf der einen Seite und Bücher über Mythologie, Geschichte, Homer und Märchen auf der anderen. Er übersetzte 1879 mit S. H. Butcher Prosaversionen der Odyssey und 1883 mit Walter Leaf und Ernest Myers die Iliad. Er schrieb Poesie, Romane, Essays und eine Geschichte Schottlands. Die Fairy Books sind nur der bekannteste Teil eines sehr umfangreichen Werks."]},{"head":"Die Farbbücher","paras":["The Blue Fairy Book erschien 1889, veröffentlicht von Longmans, Green and Co. Elf weitere Colour Books folgten, endend mit dem Lilac Fairy Book im Jahr 1910, und The Arabian Nights Entertainments wurde 1898 veröffentlicht. Jeder Band versammelte dreißig oder mehr Erzählungen aus vielen Ländern und vielen früheren Sammlungen. Sie wurden für englischsprachige Kinder herausgegeben, übersetzt und nacherzählt, was etwas anderes ist, als sie roh im Feld zu sammeln.","Lang sagte es selbst. Seine Vorworte schreiben seiner Frau Leonora, selbst einer begabten Linguistin, einen großen Teil der Übersetzung und Bearbeitung zu. Im Vorwort zum Lilac Fairy Book beschreibt er die Fairy Books als fast vollständig ihr Werk, wobei sein Anteil in der Aufsicht bestand. Diese Arbeitsteilung war im viktorianischen Verlagswesen normal, und sie ist auch der Grund, warum sich die Bücher so einheitlich lesen: eine redaktionelle Hand, und dann eine wachsende, hält das ganze Regal zusammen."]},{"head":"Folklore vor den Märchenbüchern","paras":["Lang hat das veröffentlichte Märchen nicht erfunden. Die Grimms hatten im neunzehnten Jahrhundert deutsche Erzählungen gesammelt, Perrault hatte bis 1697 literarische Fassungen bereit, und Madame d'Aulnoy und andere französische Schriftsteller hatten die Form lange zuvor in Mode gebracht. Was sich zu Langs Lebzeiten änderte, war die Behauptung, dass Erzählungen Beweise seien. The Folklore Society wurde 1878 in London gegründet, ihre Zeitschrift gab Sammlern einen Ort, um Varianten zu drucken, und Lang, ihr Präsident von 1888 bis 1892, argumentierte in Custom and Myth und späteren Büchern, dass eine Erzählung, die von einer Großmutter in einem Land erzählt werde, einen Brauch oder einen Glauben in einem anderen Land erhellen könne.","Dieser gelehrte Rahmen ist auf dieser Seite von Bedeutung, weil die Quellenangaben noch sichtbar sind. Viele Märchen enden mit einer eingeklammerten Anmerkung, die eine Sammlung, einen Übersetzer oder eine Zeitschrift nennt. Die Bücher waren auch für Kinder bestimmt, und die Spannung zwischen Fußnote und Kaminfeuer gehört zu ihrem Charakter."]},{"head":"Bilder, Druck und ein breiteres Regal","paras":["Die Farbe in den Titeln war zunächst ein Kunstgriff der Buchhändler, eine Möglichkeit, eine wachsende Reihe im Laden oder im Kinderzimmer zu benennen. Henry Justice Ford wurde ihr prägender Illustrator, und seine schwarz-weißen Tafeln geben den Braunen und Oliven Büchern auf dieser Seite ihre Innenbilder. Andere Hände teilen sich die frühesten Bände. Farbtafeln, die in der gedruckten Reihe ab dem Violetten Buch vorhanden sind, gehören zu den physischen Büchern und werden hier in den Märchen nicht wiedergegeben, und diese Seite zeigt an ihrer Stelle Scans von Einband und Titelseite, mit den Textillustrationen von Braun und Olive in den Märchen.","Das Regal verbreiterte sich mit dem Wachstum. Der Blaue Band stützt sich auf Perrault, die Grimms und Madame d'Aulnoy. Spätere Bände reichen weiter: japanische Märchen im Rosa Buch, afrikanische und amerikanisch-indigene Erzählungen in den Braunen und Orangen Büchern sowie ein langer ungarischer und polnischer Strang im Gelben Buch. In der Reihenfolge gelesen, bewegen sich die dreizehn Bücher vom Kinderkanon Europas hin zu einer Weltsammlung, erzählt in derselben ebenmäßigen Stimme."]},{"head":"Nach Lang","paras":["Lang starb 1912, nach dem letzten Farbenbuch. Seine Märchenbücher blieben im Druck, in Nachdrucken und in den Erinnerungen von Lesern, die keine Ahnung hatten, wie viel Redaktion hinter der glatten Seite stand. 1939 hielt J. R. R. Tolkien die Andrew Lang Lecture in St Andrews, die Vorlesung, aus der On Fairy-Stories erwuchs. Die Ehre ist ein treffendes Maß für den Wandel: Märchen, die Lang als ernster Aufmerksamkeit würdig verteidigt hatte, waren zu einem vorlesungswürdigen Gegenstand geworden."]}],"timeline":[["1844","Geboren in Selkirk","Andrew Lang wird am 31. März als Ältestes von acht Kindern geboren und wächst in den Scottish Borders auf, nahe dem Balladenland, zu dem seine späteren Geschichtswerke zurückkehrten."],["1868","Oxford und Merton","Lang erhält einen erstklassigen Abschluss in den Klassischen Schulen in Oxford und wird Fellow des Merton College. Er behält das Fellowship bis 1875."],["1875","London","Lang verlässt Oxford, lässt sich in London nieder und heiratet Leonora Blanche Alleyne. Journalismus, Kritik und Übersetzung folgen in rascher Folge."],["1879","Homer in Prosa","Die Prosa-Odyssee, übersetzt mit S. H. Butcher, erscheint. Eine Prosa-Ilias mit Walter Leaf und Ernest Myers folgt 1883."],["1884","Custom and Myth","Lang legt sein vergleichendes Argument zu Mythos und Brauchtum dar, die wissenschaftliche Grundlage, auf der die Märchenbücher später stehen sollten."],["1888","Präsident der Folklore Society","Lang amtiert als Präsident der Folklore Society, die zehn Jahre zuvor gegründet wurde. Sein eigenes Märchen The Gold of Fairnilee erscheint im selben Jahr."],["1889","The Blue Fairy Book","Das erste Farbbuch wird von Longmans, Green and Co. veröffentlicht. Es wird zum Vorbild für elf Nachfolger."],["1898","The Arabian Nights Entertainments","Langs Auswahl aus den Nights erscheint, mit einem Vorwort, das betont, dass die Erzählungen für Erwachsene erzählt wurden, nicht nur für Kinder."],["1910","The Lilac Fairy Book","Das zwölfte und letzte Farbbuch schließt die Reihe ab. Dasselbe Jahr bringt The World of Homer, ein Buch, das Lang seit Jahrzehnten in Teilen vorbereitet hatte."],["1912","Tod","Andrew Lang stirbt am 20. Juli 1912 in Banchory. Leonora Lang überlebt ihn um mehr als zwanzig Jahre und hält seine Bücher vor der Öffentlichkeit."]]},"guide":{"head":"Leseanleitung","stand":"Eine Seitenleiste, eine Lesespalte, zwei Sprachen. Alles auf der Seite folgt aus dieser Anordnung.","sections":[{"head":"Ein Märchen finden","paras":["Die Seitenleiste listet alle dreizehn Bücher auf. Öffnen Sie ein Buch, und jedes Märchen darin erscheint in Reihenfolge, nummeriert wie im Buch. Klicken Sie auf einen Titel, und das Märchen öffnet sich im Bereich rechts neben der Seitenleiste. Auf einem Telefon wird die Seitenleiste zu einer Schublade: Verwenden Sie die Schaltfläche Inhalte oben links, und sie schließt sich von selbst, sobald Sie ein Märchen wählen.","Das Suchfeld über der Liste durchsucht Märchentitel und Buchtitel auf Englisch und Italienisch gleichzeitig. Suchen Sie nach Cenerentola oder Cinderella, und dasselbe Märchen erscheint. Akzente spielen keine Rolle, sodass Perche auch Perché findet."],"list":["Buchseite: das Cover, das Jahr und das vollständige Inhaltsverzeichnis mit Wortanzahlen.","Märchenlinks: Jeder Titel springt direkt zu seiner Leseseite.","Jahr und Märchenanzahl in der Seitenleiste: Sie werden neben jedem Buch angezeigt, damit der Blick über das Regal schnell bleibt."]},{"head":"Die beiden Sprachtabs","paras":["Oben in jedem Märchen befinden sich zwei Tabs, English und Italiano. Sie wechseln das Märchen, das Sie lesen, und sie wechseln auch die Sprache der Seite darum herum. Die andere Sprache bleibt nie lange verborgen: Das Inhaltsverzeichnis des Buches und die Seitenleiste zeigen den zugehörigen Titel, sodass Sie Cinderella mit Cenerentola, o la piccola scarpetta di vetro vergleichen können, bevor Sie wechseln.","Absätze, Verse, Anmerkungen und Bildunterschriften bewegen sich gemeinsam. Wenn das englische Märchen am Ende eine Quellenzeile hat, hat das italienische Märchen dieselbe Zeile auf Italienisch. Der Lesetext selbst ist dasselbe Märchen in beiden Sprachen, Geschichte für Geschichte über die beiden Sammlungen hinweg zugeordnet."]},{"head":"Lesesteuerung","paras":["Die Tasten A minus und A plus ändern die Größe des Lesetextes in vier Stufen. Die Auswahl wird auf diesem Gerät gespeichert. Eine dünne grüne Linie oben im Lesebereich zeigt, wie weit Sie im Märchen sind, und sie bewegt sich, während Sie scrollen.","Am Fuß jedes Märchens führen Previous und Next Sie der Reihe nach durch das Buch. Die mittlere Schaltfläche kehrt zum Inhaltsverzeichnis des Buches zurück. Geschichten, die lang genug für eine Pause sind, müssen nicht gespeichert werden: Ihre Stelle ist einfach dort, wo Sie aufhören, und die Seitenleiste zeigt immer, welches Märchen geöffnet ist."]},{"head":"Bilder und Anmerkungen","paras":["Jede Buchseite zeigt ihr Cover. In den Erzählungen enthalten die Brown and Olive books die mit diesen Texten gedruckten Henry J. Ford Illustrationen, jede mit ihrer gedruckten Bildunterschrift. Klicken oder tippen Sie auf ein Bild, um es groß zu sehen, und schließen Sie es mit der Schaltfläche Close oder der Taste Escape.","Fußnoten innerhalb einer Erzählung sind Links: die kleine Zahl im Text führt zur Anmerkung am Fuß der Erzählung. Eingeklammerte Zeilen am Ende einer Erzählung nennen die Sammlung oder Zeitschrift, aus der die Geschichte entnommen oder adaptiert wurde. Verseinlagen behalten ihre Zeilenumbrüche und ihren Einzug, wie gedruckt."]},{"head":"Vier Wege durch das Regal","paras":["Es gibt keine vorgeschriebene Reihenfolge. Vier Routen decken die meisten Stimmungen ab:"],"list":["Der Reihe nach, nach Erscheinungsjahr, vom Blue book von 1889 bis zum Lilac book von 1910, mit den Arabian Nights von 1898 an ihrem richtigen Platz zwischen Pink and Grey.","Zuerst der Kanon des Kinderzimmers: Little Red Riding Hood, Cinderella, Beauty and the Beast und ihre Nachbarn im Blue book.","Die Rahmenerzählung als Ganzes: beginnen Sie mit der Einleitung zu The Arabian Nights, folgen Sie dann dem Merchant and the Genio, dem fisherman, Sindbad's voyages und den in Erzählungen verschachtelten Erzählungen.","Zuletzt das illustrierte Paar: die Brown and Olive books, in denen die Bilder von Ford in den Geschichten stehen und sich das Lesen verlangsamt."]},{"head":"Zählungen, Gruppierung und Kleingedrucktes","paras":["Dieses Lesebuch enthält 952 Einträge: die 472 der dreizehn einleitenden Bücher, 381 in den neun Bänden der Other Tales und 99 weitere in den drei PDF-Bänden, die diesen Abschnitt abschließen. Diese Zahl ist eine Lesezählung, kein Anspruch über die gedruckten Inhaltsseiten. Im Project Gutenberg Yellow eBook sind vierzehn Erzählungen unter drei Überschriften ohne eigenen Anker für die Überschrift gedruckt. Sie sind hier unter ihren eigenen Titeln getrennt, the Donkey Cabbage, the Wizard King und die Übrigen, damit die Seitenleiste nicht mehr verspricht, als sie öffnen kann.","In den Arabian Nights behalten die sieben Reisen des Sindbad ihre eigenen Einträge, so wie sie gedruckt sind. Zwei Rahmengespräche, ein Vorwort und ein Inhaltsverzeichnis bleiben von der Erzählungszählung ausgeschlossen. Die Texte stammen aus Project Gutenberg eBooks. Umschläge und Titelseiten sind Internet Archive Scans früher Longmans Ausgaben, mit Ausnahme der in ihren eBooks erhaltenen Blue und Red Umschläge. Die italienischen Erzählungen sind die begleitenden Übersetzungen derselben englischen Geschichten, Erzählung für Erzählung."]}],"timeline":[]}},
-    "es": {"lang":{"head":"Andrew Lang y su época","stand":"Un hombre de letras escocés que trató los cuentos de hadas como lectura seria, en el momento en que el folclore se convirtió en una disciplina y los libros infantiles pasaron a ocupar su propia estantería.","sections":[{"head":"Una vida en resumen","paras":["Andrew Lang nació en Selkirk el 31 March 1844 y falleció en Banchory el 20 July 1912. Se formó en la University of St Andrews y en el Balliol College de Oxford, tras un año en Glasgow con la Snell exhibition. Obtuvo un first en estudios clásicos en Oxford en 1868 y fue elegido fellow del Merton College, cargo que ocupó hasta 1875.","En 1875 Lang se trasladó a London, se casó con Leonora Blanche Alleyne e inició la doble carrera que le dio fama: periodismo y crítica por un lado, y libros sobre mitología, historia, Homer y cuentos de hadas por otro. Tradujo versiones en prosa de Odyssey en 1879, con S. H. Butcher, y de Iliad en 1883, con Walter Leaf y Ernest Myers. Escribió poesía, novelas, ensayos y una historia de Scotland. Los fairy books son solo la parte más conocida de una producción vastísima."]},{"head":"Los colour books","paras":["The Blue Fairy Book apareció en 1889, publicado por Longmans, Green and Co. Le siguieron once colour books, hasta The Lilac Fairy Book en 1910, y The Arabian Nights Entertainments se publicó en 1898. Cada volumen reunía treinta o más cuentos de muchos países y de muchas recopilaciones anteriores. Fueron editados, traducidos y adaptados para niños de habla inglesa, lo cual es distinto de recogerlos directamente sobre el terreno.","El propio Lang lo reconoció. Sus prefacios atribuyen a su esposa Leonora, ella misma una dotada lingüista, gran parte de la traducción y la adaptación. En el prefacio a The Lilac Fairy Book describe los fairy books como obra casi por entero suya, reservándose él la labor de supervisión. Ese reparto del trabajo era normal en la edición victoriana, y es también la razón por la que los libros se leen con tanta coherencia: una mano editorial, y luego una en formación, mantiene unida toda la colección."]},{"head":"El folclore antes de los fairy books","paras":["Lang no inventó el cuento de hadas publicado. Los Grimms habían recopilado cuentos alemanes en el siglo XIX, Perrault ya tenía listas versiones literarias en 1697, y Madame d'Aulnoy y otros escritores franceses habían puesto de moda el género mucho antes. Lo que cambió en vida de Lang fue la idea de que los cuentos eran pruebas. La Folklore Society se fundó en London en 1878, su revista ofreció a los recopiladores un lugar donde publicar variantes, y Lang, su presidente de 1888 a 1892, sostuvo en Custom and Myth y en libros posteriores que un cuento narrado por una abuela en un país podía iluminar una costumbre o una creencia en otro.","Ese marco erudito importa en este sitio porque las menciones de procedencia siguen visibles. Muchos cuentos terminan con una nota entre corchetes que nombra una colección, un traductor o una revista. Los libros también estaban destinados a los niños, y la tensión entre la nota al pie y el cuento junto al fuego forma parte de su carácter."]},{"head":"Ilustraciones, imprenta y una estantería más amplia","paras":["El color de los títulos fue ante todo un recurso de librero, una forma de nombrar una serie creciente en una tienda o en un cuarto de niños. Henry Justice Ford se convirtió en su ilustrador definitorio, y sus láminas en blanco y negro aportan a los libros Brown y Olive de este sitio sus ilustraciones interiores. Otras manos comparten los primeros volúmenes. Las láminas en color, presentes desde el libro Violet en adelante en la serie impresa, pertenecen a los libros físicos y no se reproducen dentro de los cuentos aquí, y este sitio muestra en su lugar escaneos de la cubierta y la portada, con las ilustraciones de texto de Brown y Olive dentro de los cuentos.","La estantería se amplió a medida que crecía. El volumen Blue se apoya en Perrault, los Grimm y Madame d'Aulnoy. Los volúmenes posteriores llegan más lejos: cuentos japoneses en el libro Pink, historias africanas y de nativos americanos en los libros Brown y Orange, y una larga veta húngara y polaca en el libro Yellow. Leídos en orden, los trece libros pasan del canon infantil europeo a una colección mundial, contada con la misma voz serena."]},{"head":"Después de Lang","paras":["Lang murió en 1912, después del último libro de color. Sus libros de hadas siguieron en circulación, en reimpresiones y en el recuerdo de lectores que no tenían idea de cuánto trabajo editorial había detrás de la página pulida. En 1939 J. R. R. Tolkien pronunció la Andrew Lang Lecture en St Andrews, la conferencia que se convirtió en On Fairy-Stories. El honor es una justa medida del cambio: cuentos que Lang había defendido como dignos de atención seria se habían convertido en un tema digno de una conferencia."]}],"timeline":[["1844","Nace en Selkirk","Andrew Lang nace el 31 de marzo, el mayor de ocho hermanos, y crece en los Scottish Borders, cerca del país de baladas al que regresarían sus historias posteriores."],["1868","Oxford y Merton","Lang obtiene la máxima calificación en estudios clásicos en Oxford y se convierte en fellow del Merton College. Mantiene el puesto hasta 1875."],["1875","Londres","Lang deja Oxford, se instala en Londres y se casa con Leonora Blanche Alleyne. El periodismo, la crítica y la traducción se suceden rápidamente."],["1879","Homero en prosa","Se publica la Odisea en prosa, traducida junto a S. H. Butcher. En 1883 le sigue una Ilíada en prosa con Walter Leaf y Ernest Myers."],["1884","Custom and Myth","Lang expone su argumento comparativo sobre el mito y la costumbre, la base erudita sobre la que más tarde se sostendrían los libros de hadas."],["1888","Presidente de la Folklore Society","Lang ejerce como presidente de la Folklore Society, fundada diez años antes. Su propio cuento de hadas The Gold of Fairnilee aparece el mismo año."],["1889","The Blue Fairy Book","El primer libro de colores lo publica Longmans, Green and Co. Se convierte en el modelo para once sucesores."],["1898","The Arabian Nights Entertainments","Aparece la selección de Lang de las Nights, con un prefacio que insiste en que los cuentos se contaban para adultos, no solo para niños."],["1910","The Lilac Fairy Book","El duodécimo y último libro de colores cierra la serie. El mismo año aparece The World of Homer, un libro que Lang llevaba décadas preparando por partes."],["1912","Muerte","Andrew Lang muere en Banchory el 20 de julio de 1912. Leonora Lang le sobrevive más de veinte años y mantiene sus libros ante el público."]]},"guide":{"head":"Guía de lectura","stand":"Una barra lateral, una columna de lectura, dos idiomas. Todo en el sitio parte de esa disposición.","sections":[{"head":"Encontrar un cuento","paras":["La barra lateral enumera los trece libros. Abre un libro y todos sus cuentos aparecen en orden, numerados tal como figuran en el libro. Haz clic en un título y el cuento se abrirá en la zona a la derecha de la barra lateral. En el móvil, la barra lateral se convierte en un panel desplegable: usa el botón Contenido, arriba a la izquierda, que se cierra solo cuando eliges un cuento.","El cuadro de búsqueda situado encima de la lista busca a la vez en los títulos de los cuentos y en los títulos de los libros tanto en inglés como en italiano. Busca Cenerentola o Cinderella y responderá el mismo cuento. Los acentos no importan, así que Perche encuentra Perché."],"list":["Página del libro: la portada, el año y el índice completo con el número de palabras.","Enlaces de los cuentos: cada título salta directamente a su página de lectura.","Año y número de cuentos en la barra lateral: se muestran junto a cada libro para que el repaso de la estantería siga siendo rápido."]},{"head":"Las dos pestañas de idioma","paras":["En la parte superior de cada cuento hay dos pestañas, English e Italiano. Cambian el cuento que estás leyendo y también cambian el idioma del sitio que lo rodea. El otro idioma nunca queda oculto por mucho tiempo: el índice del libro y la barra lateral muestran el título emparejado, para que puedas comparar Cinderella con Cenerentola, o la piccola scarpetta di vetro antes de pasar al otro lado.","Los párrafos, los versos, las notas y los pies de ilustración avanzan juntos. Si el cuento en inglés tiene una línea de fuente al final, el cuento en italiano tiene la misma línea en italiano. El texto de lectura en sí es el mismo cuento en ambos idiomas, alineado historia por historia entre las dos colecciones."]},{"head":"Controles de lectura","paras":["Los botones A menos y A más cambian el tamaño del texto de lectura en cuatro pasos. La elección se recuerda en este dispositivo. Una fina línea verde en la parte superior del lector muestra en qué punto del cuento te encuentras, y se desplaza a medida que avanzas.","Al pie de cada cuento, Previous y Next te llevan por el libro en orden. El botón central vuelve al índice del libro. Las historias lo bastante largas como para necesitar una pausa no necesitan guardarse: tu lugar es simplemente donde te detienes, y la barra lateral muestra siempre qué cuento está abierto."]},{"head":"Imágenes y notas","paras":["Cada página de libro muestra su portada. Dentro de los cuentos, the Brown and Olive books incluyen las ilustraciones de Henry J. Ford publicadas con esos textos, cada una con su pie impreso. Haga clic o toque una imagen para verla en grande y ciérrela con el botón Close o con la tecla Escape.","Las notas a pie de página dentro de un cuento son enlaces: el número pequeño del texto le lleva a la nota al pie del cuento. Las líneas entre corchetes al final de un cuento indican la colección o la revista de la que se tomó o adaptó la historia. Los interludios en verso conservan sus saltos de línea y su sangría, tal como se imprimieron."]},{"head":"Cuatro formas de recorrer la estantería","paras":["No hay un orden obligatorio. Cuatro rutas cubren la mayoría de los estados de ánimo:"],"list":["En orden, por año de publicación, desde el Blue book de 1889 hasta el Lilac book de 1910, con el Arabian Nights de 1898 en su lugar correspondiente entre Pink y Grey.","Primero el canon infantil: Little Red Riding Hood, Cinderella, Beauty and the Beast y sus vecinos en el Blue book.","El relato marco íntegro: comience con la introducción a The Arabian Nights y continúe con the Merchant and the Genio, the fisherman, Sindbad's voyages y los cuentos anidados unos dentro de otros.","Por último, la pareja ilustrada: the Brown and Olive books, donde las imágenes de Ford aparecen dentro de las historias y la lectura se ralentiza."]},{"head":"Recuentos, agrupación y letra pequeña","paras":["Este lector contiene 952 entradas: las 472 de los trece libros iniciales, 381 en los nueve volúmenes de Other Tales y 99 más en los tres volúmenes en PDF que cierran esta sección. Esa cifra es un recuento de lectura, no una afirmación sobre los índices impresos. En el eBook Yellow de Project Gutenberg, catorce cuentos aparecen impresos bajo tres encabezamientos sin ancla separada para el encabezamiento. Aquí se separan bajo sus propios títulos, Donkey Cabbage, Wizard King y los demás, para que el menú lateral no prometa más de lo que puede abrir.","En Arabian Nights, los siete viajes de Sindbad conservan sus propias entradas, tal como aparecen impresos. Dos discusiones del marco, un prefacio y un índice de contenidos quedan fuera del recuento de cuentos. Los textos proceden de los eBooks de Project Gutenberg. Las cubiertas y portadas son escaneos de Internet Archive de las primeras ediciones de Longmans, excepto las cubiertas Blue y Red conservadas en sus eBooks. Los cuentos italianos son las traducciones complementarias de las mismas historias inglesas, cuento por cuento."]}],"timeline":[]}},
-    "pt": {"lang":{"head":"Andrew Lang e o seu tempo","stand":"Um homem de letras escocês que tratou os contos de fadas como leitura séria, no momento em que o folclore se tornou uma disciplina e os livros infantis passaram a constituir uma prateleira própria.","sections":[{"head":"Uma vida em resumo","paras":["Andrew Lang nasceu em Selkirk a 31 de março de 1844 e morreu em Banchory a 20 de julho de 1912. Estudou na University of St Andrews e no Balliol College, em Oxford, após um ano em Glasgow com a Snell exhibition. Obteve a classificação máxima em estudos clássicos em Oxford em 1868 e tornou-se fellow do Merton College, cargo que ocupou até 1875.","Em 1875 Lang mudou-se para Londres, casou com Leonora Blanche Alleyne e iniciou a dupla carreira que o celebrizou: jornalismo e crítica de um lado, e livros sobre mitologia, história, Homero e contos de fadas do outro. Traduziu versões em prosa da Odyssey em 1879, com S. H. Butcher, e da Iliad em 1883, com Walter Leaf e Ernest Myers. Escreveu poesia, romances, ensaios e uma história da Escócia. Os livros de fadas são apenas a parte mais conhecida de uma obra vastíssima."]},{"head":"Os livros a cores","paras":["The Blue Fairy Book surgiu em 1889, publicado por Longmans, Green and Co. Seguiram-se onze livros a cores, a terminar com The Lilac Fairy Book em 1910, e The Arabian Nights Entertainments foi publicado em 1898. Cada volume reunia trinta ou mais contos de muitos países e de muitas coletâneas anteriores. Foram editados, traduzidos e recontados para crianças de língua inglesa, o que é diferente de os recolher em bruto no terreno.","Lang disse-o ele próprio. Os seus prefácios atribuem à sua mulher Leonora, ela própria uma linguista dotada, grande parte da tradução e da adaptação. No prefácio de The Lilac Fairy Book descreve os livros de fadas como quase inteiramente obra dela, cabendo-lhe a si a parte de supervisão. Essa divisão do trabalho era normal na edição vitoriana, e é também por isso que os livros se leem de forma tão consistente: uma mão editorial, e depois uma mão em crescimento, mantém toda a coleção unida."]},{"head":"O folclore antes dos livros de fadas","paras":["Lang não inventou o conto de fadas publicado. Os Grimms tinham recolhido contos alemães no século XIX, Perrault já tinha versões literárias prontas em 1697, e Madame d'Aulnoy e outros escritores franceses tinham posto a forma na moda muito antes. O que mudou durante a vida de Lang foi a ideia de que os contos eram prova. A Folklore Society foi fundada em Londres em 1878, a sua revista deu aos coletores um lugar para publicarem variantes, e Lang, seu presidente de 1888 a 1892, defendeu em Custom and Myth e em livros posteriores que um conto contado por uma avó num país podia iluminar um costume ou uma crença noutro.","Essa moldura erudita importa neste sítio porque as linhas de origem continuam visíveis. Muitos contos terminam com uma nota entre parênteses retos que nomeia uma coletânea, um tradutor ou uma revista. Os livros eram também para crianças, e a tensão entre a nota de rodapé e a lareira faz parte do seu carácter."]},{"head":"Imagens, impressão e uma estante mais ampla","paras":["A cor nos títulos foi, antes de mais, um artifício de livreiro, uma forma de nomear uma série em crescimento numa loja ou num quarto de crianças. Henry Justice Ford tornou-se o seu ilustrador por excelência, e as suas pranchas a preto e branco dão aos livros Brown e Olive neste sítio as suas ilustrações interiores. Outras mãos partilham os volumes mais antigos. As pranchas a cores, presentes a partir do livro Violet na série impressa, pertencem aos livros físicos e não são aqui reproduzidas dentro dos contos, e este sítio apresenta em seu lugar digitalizações da capa e da folha de rosto, com as ilustrações de texto de Brown e Olive dentro dos contos.","A estante alargou-se à medida que crescia. O volume Blue apoia-se em Perrault, nos Grimms e em Madame d'Aulnoy. Os volumes posteriores vão mais longe: contos japoneses no livro Pink, histórias africanas e nativo-americanas nos livros Brown e Orange, e uma longa veia húngara e polaca no livro Yellow. Lidos por ordem, os treze livros passam do cânone infantil da Europa para uma coleção mundial, contada na mesma voz serena."]},{"head":"Depois de Lang","paras":["Lang morreu em 1912, depois do último livro a cores. Os seus livros de fadas continuaram a ser publicados, em reimpressões e nas memórias de leitores que não faziam ideia de quanta edição estava por detrás da página fluida. Em 1939, J. R. R. Tolkien proferiu a Andrew Lang Lecture em St Andrews, a conferência que deu origem a On Fairy-Stories. A honra é uma justa medida da mudança: contos que Lang defendera como dignos de atenção séria tinham-se tornado um tema digno de uma conferência."]}],"timeline":[["1844","Nascimento em Selkirk","Andrew Lang nasce a 31 de março, o mais velho de oito filhos, e cresce na Scottish Borders, perto da terra das baladas a que as suas histórias posteriores regressariam."],["1868","Oxford e Merton","Lang obtém a classificação máxima em estudos clássicos em Oxford e torna-se fellow do Merton College. Mantém o cargo até 1875."],["1875","Londres","Lang deixa Oxford, instala-se em Londres e casa com Leonora Blanche Alleyne. Seguem-se em rápida sucessão o jornalismo, a crítica e a tradução."],["1879","Homero em prosa","É publicada a Odisseia em prosa, traduzida com S. H. Butcher. Segue-se em 1883 uma Ilíada em prosa com Walter Leaf e Ernest Myers."],["1884","Custom and Myth","Lang expõe o seu argumento comparativo sobre o mito e o costume, o fundamento erudito sobre o qual os livros de contos de fadas viriam mais tarde a assentar."],["1888","Presidente da Folklore Society","Lang assume a presidência da Folklore Society, fundada dez anos antes. O seu próprio conto de fadas The Gold of Fairnilee é publicado no mesmo ano."],["1889","The Blue Fairy Book","O primeiro livro a cores é publicado pela Longmans, Green and Co. Torna-se o modelo para onze sucessores."],["1898","The Arabian Nights Entertainments","A seleção de Lang das Nights é publicada, com um prefácio que insiste em que os contos eram contados para adultos, não apenas para crianças."],["1910","The Lilac Fairy Book","O décimo segundo e último livro colorido encerra a série. O mesmo ano traz The World of Homer, um livro que Lang vinha a preparar em partes há décadas."],["1912","Morte","Andrew Lang morre em Banchory a 20 de julho de 1912. Leonora Lang sobrevive-lhe mais de vinte anos e mantém os seus livros perante o público."]]},"guide":{"head":"Guia de leitura","stand":"Uma barra lateral, uma coluna de leitura, duas línguas. Tudo no sítio decorre dessa disposição.","sections":[{"head":"Encontrar um conto","paras":["A barra lateral lista os treze livros. Abra um livro e todos os contos nele aparecem por ordem, numerados tal como estão no livro. Clique num título e o conto abre-se na área à direita da barra lateral. No telemóvel, a barra lateral torna-se uma gaveta: use o botão Índice no canto superior esquerdo, e fecha-se sozinha depois de escolher um conto.","A caixa de pesquisa acima da lista pesquisa títulos de contos e títulos de livros em inglês e italiano ao mesmo tempo. Pesquise por Cenerentola ou Cinderella e o mesmo conto responde. Os acentos não importam, por isso Perche encontra Perché."],"list":["Página do livro: a capa, o ano e o índice completo com contagem de palavras.","Ligações dos contos: cada título salta diretamente para a sua página de leitura.","Ano e número de contos na barra lateral: mostrados junto a cada livro para que a vista pela estante continue rápida."]},{"head":"Os dois separadores de idioma","paras":["No topo de cada conto estão dois separadores, English e Italiano. Eles mudam o conto que está a ler, e também mudam o idioma do sítio à volta. A outra língua nunca fica escondida por muito tempo: o índice do livro e a barra lateral mostram o título emparelhado, para que possa comparar Cinderella com Cenerentola, o la piccola scarpetta di vetro antes de passar para o outro lado.","Os parágrafos, os versos, as notas e as legendas das imagens avançam em conjunto. Se o conto em inglês tem uma linha de fonte no fim, o conto em italiano tem a mesma linha em italiano. O texto de leitura em si é o mesmo conto nas duas línguas, alinhado história a história entre as duas coleções."]},{"head":"Controlos de leitura","paras":["Os botões A menos e A mais alteram o tamanho do texto de leitura em quatro passos. A escolha é memorizada neste dispositivo. Uma fina linha verde no topo do leitor mostra até onde já leu no conto e desloca-se à medida que percorre a página.","No fim de cada conto, os botões Anterior e Seguinte permitem percorrer o livro por ordem. O botão do meio regressa ao índice do livro. As histórias suficientemente longas para precisar de uma pausa não precisam de ser guardadas: o seu lugar é simplesmente onde parou, e a barra lateral mostra sempre qual o conto que está aberto."]},{"head":"Imagens e notas","paras":["Cada página de livro mostra a sua capa. Dentro dos contos, os livros Brown e Olive trazem as ilustrações de Henry J. Ford impressas com esses textos, cada uma com a sua legenda impressa. Clique ou toque numa imagem para a ver em grande, e feche-a com o botão Close ou a tecla Escape.","As notas de rodapé dentro de um conto são ligações: o número pequeno no texto conduz à nota no rodapé do conto. As linhas entre parênteses retos no fim de um conto indicam a coletânea ou revista de onde a história foi retirada ou adaptada. Os interlúdios em verso mantêm as quebras de linha e a indentação, tal como foram impressos."]},{"head":"Quatro percursos pela estante","paras":["Não há uma ordem obrigatória. Quatro percursos cobrem a maioria dos estados de espírito:"],"list":["Por ordem, por ano de publicação, desde o Blue book de 1889 até ao Lilac book de 1910, com o Arabian Nights de 1898 no seu lugar próprio entre Pink e Grey.","Primeiro o cânone da infância: Little Red Riding Hood, Cinderella, Beauty and the Beast e os seus vizinhos no Blue book.","O conto-moldura por inteiro: comece pela introdução de The Arabian Nights, depois siga o Merchant and the Genio, o pescador, as viagens de Sindbad e os contos encaixados uns dentro dos outros.","Por fim, o par ilustrado: os livros Brown e Olive, onde as imagens de Ford estão dentro das histórias e a leitura abranda."]},{"head":"Contagens, agrupamento e letras pequenas","paras":["Este leitor contém 952 entradas: as 472 dos treze livros iniciais, 381 nos nove volumes Other Tales, e mais 99 nos três volumes PDF que encerram esta secção. Esse número é uma contagem de leitura, não uma afirmação sobre as páginas de índice impressas. No eBook Yellow do Project Gutenberg, catorze contos surgem impressos sob três títulos sem âncora separada para o título. Estão aqui separados sob os seus próprios títulos, the Donkey Cabbage, the Wizard King e os restantes, para que a barra lateral não prometa mais do que consegue abrir.","Em Arabian Nights, as sete viagens de Sindbad mantêm as suas próprias entradas, tal como estão impressas. Duas discussões de enquadramento, um prefácio e uma lista de conteúdos ficam fora da contagem dos contos. Os textos provêm dos eBooks do Project Gutenberg. As capas e as folhas de rosto são digitalizações do Internet Archive de edições antigas da Longmans, exceto as capas Blue e Red preservadas nos seus eBooks. Os contos italianos são as traduções companheiras das mesmas histórias inglesas, conto por conto."]}],"timeline":[]}}};
+   ],
+   "timeline": [
+    [
+     "1844",
+     "Born at Selkirk",
+     "Andrew Lang is born on 31 March, the eldest of eight children, and grows up in the Scottish Borders, close to the ballad country his later histories returned to."
+    ],
+    [
+     "1868",
+     "Oxford and Merton",
+     "Lang takes a first in classical schools at Oxford and becomes a fellow of Merton College. He holds the fellowship until 1875."
+    ],
+    [
+     "1875",
+     "London",
+     "Lang leaves Oxford, settles in London and marries Leonora Blanche Alleyne. Journalism, criticism and translation follow in rapid succession."
+    ],
+    [
+     "1879",
+     "Homer in prose",
+     "The prose Odyssey, translated with S. H. Butcher, appears. A prose Iliad with Walter Leaf and Ernest Myers follows in 1883."
+    ],
+    [
+     "1884",
+     "Custom and Myth",
+     "Lang sets out his comparative argument about myth and custom, the scholarly ground on which the fairy books would later stand."
+    ],
+    [
+     "1888",
+     "President of the Folklore Society",
+     "Lang serves as president of the Folklore Society, founded ten years earlier. His own fairy tale The Gold of Fairnilee appears the same year."
+    ],
+    [
+     "1889",
+     "The Blue Fairy Book",
+     "The first colour book is published by Longmans, Green and Co. It becomes the model for eleven successors."
+    ],
+    [
+     "1898",
+     "The Arabian Nights Entertainments",
+     "Lang's selection from the Nights appears, with a preface that insists the tales were told for grown-ups, not only for children."
+    ],
+    [
+     "1910",
+     "The Lilac Fairy Book",
+     "The twelfth and last colour book closes the series. The same year brings The World of Homer, a book Lang had been preparing in pieces for decades."
+    ],
+    [
+     "1912",
+     "Death",
+     "Andrew Lang dies at Banchory on 20 July 1912. Leonora Lang survives him by more than twenty years and keeps his books before the public."
+    ]
+   ]
+  },
+  "guide": {
+   "head": "Reading guide",
+   "stand": "One sidebar, one reading column, six languages. Everything on the site follows from that arrangement.",
+   "sections": [
+    {
+     "head": "Finding a tale",
+     "paras": [
+      "The sidebar lists all twenty-five books. Open a book and every tale in it appears in order, numbered as it stands in the book. Click a title and the tale opens in the area to the right of the sidebar. On a phone the sidebar becomes a drawer: use the Contents button at the top left, and it closes itself once you choose a tale.",
+      "The search box above the list searches tale titles and book titles in all six languages at once. Search for Cenerentola or Cinderella and the same tale answers. Accents do not matter, so Perche finds Perché."
+     ],
+     "list": [
+      "Book page: the cover, the year, and the full contents with word counts.",
+      "Tale links: each title jumps straight to its reading page.",
+      "Sidebar year and tale count: shown beside every book so the shelf scan stays quick."
+     ]
+    },
+    {
+     "head": "The language tabs",
+     "paras": [
+      "At the top of every tale sit six tabs, English, Italiano, Français, Deutsch, Español and Português. They switch the tale you are reading, and they also switch the language of the site around it. The other languages are never hidden for long: the book's contents and the sidebar show the paired title, so you can compare Cinderella with Cenerentola, o la piccola scarpetta di vetro before you cross over.",
+      "Paragraphs, verse, notes and picture captions move together. If the English tale has a source line at the end, each translated tale has the same line in its own language. The reading text itself is the same tale in all six languages, aligned story by story across the six collections."
+     ]
+    },
+    {
+     "head": "Reading controls",
+     "paras": [
+      "The A minus and A plus buttons change the size of the reading text in four steps. The choice is remembered on this device. A thin green line at the top of the reader shows how far through the tale you are, and it moves as you scroll.",
+      "At the foot of each tale, Previous and Next carry you through the book in order. The middle button returns to the book contents. Stories that are long enough to need a pause need no saving: your place is simply where you stop, and the sidebar always shows which tale is open."
+     ]
+    },
+    {
+     "head": "Pictures and notes",
+     "paras": [
+      "Every book page shows its cover. Inside the tales, the Brown and Olive books carry the Henry J. Ford illustrations printed with those texts, each with its printed caption. Click or tap a picture to see it large, and close it with the Close button or the Escape key.",
+      "Footnotes inside a tale are links: the small number in the text takes you to the note at the foot of the tale. Bracketed lines at the end of a tale name the collection or journal the story was taken or adapted from. Verse interludes keep their line breaks and their indent, as printed."
+     ]
+    },
+    {
+     "head": "Five ways through the shelf",
+     "paras": [
+      "There is no required order. Five routes cover most moods:"
+     ],
+     "list": [
+      "In order, by publication year, from the Blue book of 1889 to the Lilac book of 1910, with the Arabian Nights of 1898 in its proper place between Pink and Grey.",
+      "The nursery canon first: Little Red Riding Hood, Cinderella, Beauty and the Beast and their neighbours in the Blue book.",
+      "The frame tale whole: begin with the introduction to The Arabian Nights, then follow the Merchant and the Genio, the fisherman, Sindbad's voyages and the tales nested inside tales.",
+      "The illustrated pair last: the Brown and Olive books, where Ford's pictures sit inside the stories and the reading slows down.",
+      "The wider shelf: the twelve Other Tales, from the poetry book to the strange stories, with three PDF volumes for the books that exist only as scans."
+     ]
+    },
+    {
+     "head": "Counts, grouping and small print",
+     "paras": [
+      "This reader holds 952 entries: the 472 of the thirteen opening books, 381 in the nine Other Tales volumes, and 99 more in the three PDF volumes that close this section. That number is a reading count, not a claim about the printed contents pages. In the Project Gutenberg Yellow eBook, fourteen tales are printed under three headings with no separate heading anchor. They are separated here under their own titles, the Donkey Cabbage, the Wizard King and the rest, so that the sidebar promises no more than it can open.",
+      "In the Arabian Nights, the seven voyages of Sindbad keep their own entries, as they are printed. Two frame discussions, a preface and a contents list, stay out of the tale count. Texts come from Project Gutenberg eBooks. Covers and title pages are Internet Archive scans of early Longmans editions, except the Blue and Red covers preserved in their eBooks. The Italian, French, German, Spanish and Portuguese tales are the companion translations of the same English stories, tale for tale."
+     ]
+    }
+   ],
+   "timeline": []
+  }
+ },
+ "it": {
+  "lang": {
+   "head": "Andrew Lang e i suoi tempi",
+   "stand": "Un uomo di lettere scozzese che trattò le fiabe come lettura seria, nel momento in cui il folclore diventava una disciplina e i libri per l'infanzia acquistavano uno scaffale proprio.",
+   "sections": [
+    {
+     "head": "Una vita in sintesi",
+     "paras": [
+      "Andrew Lang nacque a Selkirk il 31 marzo 1844 e morì a Banchory il 20 luglio 1912. Studiò all'Università di St Andrews e al Balliol College di Oxford, dopo un anno a Glasgow con la Snell exhibition. Prese il massimo dei voti in classical schools a Oxford nel 1868 e divenne fellow del Merton College, carica che mantenne fino al 1875.",
+      "Nel 1875 Lang si trasferì a Londra, sposò Leonora Blanche Alleyne e iniziò la doppia carriera che lo rese noto: giornalismo e critica da un lato, libri su mito, storia, Omero e fiabe dall'altro. Tradusse in prosa l'Odissea nel 1879, con S. H. Butcher, e l'Iliade nel 1883, con Walter Leaf ed Ernest Myers. Scrisse poesie, romanzi, saggi e una storia della Scozia. I libri di fiabe sono solo la parte più nota di una produzione vastissima."
+     ]
+    },
+    {
+     "head": "I libri colorati",
+     "paras": [
+      "Il libro blu uscì nel 1889, pubblicato da Longmans, Green and Co. Seguono undici libri colorati, fino al libro lilla del 1910, e Le mille e una notte uscì nel 1898. Ogni volume raccoglie trenta o più fiabe da molti paesi e da molte raccolte precedenti. Furono curati, tradotti e adattati per i bambini di lingua inglese, che è cosa diversa dal raccoglierli grezzi sul campo.",
+      "Lo disse Lang stesso. Le sue prefazioni accreditano alla moglie Leonora, linguista dotata, gran parte della traduzione e dell'adattamento. Nella prefazione al libro lilla descrive i libri di fiabe come quasi interamente opera sua, con il proprio ruolo di supervisore. Quella divisione del lavoro era normale nell'editoria vittoriana, ed è anche il motivo per cui i libri scorrono con tanta uniformità: una mano editoriale, e poi una seconda in crescita, tiene insieme l'intero scaffale."
+     ]
+    },
+    {
+     "head": "Il folclore prima dei libri di fiabe",
+     "paras": [
+      "Lang non inventò la fiaba pubblicata. I fratelli Grimm avevano raccolto fiabe tedesche nel XIX secolo, Perrault aveva versioni letterarie pronte nel 1697, e Madame d'Aulnoy e altri scrittori francesi ne avevano reso la forma alla moda molto prima. Ciò che cambiò al tempo di Lang fu la pretesa che le fiabe fossero prove. La Folklore Society fu fondata a Londra nel 1878, la sua rivista diede ai raccoglitori un posto dove stampare le varianti, e Lang, suo presidente dal 1888 al 1892, sostenne in Custom and Myth e nei libri successivi che una fiaba raccontata da una nonna in un paese potesse illuminare un costume o una credenza in un altro.",
+      "Questa cornice scientifica conta su questo sito perché le righe di fonte restano visibili. Molte fiabe si chiudono con una nota tra parentesi che nomina una raccolta, un traduttore o una rivista. I libri erano anche per bambini, e la tensione tra nota e camino fa parte del loro carattere."
+     ]
+    },
+    {
+     "head": "Immagini, stampa e uno scaffale più vasto",
+     "paras": [
+      "Il colore nei titoli fu prima di tutto uno strumento dei librai, un modo per nominare una serie crescente in un negozio o in una nursery. Henry Justice Ford ne divenne l'illustratore che definisce la serie, e le sue tavole in bianco e nero danno ai libri marrone e oliva di questo sito le loro immagini interne. Altre mani condividono i primissimi volumi. Le tavole a colori, presenti dal libro viola in avanti nella serie a stampa, appartengono ai volumi fisici e non sono riprodotte dentro le fiabe qui, e questo sito mostra scansioni di copertine e pagine del titolo al loro posto, con le illustrazioni nel testo di marrone e oliva dentro le fiabe.",
+      "Lo scaffale si allargò crescendo. Il volume blu si appoggia a Perrault, ai Grimm e a Madame d'Aulnoy. I volumi successivi arrivano più lontano: fiabe giapponesi nel libro rosa, storie africane e dei nativi americani nei libri marrone e arancione, e una lunga vena ungherese e polacca nel libro giallo. Letti in ordine, i tredici libri colorati si spostano dal canone europeo della nursery verso una raccolta mondiale, raccontata con la stessa voce piana. Accanto a loro stanno dodici volumi compagni, dal Libro delle poesie blu del 1891 al Libro delle storie strane del 1913, tre dei quali conservati solo come scansioni originali: insieme formano i venticinque libri di questo sito, allargando lo scaffale tra poesia, storie vere, storie di animali, romanzi e racconti di eroi."
+     ]
+    },
+    {
+     "head": "Dopo Lang",
+     "paras": [
+      "Lang morì nel 1912, dopo l'ultimo libro colorato. I suoi libri di fiabe restarono in stampa, nelle ristampe e nella memoria di lettori che non avevano idea di quanto lavoro editoriale stesse dietro la pagina scorrevole. Nel 1939 J. R. R. Tolkien tenne la Andrew Lang Lecture a St Andrews, la conferenza che crebbe fino a diventare On Fairy-Stories. L'onore misura bene il cambiamento: le fiabe che Lang aveva difeso come degne di attenzione seria erano diventate un soggetto degno di una conferenza."
+     ]
+    }
+   ],
+   "timeline": [
+    [
+     "1844",
+     "Nascita a Selkirk",
+     "Andrew Lang nasce il 31 marzo, il maggiore di otto figli, e cresce nelle Borders scozzesi, vicino al paese delle ballate a cui le sue storie posteriori tornarono spesso."
+    ],
+    [
+     "1868",
+     "Oxford e Merton",
+     "Lang prende il massimo dei voti in classical schools a Oxford e diventa fellow del Merton College. Mantiene la carica fino al 1875."
+    ],
+    [
+     "1875",
+     "Londra",
+     "Lang lascia Oxford, si stabilisce a Londra e sposa Leonora Blanche Alleyne. Giornalismo, critica e traduzione seguono in rapida successione."
+    ],
+    [
+     "1879",
+     "Omero in prosa",
+     "Esce l'Odissea in prosa, tradotta con S. H. Butcher. Un'Iliade in prosa con Walter Leaf ed Ernest Myers segue nel 1883."
+    ],
+    [
+     "1884",
+     "Custom and Myth",
+     "Lang espone il suo argomento comparativo su mito e costume, il terreno scientifico su cui sarebbero poi stati i libri di fiabe."
+    ],
+    [
+     "1888",
+     "Presidente della Folklore Society",
+     "Lang è presidente della Folklore Society, fondata dieci anni prima. Lo stesso anno esce la sua fiaba Il tesoro di Fairnilee."
+    ],
+    [
+     "1889",
+     "Il libro delle fate blu",
+     "Longmans, Green and Co. pubblica il primo libro colorato. Diventa il modello per undici successori."
+    ],
+    [
+     "1898",
+     "Le mille e una notte",
+     "Esce la selezione di Lang dalle Notti, con una prefazione che insiste sul fatto che le storie furono raccontate per adulti, non solo per bambini."
+    ],
+    [
+     "1910",
+     "Il libro delle fate lilla",
+     "Il dodicesimo e ultimo libro colorato chiude la serie. Lo stesso anno esce The World of Homer, libro preparato a pezzi per decenni."
+    ],
+    [
+     "1912",
+     "Morte",
+     "Andrew Lang muore a Banchory il 20 luglio 1912. Leonora Lang gli sopravvive di oltre vent'anni e mantiene i suoi libri davanti al pubblico."
+    ]
+   ]
+  },
+  "guide": {
+   "head": "Guida alla lettura",
+   "stand": "Una barra laterale, una colonna di lettura, sei lingue. Tutto il sito segue da questa disposizione.",
+   "sections": [
+    {
+     "head": "Trovare una fiaba",
+     "paras": [
+      "La barra laterale elenca tutti i venticinque libri. Apri un libro e ogni fiaba appare in ordine, numerata come sta nel libro. Clicca un titolo e la fiaba si apre nella zona a destra della barra. Su un telefono la barra diventa un cassetto: usa il pulsante Indice in alto a sinistra, e il cassetto si chiude da solo quando scegli una fiaba.",
+      "La casella di ricerca sopra l'elenco cerca i titoli delle fiabe e dei libri in tutte e sei le lingue insieme. Cerca Cenerentola o Cinderella e risponde la stessa fiaba. Gli accenti non contano, quindi Perche trova Perché."
+     ],
+     "list": [
+      "Pagina del libro: copertina, anno e indice completo con conteggio delle parole.",
+      "Collegamenti alle fiabe: ogni titolo porta dritto alla sua pagina di lettura.",
+      "Anno e numero di fiabe nella barra: accanto a ogni libro, per scorrere lo scaffale in fretta."
+     ]
+    },
+    {
+     "head": "I tab di lingua",
+     "paras": [
+      "In alto a ogni fiaba stanno sei tab: English, Italiano, Français, Deutsch, Español e Português. Cambiano la fiaba che stai leggendo, e cambiano anche la lingua del sito intorno. Le altre lingue non restano nascoste a lungo: l'indice del libro e la barra laterale mostrano il titolo accoppiato, così puoi confrontare Cenerentola, o la piccola scarpetta di vetro con Cinderella, or the Little Glass Slipper prima di passare dall'altra parte.",
+      "Paragrafi, versi, note e didascalie si spostano insieme. Se la fiaba inglese ha una riga di fonte alla fine, ogni fiaba tradotta ha la stessa riga nella propria lingua. Il testo di lettura è la stessa fiaba in tutte e sei le lingue, allineata storia per storia nelle sei raccolte."
+     ]
+    },
+    {
+     "head": "Controlli di lettura",
+     "paras": [
+      "I pulsanti A meno e A più cambiano la dimensione del testo di lettura in quattro passi. La scelta viene ricordata su questo dispositivo. Una sottile linea verde in alto al lettore mostra a che punto della fiaba sei, e si muove mentre scorri.",
+      "In fondo a ogni fiaba, Precedente e Successiva ti portano attraverso il libro in ordine. Il pulsante centrale torna all'indice del libro. Le fiabe abbastanza lunghe da richiedere una pausa non hanno bisogno di essere salvate: il tuo posto è semplicemente dove ti fermi, e la barra laterale mostra sempre quale fiaba è aperta."
+     ]
+    },
+    {
+     "head": "Immagini e note",
+     "paras": [
+      "Ogni pagina di libro mostra la sua copertina. Dentro le fiabe, i libri marrone e oliva portano le illustrazioni di Henry J. Ford stampate con quei testi, ciascuna con la sua didascalia originale. Clicca o tocca un'immagine per vederla grande, e chiudila con il pulsante Chiudi o il tasto Esc.",
+      "Le note a piè di pagina dentro una fiaba sono collegamenti: il numeretto nel testo ti porta alla nota in fondo alla fiaba. Le righe tra parentesi alla fine di una fiaba nominano la raccolta o la rivista da cui la storia fu presa o adattata. Gli intermezzi in versi conservano le loro interruzioni di riga e il loro rientro, come a stampa."
+     ]
+    },
+    {
+     "head": "Cinque strade attraverso lo scaffale",
+     "paras": [
+      "Nessun ordine è obbligatorio. Cinque percorsi coprono la maggior parte degli umori:"
+     ],
+     "list": [
+      "In ordine, per anno di pubblicazione, dal libro blu del 1889 al libro lilla del 1910, con Le mille e una notte del 1898 al suo posto giusto tra rosa e grigio.",
+      "Prima il canone della nursery: Cappuccetto Rosso, Cenerentola, La bella e la bestia e le loro vicine nel libro blu.",
+      "Il racconto cornice per intero: comincia dall'introduzione a Le mille e una notte, poi segui il mercante e il Genio, il pescatore, i viaggi di Sindbad e le storie dentro le storie.",
+      "Per ultima la coppia illustrata: i libri marrone e oliva, dove le immagini di Ford stanno dentro le storie e la lettura rallenta.",
+      "Lo scaffale più ampio: i dodici altri racconti, dal libro di poesie alle storie strane, con tre volumi PDF per i libri che esistono solo come scansioni."
+     ]
+    },
+    {
+     "head": "Conteggi, raggruppamenti e caratteri piccoli",
+     "paras": [
+      "Questo lettore contiene 952 voci: le 472 dei tredici libri iniziali, 381 nei nove volumi delle Altre storie e altre 99 nei tre volumi PDF che chiudono questa sezione. Quel numero è un conteggio di lettura, non una pretesa sugli indici a stampa. Nell'eBook giallo del Progetto Gutenberg, quattordici fiabe sono stampate sotto tre titoli senza un'ancora separata. Qui sono separate con i loro titoli, Il cavolo dell'asino, Il re mago e le altre, così che la barra laterale non prometta più di quanto possa aprire.",
+      "Ne Le mille e una notte, i sette viaggi di Sindbad conservano le loro voci, come sono stampati. Una prefazione e un indice restano fuori dal conteggio delle fiabe. I testi vengono dagli eBook del Progetto Gutenberg. Copertine e pagine del titolo sono scansioni dell'Internet Archive di edizioni Longmans antiche, tranne le copertine blu e rossa conservate nei loro eBook. Le fiabe italiane, francesi, tedesche, spagnole e portoghesi sono le traduzioni compagne delle stesse storie inglesi, fiaba per fiaba."
+     ]
+    }
+   ],
+   "timeline": []
+  }
+ },
+ "fr": {
+  "lang": {
+   "head": "Andrew Lang et son époque",
+   "stand": "Un homme de lettres écossais qui considérait les contes de fées comme une lecture sérieuse, au moment où le folklore devenait une discipline et où les livres pour enfants devenaient un rayon à part entière.",
+   "sections": [
+    {
+     "head": "Une vie en bref",
+     "paras": [
+      "Andrew Lang est né à Selkirk le 31 mars 1844 et est mort à Banchory le 20 juillet 1912. Il a étudié à la University of St Andrews et au Balliol College, Oxford, après une année à Glasgow dans le cadre de la Snell exhibition. Il a obtenu un first en lettres classiques à Oxford en 1868 et est devenu fellow du Merton College, poste qu’il a occupé jusqu’en 1875.",
+      "En 1875, Lang s’installe à Londres, épouse Leonora Blanche Alleyne, et entame la double carrière qui a fait sa renommée : le journalisme et la critique d’un côté, et de l’autre des livres sur la mythologie, l’histoire, Homère et les contes de fées. Il a traduit en prose l’Odyssey en 1879, avec S. H. Butcher, et l’Iliad en 1883, avec Walter Leaf et Ernest Myers. Il a écrit de la poésie, des romans, des essais et une histoire de l’Écosse. Les fairy books ne sont que la partie la plus connue d’une œuvre très vaste."
+     ]
+    },
+    {
+     "head": "Les livres couleur",
+     "paras": [
+      "The Blue Fairy Book parut en 1889, publié par Longmans, Green and Co. Onze livres couleur suivirent, jusqu’au Lilac Fairy Book en 1910, et The Arabian Nights Entertainments fut publié en 1898. Chaque volume rassemblait trente contes ou plus, venus de nombreux pays et de nombreux recueils antérieurs. Ils furent édités, traduits et adaptés pour les enfants anglophones, ce qui est bien différent de les collecter bruts sur le terrain.",
+      "Lang le dit lui-même. Ses préfaces attribuent à son épouse Leonora, elle-même linguiste douée, une grande part de la traduction et de l’adaptation. Dans la préface du Lilac Fairy Book, il décrit les fairy books comme étant presque entièrement son œuvre, son rôle à lui se limitant à la supervision. Cette répartition du travail était normale dans l’édition victorienne, et c’est aussi pourquoi ces livres se lisent avec tant de cohérence : une même main éditoriale, puis une main qui s’élargit, tient tout le rayon ensemble."
+     ]
+    },
+    {
+     "head": "Le folklore avant les livres de fées",
+     "paras": [
+      "Lang n’a pas inventé le conte de fées publié. Les Grimms avaient collecté des contes allemands au XIXe siècle, Perrault avait des versions littéraires prêtes dès 1697, et Madame d’Aulnoy et d’autres écrivains français avaient rendu le genre à la mode bien avant. Ce qui changea du vivant de Lang, c’est l’idée que les contes étaient des preuves. La Folklore Society fut fondée à Londres en 1878, sa revue offrit aux collecteurs un lieu pour publier des variantes, et Lang, son président de 1888 à 1892, soutint dans Custom and Myth et dans des livres ultérieurs qu’un conte raconté par une grand-mère dans un pays pouvait éclairer une coutume ou une croyance dans un autre.",
+      "Ce cadre érudit importe sur ce site, car les mentions de source restent visibles. Beaucoup de contes s’achèvent sur une note entre crochets nommant un recueil, un traducteur ou une revue. Ces livres étaient aussi destinés aux enfants, et la tension entre la note de bas de page et le coin du feu fait partie de leur caractère."
+     ]
+    },
+    {
+     "head": "Images, impression et une étagère élargie",
+     "paras": [
+      "La couleur des titres était d’abord un procédé de libraire, une façon de désigner une série en expansion dans une boutique ou une chambre d’enfant. Henry Justice Ford en est devenu l’illustrateur emblématique, et ses planches en noir et blanc fournissent à ce site les images intérieures des livres Brown et Olive. D’autres mains se partagent les premiers volumes. Les planches en couleur, présentes à partir du Violet book dans la série imprimée, appartiennent aux livres physiques et ne sont pas reproduites à l’intérieur des contes ici, et ce site montre à leur place des reproductions des couvertures et des pages de titre, avec les illustrations du texte de Brown et Olive à l’intérieur des contes.",
+      "L’étagère s’est élargie à mesure qu’elle s’étoffait. Le volume Blue s’appuie sur Perrault, les Grimm et Madame d’Aulnoy. Les volumes suivants vont plus loin : des contes japonais dans le Pink book, des récits africains et amérindiens dans les livres Brown et Orange, et une longue veine hongroise et polonaise dans le Yellow book. Lus dans l’ordre, les treize livres en couleurs passent du canon européen de la chambre d’enfant à une collection mondiale, racontée de la même voix égale. À côté d’eux se trouvent douze volumes complémentaires, du Blue Poetry Book de 1891 au Strange Story Book de 1913, dont trois ne subsistent que sous forme de numérisations originales : ensemble, ils forment les vingt-cinq livres de ce site, élargissant l’étagère à la poésie, aux histoires vraies, aux histoires d’animaux, aux romans et aux récits de héros."
+     ]
+    },
+    {
+     "head": "Après Lang",
+     "paras": [
+      "Lang est mort en 1912, après le dernier livre de couleur. Ses livres de fées sont restés disponibles, en réimpressions et dans la mémoire de lecteurs qui n’avaient aucune idée du travail éditorial dissimulé derrière la page lisse. En 1939, J. R. R. Tolkien a prononcé la conférence Andrew Lang à St Andrews, celle qui est devenue « On Fairy-Stories ». Cet honneur mesure bien le changement : des contes que Lang avait défendus comme dignes d’une attention sérieuse étaient devenus un sujet digne d’une conférence."
+     ]
+    }
+   ],
+   "timeline": [
+    [
+     "1844",
+     "Né à Selkirk",
+     "Andrew Lang naît le 31 mars, aîné de huit enfants, et grandit dans les Scottish Borders, près du pays des ballades auquel ses histoires ultérieures reviendront."
+    ],
+    [
+     "1868",
+     "Oxford et Merton",
+     "Lang obtient un first en lettres classiques à Oxford et devient fellow du Merton College. Il conserve ce poste jusqu’en 1875."
+    ],
+    [
+     "1875",
+     "Londres",
+     "Lang quitte Oxford, s’installe à Londres et épouse Leonora Blanche Alleyne. Le journalisme, la critique et la traduction s’enchaînent rapidement."
+    ],
+    [
+     "1879",
+     "Homère en prose",
+     "L’Odyssée en prose, traduite avec S. H. Butcher, paraît. Une Iliade en prose avec Walter Leaf et Ernest Myers suit en 1883."
+    ],
+    [
+     "1884",
+     "Coutume et mythe",
+     "Lang expose son argument comparatif sur le mythe et la coutume, le fondement savant sur lequel reposeront plus tard ses recueils de contes de fées."
+    ],
+    [
+     "1888",
+     "Président de la Folklore Society",
+     "Lang est président de la Folklore Society, fondée dix ans plus tôt. Son propre conte de fées The Gold of Fairnilee paraît la même année."
+    ],
+    [
+     "1889",
+     "The Blue Fairy Book",
+     "Le premier livre de couleur est publié par Longmans, Green and Co. Il devient le modèle des onze volumes suivants."
+    ],
+    [
+     "1898",
+     "The Arabian Nights Entertainments",
+     "Le recueil de Lang tiré des Nuits paraît, avec une préface qui insiste sur le fait que ces contes étaient racontés pour les adultes, et pas seulement pour les enfants."
+    ],
+    [
+     "1910",
+     "The Lilac Fairy Book",
+     "Le douzième et dernier livre couleur clôt la série. La même année paraît The World of Homer, un livre que Lang préparait par fragments depuis des décennies."
+    ],
+    [
+     "1912",
+     "Mort",
+     "Andrew Lang meurt à Banchory le 20 juillet 1912. Leonora Lang lui survit plus de vingt ans et maintient ses livres devant le public."
+    ]
+   ]
+  },
+  "guide": {
+   "head": "Guide de lecture",
+   "stand": "Une barre latérale, une colonne de lecture, six langues. Tout sur le site découle de cette disposition.",
+   "sections": [
+    {
+     "head": "Trouver un conte",
+     "paras": [
+      "La barre latérale énumère les vingt-cinq livres. Ouvrez un livre et tous les contes qu’il contient apparaissent dans l’ordre, numérotés tels qu’ils figurent dans le livre. Cliquez sur un titre et le conte s’ouvre dans la zone à droite de la barre latérale. Sur téléphone, la barre latérale devient un tiroir : utilisez le bouton « Contents » en haut à gauche, et il se referme dès que vous choisissez un conte.",
+      "Le champ de recherche au-dessus de la liste interroge à la fois les titres de contes et les titres de livres dans les six langues. Cherchez « Cenerentola » ou « Cinderella » et le même conte répond. Les accents n’ont pas d’importance, ainsi « Perche » trouve « Perché »."
+     ],
+     "list": [
+      "Page du livre : la couverture, l’année et le sommaire complet avec le nombre de mots.",
+      "Liens des contes : chaque titre mène directement à sa page de lecture.",
+      "Année et nombre de contes dans la barre latérale : affichés à côté de chaque livre pour un survol rapide de l’étagère."
+     ]
+    },
+    {
+     "head": "Les onglets de langue",
+     "paras": [
+      "En haut de chaque conte se trouvent six onglets : English, Italiano, Français, Deutsch, Español et Português. Ils changent la langue du conte que vous lisez, ainsi que celle du site qui l’entoure. Les autres langues ne sont jamais cachées longtemps : le sommaire du livre et la barre latérale affichent le titre correspondant, vous pouvez donc comparer « Cinderella » avec « Cenerentola, o la piccola scarpetta di vetro » avant de passer d’une langue à l’autre.",
+      "Les paragraphes, les vers, les notes et les légendes des images avancent ensemble. Si le conte anglais comporte une mention de source à la fin, chaque conte traduit comporte la même mention dans sa langue. Le texte de lecture lui-même est le même conte dans les six langues, aligné histoire par histoire dans les six collections."
+     ]
+    },
+    {
+     "head": "Commandes de lecture",
+     "paras": [
+      "Les boutons A moins et A plus modifient la taille du texte de lecture en quatre étapes. Le choix est mémorisé sur cet appareil. Une fine ligne verte en haut du lecteur indique votre progression dans le conte, et elle avance au fil du défilement.",
+      "Au bas de chaque conte, Précédent et Suivant vous font parcourir le livre dans l’ordre. Le bouton central ramène au sommaire du livre. Les histoires assez longues pour nécessiter une pause n’ont besoin d’aucune sauvegarde : votre place est simplement là où vous vous arrêtez, et la barre latérale indique toujours quel conte est ouvert."
+     ]
+    },
+    {
+     "head": "Images et notes",
+     "paras": [
+      "Chaque page de livre montre sa couverture. Dans les contes, les livres « Brown » et « Olive » reprennent les illustrations de Henry J. Ford imprimées avec ces textes, chacune avec sa légende imprimée. Cliquez ou touchez une image pour la voir en grand, et fermez-la avec le bouton Close ou la touche Escape.",
+      "Les notes à l’intérieur d’un conte sont des liens : le petit chiffre dans le texte vous mène à la note au bas du conte. Les lignes entre crochets à la fin d’un conte nomment le recueil ou la revue dont l’histoire a été tirée ou adaptée. Les interludes en vers conservent leurs sauts de ligne et leur retrait, comme dans l’imprimé."
+     ]
+    },
+    {
+     "head": "Cinq façons de parcourir les rayons",
+     "paras": [
+      "Il n’y a pas d’ordre imposé. Cinq parcours couvrent la plupart des envies :"
+     ],
+     "list": [
+      "Dans l’ordre, par année de publication, du « Blue book » de 1889 au « Lilac book » de 1910, avec « Arabian Nights » de 1898 à sa juste place entre « Pink » et « Grey ».",
+      "Le canon enfantin d’abord : « Little Red Riding Hood », « Cinderella », « Beauty and the Beast » et leurs voisins dans le « Blue book ».",
+      "Le récit-cadre dans son intégralité : commencez par l’introduction de « The Arabian Nights », puis suivez « the Merchant and the Genio », « the fisherman », « Sindbad's voyages » et les contes emboîtés dans les contes.",
+      "Le duo illustré pour finir : les livres « Brown » et « Olive », où les images de Ford s’insèrent dans les récits et où la lecture ralentit.",
+      "L’étagère élargie : les douze autres contes, du livre de poésie aux histoires étranges, avec trois volumes PDF pour les livres qui n’existent que sous forme de numérisations."
+     ]
+    },
+    {
+     "head": "Chiffres, regroupement et petits caractères",
+     "paras": [
+      "Ce lecteur comprend 952 entrées : les 472 des treize livres d’ouverture, 381 dans les neuf volumes « Other Tales », et 99 de plus dans les trois volumes PDF qui ferment cette section. Ce nombre est un compte de lecture, non une affirmation sur les sommaires imprimés. Dans le livre numérique « Yellow » de Project Gutenberg, quatorze contes sont imprimés sous trois rubriques sans ancre de rubrique distincte. Ils sont ici séparés sous leurs propres titres, « Donkey Cabbage », « Wizard King » et les autres, afin que la barre latérale ne promette pas plus qu’elle ne peut ouvrir.",
+      "Dans « Les Mille et Une Nuits », les sept voyages de Sindbad conservent leurs propres entrées, comme dans l’édition imprimée. Deux discussions d’encadrement, une préface et une table des matières restent exclues du compte des contes. Les textes proviennent des livres numériques Project Gutenberg. Les couvertures et pages de titre sont des numérisations Internet Archive d’anciennes éditions Longmans, à l’exception des couvertures « Blue » et « Red » conservées dans leurs livres numériques. Les contes italiens, français, allemands, espagnols et portugais sont les traductions d’accompagnement des mêmes histoires anglaises, conte pour conte."
+     ]
+    }
+   ],
+   "timeline": []
+  }
+ },
+ "de": {
+  "lang": {
+   "head": "Andrew Lang und seine Zeit",
+   "stand": "Ein schottischer Literat, der Märchen als ernsthafte Lektüre behandelte, in dem Moment, als Folklore zu einer Disziplin wurde und Kinderbücher ein eigenes Regal erhielten.",
+   "sections": [
+    {
+     "head": "Ein Leben im Überblick",
+     "paras": [
+      "Andrew Lang wurde am 31. März 1844 in Selkirk geboren und starb am 20. Juli 1912 in Banchory. Er studierte an der University of St Andrews und am Balliol College, Oxford, nach einem Jahr in Glasgow mit der Snell exhibition. Er erzielte 1868 einen First in Classical Schools in Oxford und wurde Fellow des Merton College, eine Stelle, die er bis 1875 innehatte.",
+      "1875 zog Lang nach London, heiratete Leonora Blanche Alleyne und begann die Doppelkarriere, die ihn berühmt machte: Journalismus und Kritik auf der einen Seite und Bücher über Mythologie, Geschichte, Homer und Märchen auf der anderen. Er übersetzte 1879 mit S. H. Butcher Prosaversionen der Odyssey und 1883 mit Walter Leaf und Ernest Myers die Iliad. Er schrieb Poesie, Romane, Essays und eine Geschichte Schottlands. Die Fairy Books sind nur der bekannteste Teil eines sehr umfangreichen Werks."
+     ]
+    },
+    {
+     "head": "Die Farbbücher",
+     "paras": [
+      "The Blue Fairy Book erschien 1889, veröffentlicht von Longmans, Green and Co. Elf weitere Colour Books folgten, endend mit dem Lilac Fairy Book im Jahr 1910, und The Arabian Nights Entertainments wurde 1898 veröffentlicht. Jeder Band versammelte dreißig oder mehr Erzählungen aus vielen Ländern und vielen früheren Sammlungen. Sie wurden für englischsprachige Kinder herausgegeben, übersetzt und nacherzählt, was etwas anderes ist, als sie roh im Feld zu sammeln.",
+      "Lang sagte es selbst. Seine Vorworte schreiben seiner Frau Leonora, selbst einer begabten Linguistin, einen großen Teil der Übersetzung und Bearbeitung zu. Im Vorwort zum Lilac Fairy Book beschreibt er die Fairy Books als fast vollständig ihr Werk, wobei sein Anteil in der Aufsicht bestand. Diese Arbeitsteilung war im viktorianischen Verlagswesen normal, und sie ist auch der Grund, warum sich die Bücher so einheitlich lesen: eine redaktionelle Hand, und dann eine wachsende, hält das ganze Regal zusammen."
+     ]
+    },
+    {
+     "head": "Folklore vor den Märchenbüchern",
+     "paras": [
+      "Lang hat das veröffentlichte Märchen nicht erfunden. Die Grimms hatten im neunzehnten Jahrhundert deutsche Erzählungen gesammelt, Perrault hatte bis 1697 literarische Fassungen bereit, und Madame d'Aulnoy und andere französische Schriftsteller hatten die Form lange zuvor in Mode gebracht. Was sich zu Langs Lebzeiten änderte, war die Behauptung, dass Erzählungen Beweise seien. The Folklore Society wurde 1878 in London gegründet, ihre Zeitschrift gab Sammlern einen Ort, um Varianten zu drucken, und Lang, ihr Präsident von 1888 bis 1892, argumentierte in Custom and Myth und späteren Büchern, dass eine Erzählung, die von einer Großmutter in einem Land erzählt werde, einen Brauch oder einen Glauben in einem anderen Land erhellen könne.",
+      "Dieser gelehrte Rahmen ist auf dieser Seite von Bedeutung, weil die Quellenangaben noch sichtbar sind. Viele Märchen enden mit einer eingeklammerten Anmerkung, die eine Sammlung, einen Übersetzer oder eine Zeitschrift nennt. Die Bücher waren auch für Kinder bestimmt, und die Spannung zwischen Fußnote und Kaminfeuer gehört zu ihrem Charakter."
+     ]
+    },
+    {
+     "head": "Bilder, Druck und ein breiteres Regal",
+     "paras": [
+      "Die Farbe in den Titeln war zunächst ein Kunstgriff der Buchhändler, eine Möglichkeit, eine wachsende Reihe im Laden oder im Kinderzimmer zu benennen. Henry Justice Ford wurde ihr prägender Illustrator, und seine schwarz-weißen Tafeln geben den Braunen und Oliven Büchern auf dieser Seite ihre Innenbilder. Andere Hände teilen sich die frühesten Bände. Farbtafeln, die in der gedruckten Reihe ab dem Violetten Buch vorhanden sind, gehören zu den physischen Büchern und werden hier in den Märchen nicht wiedergegeben, und diese Seite zeigt an ihrer Stelle Scans von Einband und Titelseite, mit den Textillustrationen von Braun und Olive in den Märchen.",
+      "Das Regal verbreiterte sich mit dem Wachstum. Der Blaue Band stützt sich auf Perrault, die Grimms und Madame d'Aulnoy. Spätere Bände reichen weiter: japanische Märchen im Rosa Buch, afrikanische und amerikanisch-indigene Erzählungen in den Braunen und Orangen Büchern sowie ein langer ungarischer und polnischer Strang im Gelben Buch. In der Reihenfolge gelesen, bewegen sich die dreizehn farbigen Bücher vom Kinderkanon Europas hin zu einer Weltsammlung, erzählt in derselben ebenmäßigen Stimme. Daneben stehen zwölf Begleitbände, vom Blue Poetry Book von 1891 bis zum Strange Story Book von 1913, drei davon nur als Original-Scans erhalten: zusammen bilden sie die fünfundzwanzig Bücher dieser Seite und erweitern das Regal um Lyrik, wahre Geschichten, Tiergeschichten, Romane und Heldensagen."
+     ]
+    },
+    {
+     "head": "Nach Lang",
+     "paras": [
+      "Lang starb 1912, nach dem letzten Farbenbuch. Seine Märchenbücher blieben im Druck, in Nachdrucken und in den Erinnerungen von Lesern, die keine Ahnung hatten, wie viel Redaktion hinter der glatten Seite stand. 1939 hielt J. R. R. Tolkien die Andrew Lang Lecture in St Andrews, die Vorlesung, aus der On Fairy-Stories erwuchs. Die Ehre ist ein treffendes Maß für den Wandel: Märchen, die Lang als ernster Aufmerksamkeit würdig verteidigt hatte, waren zu einem vorlesungswürdigen Gegenstand geworden."
+     ]
+    }
+   ],
+   "timeline": [
+    [
+     "1844",
+     "Geboren in Selkirk",
+     "Andrew Lang wird am 31. März als Ältestes von acht Kindern geboren und wächst in den Scottish Borders auf, nahe dem Balladenland, zu dem seine späteren Geschichtswerke zurückkehrten."
+    ],
+    [
+     "1868",
+     "Oxford und Merton",
+     "Lang erhält einen erstklassigen Abschluss in den Klassischen Schulen in Oxford und wird Fellow des Merton College. Er behält das Fellowship bis 1875."
+    ],
+    [
+     "1875",
+     "London",
+     "Lang verlässt Oxford, lässt sich in London nieder und heiratet Leonora Blanche Alleyne. Journalismus, Kritik und Übersetzung folgen in rascher Folge."
+    ],
+    [
+     "1879",
+     "Homer in Prosa",
+     "Die Prosa-Odyssee, übersetzt mit S. H. Butcher, erscheint. Eine Prosa-Ilias mit Walter Leaf und Ernest Myers folgt 1883."
+    ],
+    [
+     "1884",
+     "Custom and Myth",
+     "Lang legt sein vergleichendes Argument zu Mythos und Brauchtum dar, die wissenschaftliche Grundlage, auf der die Märchenbücher später stehen sollten."
+    ],
+    [
+     "1888",
+     "Präsident der Folklore Society",
+     "Lang amtiert als Präsident der Folklore Society, die zehn Jahre zuvor gegründet wurde. Sein eigenes Märchen The Gold of Fairnilee erscheint im selben Jahr."
+    ],
+    [
+     "1889",
+     "The Blue Fairy Book",
+     "Das erste Farbbuch wird von Longmans, Green and Co. veröffentlicht. Es wird zum Vorbild für elf Nachfolger."
+    ],
+    [
+     "1898",
+     "The Arabian Nights Entertainments",
+     "Langs Auswahl aus den Nights erscheint, mit einem Vorwort, das betont, dass die Erzählungen für Erwachsene erzählt wurden, nicht nur für Kinder."
+    ],
+    [
+     "1910",
+     "The Lilac Fairy Book",
+     "Das zwölfte und letzte Farbbuch schließt die Reihe ab. Dasselbe Jahr bringt The World of Homer, ein Buch, das Lang seit Jahrzehnten in Teilen vorbereitet hatte."
+    ],
+    [
+     "1912",
+     "Tod",
+     "Andrew Lang stirbt am 20. Juli 1912 in Banchory. Leonora Lang überlebt ihn um mehr als zwanzig Jahre und hält seine Bücher vor der Öffentlichkeit."
+    ]
+   ]
+  },
+  "guide": {
+   "head": "Leseanleitung",
+   "stand": "Eine Seitenleiste, eine Lesespalte, sechs Sprachen. Alles auf der Seite folgt aus dieser Anordnung.",
+   "sections": [
+    {
+     "head": "Ein Märchen finden",
+     "paras": [
+      "Die Seitenleiste listet alle fünfundzwanzig Bücher auf. Öffnen Sie ein Buch, und jedes Märchen darin erscheint in Reihenfolge, nummeriert wie im Buch. Klicken Sie auf einen Titel, und das Märchen öffnet sich im Bereich rechts neben der Seitenleiste. Auf einem Telefon wird die Seitenleiste zu einer Schublade: Verwenden Sie die Schaltfläche Inhalte oben links, und sie schließt sich von selbst, sobald Sie ein Märchen wählen.",
+      "Das Suchfeld über der Liste durchsucht Märchentitel und Buchtitel in allen sechs Sprachen gleichzeitig. Suchen Sie nach Cenerentola oder Cinderella, und dasselbe Märchen erscheint. Akzente spielen keine Rolle, sodass Perche auch Perché findet."
+     ],
+     "list": [
+      "Buchseite: das Cover, das Jahr und das vollständige Inhaltsverzeichnis mit Wortanzahlen.",
+      "Märchenlinks: Jeder Titel springt direkt zu seiner Leseseite.",
+      "Jahr und Märchenanzahl in der Seitenleiste: Sie werden neben jedem Buch angezeigt, damit der Blick über das Regal schnell bleibt."
+     ]
+    },
+    {
+     "head": "Die Sprachtabs",
+     "paras": [
+      "Oben in jedem Märchen befinden sich sechs Tabs: English, Italiano, Français, Deutsch, Español und Português. Sie wechseln das Märchen, das Sie lesen, und sie wechseln auch die Sprache der Seite darum herum. Die anderen Sprachen bleiben nie lange verborgen: Das Inhaltsverzeichnis des Buches und die Seitenleiste zeigen den zugehörigen Titel, sodass Sie Cinderella mit Cenerentola, o la piccola scarpetta di vetro vergleichen können, bevor Sie wechseln.",
+      "Absätze, Verse, Anmerkungen und Bildunterschriften bewegen sich gemeinsam. Wenn das englische Märchen am Ende eine Quellenzeile hat, hat jedes übersetzte Märchen dieselbe Zeile in seiner Sprache. Der Lesetext selbst ist dasselbe Märchen in allen sechs Sprachen, Geschichte für Geschichte über die sechs Sammlungen hinweg zugeordnet."
+     ]
+    },
+    {
+     "head": "Lesesteuerung",
+     "paras": [
+      "Die Tasten A minus und A plus ändern die Größe des Lesetextes in vier Stufen. Die Auswahl wird auf diesem Gerät gespeichert. Eine dünne grüne Linie oben im Lesebereich zeigt, wie weit Sie im Märchen sind, und sie bewegt sich, während Sie scrollen.",
+      "Am Fuß jedes Märchens führen Previous und Next Sie der Reihe nach durch das Buch. Die mittlere Schaltfläche kehrt zum Inhaltsverzeichnis des Buches zurück. Geschichten, die lang genug für eine Pause sind, müssen nicht gespeichert werden: Ihre Stelle ist einfach dort, wo Sie aufhören, und die Seitenleiste zeigt immer, welches Märchen geöffnet ist."
+     ]
+    },
+    {
+     "head": "Bilder und Anmerkungen",
+     "paras": [
+      "Jede Buchseite zeigt ihr Cover. In den Erzählungen enthalten die Brown and Olive books die mit diesen Texten gedruckten Henry J. Ford Illustrationen, jede mit ihrer gedruckten Bildunterschrift. Klicken oder tippen Sie auf ein Bild, um es groß zu sehen, und schließen Sie es mit der Schaltfläche Close oder der Taste Escape.",
+      "Fußnoten innerhalb einer Erzählung sind Links: die kleine Zahl im Text führt zur Anmerkung am Fuß der Erzählung. Eingeklammerte Zeilen am Ende einer Erzählung nennen die Sammlung oder Zeitschrift, aus der die Geschichte entnommen oder adaptiert wurde. Verseinlagen behalten ihre Zeilenumbrüche und ihren Einzug, wie gedruckt."
+     ]
+    },
+    {
+     "head": "Fünf Wege durch das Regal",
+     "paras": [
+      "Es gibt keine vorgeschriebene Reihenfolge. Fünf Routen decken die meisten Stimmungen ab:"
+     ],
+     "list": [
+      "Der Reihe nach, nach Erscheinungsjahr, vom Blue book von 1889 bis zum Lilac book von 1910, mit den Arabian Nights von 1898 an ihrem richtigen Platz zwischen Pink and Grey.",
+      "Zuerst der Kanon des Kinderzimmers: Little Red Riding Hood, Cinderella, Beauty and the Beast und ihre Nachbarn im Blue book.",
+      "Die Rahmenerzählung als Ganzes: beginnen Sie mit der Einleitung zu The Arabian Nights, folgen Sie dann dem Merchant and the Genio, dem fisherman, Sindbad's voyages und den in Erzählungen verschachtelten Erzählungen.",
+      "Zuletzt das illustrierte Paar: die Brown and Olive books, in denen die Bilder von Ford in den Geschichten stehen und sich das Lesen verlangsamt.",
+      "Das erweiterte Regal: die zwölf Other Tales, vom Gedichtband bis zu den seltsamen Geschichten, mit drei PDF-Bänden für die Bücher, die nur als Scans existieren."
+     ]
+    },
+    {
+     "head": "Zählungen, Gruppierung und Kleingedrucktes",
+     "paras": [
+      "Dieses Lesebuch enthält 952 Einträge: die 472 der dreizehn einleitenden Bücher, 381 in den neun Bänden der Other Tales und 99 weitere in den drei PDF-Bänden, die diesen Abschnitt abschließen. Diese Zahl ist eine Lesezählung, kein Anspruch über die gedruckten Inhaltsseiten. Im Project Gutenberg Yellow eBook sind vierzehn Erzählungen unter drei Überschriften ohne eigenen Anker für die Überschrift gedruckt. Sie sind hier unter ihren eigenen Titeln getrennt, the Donkey Cabbage, the Wizard King und die Übrigen, damit die Seitenleiste nicht mehr verspricht, als sie öffnen kann.",
+      "In den Arabian Nights behalten die sieben Reisen des Sindbad ihre eigenen Einträge, so wie sie gedruckt sind. Zwei Rahmengespräche, ein Vorwort und ein Inhaltsverzeichnis bleiben von der Erzählungszählung ausgeschlossen. Die Texte stammen aus Project Gutenberg eBooks. Umschläge und Titelseiten sind Internet Archive Scans früher Longmans Ausgaben, mit Ausnahme der in ihren eBooks erhaltenen Blue und Red Umschläge. Die italienischen, französischen, deutschen, spanischen und portugiesischen Erzählungen sind die begleitenden Übersetzungen derselben englischen Geschichten, Erzählung für Erzählung."
+     ]
+    }
+   ],
+   "timeline": []
+  }
+ },
+ "es": {
+  "lang": {
+   "head": "Andrew Lang y su época",
+   "stand": "Un hombre de letras escocés que trató los cuentos de hadas como lectura seria, en el momento en que el folclore se convirtió en una disciplina y los libros infantiles pasaron a ocupar su propia estantería.",
+   "sections": [
+    {
+     "head": "Una vida en resumen",
+     "paras": [
+      "Andrew Lang nació en Selkirk el 31 March 1844 y falleció en Banchory el 20 July 1912. Se formó en la University of St Andrews y en el Balliol College de Oxford, tras un año en Glasgow con la Snell exhibition. Obtuvo un first en estudios clásicos en Oxford en 1868 y fue elegido fellow del Merton College, cargo que ocupó hasta 1875.",
+      "En 1875 Lang se trasladó a London, se casó con Leonora Blanche Alleyne e inició la doble carrera que le dio fama: periodismo y crítica por un lado, y libros sobre mitología, historia, Homer y cuentos de hadas por otro. Tradujo versiones en prosa de Odyssey en 1879, con S. H. Butcher, y de Iliad en 1883, con Walter Leaf y Ernest Myers. Escribió poesía, novelas, ensayos y una historia de Scotland. Los fairy books son solo la parte más conocida de una producción vastísima."
+     ]
+    },
+    {
+     "head": "Los colour books",
+     "paras": [
+      "The Blue Fairy Book apareció en 1889, publicado por Longmans, Green and Co. Le siguieron once colour books, hasta The Lilac Fairy Book en 1910, y The Arabian Nights Entertainments se publicó en 1898. Cada volumen reunía treinta o más cuentos de muchos países y de muchas recopilaciones anteriores. Fueron editados, traducidos y adaptados para niños de habla inglesa, lo cual es distinto de recogerlos directamente sobre el terreno.",
+      "El propio Lang lo reconoció. Sus prefacios atribuyen a su esposa Leonora, ella misma una dotada lingüista, gran parte de la traducción y la adaptación. En el prefacio a The Lilac Fairy Book describe los fairy books como obra casi por entero suya, reservándose él la labor de supervisión. Ese reparto del trabajo era normal en la edición victoriana, y es también la razón por la que los libros se leen con tanta coherencia: una mano editorial, y luego una en formación, mantiene unida toda la colección."
+     ]
+    },
+    {
+     "head": "El folclore antes de los fairy books",
+     "paras": [
+      "Lang no inventó el cuento de hadas publicado. Los Grimms habían recopilado cuentos alemanes en el siglo XIX, Perrault ya tenía listas versiones literarias en 1697, y Madame d'Aulnoy y otros escritores franceses habían puesto de moda el género mucho antes. Lo que cambió en vida de Lang fue la idea de que los cuentos eran pruebas. La Folklore Society se fundó en London en 1878, su revista ofreció a los recopiladores un lugar donde publicar variantes, y Lang, su presidente de 1888 a 1892, sostuvo en Custom and Myth y en libros posteriores que un cuento narrado por una abuela en un país podía iluminar una costumbre o una creencia en otro.",
+      "Ese marco erudito importa en este sitio porque las menciones de procedencia siguen visibles. Muchos cuentos terminan con una nota entre corchetes que nombra una colección, un traductor o una revista. Los libros también estaban destinados a los niños, y la tensión entre la nota al pie y el cuento junto al fuego forma parte de su carácter."
+     ]
+    },
+    {
+     "head": "Ilustraciones, imprenta y una estantería más amplia",
+     "paras": [
+      "El color de los títulos fue ante todo un recurso de librero, una forma de nombrar una serie creciente en una tienda o en un cuarto de niños. Henry Justice Ford se convirtió en su ilustrador definitorio, y sus láminas en blanco y negro aportan a los libros Brown y Olive de este sitio sus ilustraciones interiores. Otras manos comparten los primeros volúmenes. Las láminas en color, presentes desde el libro Violet en adelante en la serie impresa, pertenecen a los libros físicos y no se reproducen dentro de los cuentos aquí, y este sitio muestra en su lugar escaneos de la cubierta y la portada, con las ilustraciones de texto de Brown y Olive dentro de los cuentos.",
+      "La estantería se amplió a medida que crecía. El volumen Blue se apoya en Perrault, los Grimm y Madame d'Aulnoy. Los volúmenes posteriores llegan más lejos: cuentos japoneses en el libro Pink, historias africanas y de nativos americanos en los libros Brown y Orange, y una larga veta húngara y polaca en el libro Yellow. Leídos en orden, los trece libros de colores pasan del canon infantil europeo a una colección mundial, contada con la misma voz serena. Junto a ellos están doce volúmenes complementarios, desde The Blue Poetry Book de 1891 hasta The Strange Story Book de 1913, tres de ellos conservados solo como escaneos originales: juntos forman los veinticinco libros de este sitio, ampliando la estantería con poesía, historias verdaderas, historias de animales, romances y relatos de héroes."
+     ]
+    },
+    {
+     "head": "Después de Lang",
+     "paras": [
+      "Lang murió en 1912, después del último libro de color. Sus libros de hadas siguieron en circulación, en reimpresiones y en el recuerdo de lectores que no tenían idea de cuánto trabajo editorial había detrás de la página pulida. En 1939 J. R. R. Tolkien pronunció la Andrew Lang Lecture en St Andrews, la conferencia que se convirtió en On Fairy-Stories. El honor es una justa medida del cambio: cuentos que Lang había defendido como dignos de atención seria se habían convertido en un tema digno de una conferencia."
+     ]
+    }
+   ],
+   "timeline": [
+    [
+     "1844",
+     "Nace en Selkirk",
+     "Andrew Lang nace el 31 de marzo, el mayor de ocho hermanos, y crece en los Scottish Borders, cerca del país de baladas al que regresarían sus historias posteriores."
+    ],
+    [
+     "1868",
+     "Oxford y Merton",
+     "Lang obtiene la máxima calificación en estudios clásicos en Oxford y se convierte en fellow del Merton College. Mantiene el puesto hasta 1875."
+    ],
+    [
+     "1875",
+     "Londres",
+     "Lang deja Oxford, se instala en Londres y se casa con Leonora Blanche Alleyne. El periodismo, la crítica y la traducción se suceden rápidamente."
+    ],
+    [
+     "1879",
+     "Homero en prosa",
+     "Se publica la Odisea en prosa, traducida junto a S. H. Butcher. En 1883 le sigue una Ilíada en prosa con Walter Leaf y Ernest Myers."
+    ],
+    [
+     "1884",
+     "Custom and Myth",
+     "Lang expone su argumento comparativo sobre el mito y la costumbre, la base erudita sobre la que más tarde se sostendrían los libros de hadas."
+    ],
+    [
+     "1888",
+     "Presidente de la Folklore Society",
+     "Lang ejerce como presidente de la Folklore Society, fundada diez años antes. Su propio cuento de hadas The Gold of Fairnilee aparece el mismo año."
+    ],
+    [
+     "1889",
+     "The Blue Fairy Book",
+     "El primer libro de colores lo publica Longmans, Green and Co. Se convierte en el modelo para once sucesores."
+    ],
+    [
+     "1898",
+     "The Arabian Nights Entertainments",
+     "Aparece la selección de Lang de las Nights, con un prefacio que insiste en que los cuentos se contaban para adultos, no solo para niños."
+    ],
+    [
+     "1910",
+     "The Lilac Fairy Book",
+     "El duodécimo y último libro de colores cierra la serie. El mismo año aparece The World of Homer, un libro que Lang llevaba décadas preparando por partes."
+    ],
+    [
+     "1912",
+     "Muerte",
+     "Andrew Lang muere en Banchory el 20 de julio de 1912. Leonora Lang le sobrevive más de veinte años y mantiene sus libros ante el público."
+    ]
+   ]
+  },
+  "guide": {
+   "head": "Guía de lectura",
+   "stand": "Una barra lateral, una columna de lectura, seis idiomas. Todo en el sitio parte de esa disposición.",
+   "sections": [
+    {
+     "head": "Encontrar un cuento",
+     "paras": [
+      "La barra lateral enumera los veinticinco libros. Abre un libro y todos sus cuentos aparecen en orden, numerados tal como figuran en el libro. Haz clic en un título y el cuento se abrirá en la zona a la derecha de la barra lateral. En el móvil, la barra lateral se convierte en un panel desplegable: usa el botón Contenido, arriba a la izquierda, que se cierra solo cuando eliges un cuento.",
+      "El cuadro de búsqueda situado encima de la lista busca a la vez en los títulos de los cuentos y en los títulos de los libros en los seis idiomas. Busca Cenerentola o Cinderella y responderá el mismo cuento. Los acentos no importan, así que Perche encuentra Perché."
+     ],
+     "list": [
+      "Página del libro: la portada, el año y el índice completo con el número de palabras.",
+      "Enlaces de los cuentos: cada título salta directamente a su página de lectura.",
+      "Año y número de cuentos en la barra lateral: se muestran junto a cada libro para que el repaso de la estantería siga siendo rápido."
+     ]
+    },
+    {
+     "head": "Las pestañas de idioma",
+     "paras": [
+      "En la parte superior de cada cuento hay seis pestañas: English, Italiano, Français, Deutsch, Español y Português. Cambian el cuento que estás leyendo y también cambian el idioma del sitio que lo rodea. Los otros idiomas nunca quedan ocultos por mucho tiempo: el índice del libro y la barra lateral muestran el título emparejado, para que puedas comparar Cinderella con Cenerentola, o la piccola scarpetta di vetro antes de pasar al otro lado.",
+      "Los párrafos, los versos, las notas y los pies de ilustración avanzan juntos. Si el cuento en inglés tiene una línea de fuente al final, cada cuento traducido tiene la misma línea en su idioma. El texto de lectura en sí es el mismo cuento en los seis idiomas, alineado historia por historia entre las seis colecciones."
+     ]
+    },
+    {
+     "head": "Controles de lectura",
+     "paras": [
+      "Los botones A menos y A más cambian el tamaño del texto de lectura en cuatro pasos. La elección se recuerda en este dispositivo. Una fina línea verde en la parte superior del lector muestra en qué punto del cuento te encuentras, y se desplaza a medida que avanzas.",
+      "Al pie de cada cuento, Previous y Next te llevan por el libro en orden. El botón central vuelve al índice del libro. Las historias lo bastante largas como para necesitar una pausa no necesitan guardarse: tu lugar es simplemente donde te detienes, y la barra lateral muestra siempre qué cuento está abierto."
+     ]
+    },
+    {
+     "head": "Imágenes y notas",
+     "paras": [
+      "Cada página de libro muestra su portada. Dentro de los cuentos, the Brown and Olive books incluyen las ilustraciones de Henry J. Ford publicadas con esos textos, cada una con su pie impreso. Haga clic o toque una imagen para verla en grande y ciérrela con el botón Close o con la tecla Escape.",
+      "Las notas a pie de página dentro de un cuento son enlaces: el número pequeño del texto le lleva a la nota al pie del cuento. Las líneas entre corchetes al final de un cuento indican la colección o la revista de la que se tomó o adaptó la historia. Los interludios en verso conservan sus saltos de línea y su sangría, tal como se imprimieron."
+     ]
+    },
+    {
+     "head": "Cinco formas de recorrer la estantería",
+     "paras": [
+      "No hay un orden obligatorio. Cinco rutas cubren la mayoría de los estados de ánimo:"
+     ],
+     "list": [
+      "En orden, por año de publicación, desde el Blue book de 1889 hasta el Lilac book de 1910, con el Arabian Nights de 1898 en su lugar correspondiente entre Pink y Grey.",
+      "Primero el canon infantil: Little Red Riding Hood, Cinderella, Beauty and the Beast y sus vecinos en el Blue book.",
+      "El relato marco íntegro: comience con la introducción a The Arabian Nights y continúe con the Merchant and the Genio, the fisherman, Sindbad's voyages y los cuentos anidados unos dentro de otros.",
+      "Por último, la pareja ilustrada: the Brown and Olive books, donde las imágenes de Ford aparecen dentro de las historias y la lectura se ralentiza.",
+      "La estantería ampliada: los doce Other Tales, desde el libro de poesía hasta las historias extrañas, con tres volúmenes PDF para los libros que solo existen como escaneos."
+     ]
+    },
+    {
+     "head": "Recuentos, agrupación y letra pequeña",
+     "paras": [
+      "Este lector contiene 952 entradas: las 472 de los trece libros iniciales, 381 en los nueve volúmenes de Other Tales y 99 más en los tres volúmenes en PDF que cierran esta sección. Esa cifra es un recuento de lectura, no una afirmación sobre los índices impresos. En el eBook Yellow de Project Gutenberg, catorce cuentos aparecen impresos bajo tres encabezamientos sin ancla separada para el encabezamiento. Aquí se separan bajo sus propios títulos, Donkey Cabbage, Wizard King y los demás, para que el menú lateral no prometa más de lo que puede abrir.",
+      "En Arabian Nights, los siete viajes de Sindbad conservan sus propias entradas, tal como aparecen impresos. Dos discusiones del marco, un prefacio y un índice de contenidos quedan fuera del recuento de cuentos. Los textos proceden de los eBooks de Project Gutenberg. Las cubiertas y portadas son escaneos de Internet Archive de las primeras ediciones de Longmans, excepto las cubiertas Blue y Red conservadas en sus eBooks. Los cuentos italianos, franceses, alemanes, españoles y portugueses son las traducciones complementarias de las mismas historias inglesas, cuento por cuento."
+     ]
+    }
+   ],
+   "timeline": []
+  }
+ },
+ "pt": {
+  "lang": {
+   "head": "Andrew Lang e o seu tempo",
+   "stand": "Um homem de letras escocês que tratou os contos de fadas como leitura séria, no momento em que o folclore se tornou uma disciplina e os livros infantis passaram a constituir uma prateleira própria.",
+   "sections": [
+    {
+     "head": "Uma vida em resumo",
+     "paras": [
+      "Andrew Lang nasceu em Selkirk a 31 de março de 1844 e morreu em Banchory a 20 de julho de 1912. Estudou na University of St Andrews e no Balliol College, em Oxford, após um ano em Glasgow com a Snell exhibition. Obteve a classificação máxima em estudos clássicos em Oxford em 1868 e tornou-se fellow do Merton College, cargo que ocupou até 1875.",
+      "Em 1875 Lang mudou-se para Londres, casou com Leonora Blanche Alleyne e iniciou a dupla carreira que o celebrizou: jornalismo e crítica de um lado, e livros sobre mitologia, história, Homero e contos de fadas do outro. Traduziu versões em prosa da Odyssey em 1879, com S. H. Butcher, e da Iliad em 1883, com Walter Leaf e Ernest Myers. Escreveu poesia, romances, ensaios e uma história da Escócia. Os livros de fadas são apenas a parte mais conhecida de uma obra vastíssima."
+     ]
+    },
+    {
+     "head": "Os livros a cores",
+     "paras": [
+      "The Blue Fairy Book surgiu em 1889, publicado por Longmans, Green and Co. Seguiram-se onze livros a cores, a terminar com The Lilac Fairy Book em 1910, e The Arabian Nights Entertainments foi publicado em 1898. Cada volume reunia trinta ou mais contos de muitos países e de muitas coletâneas anteriores. Foram editados, traduzidos e recontados para crianças de língua inglesa, o que é diferente de os recolher em bruto no terreno.",
+      "Lang disse-o ele próprio. Os seus prefácios atribuem à sua mulher Leonora, ela própria uma linguista dotada, grande parte da tradução e da adaptação. No prefácio de The Lilac Fairy Book descreve os livros de fadas como quase inteiramente obra dela, cabendo-lhe a si a parte de supervisão. Essa divisão do trabalho era normal na edição vitoriana, e é também por isso que os livros se leem de forma tão consistente: uma mão editorial, e depois uma mão em crescimento, mantém toda a coleção unida."
+     ]
+    },
+    {
+     "head": "O folclore antes dos livros de fadas",
+     "paras": [
+      "Lang não inventou o conto de fadas publicado. Os Grimms tinham recolhido contos alemães no século XIX, Perrault já tinha versões literárias prontas em 1697, e Madame d'Aulnoy e outros escritores franceses tinham posto a forma na moda muito antes. O que mudou durante a vida de Lang foi a ideia de que os contos eram prova. A Folklore Society foi fundada em Londres em 1878, a sua revista deu aos coletores um lugar para publicarem variantes, e Lang, seu presidente de 1888 a 1892, defendeu em Custom and Myth e em livros posteriores que um conto contado por uma avó num país podia iluminar um costume ou uma crença noutro.",
+      "Essa moldura erudita importa neste sítio porque as linhas de origem continuam visíveis. Muitos contos terminam com uma nota entre parênteses retos que nomeia uma coletânea, um tradutor ou uma revista. Os livros eram também para crianças, e a tensão entre a nota de rodapé e a lareira faz parte do seu carácter."
+     ]
+    },
+    {
+     "head": "Imagens, impressão e uma estante mais ampla",
+     "paras": [
+      "A cor nos títulos foi, antes de mais, um artifício de livreiro, uma forma de nomear uma série em crescimento numa loja ou num quarto de crianças. Henry Justice Ford tornou-se o seu ilustrador por excelência, e as suas pranchas a preto e branco dão aos livros Brown e Olive neste sítio as suas ilustrações interiores. Outras mãos partilham os volumes mais antigos. As pranchas a cores, presentes a partir do livro Violet na série impressa, pertencem aos livros físicos e não são aqui reproduzidas dentro dos contos, e este sítio apresenta em seu lugar digitalizações da capa e da folha de rosto, com as ilustrações de texto de Brown e Olive dentro dos contos.",
+      "A estante alargou-se à medida que crescia. O volume Blue apoia-se em Perrault, nos Grimms e em Madame d'Aulnoy. Os volumes posteriores vão mais longe: contos japoneses no livro Pink, histórias africanas e nativo-americanas nos livros Brown e Orange, e uma longa veia húngara e polaca no livro Yellow. Lidos por ordem, os treze livros coloridos passam do cânone infantil da Europa para uma coleção mundial, contada na mesma voz serena. Ao lado deles estão doze volumes companheiros, do The Blue Poetry Book de 1891 ao The Strange Story Book de 1913, três deles conservados apenas como digitalizações originais: juntos formam os vinte e cinco livros deste sítio, alargando a estante à poesia, às histórias verdadeiras, às histórias de animais, aos romances e aos contos de heróis."
+     ]
+    },
+    {
+     "head": "Depois de Lang",
+     "paras": [
+      "Lang morreu em 1912, depois do último livro a cores. Os seus livros de fadas continuaram a ser publicados, em reimpressões e nas memórias de leitores que não faziam ideia de quanta edição estava por detrás da página fluida. Em 1939, J. R. R. Tolkien proferiu a Andrew Lang Lecture em St Andrews, a conferência que deu origem a On Fairy-Stories. A honra é uma justa medida da mudança: contos que Lang defendera como dignos de atenção séria tinham-se tornado um tema digno de uma conferência."
+     ]
+    }
+   ],
+   "timeline": [
+    [
+     "1844",
+     "Nascimento em Selkirk",
+     "Andrew Lang nasce a 31 de março, o mais velho de oito filhos, e cresce na Scottish Borders, perto da terra das baladas a que as suas histórias posteriores regressariam."
+    ],
+    [
+     "1868",
+     "Oxford e Merton",
+     "Lang obtém a classificação máxima em estudos clássicos em Oxford e torna-se fellow do Merton College. Mantém o cargo até 1875."
+    ],
+    [
+     "1875",
+     "Londres",
+     "Lang deixa Oxford, instala-se em Londres e casa com Leonora Blanche Alleyne. Seguem-se em rápida sucessão o jornalismo, a crítica e a tradução."
+    ],
+    [
+     "1879",
+     "Homero em prosa",
+     "É publicada a Odisseia em prosa, traduzida com S. H. Butcher. Segue-se em 1883 uma Ilíada em prosa com Walter Leaf e Ernest Myers."
+    ],
+    [
+     "1884",
+     "Custom and Myth",
+     "Lang expõe o seu argumento comparativo sobre o mito e o costume, o fundamento erudito sobre o qual os livros de contos de fadas viriam mais tarde a assentar."
+    ],
+    [
+     "1888",
+     "Presidente da Folklore Society",
+     "Lang assume a presidência da Folklore Society, fundada dez anos antes. O seu próprio conto de fadas The Gold of Fairnilee é publicado no mesmo ano."
+    ],
+    [
+     "1889",
+     "The Blue Fairy Book",
+     "O primeiro livro a cores é publicado pela Longmans, Green and Co. Torna-se o modelo para onze sucessores."
+    ],
+    [
+     "1898",
+     "The Arabian Nights Entertainments",
+     "A seleção de Lang das Nights é publicada, com um prefácio que insiste em que os contos eram contados para adultos, não apenas para crianças."
+    ],
+    [
+     "1910",
+     "The Lilac Fairy Book",
+     "O décimo segundo e último livro colorido encerra a série. O mesmo ano traz The World of Homer, um livro que Lang vinha a preparar em partes há décadas."
+    ],
+    [
+     "1912",
+     "Morte",
+     "Andrew Lang morre em Banchory a 20 de julho de 1912. Leonora Lang sobrevive-lhe mais de vinte anos e mantém os seus livros perante o público."
+    ]
+   ]
+  },
+  "guide": {
+   "head": "Guia de leitura",
+   "stand": "Uma barra lateral, uma coluna de leitura, seis línguas. Tudo no sítio decorre dessa disposição.",
+   "sections": [
+    {
+     "head": "Encontrar um conto",
+     "paras": [
+      "A barra lateral lista os vinte e cinco livros. Abra um livro e todos os contos nele aparecem por ordem, numerados tal como estão no livro. Clique num título e o conto abre-se na área à direita da barra lateral. No telemóvel, a barra lateral torna-se uma gaveta: use o botão Índice no canto superior esquerdo, e fecha-se sozinha depois de escolher um conto.",
+      "A caixa de pesquisa acima da lista pesquisa títulos de contos e títulos de livros nas seis línguas ao mesmo tempo. Pesquise por Cenerentola ou Cinderella e o mesmo conto responde. Os acentos não importam, por isso Perche encontra Perché."
+     ],
+     "list": [
+      "Página do livro: a capa, o ano e o índice completo com contagem de palavras.",
+      "Ligações dos contos: cada título salta diretamente para a sua página de leitura.",
+      "Ano e número de contos na barra lateral: mostrados junto a cada livro para que a vista pela estante continue rápida."
+     ]
+    },
+    {
+     "head": "Os separadores de idioma",
+     "paras": [
+      "No topo de cada conto estão seis separadores: English, Italiano, Français, Deutsch, Español e Português. Eles mudam o conto que está a ler, e também mudam a língua do sítio à volta. As outras línguas nunca ficam escondidas por muito tempo: o índice do livro e a barra lateral mostram o título emparelhado, para que possa comparar Cinderella com Cenerentola, o la piccola scarpetta di vetro antes de passar para o outro lado.",
+      "Os parágrafos, os versos, as notas e as legendas das imagens avançam em conjunto. Se o conto em inglês tem uma linha de fonte no fim, cada conto traduzido tem a mesma linha na sua língua. O texto de leitura em si é o mesmo conto nas seis línguas, alinhado história a história entre as seis coleções."
+     ]
+    },
+    {
+     "head": "Controlos de leitura",
+     "paras": [
+      "Os botões A menos e A mais alteram o tamanho do texto de leitura em quatro passos. A escolha é memorizada neste dispositivo. Uma fina linha verde no topo do leitor mostra até onde já leu no conto e desloca-se à medida que percorre a página.",
+      "No fim de cada conto, os botões Anterior e Seguinte permitem percorrer o livro por ordem. O botão do meio regressa ao índice do livro. As histórias suficientemente longas para precisar de uma pausa não precisam de ser guardadas: o seu lugar é simplesmente onde parou, e a barra lateral mostra sempre qual o conto que está aberto."
+     ]
+    },
+    {
+     "head": "Imagens e notas",
+     "paras": [
+      "Cada página de livro mostra a sua capa. Dentro dos contos, os livros Brown e Olive trazem as ilustrações de Henry J. Ford impressas com esses textos, cada uma com a sua legenda impressa. Clique ou toque numa imagem para a ver em grande, e feche-a com o botão Close ou a tecla Escape.",
+      "As notas de rodapé dentro de um conto são ligações: o número pequeno no texto conduz à nota no rodapé do conto. As linhas entre parênteses retos no fim de um conto indicam a coletânea ou revista de onde a história foi retirada ou adaptada. Os interlúdios em verso mantêm as quebras de linha e a indentação, tal como foram impressos."
+     ]
+    },
+    {
+     "head": "Cinco percursos pela estante",
+     "paras": [
+      "Não há uma ordem obrigatória. Cinco percursos cobrem a maioria dos estados de espírito:"
+     ],
+     "list": [
+      "Por ordem, por ano de publicação, desde o Blue book de 1889 até ao Lilac book de 1910, com o Arabian Nights de 1898 no seu lugar próprio entre Pink e Grey.",
+      "Primeiro o cânone da infância: Little Red Riding Hood, Cinderella, Beauty and the Beast e os seus vizinhos no Blue book.",
+      "O conto-moldura por inteiro: comece pela introdução de The Arabian Nights, depois siga o Merchant and the Genio, o pescador, as viagens de Sindbad e os contos encaixados uns dentro dos outros.",
+      "Por fim, o par ilustrado: os livros Brown e Olive, onde as imagens de Ford estão dentro das histórias e a leitura abranda.",
+      "A estante ampliada: os doze Other Tales, do livro de poesia às histórias estranhas, com três volumes PDF para os livros que só existem como digitalizações."
+     ]
+    },
+    {
+     "head": "Contagens, agrupamento e letras pequenas",
+     "paras": [
+      "Este leitor contém 952 entradas: as 472 dos treze livros iniciais, 381 nos nove volumes Other Tales, e mais 99 nos três volumes PDF que encerram esta secção. Esse número é uma contagem de leitura, não uma afirmação sobre as páginas de índice impressas. No eBook Yellow do Project Gutenberg, catorze contos surgem impressos sob três títulos sem âncora separada para o título. Estão aqui separados sob os seus próprios títulos, the Donkey Cabbage, the Wizard King e os restantes, para que a barra lateral não prometa mais do que consegue abrir.",
+      "Em Arabian Nights, as sete viagens de Sindbad mantêm as suas próprias entradas, tal como estão impressas. Duas discussões de enquadramento, um prefácio e uma lista de conteúdos ficam fora da contagem dos contos. Os textos provêm dos eBooks do Project Gutenberg. As capas e as folhas de rosto são digitalizações do Internet Archive de edições antigas da Longmans, exceto as capas Blue e Red preservadas nos seus eBooks. Os contos italianos, franceses, alemães, espanhóis e portugueses são as traduções companheiras das mesmas histórias inglesas, conto por conto."
+     ]
+    }
+   ],
+   "timeline": []
+  }
+ }
+};
 
   function renderEssay(kind) {
     var doc = ESSAYS[state.lang][kind];
