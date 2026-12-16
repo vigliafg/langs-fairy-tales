@@ -1,26 +1,33 @@
 # The Lang Fairy Books · I libri delle fate di Andrew Lang
 
-A bilingual English/Italian website with Andrew Lang's thirteen fairy books:
-the twelve colour Fairy Books (1889–1910) and *The Arabian Nights
-Entertainments* (1898), read tale by tale in both languages.
+A bilingual English/Italian website with twenty-two books by Andrew and
+Leonora Blanche Lang: the twelve colour Fairy Books (1889–1910) and *The
+Arabian Nights Entertainments* (1898), plus the nine companion volumes of
+the **Other Tales** section (1891–1913) — *The Blue Poetry Book*, *The True
+Story Book*, *The Red True Story Book*, *The Animal Story Book*, *The Book
+of Romance*, *The Red Romance Book*, *The Book of Princes and Princesses*,
+*The Red Book of Heroes* and *The Strange Story Book* — read tale by tale
+in both languages (853 entries, 417 interior illustrations).
 
-Sito bilingue inglese/italiano con i tredici libri di fiabe di Andrew Lang:
-i dodici libri colorati (1889–1910) e *Le mille e una notte* (1898),
-letti fiaba per fiaba in entrambe le lingue.
+Sito bilingue inglese/italiano con ventidue libri di Andrew e Leonora
+Blanche Lang: i dodici libri colorati (1889–1910) e *Le mille e una notte*
+(1898), più i nove volumi compagni della sezione **Altre storie**
+(1891–1913), letti voce per voce in entrambe le lingue (853 voci,
+417 illustrazioni nel testo).
 
 **Live site / Sito pubblicato:** https://vigliafg.github.io/langs-fairy-tales/
 
 ## Structure / Struttura
 
-- `index.html`, `assets/css`, `assets/js` — the website (sidebar of all
-  tales, reader with English/Italian tabs, book pages, "Lang and his
-  times" essay, reading guide).
-- `data/library.js`, `data/books/` — story texts in English and Italian
-  (472 tales, with the Brown and Olive illustrations by H. J. Ford).
+- `index.html`, `assets/css`, `assets/js` — the website (sidebar in two
+  groups, Coloured Fairy Books and Other Tales, reader with
+  English/Italian tabs, book pages with prefaces, "Lang and his times"
+  essay, reading guide).
+- `data/library.js`, `data/books/` — story texts in English and Italian.
 - `assets/covers/`, `assets/images/` — covers, title pages and interior
   illustrations.
-- `tales/` — the original EPUB books, in English and Italian, including
-  the two combined volumes.
+- `tales/` — the EPUB books, in English and Italian (22 books in both
+  languages, plus the two combined Coloured/Arabian Nights volumes).
 
 ## Run locally / Eseguire in locale
 
@@ -31,9 +38,9 @@ python3 -m http.server 8999
 
 ## Credits / Crediti
 
-English texts and the Brown/Olive illustrations come from Project
-Gutenberg eBooks of the Longmans editions. Covers and title pages are
-scans of early Longmans editions from the Internet Archive, except the
-Blue and Red covers preserved in their Project Gutenberg eBooks.
-Italian texts are the companion translations prepared for this
-collection.
+English texts and illustrations come from Project Gutenberg eBooks of the
+Longmans editions. Covers and title pages are scans of early Longmans
+editions from Project Gutenberg and the Internet Archive. Italian texts
+are the companion translations prepared for this collection (the Other
+Tales volumes were translated with the Noesis ebook translator engine via
+OpenRouter, model meta/muse-spark-1.3-contributor).
