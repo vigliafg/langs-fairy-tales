@@ -58,7 +58,7 @@
       searchLabel: "Search tales in both languages", searchPh: "Cinderella, Cenerentola", clear: "Clear", close: "Close", sideYears: "1844 to 1912", sideGuide: "How to read",
       tales: "tales", tale: "tale", book: "book", books: "books", illustrations: "illustrations",
       bookPage: "Book page", readFirst: "Read the first tale", backBooks: "All books",
-      contentsWord: "Contents", previous: "Previous tale", next: "Next tale", backToBook: "Back to the book",
+      contentsWord: "Contents", preface: "Preface", previous: "Previous tale", next: "Next tale", backToBook: "Back to the book",
       words: "words", inThisBook: "in this book", storyOf: "Tale", figure: "illustration", figures: "illustrations",
       decrease: "Decrease text size", increase: "Increase text size",
       loading: "Loading the tale...", loadError: "The tale could not be loaded. Check that the data files are beside this page, then try again.",
@@ -84,7 +84,7 @@
       searchLabel: "Cerca le fiabe in entrambe le lingue", searchPh: "Cenerentola, Cinderella", clear: "Pulisci", close: "Chiudi", sideYears: "dal 1844 al 1912", sideGuide: "Come leggere",
       tales: "fiabe", tale: "fiaba", book: "libro", books: "libri", illustrations: "illustrazioni",
       bookPage: "Pagina del libro", readFirst: "Leggi la prima fiaba", backBooks: "Tutti i libri",
-      contentsWord: "Indice", previous: "Fiaba precedente", next: "Fiaba successiva", backToBook: "Torna al libro",
+      contentsWord: "Indice", preface: "Prefazione", previous: "Fiaba precedente", next: "Fiaba successiva", backToBook: "Torna al libro",
       words: "parole", inThisBook: "in questo libro", storyOf: "Fiaba", figure: "illustrazione", figures: "illustrazioni",
       decrease: "Riduci il corpo del testo", increase: "Aumenta il corpo del testo",
       loading: "Caricamento della fiaba in corso...", loadError: "La fiaba non può essere caricata. Verifica che i file dati siano accanto a questa pagina e riprova.",
@@ -375,6 +375,7 @@
       + '<div><dt>' + esc(t("inText")) + '</dt><dd>' + (book.figures || 0) + '</dd></div>'
       + '<div><dt>' + esc(t("sourceEbook")) + '</dt><dd>' + gid + '</dd></div>'
       + '</dl></div></section>'
+      + '<section class="preface-section" id="bookPreface" hidden></section>'
       + '<section><div class="section-head opens" style="margin-top:3rem"><h2>' + esc(t("contentsWord")) + '</h2></div><div class="contents-rows">';
     book.stories.forEach(function (story) {
       var words = story.words ? story.words[state.lang] : 0;
@@ -385,6 +386,16 @@
     });
     html += '</div></section>' + footerNote() + '</div>';
     view.innerHTML = html;
+    loadBook(book.id).then(function (data) {
+      if (state.route.name !== "book" || state.route.bid !== book.id) return;
+      var pf = data.preface && data.preface[state.lang];
+      var sec = document.getElementById("bookPreface");
+      if (!sec || !pf || !pf.html) return;
+      sec.innerHTML = '<div class="section-head opens"><h2>' + esc(t("preface")) + '</h2></div>'
+        + '<p class="reader-meta" style="margin-bottom:1rem"><span>' + fmtNum(pf.words) + ' ' + esc(t("words")) + '</span></p>'
+        + '<div class="story-body preface-body" lang="' + state.lang + '">' + pf.html + '</div>';
+      sec.hidden = false;
+    }).catch(function () { /* the contents still show if the data file cannot load */ });
   }
 
   function readerToolbar(book, story) {

@@ -857,3 +857,8 @@ small, figcaption, th, nav, label, .btn, .tag, .label-face {
     padding-block: var(--space-2xs);
   }
 }
+
+/* book prefaces */
+.preface-section { margin-top: var(--space-2xl); }
+.preface-body { margin-inline: 0; max-width: 46rem; }
+.preface-body > p:first-of-type::first-letter { font-size: 3em; }
