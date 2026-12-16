@@ -54,7 +54,7 @@
       skip: "Skip to reading area", contents: "Contents", brand: "Lang’s Fairy Tales", bgLabel: "Reading background", bgPaper: "Porcelain paper", bgSepia: "Sepia paper", bgSage: "Sage paper", bgNotte: "Night background",
       brandSub: "Andrew Lang, in English and Italian", navHome: "Books",
       navLang: "Lang and his times", navGuide: "Reading guide",
-      sidebarTitle: "All the tales", sidebarNote: "Twenty-two books in two groups. Tap a book title to open its page. Use + to see every tale.",
+      sidebarTitle: "All the tales", sidebarNote: "Twenty-five books in two groups. Tap a book title to open its page. Use + to see every tale.",
       searchLabel: "Search tales in both languages", searchPh: "Cinderella, Cenerentola", clear: "Clear", close: "Close", sideYears: "1844 to 1912", sideGuide: "How to read",
       tales: "tales", tale: "tale", book: "book", books: "books", illustrations: "illustrations",
       bookPage: "Book page", readFirst: "Read the first tale", backBooks: "All books",
@@ -65,11 +65,11 @@
       retry: "Try again", notFound: "This page does not exist in the library.",
       results: "results", noResults: "No tale matches that search in either language.",
       searchHint: "Titles are searched in English and Italian, together with the book titles.",
-      homeHead: "Twenty-two books, one reading room.",
+      homeHead: "Twenty-five books, one reading room.",
       homeStand: "Andrew Lang's colour fairy books, The Arabian Nights and the nine companion story books, read side by side in English and Italian.",
       homeNote: "Choose a book from the shelf, or open the sidebar and pick a tale. The two language tabs at the top of the reader change the tale, not the page around it.",
       startReading: "Start reading", readGuide: "How to read this site",
-      statBooks: "books", statTales: "entries to read", statFigs: "interior illustrations", statYears: "first to last book in the series", statRange: "1889 to 1913", poem: "Poem", poems: "poems", otherHead: "Other Tales", otherNote: "Nine companion volumes, 1891 to 1913.", sideColouredHead: "The Coloured Fairy Books", otherText: "Nine further volumes from the same Longmans series, 1891 to 1913: poems, true stories, animal stories, romances, princes and heroes, and the posthumous Strange Story Book that closes the series. They stand here in their own group, in the same reader.",
+      statBooks: "books", statTales: "entries to read", statFigs: "interior illustrations", statYears: "first to last book in the series", statRange: "1889 to 1913", poem: "Poem", poems: "poems", otherHead: "Other Tales", otherNote: "Twelve companion volumes, 1891 to 1913.", openPdf: "Read the original PDF", pdfNote: "Original scan: opens in the browser PDF viewer at the tale\u2019s page.", format: "Format", pdfScan: "PDF (original scan)", sideColouredHead: "The Coloured Fairy Books", otherText: "Twelve further volumes from the same Longmans series, 1891 to 1913: poems, true stories, animal stories, romances, princes and heroes, and the posthumous Strange Story Book that closes the series. Three of them, for which no text edition exists, are presented as faithful PDF scans of the original editions, opened in the browser\u2019s PDF viewer.",
       shelfHead: "The shelf, in publication order", shelfText: "The twelve colour books appeared between 1889 and 1910. The Arabian Nights Entertainments, published in 1898, sits between the Pink and Grey books here because that is where it belongs in time.",
       coverHead: "The covers", coverText: "Every book shows its early cover or title page, scanned from a Longmans edition. Most volumes also carry Henry J. Ford's interior illustrations in the tales, here as in print.",
       sourceTitle: "Sources and credits", sourceText: "English texts and illustrations come from Project Gutenberg eBooks of the Longmans editions. Covers and title pages are scans of early Longmans editions from Project Gutenberg and the Internet Archive. Italian texts are the companion translations prepared for this collection. Book years are first publication years.",
@@ -80,7 +80,7 @@
       skip: "Vai alla zona di lettura", contents: "Indice", brand: "Lang’s Fairy Tales", bgLabel: "Sfondo di lettura", bgPaper: "Carta porcellana", bgSepia: "Carta seppia", bgSage: "Carta salvia", bgNotte: "Sfondo notte",
       brandSub: "Andrew Lang, in inglese e in italiano", navHome: "Libri",
       navLang: "Lang e i suoi tempi", navGuide: "Guida alla lettura",
-      sidebarTitle: "Tutte le fiabe", sidebarNote: "Ventidue libri in due gruppi. Tocca il titolo di un libro per aprire la sua pagina. Usa + per vedere tutte le fiabe.",
+      sidebarTitle: "Tutte le fiabe", sidebarNote: "Venticinque libri in due gruppi. Tocca il titolo di un libro per aprire la sua pagina. Usa + per vedere tutte le fiabe.",
       searchLabel: "Cerca le fiabe in entrambe le lingue", searchPh: "Cenerentola, Cinderella", clear: "Pulisci", close: "Chiudi", sideYears: "dal 1844 al 1912", sideGuide: "Come leggere",
       tales: "fiabe", tale: "fiaba", book: "libro", books: "libri", illustrations: "illustrazioni",
       bookPage: "Pagina del libro", readFirst: "Leggi la prima fiaba", backBooks: "Tutti i libri",
@@ -91,11 +91,11 @@
       retry: "Riprova", notFound: "Questa pagina non esiste nella biblioteca.",
       results: "risultati", noResults: "Nessuna fiaba corrisponde alla ricerca in nessuna delle due lingue.",
       searchHint: "La ricerca guarda i titoli in inglese e in italiano, insieme ai titoli dei libri.",
-      homeHead: "Ventidue libri, una sala di lettura.",
+      homeHead: "Venticinque libri, una sala di lettura.",
       homeStand: "I libri colorati di fiabe di Andrew Lang, Le mille e una notte e gli altri nove libri di storie, letti fianco a fianco in inglese e in italiano.",
       homeNote: "Scegli un libro dallo scaffale, oppure apri la barra laterale e scegli una fiaba. I due tab di lingua in alto al lettore cambiano la fiaba, non la pagina che la circonda.",
       startReading: "Comincia a leggere", readGuide: "Come leggere questo sito",
-      statBooks: "libri", statTales: "voci da leggere", statFigs: "illustrazioni nel testo", statYears: "primo e ultimo libro della serie", statRange: "dal 1889 al 1913", poem: "Poesia", poems: "poesie", otherHead: "Altre storie", otherNote: "Nove volumi compagni, dal 1891 al 1913.", sideColouredHead: "I libri colorati delle fate", otherText: "Nove volumi ulteriori della stessa serie Longmans, dal 1891 al 1913: poesie, storie vere, storie di animali, romanzi cavallereschi, principi ed eroi, e il postumo Il libro delle storie strane che chiude la serie. Stanno qui in un gruppo proprio, nello stesso lettore.",
+      statBooks: "libri", statTales: "voci da leggere", statFigs: "illustrazioni nel testo", statYears: "primo e ultimo libro della serie", statRange: "dal 1889 al 1913", poem: "Poesia", poems: "poesie", otherHead: "Altre storie", otherNote: "Dodici volumi compagni, dal 1891 al 1913.", openPdf: "Leggi il PDF originale", pdfNote: "Scansione originale: si apre nel visualizzatore PDF del browser alla pagina della fiaba.", format: "Formato", pdfScan: "PDF (scansione originale)", sideColouredHead: "I libri colorati delle fate", otherText: "Dodici volumi ulteriori della stessa serie Longmans, dal 1891 al 1913: poesie, storie vere, storie di animali, romanzi cavallereschi, principi ed eroi, e il postumo Il libro delle storie strane che chiude la serie. Tre di essi, per cui non esiste un\u2019edizione in testo, sono presentati come scansioni PDF fedeli delle edizioni originali, aperte nel visualizzatore PDF del browser.",
       shelfHead: "Lo scaffale, in ordine di pubblicazione", shelfText: "I dodici libri colorati uscirono tra il 1889 e il 1910. Le mille e una notte, pubblicato nel 1898, sta qui tra il libro rosa e il libro grigio perché è questo il suo posto nel tempo.",
       coverHead: "Le copertine", coverText: "Ogni libro mostra la sua copertina o la sua pagina del titolo antica, scansionata da un'edizione Longmans. La maggior parte dei volumi porta anche le illustrazioni interne di Henry J. Ford dentro le fiabe, qui come a stampa.",
       sourceTitle: "Fonti e crediti", sourceText: "I testi inglesi e le illustrazioni vengono dagli eBook del Progetto Gutenberg delle edizioni Longmans. Copertine e pagine del titolo sono scansioni di edizioni Longmans antiche dal Progetto Gutenberg e dall'Internet Archive. I testi italiani sono le traduzioni compagne preparate per questa raccolta. Gli anni indicati sono gli anni di prima pubblicazione.",
@@ -264,8 +264,15 @@
         + '<span class="bt-caret" aria-hidden="true">+</span>'
         + '</button>'
         + '</div>'
-        + '<div class="book-panel" id="panel-' + esc(book.id) + '"' + (expanded ? "" : " hidden") + '>';
+        + '<div class="book-panel" id="panel-' + esc(book.id) + '"' + (expanded ? "" : " hidden") + '>'
+        + (book.pdf ? '<p class="pdf-panel-note">' + esc(t("pdfNote")) + '</p>' : "");
       book.stories.forEach(function (story) {
+        if (book.pdf) {
+          html += '<a class="tale-link" href="' + esc(book.pdf) + '#page=' + story.pdfPage + '" target="_blank" rel="noopener noreferrer" title="' + esc(peerStoryTitle(story)) + '">'
+            + '<span class="tale-num num">' + String(story.n).padStart(2, "0") + '</span>'
+            + '<span class="tale-title">' + esc(storyTitle(story)) + '</span></a>';
+          return;
+        }
         var current = route.name === "read" && route.bid === book.id && route.slug === story.slug;
         html += '<a class="tale-link" href="#/read/' + esc(book.id) + '/' + encodeURIComponent(story.slug) + '"'
           + (current ? ' aria-current="true"' : "") + ' title="' + esc(peerStoryTitle(story)) + '">'
@@ -388,17 +395,28 @@
       + '<p style="margin-top:1rem;max-width:58ch">' + (state.lang === "it"
         ? "Apri una fiaba dall'indice qui sotto, oppure comincia dalla prima e continua libro per libro con i collegamenti in fondo a ogni fiaba."
         : "Open a tale from the contents below, or begin with the first and continue through the book with the links at the foot of each tale.") + '</p>'
-      + '<p class="hero-actions" style="margin-top:1rem"><a class="btn btn--primary" href="#/read/' + esc(book.id) + '/' + encodeURIComponent(first.slug) + '">' + esc(t("readFirst")) + '</a>'
+      + '<p class="hero-actions" style="margin-top:1rem">'
+      + (book.pdf
+        ? '<a class="btn btn--primary" href="' + esc(book.pdf) + '" target="_blank" rel="noopener noreferrer">' + esc(t("openPdf")) + '</a>'
+        : '<a class="btn btn--primary" href="#/read/' + esc(book.id) + '/' + encodeURIComponent(first.slug) + '">' + esc(t("readFirst")) + '</a>')
       + '<a class="btn btn--secondary" href="#/">' + esc(t("backBooks")) + '</a></p>'
       + '<dl class="book-meta-list">'
       + '<div><dt>' + esc(t("year")) + '</dt><dd>' + book.year + '</dd></div>'
       + '<div><dt>' + esc(t(book.id === "bluepoetry" ? "poems" : "tales")) + '</dt><dd>' + book.storyCount + '</dd></div>'
-      + '<div><dt>' + esc(t("inText")) + '</dt><dd>' + (book.figures || 0) + '</dd></div>'
-      + '<div><dt>' + esc(t("sourceEbook")) + '</dt><dd>' + gid + '</dd></div>'
+      + (book.pdf ? "" : '<div><dt>' + esc(t("inText")) + '</dt><dd>' + (book.figures || 0) + '</dd></div>')
+      + (book.pdf ? '<div><dt>' + esc(t("format")) + '</dt><dd>' + esc(t("pdfScan")) + '</dd></div>' : "")
+      + (gid ? '<div><dt>' + esc(t("sourceEbook")) + '</dt><dd>' + gid + '</dd></div>' : "")
       + '</dl></div></section>'
       + '<section class="preface-section" id="bookPreface" hidden></section>'
       + '<section><div class="section-head opens" style="margin-top:3rem"><h2>' + esc(t("contentsWord")) + '</h2></div><div class="contents-rows">';
     book.stories.forEach(function (story) {
+      if (book.pdf) {
+        html += '<a class="contents-row" href="' + esc(book.pdf) + '#page=' + story.pdfPage + '" target="_blank" rel="noopener noreferrer">'
+          + '<span class="c-num num">' + String(story.n).padStart(2, "0") + '</span>'
+          + '<span><span class="c-title">' + esc(storyTitle(story)) + '</span><span class="c-peer" lang="' + otherLang() + '">' + esc(peerStoryTitle(story)) + '</span></span>'
+          + '<span class="c-words num">PDF p. ' + story.pdfPage + '</span></a>';
+        return;
+      }
       var words = story.words ? story.words[state.lang] : 0;
       html += '<a class="contents-row" href="#/read/' + esc(book.id) + '/' + encodeURIComponent(story.slug) + '">'
         + '<span class="c-num num">' + String(story.n).padStart(2, "0") + '</span>'
@@ -407,6 +425,7 @@
     });
     html += '</div></section>' + footerNote() + '</div>';
     view.innerHTML = html;
+    if (book.pdf) return;
     loadBook(book.id).then(function (data) {
       if (state.route.name !== "book" || state.route.bid !== book.id) return;
       var pf = data.preface && data.preface[state.lang];
@@ -469,6 +488,7 @@
     var story = null;
     book.stories.forEach(function (s) { if (s.slug === slug) story = s; });
     if (!story) { renderNotFound(); return; }
+    if (book.pdf) { renderBook(bid); return; }
     view.innerHTML = renderReaderSkeleton(book, story);
     updateProgress();
     loadBook(bid).then(function (data) {
@@ -590,7 +610,7 @@
           {
             head: "Counts, grouping and small print",
             paras: [
-              "This reader holds 853 entries: the 472 of the thirteen opening books, and 381 more in the nine Other Tales volumes. That number is a reading count, not a claim about the printed contents pages. In the Project Gutenberg Yellow eBook, fourteen tales are printed under three headings with no separate heading anchor. They are separated here under their own titles, the Donkey Cabbage, the Wizard King and the rest, so that the sidebar promises no more than it can open.",
+              "This reader holds 952 entries: the 472 of the thirteen opening books, 381 in the nine Other Tales volumes, and 99 more in the three PDF volumes that close this section. That number is a reading count, not a claim about the printed contents pages. In the Project Gutenberg Yellow eBook, fourteen tales are printed under three headings with no separate heading anchor. They are separated here under their own titles, the Donkey Cabbage, the Wizard King and the rest, so that the sidebar promises no more than it can open.",
               "In the Arabian Nights, the seven voyages of Sindbad keep their own entries, as they are printed. Two frame discussions, a preface and a contents list, stay out of the tale count. Texts come from Project Gutenberg eBooks. Covers and title pages are Internet Archive scans of early Longmans editions, except the Blue and Red covers preserved in their eBooks. The Italian tales are the companion translations of the same English stories, tale for tale."
             ]
           }
@@ -697,7 +717,7 @@
           {
             head: "Conteggi, raggruppamenti e caratteri piccoli",
             paras: [
-              "Questo lettore contiene 853 voci: le 472 dei tredici libri iniziali e altre 381 nei nove volumi delle Altre storie. Quel numero è un conteggio di lettura, non una pretesa sugli indici a stampa. Nell'eBook giallo del Progetto Gutenberg, quattordici fiabe sono stampate sotto tre titoli senza un'ancora separata. Qui sono separate con i loro titoli, Il cavolo dell'asino, Il re mago e le altre, così che la barra laterale non prometta più di quanto possa aprire.",
+              "Questo lettore contiene 952 voci: le 472 dei tredici libri iniziali, 381 nei nove volumi delle Altre storie e altre 99 nei tre volumi PDF che chiudono questa sezione. Quel numero è un conteggio di lettura, non una pretesa sugli indici a stampa. Nell'eBook giallo del Progetto Gutenberg, quattordici fiabe sono stampate sotto tre titoli senza un'ancora separata. Qui sono separate con i loro titoli, Il cavolo dell'asino, Il re mago e le altre, così che la barra laterale non prometta più di quanto possa aprire.",
               "Ne Le mille e una notte, i sette viaggi di Sindbad conservano le loro voci, come sono stampati. Una prefazione e un indice restano fuori dal conteggio delle fiabe. I testi vengono dagli eBook del Progetto Gutenberg. Copertine e pagine del titolo sono scansioni dell'Internet Archive di edizioni Longmans antiche, tranne le copertine blu e rossa conservate nei loro eBook. Le fiabe italiane sono le traduzioni compagne delle stesse storie inglesi, fiaba per fiaba."
             ]
           }
@@ -827,7 +847,16 @@
       }
       var result = event.target.closest("[data-result-book]");
       if (result) {
-        window.location.hash = "#/read/" + encodeURIComponent(result.getAttribute("data-result-book")) + "/" + encodeURIComponent(result.getAttribute("data-result-slug"));
+        var rbid = result.getAttribute("data-result-book");
+        var rslug = result.getAttribute("data-result-slug");
+        var rbook = bookById(rbid);
+        if (rbook && rbook.pdf) {
+          var rstory = null;
+          rbook.stories.forEach(function (st) { if (st.slug === rslug) rstory = st; });
+          window.open(rbook.pdf + (rstory ? "#page=" + rstory.pdfPage : ""), "_blank", "noopener");
+        } else {
+          window.location.hash = "#/read/" + encodeURIComponent(rbid) + "/" + encodeURIComponent(rslug);
+        }
         if (isMobileSidebar()) closeSidebar();
         return;
       }
