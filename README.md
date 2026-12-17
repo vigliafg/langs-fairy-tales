@@ -12,7 +12,7 @@ Story Book* — read tale by tale in both languages (952 entries, 417
 interior illustrations). The last three volumes are faithful PDF scans of
 the original editions, opened in the browser PDF viewer.
 
-The site also has a **Beyond Lang** section with sixteen public-domain
+The site also has a **Beyond Lang** section with nineteen public-domain
 collections outside Lang's twenty-five books: *The Chinese Fairy Book*
 (1921), *Korean Folk Tales* (1913), *Czechoslovak Fairy Tales* (1919), *The
 Laughing Prince* (1921), *Mighty Mikko* (1922), *Where Animals Talk* (1912),
@@ -20,9 +20,11 @@ Laughing Prince* (1921), *Mighty Mikko* (1922), *Where Animals Talk* (1912),
 Fairy Book* (1921), *Filipino Popular Tales* (1921), *The Jewish Fairy
 Book* (1920), *Forty-Four Turkish Fairy Tales* (1913), *Tibetan Folk Tales*
 (1925), *The Myths of Mexico & Peru* (1913), *Australian Legendary Tales*
-(1896) and *Rumanian Bird and Beast Stories* (1915). The section has its own
-sidebar listing only its own books and tales; its 657 tales are translated
-into all six site languages (1,609 entries in total).
+(1896), *Rumanian Bird and Beast Stories* (1915), *Japanese Fairy Tales*
+(1908), *The Danish Fairy Book* (1922) and *West African Folk-Tales* (1917).
+The section has its own
+sidebar listing only its own books and tales; its 744 tales are translated
+into all six site languages (1,696 entries in total).
 
 Sito bilingue inglese/italiano con venticinque libri di Andrew e Leonora
 Blanche Lang: i dodici libri colorati (1889–1910) e *Le mille e una notte*
@@ -31,7 +33,7 @@ Blanche Lang: i dodici libri colorati (1889–1910) e *Le mille e una notte*
 417 illustrazioni nel testo). Gli ultimi tre volumi sono scansioni PDF
 fedeli delle edizioni originali, aperte nel visualizzatore PDF del browser.
 
-Il sito include inoltre la sezione **Beyond Lang**, con sedici raccolte di
+Il sito include inoltre la sezione **Beyond Lang**, con diciannove raccolte di
 pubblico dominio esterne ai venticinque libri di Lang: *The Chinese Fairy
 Book* (1921), *Korean Folk Tales* (1913), *Czechoslovak Fairy Tales* (1919),
 *The Laughing Prince* (1921), *Mighty Mikko* (1922), *Where Animals Talk*
@@ -39,10 +41,12 @@ Book* (1921), *Korean Folk Tales* (1913), *Czechoslovak Fairy Tales* (1919),
 *The Swedish Fairy Book* (1921), *Filipino Popular Tales* (1921), *The
 Jewish Fairy Book* (1920), *Forty-Four Turkish Fairy Tales* (1913), *Tibetan
 Folk Tales* (1925), *The Myths of Mexico & Peru* (1913), *Australian
-Legendary Tales* (1896) e *Rumanian Bird and Beast Stories* (1915). La
+Legendary Tales* (1896), *Rumanian Bird and Beast Stories* (1915),
+*Japanese Fairy Tales* (1908), *The Danish Fairy Book* (1922) e *West African
+Folk-Tales* (1917). La
 sezione ha una propria barra laterale con il solo indice dei propri libri e
-delle proprie fiabe; le 657 fiabe sono tradotte in tutte e sei le lingue del
-sito (1.609 voci in totale).
+delle proprie fiabe; le 744 fiabe sono tradotte in tutte e sei le lingue del
+sito (1.696 voci in totale).
 
 **Live site / Sito pubblicato:** https://vigliafg.github.io/langs-fairy-tales/
 
@@ -79,7 +83,7 @@ Italian texts are the companion translations prepared for this collection
 (the Other Tales text volumes were translated with the Noesis ebook
 translator engine via OpenRouter).
 
-The sixteen Beyond Lang collections come from Project Gutenberg, Wikisource
+The nineteen Beyond Lang collections come from Project Gutenberg, Wikisource
 and the Internet Sacred Text Archive:
 
 - Project Gutenberg: *The Chinese Fairy Book* (#29939), *Korean Folk Tales*
@@ -88,8 +92,10 @@ and the Internet Sacred Text Archive:
   *A Chinese Wonder Book* (#18674), *The Shoemaker's Apron* (#33002), *The
   Swedish Fairy Book* (#37193), *Filipino Popular Tales* (#8299), *The Myths
   of Mexico & Peru* (#53080), *Australian Legendary Tales* (#3833) and
-  *Rumanian Bird and Beast Stories* (#43059).
+  *Rumanian Bird and Beast Stories* (#43059), *Japanese Fairy Tales* (#4018)
+  and *West African Folk-Tales* (#66923).
 - Wikisource: *The Jewish Fairy Book* (Gerald Friedlander, 1920).
+- Internet Archive: *The Danish Fairy Book* (1922).
 - Internet Sacred Text Archive: *Forty-Four Turkish Fairy Tales* (1913) and
   *Tibetan Folk Tales* (1925).
 
@@ -100,3 +106,9 @@ was unavailable on OpenRouter (HTTP 404 / provider deprecation), so the
 translations used its official successor `meta/muse-ember-1.1` on the same
 OpenRouter key. The Beyond Lang covers are new typographic covers created
 for this section.
+
+Note on *West African Folk-Tales*: the work is public domain in the USA
+(published 1917; W. H. Barker died in 1929), and Project Gutenberg distributes
+it as public domain. No death date is recorded in the Library of Congress or
+VIAF authority records for Cecilia Sinclair, so the EU life+70 status should
+be checked separately before any commercial EU reuse.
