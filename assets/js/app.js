@@ -8,6 +8,7 @@
   var searchInput = document.getElementById("taleSearch");
   var searchClear = document.getElementById("searchClear");
   var searchResults = document.getElementById("searchResults");
+  var searchFull = document.getElementById("searchFull");
   var sidebarNav = document.getElementById("sidebarNav");
   var contentsToggle = document.getElementById("contentsToggle");
   var scrim = document.getElementById("scrim");
@@ -49,7 +50,8 @@
     bg: storedBg(),
     route: { name: "home" },
     expandedBook: null,
-    fontStep: 1
+    fontStep: 1,
+    archive: { book: "", chapter: "", genre: "" }
   };
   try {
     var fs = parseInt(window.localStorage.getItem("tales-font") || "1", 10);
@@ -106,7 +108,7 @@
   "notFound": "This page does not exist in the library.",
   "results": "results",
   "noResults": "No tale matches that search in any of the six languages.",
-  "searchHint": "Titles are searched in all six languages, together with the book titles.",
+  "searchHint": "Titles, summaries, ATU types, motifs and origins are searched in all six languages. Add full-text search with the box below.",
   "homeHead": "Twenty-five books, one reading room.",
   "homeStand": "Andrew Lang's colour fairy books, The Arabian Nights and the twelve companion volumes, read side by side in six languages.",
   "homeNote": "Choose a book from the shelf, or open the sidebar and pick a tale. The language tabs at the top of the reader change both the tale and the language of the site around it.",
@@ -137,7 +139,64 @@
   "openBook": "Open",
   "year": "Year",
   "sourceEbook": "Project Gutenberg eBook",
-  "inText": "Interior illustrations in the reading texts"
+  "inText": "Interior illustrations in the reading texts",
+  "navSummaries": "Summaries",
+  "summariesHead": "The summary archive",
+  "summariesStand": "Every tale in the library with a short plot summary, its language, its ATU tale type where one is known, its motifs and its origin.",
+  "summary": "Summary",
+  "atuLabel": "ATU tale type",
+  "chapterLabel": "Chapter",
+  "genreLabel": "Genre",
+  "tagsLabel": "Motifs",
+  "originLabel": "Origin",
+  "sourceLabel": "Source",
+  "variantsLabel": "Same tale type in Lang",
+  "filterBook": "Book",
+  "filterChapter": "ATU chapter",
+  "filterGenre": "Genre",
+  "allOption": "All",
+  "searchFull": "Search the full texts too",
+  "searchLoading": "Searching…",
+  "searchKeysHint": "Try: lupo, Cenerentola, atu:510A, tag:animali, genere:poesia, anno:1889",
+  "chAnimal": "Animal tales",
+  "chMagic": "Tales of magic",
+  "chReligious": "Religious tales",
+  "chRealistic": "Realistic tales",
+  "chOgre": "Tales of the stupid ogre",
+  "chAnecdote": "Anecdotes and jokes",
+  "chFormula": "Formula tales",
+  "genreFairytale": "Fairy tale",
+  "genreAnimaltale": "Animal tale",
+  "genrePoetry": "Poetry",
+  "genreTruestory": "True story",
+  "genreAnimalstory": "Animal story",
+  "genreRomance": "Romance",
+  "genrePrincestale": "Princes and princesses",
+  "genreHero": "Hero legend",
+  "genreSaint": "Saint’s legend",
+  "genreStrange": "Strange story",
+  "genreMixed": "Mixed stories",
+  "regEurope": "Europe",
+  "regAfrica": "Africa",
+  "regAsia": "Asia",
+  "regAmericas": "The Americas",
+  "regMiddleEast": "Middle East and Central Asia",
+  "regCeltic": "Celtic lands",
+  "regOceania": "Oceania",
+  "regUnknown": "Unknown",
+  "tagAnimals": "animals",
+  "tagMagic": "magic",
+  "tagRoyalty": "royalty",
+  "tagJourney": "journey",
+  "tagTrick": "trickery",
+  "tagLove": "love",
+  "tagDanger": "danger",
+  "tagFamily": "family",
+  "tagTransform": "transformation",
+  "tagReward": "treasure",
+  "tagFaith": "faith",
+  "tagHumour": "humour",
+  "tagNature": "nature"
  },
  "it": {
   "docSub": "Andrew Lang in sei lingue",
@@ -187,7 +246,7 @@
   "notFound": "Questa pagina non esiste nella biblioteca.",
   "results": "risultati",
   "noResults": "Nessuna fiaba corrisponde alla ricerca in nessuna delle sei lingue.",
-  "searchHint": "La ricerca guarda i titoli in tutte e sei le lingue, insieme ai titoli dei libri.",
+  "searchHint": "Si cercano titoli, sommari, tipi ATU, motivi e origini in tutte e sei le lingue. Attiva la ricerca nel testo completo con la casella qui sotto.",
   "homeHead": "Venticinque libri, una sala di lettura.",
   "homeStand": "I libri colorati di fiabe di Andrew Lang, Le mille e una notte e gli altri dodici volumi compagni, letti fianco a fianco in sei lingue.",
   "homeNote": "Scegli un libro dallo scaffale, oppure apri la barra laterale e scegli una fiaba. I tab di lingua in alto al lettore cambiano sia la fiaba sia la lingua del sito che la circonda.",
@@ -218,7 +277,64 @@
   "openBook": "Apri",
   "year": "Anno",
   "sourceEbook": "eBook del Progetto Gutenberg",
-  "inText": "Illustrazioni interne nei testi di lettura"
+  "inText": "Illustrazioni interne nei testi di lettura",
+  "navSummaries": "Sommari",
+  "summariesHead": "L’archivio dei sommari",
+  "summariesStand": "Tutte le voci della biblioteca con un breve sommario della trama, la lingua, il tipo ATU quando è noto, i motivi e l’origine.",
+  "summary": "Sommario",
+  "atuLabel": "Tipo ATU",
+  "chapterLabel": "Capitolo",
+  "genreLabel": "Genere",
+  "tagsLabel": "Motivi",
+  "originLabel": "Origine",
+  "sourceLabel": "Fonte",
+  "variantsLabel": "Stesso tipo nella raccolta Lang",
+  "filterBook": "Libro",
+  "filterChapter": "Capitolo ATU",
+  "filterGenre": "Genere",
+  "allOption": "Tutti",
+  "searchFull": "Cerca anche nel testo completo",
+  "searchLoading": "Ricerca in corso…",
+  "searchKeysHint": "Prova: lupo, Cenerentola, atu:510A, tag:animali, genere:poesia, anno:1889",
+  "chAnimal": "Fiabe di animali",
+  "chMagic": "Fiabe di magia",
+  "chReligious": "Fiabe religiose",
+  "chRealistic": "Fiabe realistiche",
+  "chOgre": "Fiabe dell’orco stolto",
+  "chAnecdote": "Aneddoti e facezie",
+  "chFormula": "Fiabe a formula",
+  "genreFairytale": "Fiaba",
+  "genreAnimaltale": "Fiaba di animali",
+  "genrePoetry": "Poesia",
+  "genreTruestory": "Storia vera",
+  "genreAnimalstory": "Storia di animali",
+  "genreRomance": "Romanzo",
+  "genrePrincestale": "Principi e principesse",
+  "genreHero": "Leggenda eroica",
+  "genreSaint": "Leggenda agiografica",
+  "genreStrange": "Storia strana",
+  "genreMixed": "Storie varie",
+  "regEurope": "Europa",
+  "regAfrica": "Africa",
+  "regAsia": "Asia",
+  "regAmericas": "Le Americhe",
+  "regMiddleEast": "Medio Oriente e Asia centrale",
+  "regCeltic": "Terre celtiche",
+  "regOceania": "Oceania",
+  "regUnknown": "Sconosciuta",
+  "tagAnimals": "animali",
+  "tagMagic": "magia",
+  "tagRoyalty": "regalità",
+  "tagJourney": "viaggio",
+  "tagTrick": "inganno",
+  "tagLove": "amore",
+  "tagDanger": "pericolo",
+  "tagFamily": "famiglia",
+  "tagTransform": "metamorfosi",
+  "tagReward": "tesoro",
+  "tagFaith": "fede",
+  "tagHumour": "umorismo",
+  "tagNature": "natura"
  },
  "fr": {
   "skip": "Aller à la zone de lecture",
@@ -267,7 +383,7 @@
   "notFound": "Cette page n’existe pas dans la bibliothèque.",
   "results": "résultats",
   "noResults": "Aucun conte ne correspond à cette recherche dans aucune des six langues.",
-  "searchHint": "Les titres sont recherchés dans les six langues, ainsi que les titres des livres.",
+  "searchHint": "Titres, résumés, types ATU, motifs et origines sont cherchés dans les six langues. Activez la recherche dans le texte intégral ci-dessous.",
   "homeHead": "Vingt-cinq livres, une seule salle de lecture.",
   "homeStand": "Les livres de fées en couleurs d’Andrew Lang, « The Arabian Nights » et les douze volumes complémentaires, à lire côte à côte en six langues.",
   "homeNote": "Choisissez un livre sur l’étagère, ou ouvrez le panneau latéral et choisissez un conte. Les onglets de langue en haut du lecteur changent à la fois le conte et la langue du site qui l’entoure.",
@@ -299,7 +415,64 @@
   "year": "Année",
   "sourceEbook": "eBook Project Gutenberg",
   "inText": "Illustrations intérieures des textes de lecture",
-  "docSub": "Andrew Lang en six langues"
+  "docSub": "Andrew Lang en six langues",
+  "navSummaries": "Résumés",
+  "summariesHead": "L’archive des résumés",
+  "summariesStand": "Chaque conte de la bibliothèque avec un court résumé de l’intrigue, sa langue, son type ATU lorsqu’il est connu, ses motifs et son origine.",
+  "summary": "Résumé",
+  "atuLabel": "Type ATU",
+  "chapterLabel": "Chapitre",
+  "genreLabel": "Genre",
+  "tagsLabel": "Motifs",
+  "originLabel": "Origine",
+  "sourceLabel": "Source",
+  "variantsLabel": "Même type dans Lang",
+  "filterBook": "Livre",
+  "filterChapter": "Chapitre ATU",
+  "filterGenre": "Genre",
+  "allOption": "Tous",
+  "searchFull": "Chercher aussi dans le texte intégral",
+  "searchLoading": "Recherche…",
+  "searchKeysHint": "Essayez : loup, Cendrillon, atu:510A, tag:animaux, genre:poesie, annee:1889",
+  "chAnimal": "Contes d’animaux",
+  "chMagic": "Contes de magie",
+  "chReligious": "Contes religieux",
+  "chRealistic": "Contes réalistes",
+  "chOgre": "Contes de l’ogre stupide",
+  "chAnecdote": "Anecdotes et plaisanteries",
+  "chFormula": "Contes à formule",
+  "genreFairytale": "Conte de fées",
+  "genreAnimaltale": "Conte d’animaux",
+  "genrePoetry": "Poésie",
+  "genreTruestory": "Histoire vraie",
+  "genreAnimalstory": "Histoire d’animaux",
+  "genreRomance": "Roman",
+  "genrePrincestale": "Princes et princesses",
+  "genreHero": "Légende héroïque",
+  "genreSaint": "Légende hagiographique",
+  "genreStrange": "Histoire étrange",
+  "genreMixed": "Histoires diverses",
+  "regEurope": "Europe",
+  "regAfrica": "Afrique",
+  "regAsia": "Asie",
+  "regAmericas": "Les Amériques",
+  "regMiddleEast": "Moyen-Orient et Asie centrale",
+  "regCeltic": "Pays celtes",
+  "regOceania": "Océanie",
+  "regUnknown": "Inconnue",
+  "tagAnimals": "animaux",
+  "tagMagic": "magie",
+  "tagRoyalty": "royauté",
+  "tagJourney": "voyage",
+  "tagTrick": "ruse",
+  "tagLove": "amour",
+  "tagDanger": "danger",
+  "tagFamily": "famille",
+  "tagTransform": "métamorphose",
+  "tagReward": "trésor",
+  "tagFaith": "foi",
+  "tagHumour": "humour",
+  "tagNature": "nature"
  },
  "de": {
   "skip": "Zum Lesebereich springen",
@@ -348,7 +521,7 @@
   "notFound": "Diese Seite existiert nicht in der Bibliothek.",
   "results": "Ergebnisse",
   "noResults": "Kein Märchen entspricht dieser Suche in einer der sechs Sprachen.",
-  "searchHint": "Titel werden in allen sechs Sprachen durchsucht, zusammen mit den Buchtiteln.",
+  "searchHint": "Titel, Zusammenfassungen, ATU-Typen, Motive und Herkünfte werden in allen sechs Sprachen durchsucht. Volltextsuche über das Kästchen unten.",
   "homeHead": "Fünfundzwanzig Bücher, ein Lesesaal.",
   "homeStand": "Die farbigen Märchenbücher von Andrew Lang, The Arabian Nights und die zwölf Begleitbände, Seite an Seite in sechs Sprachen gelesen.",
   "homeNote": "Wählen Sie ein Buch aus dem Regal oder öffnen Sie die Seitenleiste und wählen Sie ein Märchen aus. Die Sprach-Tabs oben im Lesebereich wechseln sowohl das Märchen als auch die Sprache der Seite darum herum.",
@@ -380,7 +553,64 @@
   "year": "Jahr",
   "sourceEbook": "Project Gutenberg eBook",
   "inText": "Innenillustrationen in den Lesetexten",
-  "docSub": "Andrew Lang in sechs Sprachen"
+  "docSub": "Andrew Lang in sechs Sprachen",
+  "navSummaries": "Zusammenfassungen",
+  "summariesHead": "Das Zusammenfassungsarchiv",
+  "summariesStand": "Jede Geschichte der Bibliothek mit einer kurzen Inhaltsangabe, ihrer Sprache, ihrem ATU-Typ, wo bekannt, ihren Motiven und ihrer Herkunft.",
+  "summary": "Zusammenfassung",
+  "atuLabel": "ATU-Typ",
+  "chapterLabel": "Kapitel",
+  "genreLabel": "Gattung",
+  "tagsLabel": "Motive",
+  "originLabel": "Herkunft",
+  "sourceLabel": "Quelle",
+  "variantsLabel": "Gleicher Typ bei Lang",
+  "filterBook": "Buch",
+  "filterChapter": "ATU-Kapitel",
+  "filterGenre": "Gattung",
+  "allOption": "Alle",
+  "searchFull": "Auch im Volltext suchen",
+  "searchLoading": "Suche läuft…",
+  "searchKeysHint": "Versuche: Wolf, Aschenputtel, atu:510A, tag:Tiere, genre:Dichtung, jahr:1889",
+  "chAnimal": "Tiergeschichten",
+  "chMagic": "Zaubermärchen",
+  "chReligious": "Religiöse Märchen",
+  "chRealistic": "Realistische Märchen",
+  "chOgre": "Geschichten vom dummen Riesen",
+  "chAnecdote": "Anekdoten und Schwänke",
+  "chFormula": "Formelmärchen",
+  "genreFairytale": "Märchen",
+  "genreAnimaltale": "Tiergeschichte",
+  "genrePoetry": "Dichtung",
+  "genreTruestory": "Wahre Geschichte",
+  "genreAnimalstory": "Tiergeschichte",
+  "genreRomance": "Ritterroman",
+  "genrePrincestale": "Prinzen und Prinzessinnen",
+  "genreHero": "Heldensage",
+  "genreSaint": "Heiligenlegende",
+  "genreStrange": "Seltsame Geschichte",
+  "genreMixed": "Vermischte Geschichten",
+  "regEurope": "Europa",
+  "regAfrica": "Afrika",
+  "regAsia": "Asien",
+  "regAmericas": "Amerika",
+  "regMiddleEast": "Naher Osten und Zentralasien",
+  "regCeltic": "Keltische Länder",
+  "regOceania": "Ozeanien",
+  "regUnknown": "Unbekannt",
+  "tagAnimals": "Tiere",
+  "tagMagic": "Magie",
+  "tagRoyalty": "Königtum",
+  "tagJourney": "Reise",
+  "tagTrick": "List",
+  "tagLove": "Liebe",
+  "tagDanger": "Gefahr",
+  "tagFamily": "Familie",
+  "tagTransform": "Verwandlung",
+  "tagReward": "Schatz",
+  "tagFaith": "Glaube",
+  "tagHumour": "Humor",
+  "tagNature": "Natur"
  },
  "es": {
   "skip": "Saltar a la zona de lectura",
@@ -429,7 +659,7 @@
   "notFound": "Esta página no existe en la biblioteca.",
   "results": "resultados",
   "noResults": "Ningún cuento coincide con esa búsqueda en ninguno de los seis idiomas.",
-  "searchHint": "Los títulos se buscan en los seis idiomas, junto con los títulos de los libros.",
+  "searchHint": "Se buscan títulos, resúmenes, tipos ATU, motivos y orígenes en las seis lenguas. Activa la búsqueda en el texto completo abajo.",
   "homeHead": "Veinticinco libros, una sala de lectura.",
   "homeStand": "Los libros de hadas de colores de Andrew Lang, The Arabian Nights y los doce volúmenes complementarios, para leer en paralelo en seis idiomas.",
   "homeNote": "Elige un libro de la estantería o abre la barra lateral y escoge un cuento. Las pestañas de idioma de la parte superior del lector cambian tanto el cuento como el idioma del sitio que lo rodea.",
@@ -461,7 +691,64 @@
   "year": "Año",
   "sourceEbook": "Project Gutenberg eBook",
   "inText": "Ilustraciones interiores en los textos de lectura",
-  "docSub": "Andrew Lang en seis idiomas"
+  "docSub": "Andrew Lang en seis idiomas",
+  "navSummaries": "Resúmenes",
+  "summariesHead": "El archivo de resúmenes",
+  "summariesStand": "Cada cuento de la biblioteca con un breve resumen de la trama, su lengua, su tipo ATU cuando se conoce, sus motivos y su origen.",
+  "summary": "Resumen",
+  "atuLabel": "Tipo ATU",
+  "chapterLabel": "Capítulo",
+  "genreLabel": "Género",
+  "tagsLabel": "Motivos",
+  "originLabel": "Origen",
+  "sourceLabel": "Fuente",
+  "variantsLabel": "Mismo tipo en Lang",
+  "filterBook": "Libro",
+  "filterChapter": "Capítulo ATU",
+  "filterGenre": "Género",
+  "allOption": "Todos",
+  "searchFull": "Buscar también en el texto completo",
+  "searchLoading": "Buscando…",
+  "searchKeysHint": "Prueba: lobo, Cenicienta, atu:510A, tag:animales, genero:poesia, ano:1889",
+  "chAnimal": "Cuentos de animales",
+  "chMagic": "Cuentos de magia",
+  "chReligious": "Cuentos religiosos",
+  "chRealistic": "Cuentos realistas",
+  "chOgre": "Cuentos del ogro tonto",
+  "chAnecdote": "Anécdotas y chistes",
+  "chFormula": "Cuentos de fórmula",
+  "genreFairytale": "Cuento de hadas",
+  "genreAnimaltale": "Cuento de animales",
+  "genrePoetry": "Poesía",
+  "genreTruestory": "Historia verdadera",
+  "genreAnimalstory": "Historia de animales",
+  "genreRomance": "Romance",
+  "genrePrincestale": "Príncipes y princesas",
+  "genreHero": "Leyenda heroica",
+  "genreSaint": "Leyenda hagiográfica",
+  "genreStrange": "Historia extraña",
+  "genreMixed": "Historias varias",
+  "regEurope": "Europa",
+  "regAfrica": "África",
+  "regAsia": "Asia",
+  "regAmericas": "Las Américas",
+  "regMiddleEast": "Oriente Medio y Asia central",
+  "regCeltic": "Tierras celtas",
+  "regOceania": "Oceanía",
+  "regUnknown": "Desconocida",
+  "tagAnimals": "animales",
+  "tagMagic": "magia",
+  "tagRoyalty": "realeza",
+  "tagJourney": "viaje",
+  "tagTrick": "engaño",
+  "tagLove": "amor",
+  "tagDanger": "peligro",
+  "tagFamily": "familia",
+  "tagTransform": "metamorfosis",
+  "tagReward": "tesoro",
+  "tagFaith": "fe",
+  "tagHumour": "humor",
+  "tagNature": "naturaleza"
  },
  "pt": {
   "skip": "Saltar para a área de leitura",
@@ -510,7 +797,7 @@
   "notFound": "Esta página não existe na biblioteca.",
   "results": "resultados",
   "noResults": "Nenhum conto corresponde a essa pesquisa em qualquer das seis línguas.",
-  "searchHint": "Os títulos são pesquisados nas seis línguas, juntamente com os títulos dos livros.",
+  "searchHint": "Pesquisam-se títulos, resumos, tipos ATU, motivos e origens nas seis línguas. Ative a pesquisa no texto completo na caixa abaixo.",
   "homeHead": "Vinte e cinco livros, uma sala de leitura.",
   "homeStand": "Os livros coloridos de contos de fadas de Andrew Lang, The Arabian Nights e os doze volumes companheiros, para ler lado a lado em seis línguas.",
   "homeNote": "Escolha um livro da estante, ou abra a barra lateral e escolha um conto. Os separadores de idioma no topo do leitor mudam tanto o conto como a língua do sítio em redor.",
@@ -542,7 +829,64 @@
   "year": "Ano",
   "sourceEbook": "Project Gutenberg eBook",
   "inText": "Ilustrações interiores nos textos de leitura",
-  "docSub": "Andrew Lang em seis línguas"
+  "docSub": "Andrew Lang em seis línguas",
+  "navSummaries": "Resumos",
+  "summariesHead": "O arquivo de resumos",
+  "summariesStand": "Cada conto da biblioteca com um breve resumo da trama, a sua língua, o seu tipo ATU quando conhecido, os seus motivos e a sua origem.",
+  "summary": "Resumo",
+  "atuLabel": "Tipo ATU",
+  "chapterLabel": "Capítulo",
+  "genreLabel": "Género",
+  "tagsLabel": "Motivos",
+  "originLabel": "Origem",
+  "sourceLabel": "Fonte",
+  "variantsLabel": "Mesmo tipo em Lang",
+  "filterBook": "Livro",
+  "filterChapter": "Capítulo ATU",
+  "filterGenre": "Género",
+  "allOption": "Todos",
+  "searchFull": "Pesquisar também no texto completo",
+  "searchLoading": "A pesquisar…",
+  "searchKeysHint": "Experimente: lobo, Cinderela, atu:510A, tag:animais, genero:poesia, ano:1889",
+  "chAnimal": "Contos de animais",
+  "chMagic": "Contos de magia",
+  "chReligious": "Contos religiosos",
+  "chRealistic": "Contos realistas",
+  "chOgre": "Contos do ogro tolo",
+  "chAnecdote": "Anedotas e piadas",
+  "chFormula": "Contos de fórmula",
+  "genreFairytale": "Conto de fadas",
+  "genreAnimaltale": "Conto de animais",
+  "genrePoetry": "Poesia",
+  "genreTruestory": "História verdadeira",
+  "genreAnimalstory": "História de animais",
+  "genreRomance": "Romance",
+  "genrePrincestale": "Príncipes e princesas",
+  "genreHero": "Lenda heroica",
+  "genreSaint": "Lenda hagiográfica",
+  "genreStrange": "História estranha",
+  "genreMixed": "Histórias várias",
+  "regEurope": "Europa",
+  "regAfrica": "África",
+  "regAsia": "Ásia",
+  "regAmericas": "As Américas",
+  "regMiddleEast": "Oriente Médio e Ásia Central",
+  "regCeltic": "Terras celtas",
+  "regOceania": "Oceania",
+  "regUnknown": "Desconhecida",
+  "tagAnimals": "animais",
+  "tagMagic": "magia",
+  "tagRoyalty": "realeza",
+  "tagJourney": "viagem",
+  "tagTrick": "astúcia",
+  "tagLove": "amor",
+  "tagDanger": "perigo",
+  "tagFamily": "família",
+  "tagTransform": "metamorfose",
+  "tagReward": "tesouro",
+  "tagFaith": "fé",
+  "tagHumour": "humor",
+  "tagNature": "natureza"
  }
 };
 
@@ -579,7 +923,8 @@
   function storyTitle(story) { return story.title[state.lang]; }
   function peerStoryTitle(story) { return story.title[otherLang()]; }
   function normalize(s) {
-    return String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+    return String(s || "").toLowerCase().replace(/ß/g, "ss").replace(/œ/g, "oe").replace(/æ/g, "ae").replace(/ø/g, "o").replace(/ł/g, "l")
+      .normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
   }
 
   function applyStaticStrings() {
@@ -659,6 +1004,7 @@
     if (parts[0] === "lang") return { name: "lang" };
     if (parts[0] === "guide") return { name: "guide" };
     if (parts[0] === "book" && parts[1]) return { name: "book", bid: parts[1] };
+    if (parts[0] === "summaries") return { name: "summaries" };
     if (parts[0] === "read" && parts[1] && parts[2]) return { name: "read", bid: parts[1], slug: parts[2] };
     return { name: "notfound" };
   }
@@ -668,7 +1014,8 @@
     document.querySelectorAll("[data-nav]").forEach(function (a) {
       var nav = a.getAttribute("data-nav");
       var current = (nav === "home" && (route.name === "home" || route.name === "book" || route.name === "read")) ||
-        (nav === "lang" && route.name === "lang") || (nav === "guide" && route.name === "guide");
+        (nav === "lang" && route.name === "lang") || (nav === "guide" && route.name === "guide") ||
+        (nav === "summaries" && route.name === "summaries");
       if (current) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
   }
@@ -733,10 +1080,261 @@
     sidebarBooks.innerHTML = html;
   }
 
+  var searchDocs = null;
+  var auxPromise = null;
+  var searchSeq = 0;
+  var shardCache = {};
+  var FIELD_ALIASES = {
+    atu: "atu", tipo: "atu", type: "atu", typ: "atu",
+    cap: "chapter", capitolo: "chapter", chapter: "chapter", chapitre: "chapter", kapitel: "chapter", capitulo: "chapter", "capítulo": "chapter",
+    tag: "tag", motivo: "tag", motivi: "tag", motif: "tag", motifs: "tag", theme: "tag", tema: "tag", thema: "tag",
+    paese: "region", regione: "region", region: "region", pays: "region", land: "region", pais: "region", "país": "region", "región": "region", "região": "region",
+    fonte: "source", source: "source", quelle: "source", fuente: "source",
+    genere: "genre", genre: "genre", gattung: "genre", "género": "genre", genero: "genre",
+    libro: "book", book: "book", livre: "book", buch: "book",
+    anno: "year", year: "year", jahr: "year", "año": "year", ano: "year",
+    titolo: "title", title: "title", titre: "title", titel: "title", "título": "title",
+    sommario: "summary", summary: "summary", "résumé": "summary", resume: "summary", zusammenfassung: "summary", resumen: "summary", resumo: "summary",
+    testo: "text", text: "text", texte: "text", texto: "text"
+  };
+
+  var ORIGIN_I18N = {
+    "french": { en: "French", it: "francese", fr: "français", de: "französisch", es: "francés", pt: "francês", alt: "francia france frankreich francia franca" },
+    "german": { en: "German", it: "tedesco", fr: "allemand", de: "deutsch", es: "alemán", pt: "alemão", alt: "germania allemagne deutschland alemania alemanha" },
+    "slavic": { en: "Slavic", it: "slavo", fr: "slave", de: "slawisch", es: "eslavo", pt: "eslavo", alt: "slavi" },
+    "danish": { en: "Danish", it: "danese", fr: "danois", de: "dänisch", es: "danés", pt: "dinamarquês", alt: "danimarca danemark dänemark dinamarca" },
+    "italian": { en: "Italian", it: "italiano", fr: "italien", de: "italienisch", es: "italiano", pt: "italiano", alt: "italia italie italien" },
+    "icelandic": { en: "Icelandic", it: "islandese", fr: "islandais", de: "isländisch", es: "islandés", pt: "islandês", alt: "islanda islande island islandia islândia" },
+    "norwegian": { en: "Norwegian", it: "norvegese", fr: "norvégien", de: "norwegisch", es: "noruego", pt: "norueguês", alt: "norvegia norvège norwegen noruega" },
+    "scotland": { en: "Scotland", it: "Scozia", fr: "Écosse", de: "Schottland", es: "Escocia", pt: "Escócia", alt: "scottish scozzese écossais schottisch escocés escocês" },
+    "scottish": { en: "Scottish", it: "scozzese", fr: "écossais", de: "schottisch", es: "escocés", pt: "escocês", alt: "scotland scozia écosse schottland escocia escócia" },
+    "japanese": { en: "Japanese", it: "giapponese", fr: "japonais", de: "japanisch", es: "japonés", pt: "japonês", alt: "giappone japon japan japón japão" },
+    "indian": { en: "Indian", it: "indiano", fr: "indien", de: "indisch", es: "indio", pt: "indiano", alt: "india indie indien indien" },
+    "hungarian": { en: "Hungarian", it: "ungherese", fr: "hongrois", de: "ungarisch", es: "húngaro", pt: "húngaro", alt: "ungheria hongrie ungarn hungría hungria" },
+    "native american": { en: "Native American", it: "nativo americano", fr: "amérindien", de: "indianisch", es: "nativo americano", pt: "nativo americano", alt: "indiani d'america amérindiens" },
+    "russian": { en: "Russian", it: "russo", fr: "russe", de: "russisch", es: "ruso", pt: "russo", alt: "russia russie russland rusia" },
+    "estonian": { en: "Estonian", it: "estone", fr: "estonien", de: "estnisch", es: "estonio", pt: "estónio", alt: "estonia estonie estland estónia" },
+    "lapp": { en: "Lapp", it: "lappone", fr: "lapon", de: "lappländisch", es: "lapón", pt: "lapão", alt: "lapland lapponia lappland lapponia lapônia" },
+    "romanian": { en: "Romanian", it: "rumeno", fr: "roumain", de: "rumänisch", es: "rumano", pt: "romeno", alt: "romania roumanie rumänien rumanía roménia" },
+    "spanish": { en: "Spanish", it: "spagnolo", fr: "espagnol", de: "spanisch", es: "español", pt: "espanhol", alt: "spagna espagne spanien españa espanha" },
+    "serbian": { en: "Serbian", it: "serbo", fr: "serbe", de: "serbisch", es: "serbio", pt: "sérvio", alt: "serbia serbie serbien" },
+    "portuguese": { en: "Portuguese", it: "portoghese", fr: "portugais", de: "portugiesisch", es: "portugués", pt: "português", alt: "portogallo portugal" },
+    "english": { en: "English", it: "inglese", fr: "anglais", de: "englisch", es: "inglés", pt: "inglês", alt: "inghilterra angleterre england inglaterra" },
+    "catalan": { en: "Catalan", it: "catalano", fr: "catalan", de: "katalanisch", es: "catalán", pt: "catalão", alt: "catalogna catalogne katalonien cataluña catalunha" },
+    "scandinavian": { en: "Scandinavian", it: "scandinavo", fr: "scandinave", de: "skandinavisch", es: "escandinavo", pt: "escandinavo", alt: "scandinavia scandinavie skandinavien escandinavia" },
+    "berber": { en: "Berber", it: "berbero", fr: "berbère", de: "berberisch", es: "bereber", pt: "berbere", alt: "berberi berbères" },
+    "irish": { en: "Irish", it: "irlandese", fr: "irlandais", de: "irisch", es: "irlandés", pt: "irlandês", alt: "irlanda irlande irland irlandia" },
+    "greek": { en: "Greek", it: "greco", fr: "grec", de: "griechisch", es: "griego", pt: "grego", alt: "grecia grèce griechenland grecia grécia" },
+    "polish": { en: "Polish", it: "polacco", fr: "polonais", de: "polnisch", es: "polaco", pt: "polaco", alt: "polonia pologne polen" },
+    "turkish": { en: "Turkish", it: "turco", fr: "turc", de: "türkisch", es: "turco", pt: "turco", alt: "turchia turquie türkei turquía turquia" },
+    "welsh": { en: "Welsh", it: "gallese", fr: "gallois", de: "walisisch", es: "galés", pt: "galês", alt: "galles pays de galles wales gales" },
+    "swedish": { en: "Swedish", it: "svedese", fr: "suédois", de: "schwedisch", es: "sueco", pt: "sueco", alt: "svezia suède schweden suecia suécia" },
+    "brazilian": { en: "Brazilian", it: "brasiliano", fr: "brésilien", de: "brasilianisch", es: "brasileño", pt: "brasileiro", alt: "brasile brasile brésil brasilien brasil" },
+    "arabian nights": { en: "Arabian Nights", it: "Le mille e una notte", fr: "Les Mille et Une Nuits", de: "Tausendundeine Nacht", es: "Las mil y una noches", pt: "As Mil e Uma Noites", alt: "mille e una notte arabian nights mille et une nuits tausendundeine nacht mil y una noches mil e uma noites" },
+    "arabian": { en: "Arabian", it: "arabo", fr: "arabe", de: "arabisch", es: "árabe", pt: "árabe", alt: "arabia arabie arabien" },
+    "persian": { en: "Persian", it: "persiano", fr: "persan", de: "persisch", es: "persa", pt: "persa", alt: "persia perse persien" },
+    "chinese": { en: "Chinese", it: "cinese", fr: "chinois", de: "chinesisch", es: "chino", pt: "chinês", alt: "cina chine china" },
+    "african": { en: "African", it: "africano", fr: "africain", de: "afrikanisch", es: "africano", pt: "africano", alt: "africa afrique afrika áfrica" },
+    "swahili tales": { en: "Swahili Tales", it: "Racconti swahili", fr: "Contes swahili", de: "Swahili-Geschichten", es: "Cuentos swahili", pt: "Contos suaíli", alt: "swahili suaíli" }
+  };
+  function originSegmentInfo(seg) {
+    var key = normalize(seg);
+    return ORIGIN_I18N[key] || null;
+  }
+  function localizeOriginDetail(detail, lc) {
+    if (!detail) return "";
+    var lang = lc || state.lang;
+    return detail.split(/\s*·\s*/).map(function (seg) {
+      var info = originSegmentInfo(seg);
+      if (!info) return seg;
+      return info[lang] || info.en || seg;
+    }).join(" · ");
+  }
+  function originSearchText(detail) {
+    if (!detail) return "";
+    var parts = [];
+    detail.split(/\s*·\s*/).forEach(function (seg) {
+      var info = originSegmentInfo(seg);
+      if (info) {
+        LANGS.forEach(function (lc) { if (info[lc]) parts.push(info[lc]); });
+        if (info.alt) parts.push(info.alt);
+      } else {
+        parts.push(seg);
+      }
+    });
+    return parts.join(" ");
+  }
+
+  function loadAux() {
+    if (window.TALES_SUMMARIES && window.TALES_CLASSIFICATION) { buildSearchDocs(); return Promise.resolve(); }
+    if (auxPromise) return auxPromise;
+    function addScript(srcPath) {
+      return new Promise(function (resolve) {
+        if (window.TALES_SUMMARIES && srcPath.indexOf("summaries") !== -1) { resolve(); return; }
+        if (window.TALES_CLASSIFICATION && srcPath.indexOf("classification") !== -1) { resolve(); return; }
+        var s = document.createElement("script");
+        s.src = srcPath;
+        s.onload = function () { resolve(); };
+        s.onerror = function () { resolve(); };
+        document.body.appendChild(s);
+      });
+    }
+    auxPromise = addScript("data/classification.js")
+      .then(function () { return addScript("data/summaries.js"); })
+      .then(function () { buildSearchDocs(); });
+    return auxPromise;
+  }
+
+  function storyKey(bookId, slug) { return bookId + "/" + slug; }
+  function keyLabel(prefix, val, lc) {
+    if (!val) return "";
+    var camel = val === "middleeast" ? "MiddleEast" : (val.charAt(0).toUpperCase() + val.slice(1));
+    var k = prefix + camel;
+    var dict = STR[lc || state.lang] || STR.en;
+    return dict[k] || STR.en[k] || val;
+  }
+  function allLangLabels(prefix, val) {
+    if (!val) return "";
+    return LANGS.map(function (lc) { return keyLabel(prefix, val, lc); }).join(" ") + " " + val;
+  }
+  function summaryFor(bookId, slug) {
+    var all = window.TALES_SUMMARIES || {};
+    var s = all[storyKey(bookId, slug)] || {};
+    var txt = s[state.lang] || s.en || "";
+    var used = s[state.lang] ? state.lang : "en";
+    return { text: txt, lang: used };
+  }
+  function classFor(bookId, slug) {
+    var all = (window.TALES_CLASSIFICATION && window.TALES_CLASSIFICATION.stories) || {};
+    return all[storyKey(bookId, slug)] || {};
+  }
+  function buildSearchDocs() {
+    if (searchDocs || !LIB) return;
+    searchDocs = [];
+    var allS = window.TALES_SUMMARIES || {};
+    var allC = (window.TALES_CLASSIFICATION && window.TALES_CLASSIFICATION.stories) || {};
+    sortedBooks().forEach(function (book) {
+      book.stories.forEach(function (story) {
+        var key = storyKey(book.id, story.slug);
+        var cls = allC[key] || {};
+        var sm = allS[key] || {};
+        var titles = LANGS.map(function (lc) { return story.title[lc] || ""; }).join(" ");
+        var sums = LANGS.map(function (lc) { return sm[lc] || ""; }).join(" ");
+        var btitle = LANGS.map(function (lc) { return book.title[lc] || ""; }).join(" ");
+        var atuTxt = (cls.atu || []).map(function (a) { return a.code + " " + (a.name || ""); }).join(" ");
+        var chapterTxt = cls.chapter ? allLangLabels("ch", cls.chapter) : "";
+        var genreTxt = cls.genre ? allLangLabels("genre", cls.genre) : "";
+        var tagTxt = (cls.tags || []).map(function (tg) { return allLangLabels("tag", tg); }).join(" ");
+        var regionTxt = (cls.region ? allLangLabels("reg", cls.region) : "") + " " + (cls.origin || "") + " " + originSearchText(cls.origin || "");
+        var fields = {
+          title: normalize(titles),
+          summary: normalize(sums),
+          atu: normalize(atuTxt),
+          chapter: normalize(chapterTxt),
+          genre: normalize(genreTxt),
+          tag: normalize(tagTxt),
+          region: normalize(regionTxt),
+          source: normalize(cls.source || ""),
+          book: normalize(btitle + " " + book.id),
+          year: normalize(String(book.year)),
+          all: normalize([titles, sums, btitle, atuTxt, chapterTxt, genreTxt, tagTxt, regionTxt, cls.source || "", book.id, book.year].join(" "))
+        };
+        searchDocs.push({ idx: searchDocs.length, book: book, story: story, key: key, cls: cls, sm: sm, fields: fields });
+      });
+    });
+  }
+  function parseSearchQuery(raw) {
+    var tokens = String(raw || "").match(/[^\s"]+:"[^"]*"|"[^"]*"|\S+/g) || [];
+    var out = { free: [], filters: {}, textTerms: [] };
+    tokens.forEach(function (tok) {
+      var m = tok.match(/^([^:"]+):"([^"]*)"$/);
+      var field = "", val = "";
+      if (m) { field = normalize(m[1]); val = normalize(m[2]); }
+      else if (tok.charAt(0) === '"') { val = normalize(tok.slice(1, -1)); }
+      else {
+        var ci = tok.indexOf(":");
+        if (ci > 0) { field = normalize(tok.slice(0, ci)); val = normalize(tok.slice(ci + 1)); if (!FIELD_ALIASES[field]) { val = normalize(tok); field = ""; } }
+        else { val = normalize(tok); }
+      }
+      if (!val) return;
+      if (field) {
+        field = FIELD_ALIASES[field];
+        if (field === "text") out.textTerms.push(val);
+        else { if (!out.filters[field]) out.filters[field] = []; out.filters[field].push(val); }
+      } else {
+        out.free.push(val);
+      }
+    });
+    return out;
+  }
+  function decodeIds(b64) {
+    var bin = atob(b64), ids = [], prev = 0, i = 0;
+    while (i < bin.length) {
+      var d = 0, shift = 0, b;
+      do { b = bin.charCodeAt(i++); d |= (b & 0x7f) << shift; shift += 7; } while (b & 0x80);
+      prev += d; ids.push(prev);
+    }
+    return ids;
+  }
+  function fetchShard(lc, bucket) {
+    var id = lc + "/" + bucket;
+    if (shardCache[id]) return shardCache[id];
+    shardCache[id] = fetch("data/search/" + lc + "/" + bucket + ".json").then(function (res) {
+      if (!res.ok) return null;
+      return res.json();
+    }).catch(function () { return null; });
+    return shardCache[id];
+  }
+  function fulltextWordSets(words) {
+    var result = {};
+    var tasks = words.map(function (word) {
+      var bucket = /^[a-z]/.test(word) ? word.charAt(0) : "0";
+      return Promise.all(LANGS.map(function (lc) { return fetchShard(lc, bucket); })).then(function (shards) {
+        var found = {};
+        shards.forEach(function (sh) {
+          if (sh && sh.terms && sh.terms[word]) {
+            decodeIds(sh.terms[word]).forEach(function (idx) { found[idx] = true; });
+          }
+        });
+        result[word] = found;
+      });
+    });
+    return Promise.all(tasks).then(function () { return result; });
+  }
+  function wordsOf(term) { return term.split(/\s+/).filter(Boolean); }
+  function bodyHas(wordSets, word, idx) { return !!(wordSets && wordSets[word] && wordSets[word][idx]); }
+  function termInBody(wordSets, term, idx) {
+    var ws = wordsOf(term);
+    for (var i = 0; i < ws.length; i++) if (!bodyHas(wordSets, ws[i], idx)) return false;
+    return ws.length > 0;
+  }
+  function classBadgesHtml(cls, withMeta) {
+    if (!cls) return "";
+    var html = "";
+    (cls.atu || []).forEach(function (a) {
+      html += '<span class="badge badge--atu">ATU ' + esc(a.code) + (a.name ? ' · <span lang="en">' + esc(a.name) + '</span>' : '') + '</span>';
+    });
+    if (cls.chapter) html += '<span class="badge badge--chapter">' + esc(keyLabel("ch", cls.chapter)) + '</span>';
+    if (cls.genre) html += '<span class="badge badge--genre">' + esc(keyLabel("genre", cls.genre)) + '</span>';
+    (cls.tags || []).forEach(function (tg) {
+      html += '<span class="badge badge--tag">' + esc(keyLabel("tag", tg)) + '</span>';
+    });
+    if (withMeta) {
+      if (cls.region && cls.region !== "unknown") {
+        html += '<span class="badge badge--origin">' + esc(t("originLabel")) + ': ' + esc(keyLabel("reg", cls.region)) + (cls.origin ? ' · ' + esc(localizeOriginDetail(cls.origin)) : '') + '</span>';
+      }
+      if (cls.source) html += '<span class="badge badge--source">' + esc(t("sourceLabel")) + ': <span lang="en">' + esc(cls.source) + '</span></span>';
+    }
+    return html;
+  }
+  function resultTarget(doc) {
+    if (doc.book.pdf) return 'href="' + esc(doc.book.pdf) + '#page=' + doc.story.pdfPage + '" target="_blank" rel="noopener noreferrer"';
+    return 'href="#/read/' + esc(doc.book.id) + '/' + encodeURIComponent(doc.story.slug) + '"';
+  }
   function renderSearchResults() {
     if (!searchInput || !searchResults) return;
-    var q = normalize(searchInput.value);
-    if (!q) {
+    var raw = searchInput.value;
+    if (!raw.trim()) {
       searchResults.hidden = true;
       searchResults.innerHTML = "";
       if (sidebarNav) sidebarNav.hidden = false;
@@ -745,27 +1343,174 @@
     }
     if (sidebarNav) sidebarNav.hidden = true;
     if (searchClear) searchClear.hidden = false;
-    var terms = q.split(/\s+/).filter(Boolean);
-    var hits = [];
-    sortedBooks().forEach(function (book) {
-      var bookHay = normalize(LANGS.map(function (lc) { return book.title[lc] || ""; }).join(" "));
-      book.stories.forEach(function (story) {
-        var hay = normalize(LANGS.map(function (lc) { return story.title[lc] || ""; }).join(" ") + " " + bookHay);
-        var ok = terms.every(function (term) { return hay.indexOf(term) !== -1; });
-        if (ok) hits.push({ book: book, story: story });
+    var mySeq = ++searchSeq;
+    searchResults.hidden = false;
+    searchResults.innerHTML = '<p class="search-count">' + esc(t("searchLoading")) + '</p>';
+    loadAux().then(function () {
+      if (mySeq !== searchSeq) return;
+      var p = parseSearchQuery(raw);
+      var useFull = (searchFull && searchFull.checked) || p.textTerms.length > 0;
+      var fullWords = [];
+      p.free.concat(p.textTerms).forEach(function (term) {
+        wordsOf(term).forEach(function (w) { if (w && fullWords.indexOf(w) === -1) fullWords.push(w); });
+      });
+      var fullPromise = (useFull && fullWords.length) ? fulltextWordSets(fullWords) : Promise.resolve(null);
+      return fullPromise.then(function (wordSets) {
+        if (mySeq !== searchSeq) return;
+        var hits = [];
+        searchDocs.forEach(function (doc) {
+          var ok = true;
+          var filterKeys = Object.keys(p.filters);
+          for (var fi = 0; fi < filterKeys.length && ok; fi++) {
+            var fk = filterKeys[fi];
+            var fvals = p.filters[fk];
+            for (var vi = 0; vi < fvals.length; vi++) {
+              var fv = fvals[vi];
+              if (fk === "atu") {
+                var codes = (doc.cls.atu || []).map(function (a) { return normalize(a.code + " " + (a.name || "")); }).join(" ");
+                if (codes.indexOf(fv) === -1) { ok = false; break; }
+              } else if ((doc.fields[fk] || "").indexOf(fv) === -1) { ok = false; break; }
+            }
+          }
+          if (!ok) return;
+          for (var ti = 0; ti < p.free.length && ok; ti++) {
+            var term = p.free[ti];
+            var metaHit = doc.fields.all.indexOf(term) !== -1;
+            var textHit = useFull && termInBody(wordSets, term, doc.idx);
+            if (!metaHit && !textHit) ok = false;
+          }
+          for (var xi = 0; xi < p.textTerms.length && ok; xi++) {
+            if (!useFull || !termInBody(wordSets, p.textTerms[xi], doc.idx)) ok = false;
+          }
+          if (!ok) return;
+          var score = 0;
+          var allFree = p.free.join(" ");
+          if (allFree && doc.fields.title === allFree) score += 100;
+          p.free.forEach(function (term) {
+            if (doc.fields.title.indexOf(term) !== -1) score += 35;
+            if (doc.fields.atu.indexOf(term) !== -1) score += 45;
+            if (doc.fields.tag.indexOf(term) !== -1 || doc.fields.genre.indexOf(term) !== -1 || doc.fields.chapter.indexOf(term) !== -1) score += 18;
+            if (doc.fields.summary.indexOf(term) !== -1) score += 10;
+            if (doc.fields.region.indexOf(term) !== -1 || doc.fields.source.indexOf(term) !== -1) score += 12;
+            if (doc.fields.book.indexOf(term) !== -1) score += 8;
+            if (useFull && termInBody(wordSets, term, doc.idx)) score += 4;
+          });
+          if (p.textTerms.length) p.textTerms.forEach(function (term) { if (termInBody(wordSets, term, doc.idx)) score += 4; });
+          if (p.filters.atu) score += 12;
+          hits.push({ doc: doc, score: score });
+        });
+        hits.sort(function (a, b) { return (b.score - a.score) || (a.doc.idx - b.doc.idx); });
+        var html = '<p class="search-count">' + hits.length + ' ' + esc(t("results")) + '</p>';
+        if (hits.length === 0) html += '<p class="noResults empty-note">' + esc(t("noResults")) + '</p>';
+        hits.slice(0, 60).forEach(function (hit) {
+          var doc = hit.doc;
+          var sm = summaryFor(doc.book.id, doc.story.slug);
+          html += '<button type="button" class="result-item" data-result-book="' + esc(doc.book.id) + '" data-result-slug="' + esc(doc.story.slug) + '">'
+            + '<span class="r-book">' + esc(bookTitle(doc.book)) + ', ' + doc.book.year + '</span>'
+            + '<span class="r-title">' + esc(storyTitle(doc.story)) + '</span>'
+            + '<span class="r-other" lang="' + otherLang() + '">' + esc(peerStoryTitle(doc.story)) + '</span>'
+            + (sm.text ? '<span class="r-summary"' + (sm.lang !== state.lang ? ' lang="' + sm.lang + '"' : '') + '>' + esc(sm.text) + '</span>' : '')
+            + '<span class="r-badges">' + classBadgesHtml(doc.cls, false) + '</span>'
+            + '</button>';
+        });
+        if (hits.length > 60) html += '<p class="search-count">' + esc(t("searchHint")) + '</p>';
+        searchResults.innerHTML = html;
       });
     });
-    var html = '<p class="search-count">' + hits.length + ' ' + esc(t("results")) + '</p>';
-    if (hits.length === 0) html += '<p class="noResults empty-note">' + esc(t("noResults")) + '</p>';
-    hits.slice(0, 60).forEach(function (hit) {
-      html += '<button type="button" class="result-item" data-result-book="' + esc(hit.book.id) + '" data-result-slug="' + esc(hit.story.slug) + '">'
-        + '<span class="r-book">' + esc(bookTitle(hit.book)) + ', ' + hit.book.year + '</span>'
-        + '<span class="r-title">' + esc(storyTitle(hit.story)) + '</span>'
-        + '<span class="r-other">' + esc(peerStoryTitle(hit.story)) + '</span></button>';
+  }
+
+  function fillReaderSummary(book, story) {
+    var el = document.getElementById("storySummary");
+    if (!el) return;
+    loadAux().then(function () {
+      if (state.route.name !== "read" || state.route.bid !== book.id || state.route.slug !== story.slug) return;
+      var sm = summaryFor(book.id, story.slug);
+      var cls = classFor(book.id, story.slug);
+      var html = '<div class="story-summary-card"><p class="summary-kicker">' + esc(t("summary")) + '</p>'
+        + '<p class="summary-text"' + (sm.lang !== state.lang ? ' lang="' + sm.lang + '"' : '') + '>' + esc(sm.text) + '</p>';
+      var badges = classBadgesHtml(cls, true);
+      if (badges) html += '<div class="class-badges">' + badges + '</div>';
+      var atu = (cls.atu || [])[0];
+      if (atu && searchDocs) {
+        var variants = [];
+        searchDocs.forEach(function (d) {
+          if (d.key === storyKey(book.id, story.slug)) return;
+          if ((d.cls.atu || []).some(function (a) { return a.code === atu.code; })) variants.push(d);
+        });
+        if (variants.length) {
+          html += '<div class="atu-variants"><span class="variants-label">' + esc(t("variantsLabel")) + ':</span> ';
+          html += variants.slice(0, 8).map(function (d) {
+            return '<a href="#/read/' + esc(d.book.id) + '/' + encodeURIComponent(d.story.slug) + '">' + esc(d.story.title[state.lang] || d.story.title.en) + '</a>';
+          }).join(' · ');
+          html += '</div>';
+        }
+      }
+      html += '</div>';
+      el.innerHTML = html;
+      el.hidden = false;
     });
-    if (hits.length > 60) html += '<p class="search-count">' + esc(t("searchHint")) + '</p>';
-    searchResults.innerHTML = html;
-    searchResults.hidden = false;
+  }
+
+  function archiveFilteredDocs() {
+    if (!searchDocs) return [];
+    var f = state.archive;
+    return searchDocs.filter(function (doc) {
+      if (f.book && doc.book.id !== f.book) return false;
+      if (f.chapter && (doc.cls.chapter || "") !== f.chapter) return false;
+      if (f.genre && (doc.cls.genre || "") !== f.genre) return false;
+      return true;
+    });
+  }
+  function updateArchiveGrid() {
+    var grid = document.getElementById("archiveGrid");
+    var count = document.getElementById("archiveCount");
+    if (!grid || !searchDocs) return;
+    var docs = archiveFilteredDocs();
+    if (count) count.textContent = docs.length + " " + t("results");
+    var html = "";
+    docs.forEach(function (doc) {
+      var sm = summaryFor(doc.book.id, doc.story.slug);
+      html += '<article class="archive-card">'
+        + '<p class="archive-book">' + esc(bookTitle(doc.book)) + ' · ' + doc.book.year + '</p>'
+        + '<h3 class="archive-title"><a ' + resultTarget(doc) + '>' + esc(storyTitle(doc.story)) + '</a></h3>'
+        + '<p class="archive-peer" lang="' + otherLang() + '">' + esc(peerStoryTitle(doc.story)) + '</p>'
+        + '<p class="summary-text"' + (sm.lang !== state.lang ? ' lang="' + sm.lang + '"' : '') + '>' + esc(sm.text) + '</p>'
+        + '<div class="class-badges">' + classBadgesHtml(doc.cls, true) + '</div>'
+        + '<p class="archive-actions"><a class="archive-link" ' + resultTarget(doc) + '>' + esc(t("openBook")) + '</a></p>'
+        + '</article>';
+    });
+    grid.innerHTML = html;
+  }
+  function renderSummaries() {
+    var html = '<div class="page-archive"><section class="hero opens"><h1>' + esc(t("summariesHead")) + '</h1>'
+      + '<p class="standfirst">' + esc(t("summariesStand")) + '</p></section>'
+      + '<p class="loading-note">' + esc(t("loading")) + '</p></div>';
+    view.innerHTML = html;
+    loadAux().then(function () {
+      if (state.route.name !== "summaries") return;
+      var chapterVals = {}, genreVals = {};
+      searchDocs.forEach(function (d) {
+        if (d.cls.chapter) chapterVals[d.cls.chapter] = true;
+        if (d.cls.genre) genreVals[d.cls.genre] = true;
+      });
+      var bookOptions = '<option value="">' + esc(t("allOption")) + '</option>' + sortedBooks().map(function (b) {
+        return '<option value="' + esc(b.id) + '"' + (state.archive.book === b.id ? " selected" : "") + '>' + esc(b.title[state.lang] || b.title.en) + '</option>';
+      }).join("");
+      var chapterOptions = '<option value="">' + esc(t("allOption")) + '</option>' + Object.keys(chapterVals).sort().map(function (c) {
+        return '<option value="' + esc(c) + '"' + (state.archive.chapter === c ? " selected" : "") + '>' + esc(keyLabel("ch", c)) + '</option>';
+      }).join("");
+      var genreOptions = '<option value="">' + esc(t("allOption")) + '</option>' + Object.keys(genreVals).sort().map(function (g) {
+        return '<option value="' + esc(g) + '"' + (state.archive.genre === g ? " selected" : "") + '>' + esc(keyLabel("genre", g)) + '</option>';
+      }).join("");
+      view.innerHTML = '<div class="page-archive"><section class="hero opens"><h1>' + esc(t("summariesHead")) + '</h1>'
+        + '<p class="standfirst">' + esc(t("summariesStand")) + '</p></section>'
+        + '<div class="archive-filters">'
+        + '<label>' + esc(t("filterBook")) + '<select id="archiveBook">' + bookOptions + '</select></label>'
+        + '<label>' + esc(t("filterChapter")) + '<select id="archiveChapter">' + chapterOptions + '</select></label>'
+        + '<label>' + esc(t("filterGenre")) + '<select id="archiveGenre">' + genreOptions + '</select></label>'
+        + '</div><p class="search-count" id="archiveCount"></p><div class="archive-grid" id="archiveGrid"></div></div>';
+      updateArchiveGrid();
+    });
   }
 
   function footerNote() {
@@ -919,6 +1664,7 @@
       + '<p class="reader-meta"><span>' + fmtNum(story.words ? story.words[state.lang] : 0) + ' ' + esc(t("words")) + '</span>'
       + (story.figures ? '<span>' + story.figures + ' ' + esc(story.figures === 1 ? t("figure") : t("figures")) + '</span>' : "")
       + '</p></header>'
+      + '<div class="story-summary" id="storySummary" hidden></div>'
       + '<div role="tabpanel" id="storyPanel" aria-labelledby="tab-' + state.lang + '"><p class="loading-note">' + esc(t("loading")) + '</p></div>'
       + storyNav(book, story) + '</article>';
   }
@@ -932,6 +1678,7 @@
     if (book.pdf) { renderBook(bid); return; }
     view.innerHTML = renderReaderSkeleton(book, story);
     updateProgress();
+    fillReaderSummary(book, story);
     loadBook(bid).then(function (data) {
       if (state.route.name !== "read" || state.route.bid !== bid || state.route.slug !== slug) return;
       var item = data.stories[slug];
@@ -1928,6 +2675,7 @@
     else if (r.name === "read") renderReader(r.bid, r.slug);
     else if (r.name === "lang") renderEssay("lang");
     else if (r.name === "guide") renderEssay("guide");
+    else if (r.name === "summaries") renderSummaries();
     else renderNotFound();
     if (typeof opts.keepScroll === "number") {
       viewer.scrollTop = opts.keepScroll;
@@ -2059,9 +2807,18 @@
     if (scrim) scrim.addEventListener("click", closeSidebar);
 
     var deb = null;
-    if (searchInput) searchInput.addEventListener("input", function () {
-      if (deb) clearTimeout(deb);
-      deb = setTimeout(renderSearchResults, 110);
+    if (searchInput) {
+      searchInput.addEventListener("focus", function () { loadAux(); });
+      searchInput.addEventListener("input", function () {
+        if (deb) clearTimeout(deb);
+        deb = setTimeout(function () { loadAux().then(renderSearchResults); }, 120);
+      });
+    }
+    if (searchFull) searchFull.addEventListener("change", function () { loadAux().then(renderSearchResults); });
+    document.addEventListener("change", function (event) {
+      if (event.target && event.target.id === "archiveBook") { state.archive.book = event.target.value; updateArchiveGrid(); }
+      else if (event.target && event.target.id === "archiveChapter") { state.archive.chapter = event.target.value; updateArchiveGrid(); }
+      else if (event.target && event.target.id === "archiveGenre") { state.archive.genre = event.target.value; updateArchiveGrid(); }
     });
     if (searchClear) searchClear.addEventListener("click", function () {
       searchInput.value = "";
