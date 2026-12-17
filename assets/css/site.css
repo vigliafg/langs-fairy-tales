@@ -951,3 +951,9 @@ small, figcaption, th, nav, label, .btn, .tag, .label-face {
   .search-filter-grid--page { grid-template-columns: minmax(0, 1fr); }
   .home-search-row { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Beyond Lang — dedicated sidebar mode */
+.sidebar.beyond-mode .side-links { display: none; }
+.side-back { margin: 1.25rem 0 0.5rem; padding-top: 0.9rem; border-top: 1px solid var(--color-line, rgba(0,0,0,0.14)); font-size: var(--text-sm); }
+.side-back a { color: var(--color-muted); text-decoration: none; }
+.side-back a:hover { color: var(--color-ink); text-decoration: underline; }

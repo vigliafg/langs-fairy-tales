@@ -5,6 +5,7 @@
   var view = document.getElementById("view");
   var viewer = document.getElementById("viewer");
   var sidebarBooks = document.getElementById("sidebarBooks");
+  var sidebar = document.getElementById("sidebar");
   var searchInput = document.getElementById("taleSearch");
   var sidebarNav = document.getElementById("sidebarNav");
   var contentsToggle = document.getElementById("contentsToggle");
@@ -71,6 +72,13 @@
   "brandSub": "Andrew Lang, in six languages",
   "navHome": "Books",
   "navLang": "Lang and his times",
+  "navBeyond": "Beyond Lang",
+  "beyondHead": "Beyond Lang",
+  "beyondShelfHead": "The collections",
+  "beyondStand": "Fairy-tale collections from beyond Andrew Lang’s coloured books: China, Korea, Central Europe, Finland and West Africa, in six languages.",
+  "beyondNote": "Collections outside Lang’s twenty-five books. The sidebar shows only this section.",
+  "beyondText": "Six public-domain collections published between 1912 and 1922, translated into English, Italian, French, German, Spanish and Portuguese. Each tale opens in the same reader and can be searched with the rest of the library.",
+  "beyondBack": "Back to Lang’s Fairy Tales",
   "navGuide": "Reading guide",
   "sidebarTitle": "All the tales",
   "sidebarNote": "Twenty-five books in two groups. Tap a book title to open its page. Use + to see every tale.",
@@ -107,16 +115,16 @@
   "results": "results",
   "noResults": "No tale matches that search in any of the six languages.",
   "searchHint": "Titles, summaries, ATU types, motifs and origins are searched in all six languages. Add full-text search with the box below.",
-  "homeHead": "Twenty-five books, one reading room.",
-  "homeStand": "Andrew Lang's colour fairy books, The Arabian Nights and the twelve companion volumes, read side by side in six languages.",
+  "homeHead": "Thirty-one books, one reading room.",
+  "homeStand": "Andrew Lang's colour fairy books, The Arabian Nights, the twelve companion volumes and the six Beyond Lang collections, read side by side in six languages.",
   "homeNote": "Choose a book from the shelf, or open the sidebar and pick a tale. The language tabs at the top of the reader change both the tale and the language of the site around it.",
   "startReading": "Start reading",
   "readGuide": "How to read this site",
   "statBooks": "books",
   "statTales": "entries to read",
   "statFigs": "interior illustrations",
-  "statYears": "first to last book in the series",
-  "statRange": "1889 to 1913",
+  "statYears": "first to last book in the library",
+  "statRange": "1889 to 1922",
   "poem": "Poem",
   "poems": "poems",
   "otherHead": "Other Tales",
@@ -130,7 +138,7 @@
   "shelfHead": "The shelf, in publication order",
   "shelfText": "The twelve colour books appeared between 1889 and 1910. The Arabian Nights Entertainments, published in 1898, sits between the Pink and Grey books here because that is where it belongs in time.",
   "coverHead": "The covers",
-  "coverText": "Every book shows its early cover or title page, scanned from a Longmans edition. Most volumes also carry Henry J. Ford's interior illustrations in the tales, here as in print.",
+  "coverText": "The Lang books show their early covers or title pages, scanned from Longmans editions; the Beyond Lang volumes carry new covers made for this section. Most Lang volumes also include Henry J. Ford's interior illustrations.",
   "sourceTitle": "Sources and credits",
   "sourceText": "English texts and illustrations come from Project Gutenberg eBooks of the Longmans editions. Covers and title pages are scans of early Longmans editions from Project Gutenberg and the Internet Archive. The Italian, French, German, Spanish and Portuguese texts are the companion translations prepared for this collection. Book years are first publication years.",
   "langCredit": "Edited by Andrew Lang, with much of the translation and adaptation credited in his prefaces to Leonora Blanche Lang.",
@@ -229,6 +237,13 @@
   "brandSub": "Andrew Lang, in sei lingue",
   "navHome": "Libri",
   "navLang": "Lang e i suoi tempi",
+  "navBeyond": "Beyond Lang",
+  "beyondHead": "Beyond Lang",
+  "beyondShelfHead": "Le raccolte",
+  "beyondStand": "Le raccolte di fiabe fuori dai libri colorati di Andrew Lang: Cina, Corea, Europa centrale, Finlandia e Africa occidentale, in sei lingue.",
+  "beyondNote": "Raccolte esterne ai venticinque libri di Lang. La barra laterale mostra solo questa sezione.",
+  "beyondText": "Sei raccolte di pubblico dominio pubblicate tra il 1912 e il 1922, tradotte in inglese, italiano, francese, tedesco, spagnolo e portoghese. Ogni fiaba si apre nello stesso lettore ed è cercabile insieme al resto della biblioteca.",
+  "beyondBack": "Torna a Lang’s Fairy Tales",
   "navGuide": "Guida alla lettura",
   "sidebarTitle": "Tutte le fiabe",
   "sidebarNote": "Venticinque libri in due gruppi. Tocca il titolo di un libro per aprire la sua pagina. Usa + per vedere tutte le fiabe.",
@@ -265,16 +280,16 @@
   "results": "risultati",
   "noResults": "Nessuna fiaba corrisponde alla ricerca in nessuna delle sei lingue.",
   "searchHint": "Si cercano titoli, sommari, tipi ATU, motivi e origini in tutte e sei le lingue. Attiva la ricerca nel testo completo con la casella qui sotto.",
-  "homeHead": "Venticinque libri, una sala di lettura.",
-  "homeStand": "I libri colorati di fiabe di Andrew Lang, Le mille e una notte e gli altri dodici volumi compagni, letti fianco a fianco in sei lingue.",
+  "homeHead": "Trentuno libri, una sola sala di lettura.",
+  "homeStand": "I libri colorati di fiabe di Andrew Lang, Le mille e una notte, i dodici volumi compagni e le sei raccolte Beyond Lang, letti fianco a fianco in sei lingue.",
   "homeNote": "Scegli un libro dallo scaffale, oppure apri la barra laterale e scegli una fiaba. I tab di lingua in alto al lettore cambiano sia la fiaba sia la lingua del sito che la circonda.",
   "startReading": "Comincia a leggere",
   "readGuide": "Come leggere questo sito",
   "statBooks": "libri",
   "statTales": "voci da leggere",
   "statFigs": "illustrazioni nel testo",
-  "statYears": "primo e ultimo libro della serie",
-  "statRange": "dal 1889 al 1913",
+  "statYears": "primo e ultimo libro della biblioteca",
+  "statRange": "dal 1889 al 1922",
   "poem": "Poesia",
   "poems": "poesie",
   "otherHead": "Altre storie",
@@ -288,7 +303,7 @@
   "shelfHead": "Lo scaffale, in ordine di pubblicazione",
   "shelfText": "I dodici libri colorati uscirono tra il 1889 e il 1910. Le mille e una notte, pubblicato nel 1898, sta qui tra il libro rosa e il libro grigio perché è questo il suo posto nel tempo.",
   "coverHead": "Le copertine",
-  "coverText": "Ogni libro mostra la sua copertina o la sua pagina del titolo antica, scansionata da un'edizione Longmans. La maggior parte dei volumi porta anche le illustrazioni interne di Henry J. Ford dentro le fiabe, qui come a stampa.",
+  "coverText": "I libri di Lang mostrano le loro antiche copertine o pagine del titolo, scansionate da edizioni Longmans; i volumi Beyond Lang hanno nuove copertine create per questa sezione. La maggior parte dei volumi di Lang include anche le illustrazioni interne di Henry J. Ford.",
   "sourceTitle": "Fonti e crediti",
   "sourceText": "I testi inglesi e le illustrazioni vengono dagli eBook del Progetto Gutenberg delle edizioni Longmans. Copertine e pagine del titolo sono scansioni di edizioni Longmans antiche dal Progetto Gutenberg e dall'Internet Archive. I testi italiani, francesi, tedeschi, spagnoli e portoghesi sono le traduzioni compagne preparate per questa raccolta. Gli anni indicati sono gli anni di prima pubblicazione.",
   "langCredit": "Curati da Andrew Lang, con gran parte della traduzione e dell'adattamento accreditata nelle sue prefazioni a Leonora Blanche Lang.",
@@ -386,6 +401,13 @@
   "brandSub": "Andrew Lang, en six langues",
   "navHome": "Livres",
   "navLang": "Lang et son époque",
+  "navBeyond": "Beyond Lang",
+  "beyondHead": "Beyond Lang",
+  "beyondShelfHead": "Les recueils",
+  "beyondStand": "Des recueils de contes hors des livres colorés d’Andrew Lang : Chine, Corée, Europe centrale, Finlande et Afrique de l’Ouest, en six langues.",
+  "beyondNote": "Recueils extérieurs aux vingt-cinq livres de Lang. La barre latérale n’affiche que cette section.",
+  "beyondText": "Six recueils du domaine public publiés entre 1912 et 1922, traduits en anglais, italien, français, allemand, espagnol et portugais. Chaque conte s’ouvre dans le même lecteur et se recherche avec le reste de la bibliothèque.",
+  "beyondBack": "Retour à Lang’s Fairy Tales",
   "navGuide": "Guide de lecture",
   "sidebarTitle": "Tous les contes",
   "sidebarNote": "Vingt-cinq livres en deux groupes. Appuyez sur le titre d’un livre pour ouvrir sa page. Utilisez + pour voir chaque conte.",
@@ -422,16 +444,16 @@
   "results": "résultats",
   "noResults": "Aucun conte ne correspond à cette recherche dans aucune des six langues.",
   "searchHint": "Titres, résumés, types ATU, motifs et origines sont cherchés dans les six langues. Activez la recherche dans le texte intégral ci-dessous.",
-  "homeHead": "Vingt-cinq livres, une seule salle de lecture.",
-  "homeStand": "Les livres de fées en couleurs d’Andrew Lang, « The Arabian Nights » et les douze volumes complémentaires, à lire côte à côte en six langues.",
+  "homeHead": "Trente et un livres, une seule salle de lecture.",
+  "homeStand": "Les livres de fées en couleurs d’Andrew Lang, « The Arabian Nights », les douze volumes complémentaires et les six recueils Beyond Lang, à lire côte à côte en six langues.",
   "homeNote": "Choisissez un livre sur l’étagère, ou ouvrez le panneau latéral et choisissez un conte. Les onglets de langue en haut du lecteur changent à la fois le conte et la langue du site qui l’entoure.",
   "startReading": "Commencer la lecture",
   "readGuide": "Comment lire ce site",
   "statBooks": "livres",
   "statTales": "entrées à lire",
   "statFigs": "illustrations intérieures",
-  "statYears": "du premier au dernier livre de la série",
-  "statRange": "1889 à 1913",
+  "statYears": "du premier au dernier livre de la bibliothèque",
+  "statRange": "1889 à 1922",
   "poem": "Poème",
   "poems": "poèmes",
   "otherHead": "Autres contes",
@@ -445,7 +467,7 @@
   "shelfHead": "L’étagère, par ordre de publication",
   "shelfText": "Les douze livres en couleurs ont paru entre 1889 et 1910. « The Arabian Nights Entertainments », publié en 1898, se place ici entre le « Pink » et le « Grey » car c’est là sa place chronologique.",
   "coverHead": "Les couvertures",
-  "coverText": "Chaque livre est présenté avec sa couverture ou sa page de titre d’époque, numérisée d’après une édition Longmans. La plupart des volumes reprennent aussi dans les contes les illustrations intérieures d’Henry J. Ford, ici comme dans l’imprimé.",
+  "coverText": "Les livres de Lang montrent leur couverture ou page de titre d’époque, numérisée d’après une édition Longmans ; les volumes Beyond Lang ont de nouvelles couvertures créées pour cette section. La plupart des volumes de Lang reprennent aussi les illustrations intérieures d’Henry J. Ford.",
   "sourceTitle": "Sources et crédits",
   "sourceText": "Les textes et illustrations en anglais proviennent des eBooks Project Gutenberg des éditions Longmans. Les couvertures et pages de titre sont des reproductions d’anciennes éditions Longmans issues de Project Gutenberg et d’Internet Archive. Les textes italiens, français, allemands, espagnols et portugais sont les traductions d’accompagnement préparées pour cette collection. Les années des livres correspondent à leur première publication.",
   "langCredit": "Édité par Andrew Lang, une grande partie de la traduction et de l’adaptation étant attribuée dans ses préfaces à Leonora Blanche Lang.",
@@ -544,6 +566,13 @@
   "brandSub": "Andrew Lang, in sechs Sprachen",
   "navHome": "Bücher",
   "navLang": "Lang und seine Zeit",
+  "navBeyond": "Beyond Lang",
+  "beyondHead": "Beyond Lang",
+  "beyondShelfHead": "Die Sammlungen",
+  "beyondStand": "Märchensammlungen jenseits von Andrew Langs bunten Büchern: China, Korea, Mitteleuropa, Finnland und Westafrika, in sechs Sprachen.",
+  "beyondNote": "Sammlungen außerhalb von Langs fünfundzwanzig Büchern. Die Seitenleiste zeigt nur diesen Abschnitt.",
+  "beyondText": "Sechs gemeinfreie Sammlungen aus den Jahren 1912 bis 1922, übersetzt ins Englische, Italienische, Französische, Deutsche, Spanische und Portugiesische. Jedes Märchen öffnet im selben Leser und ist mit der übrigen Bibliothek durchsuchbar.",
+  "beyondBack": "Zurück zu Lang’s Fairy Tales",
   "navGuide": "Leseführer",
   "sidebarTitle": "Alle Märchen",
   "sidebarNote": "Fünfundzwanzig Bücher in zwei Gruppen. Tippen Sie auf einen Buchtitel, um seine Seite zu öffnen. Nutzen Sie + , um jedes Märchen zu sehen.",
@@ -580,16 +609,16 @@
   "results": "Ergebnisse",
   "noResults": "Kein Märchen entspricht dieser Suche in einer der sechs Sprachen.",
   "searchHint": "Titel, Zusammenfassungen, ATU-Typen, Motive und Herkünfte werden in allen sechs Sprachen durchsucht. Volltextsuche über das Kästchen unten.",
-  "homeHead": "Fünfundzwanzig Bücher, ein Lesesaal.",
-  "homeStand": "Die farbigen Märchenbücher von Andrew Lang, The Arabian Nights und die zwölf Begleitbände, Seite an Seite in sechs Sprachen gelesen.",
+  "homeHead": "Einunddreißig Bücher, ein Lesesaal.",
+  "homeStand": "Die farbigen Märchenbücher von Andrew Lang, The Arabian Nights, die zwölf Begleitbände und die sechs Beyond-Lang-Sammlungen, Seite an Seite in sechs Sprachen gelesen.",
   "homeNote": "Wählen Sie ein Buch aus dem Regal oder öffnen Sie die Seitenleiste und wählen Sie ein Märchen aus. Die Sprach-Tabs oben im Lesebereich wechseln sowohl das Märchen als auch die Sprache der Seite darum herum.",
   "startReading": "Jetzt lesen",
   "readGuide": "So lesen Sie diese Seite",
   "statBooks": "Bücher",
   "statTales": "Zu lesende Einträge",
   "statFigs": "Innenillustrationen",
-  "statYears": "Erstes bis letztes Buch der Reihe",
-  "statRange": "1889 bis 1913",
+  "statYears": "Erstes bis letztes Buch der Bibliothek",
+  "statRange": "1889 bis 1922",
   "poem": "Gedicht",
   "poems": "Gedichte",
   "otherHead": "Andere Erzählungen",
@@ -603,7 +632,7 @@
   "shelfHead": "Das Regal in Erscheinungsreihenfolge",
   "shelfText": "Die zwölf Farbbücher erschienen zwischen 1889 und 1910. Die Arabian Nights Entertainments, 1898 veröffentlicht, steht hier zwischen dem rosa und dem grauen Buch, weil es dort zeitlich hingehört.",
   "coverHead": "Die Einbände",
-  "coverText": "Jedes Buch zeigt sein frühes Cover oder seine Titelseite, gescannt aus einer Longmans-Ausgabe. Die meisten Bände enthalten zudem die Innenillustrationen von Henry J. Ford zu den Märchen, hier wie im Druck.",
+  "coverText": "Die Lang-Bände zeigen ihre frühen Cover oder Titelseiten aus Longmans-Ausgaben; die Beyond-Lang-Bände tragen neue, für diesen Abschnitt gestaltete Cover. Die meisten Lang-Bände enthalten zudem die Innenillustrationen von Henry J. Ford.",
   "sourceTitle": "Quellen und Nachweise",
   "sourceText": "Englische Texte und Illustrationen stammen aus Project Gutenberg eBooks der Longmans-Ausgaben. Umschläge und Titelseiten sind Scans früher Longmans-Ausgaben von Project Gutenberg und dem Internet Archive. Italienische, französische, deutsche, spanische und portugiesische Texte sind die für diese Sammlung erstellten Begleitübersetzungen. Die Buchjahre sind die Jahre der Erstveröffentlichung.",
   "langCredit": "Herausgegeben von Andrew Lang, wobei ein Großteil der Übersetzung und Bearbeitung in seinen Vorworten Leonora Blanche Lang zugeschrieben wird.",
@@ -702,6 +731,13 @@
   "brandSub": "Andrew Lang, en seis idiomas",
   "navHome": "Libros",
   "navLang": "Lang y su época",
+  "navBeyond": "Beyond Lang",
+  "beyondHead": "Beyond Lang",
+  "beyondShelfHead": "Las colecciones",
+  "beyondStand": "Colecciones de cuentos fuera de los libros de colores de Andrew Lang: China, Corea, Europa central, Finlandia y África occidental, en seis lenguas.",
+  "beyondNote": "Colecciones ajenas a los veinticinco libros de Lang. La barra lateral muestra solo esta sección.",
+  "beyondText": "Seis colecciones de dominio público publicadas entre 1912 y 1922, traducidas al inglés, italiano, francés, alemán, español y portugués. Cada cuento se abre en el mismo lector y se puede buscar con el resto de la biblioteca.",
+  "beyondBack": "Volver a Lang’s Fairy Tales",
   "navGuide": "Guía de lectura",
   "sidebarTitle": "Todos los cuentos",
   "sidebarNote": "Veinticinco libros en dos grupos. Pulsa el título de un libro para abrir su página. Usa + para ver todos los cuentos.",
@@ -738,16 +774,16 @@
   "results": "resultados",
   "noResults": "Ningún cuento coincide con esa búsqueda en ninguno de los seis idiomas.",
   "searchHint": "Se buscan títulos, resúmenes, tipos ATU, motivos y orígenes en las seis lenguas. Activa la búsqueda en el texto completo abajo.",
-  "homeHead": "Veinticinco libros, una sala de lectura.",
-  "homeStand": "Los libros de hadas de colores de Andrew Lang, The Arabian Nights y los doce volúmenes complementarios, para leer en paralelo en seis idiomas.",
+  "homeHead": "Treinta y un libros, una sala de lectura.",
+  "homeStand": "Los libros de hadas de colores de Andrew Lang, The Arabian Nights, los doce volúmenes complementarios y las seis colecciones Beyond Lang, para leer en paralelo en seis idiomas.",
   "homeNote": "Elige un libro de la estantería o abre la barra lateral y escoge un cuento. Las pestañas de idioma de la parte superior del lector cambian tanto el cuento como el idioma del sitio que lo rodea.",
   "startReading": "Empezar a leer",
   "readGuide": "Cómo leer este sitio",
   "statBooks": "libros",
   "statTales": "entradas para leer",
   "statFigs": "ilustraciones interiores",
-  "statYears": "del primer al último libro de la serie",
-  "statRange": "1889 a 1913",
+  "statYears": "del primer al último libro de la biblioteca",
+  "statRange": "1889 a 1922",
   "poem": "Poema",
   "poems": "poemas",
   "otherHead": "Otros cuentos",
@@ -761,7 +797,7 @@
   "shelfHead": "La estantería, por orden de publicación",
   "shelfText": "Los doce libros de colores aparecieron entre 1889 y 1910. The Arabian Nights Entertainments, publicado en 1898, se sitúa aquí entre los libros Pink y Grey porque ese es el lugar que le corresponde cronológicamente.",
   "coverHead": "Las portadas",
-  "coverText": "Cada libro muestra su portada o portadilla original, escaneada de una edición de Longmans. La mayoría de los volúmenes también incluyen en los cuentos las ilustraciones interiores de Henry J. Ford, aquí como en la edición impresa.",
+  "coverText": "Los libros de Lang muestran su portada o portadilla original, escaneada de una edición de Longmans; los volúmenes Beyond Lang llevan nuevas portadas creadas para esta sección. La mayoría de los volúmenes de Lang incluyen también las ilustraciones interiores de Henry J. Ford.",
   "sourceTitle": "Fuentes y créditos",
   "sourceText": "Los textos e ilustraciones en inglés proceden de los eBooks de Project Gutenberg de las ediciones de Longmans. Las cubiertas y portadas son escaneos de ediciones antiguas de Longmans de Project Gutenberg y de Internet Archive. Los textos en italiano, francés, alemán, español y portugués son las traducciones complementarias preparadas para esta colección. Los años de los libros corresponden a la primera publicación.",
   "langCredit": "Editado por Andrew Lang, quien en sus prefacios atribuye gran parte de la traducción y la adaptación a Leonora Blanche Lang.",
@@ -860,6 +896,13 @@
   "brandSub": "Andrew Lang, em seis línguas",
   "navHome": "Livros",
   "navLang": "Lang e o seu tempo",
+  "navBeyond": "Beyond Lang",
+  "beyondHead": "Beyond Lang",
+  "beyondShelfHead": "As coleções",
+  "beyondStand": "Coleções de contos fora dos livros coloridos de Andrew Lang: China, Coreia, Europa Central, Finlândia e África Ocidental, em seis línguas.",
+  "beyondNote": "Coleções exteriores aos vinte e cinco livros de Lang. A barra lateral mostra apenas esta secção.",
+  "beyondText": "Seis coleções do domínio público publicadas entre 1912 e 1922, traduzidas em inglês, italiano, francês, alemão, espanhol e português. Cada conto abre no mesmo leitor e pode ser pesquisado com o resto da biblioteca.",
+  "beyondBack": "Voltar a Lang’s Fairy Tales",
   "navGuide": "Guia de leitura",
   "sidebarTitle": "Todos os contos",
   "sidebarNote": "Vinte e cinco livros em dois grupos. Toque no título de um livro para abrir a sua página. Use + para ver todos os contos.",
@@ -896,16 +939,16 @@
   "results": "resultados",
   "noResults": "Nenhum conto corresponde a essa pesquisa em qualquer das seis línguas.",
   "searchHint": "Pesquisam-se títulos, resumos, tipos ATU, motivos e origens nas seis línguas. Ative a pesquisa no texto completo na caixa abaixo.",
-  "homeHead": "Vinte e cinco livros, uma sala de leitura.",
-  "homeStand": "Os livros coloridos de contos de fadas de Andrew Lang, The Arabian Nights e os doze volumes companheiros, para ler lado a lado em seis línguas.",
+  "homeHead": "Trinta e um livros, uma sala de leitura.",
+  "homeStand": "Os livros coloridos de contos de fadas de Andrew Lang, The Arabian Nights, os doze volumes companheiros e as seis coleções Beyond Lang, para ler lado a lado em seis línguas.",
   "homeNote": "Escolha um livro da estante, ou abra a barra lateral e escolha um conto. Os separadores de idioma no topo do leitor mudam tanto o conto como a língua do sítio em redor.",
   "startReading": "Começar a ler",
   "readGuide": "Como ler este site",
   "statBooks": "livros",
   "statTales": "entradas para ler",
   "statFigs": "ilustrações interiores",
-  "statYears": "do primeiro ao último livro da série",
-  "statRange": "1889 a 1913",
+  "statYears": "do primeiro ao último livro da biblioteca",
+  "statRange": "1889 a 1922",
   "poem": "Poema",
   "poems": "poemas",
   "otherHead": "Outros Contos",
@@ -919,7 +962,7 @@
   "shelfHead": "A estante, por ordem de publicação",
   "shelfText": "Os doze livros coloridos foram publicados entre 1889 e 1910. O Arabian Nights Entertainments, publicado em 1898, surge aqui entre os livros Rosa e Cinzento porque é esse o seu lugar na ordem cronológica.",
   "coverHead": "As capas",
-  "coverText": "Cada livro apresenta a sua capa inicial ou página de rosto, digitalizada a partir de uma edição da Longmans. A maioria dos volumes inclui também nos contos as ilustrações interiores de Henry J. Ford, aqui como na edição impressa.",
+  "coverText": "Os livros de Lang mostram a sua capa ou página de rosto inicial, digitalizada a partir de uma edição da Longmans; os volumes Beyond Lang têm novas capas criadas para esta secção. A maioria dos volumes de Lang inclui também as ilustrações interiores de Henry J. Ford.",
   "sourceTitle": "Fontes e créditos",
   "sourceText": "Os textos e ilustrações em inglês provêm dos eBooks do Project Gutenberg das edições Longmans. As capas e folhas de rosto são digitalizações de antigas edições Longmans do Project Gutenberg e do Internet Archive. Os textos italianos, franceses, alemães, espanhóis e portugueses são as traduções complementares preparadas para esta coleção. Os anos dos livros são os anos da primeira publicação.",
   "langCredit": "Editado por Andrew Lang, com grande parte da tradução e adaptação atribuída nos seus prefácios a Leonora Blanche Lang.",
@@ -1024,9 +1067,19 @@
       return (a.year - b.year) || (a.order - b.order);
     });
   }
-  function sectionOf(book) { return book.section === "other" ? "other" : "coloured"; }
+  function sectionOf(book) { return book.section === "other" ? "other" : (book.section === "beyond" ? "beyond" : "coloured"); }
   function sectionBooks(section) {
     return sortedBooks().filter(function (b) { return sectionOf(b) === section; });
+  }
+  function routeIsBeyond(route) {
+    route = route || state.route;
+    if (!route) return false;
+    if (route.name === "beyond") return true;
+    if ((route.name === "book" || route.name === "read") && route.bid) {
+      var b = bookById(route.bid);
+      return !!(b && sectionOf(b) === "beyond");
+    }
+    return false;
   }
   function countWord(book) {
     if (book.id === "bluepoetry") return t("poems");
@@ -1036,10 +1089,10 @@
     for (var i = 0; i < LIB.books.length; i++) if (LIB.books[i].id === id) return LIB.books[i];
     return null;
   }
-  function bookTitle(book) { return book.title[state.lang]; }
-  function peerTitle(book) { return book.title[otherLang()]; }
-  function storyTitle(story) { return story.title[state.lang]; }
-  function peerStoryTitle(story) { return story.title[otherLang()]; }
+  function bookTitle(book) { return book.title[state.lang] || book.title.en || ""; }
+  function peerTitle(book) { return book.title[otherLang()] || book.title.en || ""; }
+  function storyTitle(story) { return story.title[state.lang] || story.title.en || ""; }
+  function peerStoryTitle(story) { return story.title[otherLang()] || story.title.en || ""; }
   function normalize(s) {
     return String(s || "").toLowerCase().replace(/ß/g, "ss").replace(/œ/g, "oe").replace(/æ/g, "ae").replace(/ø/g, "o").replace(/ł/g, "l")
       .normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
@@ -1123,6 +1176,7 @@
       try { return decodeURIComponent(p); } catch (e) { return p; }
     });
     if (parts.length === 0) return { name: "home" };
+    if (parts[0] === "beyond") return { name: "beyond" };
     if (parts[0] === "lang") return { name: "lang" };
     if (parts[0] === "guide") return { name: "guide" };
     if (parts[0] === "book" && parts[1]) return { name: "book", bid: parts[1] };
@@ -1140,7 +1194,9 @@
     var route = state.route;
     document.querySelectorAll("[data-nav]").forEach(function (a) {
       var nav = a.getAttribute("data-nav");
-      var current = (nav === "home" && (route.name === "home" || route.name === "book" || route.name === "read")) ||
+      var beyond = routeIsBeyond(route);
+      var current = (nav === "home" && !beyond && (route.name === "home" || route.name === "book" || route.name === "read")) ||
+        (nav === "beyond" && beyond) ||
         (nav === "lang" && route.name === "lang") || (nav === "guide" && route.name === "guide") ||
         (nav === "summaries" && route.name === "summaries") || (nav === "search" && route.name === "search");
       if (current) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
@@ -1199,7 +1255,22 @@
   function renderSidebar() {
     if (!LIB || !sidebarBooks) return;
     var route = state.route;
-    var html = '<p class="side-section-title">' + esc(t("sideColouredHead")) + '</p>';
+    var beyondMode = routeIsBeyond(route);
+    if (sidebar) sidebar.classList.toggle("beyond-mode", beyondMode);
+    var st = document.querySelector(".sidebar-title");
+    var sn = document.querySelector(".sidebar-note");
+    if (st) st.textContent = beyondMode ? t("beyondHead") : t("sidebarTitle");
+    if (sn) sn.textContent = beyondMode ? t("beyondNote") : t("sidebarNote");
+    var html = "";
+    if (beyondMode) {
+      html = '<p class="side-section-title">' + esc(t("beyondHead")) + '</p>'
+        + '<p class="side-section-note">' + esc(t("beyondNote")) + '</p>';
+      sectionBooks("beyond").forEach(function (book) { html += sidebarBookHtml(book, route); });
+      html += '<p class="side-back"><a href="#/">← ' + esc(t("beyondBack")) + '</a></p>';
+      sidebarBooks.innerHTML = html;
+      return;
+    }
+    html = '<p class="side-section-title">' + esc(t("sideColouredHead")) + '</p>';
     sectionBooks("coloured").forEach(function (book) { html += sidebarBookHtml(book, route); });
     html += '<p class="side-section-title">' + esc(t("otherHead")) + '</p>'
       + '<p class="side-section-note">' + esc(t("otherNote")) + '</p>';
@@ -1262,6 +1333,11 @@
     "arabian": { en: "Arabian", it: "arabo", fr: "arabe", de: "arabisch", es: "árabe", pt: "árabe", alt: "arabia arabie arabien" },
     "persian": { en: "Persian", it: "persiano", fr: "persan", de: "persisch", es: "persa", pt: "persa", alt: "persia perse persien" },
     "chinese": { en: "Chinese", it: "cinese", fr: "chinois", de: "chinesisch", es: "chino", pt: "chinês", alt: "cina chine china" },
+    "korean": { en: "Korean", it: "coreano", fr: "coréen", de: "koreanisch", es: "coreano", pt: "coreano", alt: "corea corée korea coreia" },
+    "czech": { en: "Czech", it: "ceco", fr: "tchèque", de: "tschechisch", es: "checo", pt: "checo", alt: "cechia czechia repubblica ceca tchéquie tschechien chequia" },
+    "yugoslav": { en: "Yugoslav", it: "jugoslavo", fr: "yougoslave", de: "jugoslawisch", es: "yugoslavo", pt: "jugoslavo", alt: "jugoslavia yougoslavie jugoslawien" },
+    "finnish": { en: "Finnish", it: "finlandese", fr: "finlandais", de: "finnisch", es: "finlandés", pt: "finlandês", alt: "finlandia finlande finnland finlândia" },
+    "west african": { en: "West African", it: "dell’Africa occidentale", fr: "d’Afrique occidentale", de: "westafrikanisch", es: "de África occidental", pt: "da África Ocidental", alt: "africa occidentale afrique de l'ouest westafrika áfrica occidental áfrica ocidental gabon" },
     "african": { en: "African", it: "africano", fr: "africain", de: "afrikanisch", es: "africano", pt: "africano", alt: "africa afrique afrika áfrica" },
     "swahili tales": { en: "Swahili Tales", it: "Racconti swahili", fr: "Contes swahili", de: "Swahili-Geschichten", es: "Cuentos swahili", pt: "Contos suaíli", alt: "swahili suaíli" }
   };
@@ -1798,22 +1874,36 @@
     return '<img class="' + (cls || "cover-img") + '" src="' + esc(book.cover) + '" alt="' + esc(t("coverHead")) + ': ' + esc(bookTitle(book)) + '"' + attrs + ' loading="lazy" decoding="async">';
   }
 
+  function bookRowHtml(book) {
+    var talesWord = countWord(book);
+    return '<a class="book-row" href="#/book/' + esc(book.id) + '">'
+      + coverImg(book, "")
+      + '<span class="book-row-main"><span class="book-row-title">' + esc(bookTitle(book)) + '</span>'
+      + '<span class="book-row-peer" lang="' + otherLang() + '">' + esc(peerTitle(book)) + '</span>'
+      + '<span class="book-row-meta"><span>' + book.year + '</span><span>' + book.storyCount + ' ' + esc(talesWord) + '</span>'
+      + (book.figures ? '<span>' + book.figures + ' ' + esc(t("illustrations")) + '</span>' : "")
+      + '</span></span><span class="book-row-link">' + esc(t("openBook")) + '</span></a>';
+  }
+
+  function renderBeyond() {
+    var books = sectionBooks("beyond");
+    var html = '<div class="page-home page-beyond"><section class="hero opens">'
+      + '<h1>' + esc(t("beyondHead")) + '</h1>'
+      + '<div class="hero-row"><p class="standfirst">' + esc(t("beyondStand")) + '</p></div>'
+      + '</section>'
+      + '<section class="section-block"><div class="section-head opens"><h2>' + esc(t("beyondShelfHead")) + '</h2><p>' + esc(t("beyondText")) + '</p></div><div class="book-index">';
+    books.forEach(function (book) { html += bookRowHtml(book); });
+    html += '</div></section>' + footerNote() + '</div>';
+    view.innerHTML = html;
+  }
+
   function renderHome() {
     var first = bookById("blue");
     var books = sectionBooks("coloured");
     var otherBooks = sectionBooks("other");
+    var beyondBooks = sectionBooks("beyond");
     var allBooks = sortedBooks();
     var figures = allBooks.reduce(function (sum, b) { return sum + (b.figures || 0); }, 0);
-    function bookRowHtml(book) {
-      var talesWord = countWord(book);
-      return '<a class="book-row" href="#/book/' + esc(book.id) + '">'
-        + coverImg(book, "")
-        + '<span class="book-row-main"><span class="book-row-title">' + esc(bookTitle(book)) + '</span>'
-        + '<span class="book-row-peer" lang="' + otherLang() + '">' + esc(peerTitle(book)) + '</span>'
-        + '<span class="book-row-meta"><span>' + book.year + '</span><span>' + book.storyCount + ' ' + esc(talesWord) + '</span>'
-        + (book.figures ? '<span>' + book.figures + ' ' + esc(t("illustrations")) + '</span>' : "")
-        + '</span></span><span class="book-row-link">' + esc(t("openBook")) + '</span></a>';
-    }
     var html = '<div class="page-home"><section class="hero opens">'
       + '<h1>' + esc(t("homeHead")) + '</h1>'
       + '<div class="hero-row"><p class="standfirst">' + esc(t("homeStand")) + '</p>'
@@ -1839,6 +1929,11 @@
       otherBooks.forEach(function (book) { html += bookRowHtml(book); });
       html += '</div></section>';
     }
+    if (beyondBooks.length) {
+      html += '<section class="section-block"><div class="section-head opens"><h2>' + esc(t("beyondHead")) + '</h2><p>' + esc(t("beyondText")) + '</p></div><div class="book-index">';
+      beyondBooks.forEach(function (book) { html += bookRowHtml(book); });
+      html += '</div></section>';
+    }
     html += '<section class="section-block"><div class="section-head opens"><h2>' + esc(t("coverHead")) + '</h2><p>' + esc(t("coverText")) + '</p></div><div class="cover-shelf">';
     allBooks.forEach(function (book) {
       html += '<figure><a href="#/book/' + esc(book.id) + '" aria-label="' + esc(bookTitle(book)) + '">' + coverImg(book, "") + '</a><figcaption>' + esc(bookTitle(book)) + '<br>' + book.year + '</figcaption></figure>';
@@ -1861,7 +1956,7 @@
       + (book.pdf
         ? '<a class="btn btn--primary" href="' + esc(book.pdf) + '" target="_blank" rel="noopener noreferrer">' + esc(t("openPdf")) + '</a>'
         : '<a class="btn btn--primary" href="#/read/' + esc(book.id) + '/' + encodeURIComponent(first.slug) + '">' + esc(t("readFirst")) + '</a>')
-      + '<a class="btn btn--secondary" href="#/">' + esc(t("backBooks")) + '</a></p>'
+      + '<a class="btn btn--secondary" href="' + (sectionOf(book) === "beyond" ? "#/beyond" : "#/") + '">' + esc(t("backBooks")) + '</a></p>'
       + '<dl class="book-meta-list">'
       + '<div><dt>' + esc(t("year")) + '</dt><dd>' + book.year + '</dd></div>'
       + '<div><dt>' + esc(t(book.id === "bluepoetry" ? "poems" : "tales")) + '</dt><dd>' + book.storyCount + '</dd></div>'
@@ -1879,7 +1974,7 @@
           + '<span class="c-words num">PDF p. ' + story.pdfPage + '</span></a>';
         return;
       }
-      var words = story.words ? story.words[state.lang] : 0;
+      var words = story.words ? (story.words[state.lang] || story.words.en || 0) : 0;
       html += '<a class="contents-row" href="#/read/' + esc(book.id) + '/' + encodeURIComponent(story.slug) + '">'
         + '<span class="c-num num">' + String(story.n).padStart(2, "0") + '</span>'
         + '<span><span class="c-title">' + esc(storyTitle(story)) + '</span><span class="c-peer" lang="' + otherLang() + '">' + esc(peerStoryTitle(story)) + '</span></span>'
@@ -1939,7 +2034,7 @@
       + '<p class="reader-bookline"><a href="#/book/' + esc(book.id) + '">' + esc(bookTitle(book)) + '</a><span class="toolbar-meta">' + book.year + ', ' + esc(t("storyOf")) + ' ' + story.n + ' ' + esc(t("inThisBook")) + '</span></p>'
       + '<h1>' + esc(storyTitle(story)) + '</h1>'
       + '<p class="reader-peer" lang="' + otherLang() + '">' + esc(peerStoryTitle(story)) + '</p>'
-      + '<p class="reader-meta"><span>' + fmtNum(story.words ? story.words[state.lang] : 0) + ' ' + esc(t("words")) + '</span>'
+      + '<p class="reader-meta"><span>' + fmtNum(story.words ? (story.words[state.lang] || story.words.en || 0) : 0) + ' ' + esc(t("words")) + '</span>'
       + (story.figures ? '<span>' + story.figures + ' ' + esc(story.figures === 1 ? t("figure") : t("figures")) + '</span>' : "")
       + '</p></header>'
       + '<div class="story-summary" id="storySummary" hidden></div>'
@@ -1962,7 +2057,7 @@
       var item = data.stories[slug];
       var panel = document.getElementById("storyPanel");
       if (!item || !panel) return;
-      panel.innerHTML = '<div class="story-body" lang="' + state.lang + '">' + item.content[state.lang] + '</div>';
+      panel.innerHTML = '<div class="story-body" lang="' + state.lang + '">' + (item.content[state.lang] || item.content.en || '') + '</div>';
       // Keep toolbar tab focus semantics after a language switch.
       updateProgress();
     }).catch(function () {
@@ -2949,6 +3044,7 @@
     });
     var r = state.route;
     if (r.name === "home") renderHome();
+    else if (r.name === "beyond") renderBeyond();
     else if (r.name === "book") renderBook(r.bid);
     else if (r.name === "read") renderReader(r.bid, r.slug);
     else if (r.name === "lang") renderEssay("lang");
