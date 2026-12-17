@@ -12,13 +12,17 @@ Story Book* — read tale by tale in both languages (952 entries, 417
 interior illustrations). The last three volumes are faithful PDF scans of
 the original editions, opened in the browser PDF viewer.
 
-The site also has a **Beyond Lang** section with six public-domain
+The site also has a **Beyond Lang** section with sixteen public-domain
 collections outside Lang's twenty-five books: *The Chinese Fairy Book*
 (1921), *Korean Folk Tales* (1913), *Czechoslovak Fairy Tales* (1919), *The
-Laughing Prince* (1921), *Mighty Mikko* (1922) and *Where Animals Talk*
-(1912). The section has its own sidebar listing only its own books and
-tales; its 232 tales are translated into all six site languages (1,184
-entries in total).
+Laughing Prince* (1921), *Mighty Mikko* (1922), *Where Animals Talk* (1912),
+*A Chinese Wonder Book* (1919), *The Shoemaker's Apron* (1920), *The Swedish
+Fairy Book* (1921), *Filipino Popular Tales* (1921), *The Jewish Fairy
+Book* (1920), *Forty-Four Turkish Fairy Tales* (1913), *Tibetan Folk Tales*
+(1925), *The Myths of Mexico & Peru* (1913), *Australian Legendary Tales*
+(1896) and *Rumanian Bird and Beast Stories* (1915). The section has its own
+sidebar listing only its own books and tales; its 657 tales are translated
+into all six site languages (1,609 entries in total).
 
 Sito bilingue inglese/italiano con venticinque libri di Andrew e Leonora
 Blanche Lang: i dodici libri colorati (1889–1910) e *Le mille e una notte*
@@ -27,13 +31,18 @@ Blanche Lang: i dodici libri colorati (1889–1910) e *Le mille e una notte*
 417 illustrazioni nel testo). Gli ultimi tre volumi sono scansioni PDF
 fedeli delle edizioni originali, aperte nel visualizzatore PDF del browser.
 
-Il sito include inoltre la sezione **Beyond Lang**, con sei raccolte di
+Il sito include inoltre la sezione **Beyond Lang**, con sedici raccolte di
 pubblico dominio esterne ai venticinque libri di Lang: *The Chinese Fairy
 Book* (1921), *Korean Folk Tales* (1913), *Czechoslovak Fairy Tales* (1919),
-*The Laughing Prince* (1921), *Mighty Mikko* (1922) e *Where Animals Talk*
-(1912). La sezione ha una propria barra laterale con il solo indice dei
-propri libri e delle proprie fiabe; le 232 fiabe sono tradotte in tutte e
-sei le lingue del sito (1.184 voci in totale).
+*The Laughing Prince* (1921), *Mighty Mikko* (1922), *Where Animals Talk*
+(1912), *A Chinese Wonder Book* (1919), *The Shoemaker's Apron* (1920),
+*The Swedish Fairy Book* (1921), *Filipino Popular Tales* (1921), *The
+Jewish Fairy Book* (1920), *Forty-Four Turkish Fairy Tales* (1913), *Tibetan
+Folk Tales* (1925), *The Myths of Mexico & Peru* (1913), *Australian
+Legendary Tales* (1896) e *Rumanian Bird and Beast Stories* (1915). La
+sezione ha una propria barra laterale con il solo indice dei propri libri e
+delle proprie fiabe; le 657 fiabe sono tradotte in tutte e sei le lingue del
+sito (1.609 voci in totale).
 
 **Live site / Sito pubblicato:** https://vigliafg.github.io/langs-fairy-tales/
 
@@ -70,13 +79,24 @@ Italian texts are the companion translations prepared for this collection
 (the Other Tales text volumes were translated with the Noesis ebook
 translator engine via OpenRouter).
 
-The six Beyond Lang collections come from Project Gutenberg:
-*The Chinese Fairy Book* (#29939), *Korean Folk Tales* (#51002),
-*Czechoslovak Fairy Tales* (#32217), *The Laughing Prince* (#19713),
-*Mighty Mikko* (#38112) and *Where Animals Talk* (#58900). Their English
-texts are public domain; their translations into Italian, French, German,
-Spanish and Portuguese were produced for this site via OpenRouter. The
-originally requested `meta/muse-spark-1.3-contributor` model was unavailable
-on OpenRouter (HTTP 404 / provider deprecation), so the translations used
-its official successor `meta/muse-ember-1.1` on the same OpenRouter key.
-The Beyond Lang covers are new typographic covers created for this section.
+The sixteen Beyond Lang collections come from Project Gutenberg, Wikisource
+and the Internet Sacred Text Archive:
+
+- Project Gutenberg: *The Chinese Fairy Book* (#29939), *Korean Folk Tales*
+  (#51002), *Czechoslovak Fairy Tales* (#32217), *The Laughing Prince*
+  (#19713), *Mighty Mikko* (#38112), *Where Animals Talk* (#58900),
+  *A Chinese Wonder Book* (#18674), *The Shoemaker's Apron* (#33002), *The
+  Swedish Fairy Book* (#37193), *Filipino Popular Tales* (#8299), *The Myths
+  of Mexico & Peru* (#53080), *Australian Legendary Tales* (#3833) and
+  *Rumanian Bird and Beast Stories* (#43059).
+- Wikisource: *The Jewish Fairy Book* (Gerald Friedlander, 1920).
+- Internet Sacred Text Archive: *Forty-Four Turkish Fairy Tales* (1913) and
+  *Tibetan Folk Tales* (1925).
+
+Their English texts are public domain; their translations into Italian,
+French, German, Spanish and Portuguese were produced for this site via
+OpenRouter. The originally requested `meta/muse-spark-1.3-contributor` model
+was unavailable on OpenRouter (HTTP 404 / provider deprecation), so the
+translations used its official successor `meta/muse-ember-1.1` on the same
+OpenRouter key. The Beyond Lang covers are new typographic covers created
+for this section.
