@@ -6,13 +6,6 @@
   var viewer = document.getElementById("viewer");
   var sidebarBooks = document.getElementById("sidebarBooks");
   var searchInput = document.getElementById("taleSearch");
-  var searchClear = document.getElementById("searchClear");
-  var searchResults = document.getElementById("searchResults");
-  var searchFull = document.getElementById("searchFull");
-  var searchBook = document.getElementById("searchBook");
-  var searchGenre = document.getElementById("searchGenre");
-  var searchChapter = document.getElementById("searchChapter");
-  var searchChips = document.getElementById("searchChips");
   var sidebarNav = document.getElementById("sidebarNav");
   var contentsToggle = document.getElementById("contentsToggle");
   var scrim = document.getElementById("scrim");
@@ -55,7 +48,7 @@
     route: { name: "home" },
     expandedBook: null,
     fontStep: 1,
-    search: { book: "", genre: "", chapter: "" },
+    search: { book: "", genre: "", chapter: "", full: false, q: "" },
     archive: { book: "", chapter: "", genre: "", q: "" }
   };
   try {
@@ -211,7 +204,17 @@
   "chipMagic": "magic",
   "chipAnimals": "animals",
   "chipPoetry": "poetry",
-  "chipWolf": "wolf"
+  "chipWolf": "wolf",
+  "navSearch": "Search",
+  "searchHead": "Search the tales",
+  "searchStand": "One box for titles, summaries, ATU tale types, motifs, origins and full texts, in all six languages.",
+  "searchSubmit": "Search",
+  "homeSearchLabel": "What are you looking for?",
+  "homeSearchPh": "Title, character, theme…",
+  "sidebarSearchHint": "Press Enter or Search to open the full search page.",
+  "searchEmptyHint": "Type a word above, or choose a filter. Every result opens with one click.",
+  "browseSummaries": "Browse the summary archive",
+  "searchPageHint": "Type any word: a title, a character, a place. The filters below work even without typing."
  },
  "it": {
   "docSub": "Andrew Lang in sei lingue",
@@ -359,7 +362,17 @@
   "chipMagic": "magia",
   "chipAnimals": "animali",
   "chipPoetry": "poesia",
-  "chipWolf": "lupo"
+  "chipWolf": "lupo",
+  "navSearch": "Cerca",
+  "searchHead": "Cerca nelle fiabe",
+  "searchStand": "Un solo campo per titoli, sommari, tipi ATU, motivi, origini e testi completi, in tutte e sei le lingue.",
+  "searchSubmit": "Cerca",
+  "homeSearchLabel": "Cosa stai cercando?",
+  "homeSearchPh": "Titolo, personaggio, tema…",
+  "sidebarSearchHint": "Premi Invio o Cerca per aprire la pagina di ricerca completa.",
+  "searchEmptyHint": "Scrivi una parola qui sopra oppure scegli un filtro. Ogni risultato si apre con un clic.",
+  "browseSummaries": "Sfoglia l’archivio dei sommari",
+  "searchPageHint": "Scrivi una parola qualsiasi: un titolo, un personaggio, un luogo. I filtri qui sotto funzionano anche senza digitare."
  },
  "fr": {
   "skip": "Aller à la zone de lecture",
@@ -507,7 +520,17 @@
   "chipMagic": "magie",
   "chipAnimals": "animaux",
   "chipPoetry": "poésie",
-  "chipWolf": "loup"
+  "chipWolf": "loup",
+  "navSearch": "Recherche",
+  "searchHead": "Rechercher dans les contes",
+  "searchStand": "Un seul champ pour les titres, résumés, types ATU, motifs, origines et textes intégraux, dans les six langues.",
+  "searchSubmit": "Chercher",
+  "homeSearchLabel": "Que cherchez-vous ?",
+  "homeSearchPh": "Titre, personnage, thème…",
+  "sidebarSearchHint": "Appuyez sur Entrée ou Chercher pour ouvrir la page de recherche complète.",
+  "searchEmptyHint": "Tapez un mot ci-dessus ou choisissez un filtre. Chaque résultat s’ouvre en un clic.",
+  "browseSummaries": "Parcourir l’archive des résumés",
+  "searchPageHint": "Tapez n’importe quel mot : un titre, un personnage, un lieu. Les filtres ci-dessous fonctionnent même sans texte."
  },
  "de": {
   "skip": "Zum Lesebereich springen",
@@ -655,7 +678,17 @@
   "chipMagic": "Magie",
   "chipAnimals": "Tiere",
   "chipPoetry": "Dichtung",
-  "chipWolf": "Wolf"
+  "chipWolf": "Wolf",
+  "navSearch": "Suche",
+  "searchHead": "Die Geschichten durchsuchen",
+  "searchStand": "Ein Feld für Titel, Zusammenfassungen, ATU-Typen, Motive, Herkünfte und Volltexte in allen sechs Sprachen.",
+  "searchSubmit": "Suchen",
+  "homeSearchLabel": "Wonach suchst du?",
+  "homeSearchPh": "Titel, Figur, Thema…",
+  "sidebarSearchHint": "Enter drücken oder Suchen wählen, um die vollständige Suchseite zu öffnen.",
+  "searchEmptyHint": "Gib oben ein Wort ein oder wähle einen Filter. Jedes Ergebnis öffnet sich mit einem Klick.",
+  "browseSummaries": "Das Zusammenfassungsarchiv durchsuchen",
+  "searchPageHint": "Gib irgendein Wort ein: einen Titel, eine Figur, einen Ort. Die Filter unten funktionieren auch ohne Eingabe."
  },
  "es": {
   "skip": "Saltar a la zona de lectura",
@@ -803,7 +836,17 @@
   "chipMagic": "magia",
   "chipAnimals": "animales",
   "chipPoetry": "poesía",
-  "chipWolf": "lobo"
+  "chipWolf": "lobo",
+  "navSearch": "Buscar",
+  "searchHead": "Buscar en los cuentos",
+  "searchStand": "Un solo campo para títulos, resúmenes, tipos ATU, motivos, orígenes y textos completos, en las seis lenguas.",
+  "searchSubmit": "Buscar",
+  "homeSearchLabel": "¿Qué buscas?",
+  "homeSearchPh": "Título, personaje, tema…",
+  "sidebarSearchHint": "Pulsa Intro o Buscar para abrir la página de búsqueda completa.",
+  "searchEmptyHint": "Escribe una palabra arriba o elige un filtro. Cada resultado se abre con un clic.",
+  "browseSummaries": "Explorar el archivo de resúmenes",
+  "searchPageHint": "Escribe cualquier palabra: un título, un personaje, un lugar. Los filtros de abajo funcionan incluso sin escribir."
  },
  "pt": {
   "skip": "Saltar para a área de leitura",
@@ -951,7 +994,17 @@
   "chipMagic": "magia",
   "chipAnimals": "animais",
   "chipPoetry": "poesia",
-  "chipWolf": "lobo"
+  "chipWolf": "lobo",
+  "navSearch": "Pesquisar",
+  "searchHead": "Pesquisar nos contos",
+  "searchStand": "Um só campo para títulos, resumos, tipos ATU, motivos, origens e textos completos, nas seis línguas.",
+  "searchSubmit": "Pesquisar",
+  "homeSearchLabel": "O que procura?",
+  "homeSearchPh": "Título, personagem, tema…",
+  "sidebarSearchHint": "Pressione Enter ou Pesquisar para abrir a página de pesquisa completa.",
+  "searchEmptyHint": "Escreva uma palavra acima ou escolha um filtro. Cada resultado abre com um clique.",
+  "browseSummaries": "Explorar o arquivo de resumos",
+  "searchPageHint": "Escreva qualquer palavra: um título, uma personagem, um lugar. Os filtros abaixo funcionam mesmo sem escrever."
  }
 };
 
@@ -1042,7 +1095,6 @@
     try { window.localStorage.setItem("tales-lang", lang); } catch (e) { /* ignore */ }
     applyStaticStrings();
     renderSidebar();
-    renderSearchResults();
     renderRoute({ keepScroll: keepScroll ? st : null });
   }
 
@@ -1064,6 +1116,9 @@
 
   function parseRoute() {
     var raw = (window.location.hash || "#/").replace(/^#\/?/, "");
+    var hashQuery = "";
+    var qi = raw.indexOf("?");
+    if (qi !== -1) { hashQuery = raw.slice(qi + 1); raw = raw.slice(0, qi); }
     var parts = raw.split("/").filter(function (p) { return p.length > 0; }).map(function (p) {
       try { return decodeURIComponent(p); } catch (e) { return p; }
     });
@@ -1072,6 +1127,11 @@
     if (parts[0] === "guide") return { name: "guide" };
     if (parts[0] === "book" && parts[1]) return { name: "book", bid: parts[1] };
     if (parts[0] === "summaries") return { name: "summaries" };
+    if (parts[0] === "search") {
+      var q = "";
+      try { q = new URLSearchParams(hashQuery).get("q") || ""; } catch (e) { q = ""; }
+      return { name: "search", q: q, qProvided: hashQuery.indexOf("q=") !== -1 };
+    }
     if (parts[0] === "read" && parts[1] && parts[2]) return { name: "read", bid: parts[1], slug: parts[2] };
     return { name: "notfound" };
   }
@@ -1082,7 +1142,7 @@
       var nav = a.getAttribute("data-nav");
       var current = (nav === "home" && (route.name === "home" || route.name === "book" || route.name === "read")) ||
         (nav === "lang" && route.name === "lang") || (nav === "guide" && route.name === "guide") ||
-        (nav === "summaries" && route.name === "summaries");
+        (nav === "summaries" && route.name === "summaries") || (nav === "search" && route.name === "search");
       if (current) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
   }
@@ -1234,30 +1294,37 @@
   }
 
   function populateSearchFilters() {
-    if (!searchBook || !searchGenre || !searchChapter) return;
+    var sb = document.getElementById("pageSearchBook");
+    var sg = document.getElementById("pageSearchGenre");
+    var sc = document.getElementById("pageSearchChapter");
+    if (!sb || !sg || !sc) return;
     var allOpt = '<option value="">' + esc(t("allOption")) + '</option>';
-    searchBook.innerHTML = allOpt + sortedBooks().map(function (b) {
+    sb.innerHTML = allOpt + sortedBooks().map(function (b) {
       return '<option value="' + esc(b.id) + '"' + (state.search.book === b.id ? " selected" : "") + '>' + esc(b.title[state.lang] || b.title.en) + '</option>';
     }).join("");
-    searchGenre.innerHTML = allOpt + ["fairytale","animaltale","poetry","truestory","animalstory","romance","princestale","herolegend","saintlegend","strangestory","mixedstory"].map(function (g) {
+    sg.innerHTML = allOpt + ["fairytale","animaltale","poetry","truestory","animalstory","romance","princestale","herolegend","saintlegend","strangestory","mixedstory"].map(function (g) {
       return '<option value="' + esc(g) + '"' + (state.search.genre === g ? " selected" : "") + '>' + esc(keyLabel("genre", g)) + '</option>';
     }).join("");
-    searchChapter.innerHTML = allOpt + ["animal","magic","religious","realistic","ogre","anecdote","formula"].map(function (c) {
+    sc.innerHTML = allOpt + ["animal","magic","religious","realistic","ogre","anecdote","formula"].map(function (c) {
       return '<option value="' + esc(c) + '"' + (state.search.chapter === c ? " selected" : "") + '>' + esc(keyLabel("ch", c)) + '</option>';
     }).join("");
   }
   function renderSearchChips() {
-    if (!searchChips) return;
+    var el = document.getElementById("pageSearchChips");
+    if (!el) return;
     var keys = ["chipCinderella","chipMagic","chipAnimals","chipPoetry","chipWolf"];
-    searchChips.innerHTML = keys.map(function (k) {
+    el.innerHTML = keys.map(function (k) {
       return '<button type="button" class="search-chip" data-search-chip="' + esc(t(k)) + '">' + esc(t(k)) + '</button>';
     }).join("");
   }
   function resetSearchFilters() {
     state.search.book = ""; state.search.genre = ""; state.search.chapter = "";
-    if (searchBook) searchBook.value = "";
-    if (searchGenre) searchGenre.value = "";
-    if (searchChapter) searchChapter.value = "";
+    var sb = document.getElementById("pageSearchBook");
+    var sg = document.getElementById("pageSearchGenre");
+    var sc = document.getElementById("pageSearchChapter");
+    if (sb) sb.value = "";
+    if (sg) sg.value = "";
+    if (sc) sc.value = "";
   }
 
   function loadAux() {
@@ -1467,111 +1534,154 @@
     if (doc.book.pdf) return 'href="' + esc(doc.book.pdf) + '#page=' + doc.story.pdfPage + '" target="_blank" rel="noopener noreferrer"';
     return 'href="#/read/' + esc(doc.book.id) + '/' + encodeURIComponent(doc.story.slug) + '"';
   }
-  function renderSearchResults() {
-    if (!searchInput || !searchResults) return;
-    var raw = searchInput.value;
+  function performSearch(raw, cfg) {
+    cfg = cfg || {};
+    var p = parseSearchQuery(raw);
+    var useFull = !!cfg.full || p.textTerms.length > 0;
+    var hasFilters = !!(cfg.book || cfg.genre || cfg.chapter || Object.keys(p.filters).length);
+    var fullWords = [];
+    p.free.concat(p.textTerms).forEach(function (term) {
+      wordsOf(term).forEach(function (w) { if (w && fullWords.indexOf(w) === -1) fullWords.push(w); });
+    });
+    var fullPromise = (useFull && fullWords.length) ? fulltextWordSets(fullWords) : Promise.resolve(null);
+    return fullPromise.then(function (wordSets) {
+      var hits = [];
+      searchDocs.forEach(function (doc) {
+        var ok = true;
+        if (cfg.book && doc.book.id !== cfg.book) return;
+        if (cfg.chapter && (doc.cls.chapter || "") !== cfg.chapter) return;
+        if (cfg.genre && (doc.cls.genre || "") !== cfg.genre) return;
+        var filterKeys = Object.keys(p.filters);
+        for (var fi = 0; fi < filterKeys.length && ok; fi++) {
+          var fk = filterKeys[fi];
+          var fvals = p.filters[fk];
+          for (var vi = 0; vi < fvals.length; vi++) {
+            var fv = fvals[vi];
+            if (fk === "atu") {
+              var codes = (doc.cls.atu || []).map(function (a) { return normalize(a.code + " " + (a.name || "")); }).join(" ");
+              if (codes.indexOf(fv) === -1) { ok = false; break; }
+            } else if ((doc.fields[fk] || "").indexOf(fv) === -1) { ok = false; break; }
+          }
+        }
+        if (!ok) return;
+        for (var ti = 0; ti < p.free.length && ok; ti++) {
+          var term = p.free[ti];
+          var metaHit = doc.fields.all.indexOf(term) !== -1;
+          var textHit = useFull && termInBody(wordSets, term, doc.idx);
+          if (!metaHit && !textHit) ok = false;
+        }
+        for (var xi = 0; xi < p.textTerms.length && ok; xi++) {
+          if (!useFull || !termInBody(wordSets, p.textTerms[xi], doc.idx)) ok = false;
+        }
+        if (!ok) return;
+        var score = 0;
+        var allFree = p.free.join(" ");
+        if (allFree && doc.fields.title === allFree) score += 100;
+        p.free.forEach(function (term) {
+          if (doc.fields.title.indexOf(term) !== -1) score += 35;
+          if (doc.fields.atu.indexOf(term) !== -1) score += 45;
+          if (doc.fields.tag.indexOf(term) !== -1 || doc.fields.genre.indexOf(term) !== -1 || doc.fields.chapter.indexOf(term) !== -1) score += 18;
+          if (doc.fields.summary.indexOf(term) !== -1) score += 10;
+          if (doc.fields.region.indexOf(term) !== -1 || doc.fields.source.indexOf(term) !== -1) score += 12;
+          if (doc.fields.book.indexOf(term) !== -1) score += 8;
+          if (useFull && termInBody(wordSets, term, doc.idx)) score += 4;
+        });
+        if (p.textTerms.length) p.textTerms.forEach(function (term) { if (termInBody(wordSets, term, doc.idx)) score += 4; });
+        if (p.filters.atu) score += 12;
+        hits.push({ doc: doc, score: score });
+      });
+      hits.sort(function (a, b) { return (b.score - a.score) || (a.doc.idx - b.doc.idx); });
+      var html = '<p class="search-count" role="status">' + hits.length + ' ' + esc(t("results")) + '</p>';
+      if (hits.length === 0) {
+        html += '<div class="noResults empty-note"><p>' + esc(t("noResults")) + '</p>';
+        if (hasFilters) html += '<p><button type="button" class="search-chip" data-clear-filters>' + esc(t("clearFilters")) + '</button></p>';
+        if (p.free.length) {
+          var sugg = suggestWords(p.free[0]);
+          if (sugg.length) {
+            html += '<p class="search-suggest-label">' + esc(t("searchSuggest")) + '</p><div class="search-chips">';
+            sugg.forEach(function (word) {
+              html += '<button type="button" class="search-chip" data-search-suggest="' + esc(word) + '">' + esc(word) + '</button>';
+            });
+            html += '</div>';
+          }
+        }
+        html += '</div>';
+      }
+      hits.slice(0, 60).forEach(function (hit) {
+        var doc = hit.doc;
+        var sm = summaryFor(doc.book.id, doc.story.slug);
+        html += '<button type="button" class="result-item" data-result-book="' + esc(doc.book.id) + '" data-result-slug="' + esc(doc.story.slug) + '">'
+          + '<span class="r-book">' + esc(bookTitle(doc.book)) + ', ' + doc.book.year + '</span>'
+          + '<span class="r-title">' + esc(storyTitle(doc.story)) + '</span>'
+          + '<span class="r-other" lang="' + otherLang() + '">' + esc(peerStoryTitle(doc.story)) + '</span>'
+          + (sm.text ? '<span class="r-summary"' + (sm.lang !== state.lang ? ' lang="' + sm.lang + '"' : '') + '>' + esc(sm.text) + '</span>' : '')
+          + '<span class="r-badges">' + classBadgesHtml(doc.cls, false) + '</span>'
+          + '<span class="r-action">' + esc(doc.book.pdf ? t("openPdf") : t("readTale")) + ' <span aria-hidden="true">→</span></span>'
+          + '</button>';
+      });
+      if (hits.length > 60) html += '<p class="search-count">' + esc(t("searchHint")) + '</p>';
+      return html;
+    });
+  }
+  function renderPageSearch() {
+    var resultsEl = document.getElementById("pageSearchResults");
+    if (!resultsEl) return;
+    if (!searchDocs) { loadAux().then(function () { renderPageSearch(); }); return; }
+    var q = state.search.q || "";
     var hasFilters = !!(state.search.book || state.search.genre || state.search.chapter);
-    if (!raw.trim() && !hasFilters) {
-      searchResults.hidden = true;
-      searchResults.innerHTML = "";
-      if (sidebarNav) sidebarNav.hidden = false;
-      if (searchClear) searchClear.hidden = true;
+    if (!q.trim() && !hasFilters) {
+      resultsEl.innerHTML = '<p class="empty-note">' + esc(t("searchEmptyHint")) + '</p>';
       return;
     }
-    if (sidebarNav) sidebarNav.hidden = true;
-    if (searchClear) searchClear.hidden = false;
     var mySeq = ++searchSeq;
-    searchResults.hidden = false;
-    searchResults.innerHTML = '<p class="search-count">' + esc(t("searchLoading")) + '</p>';
-    loadAux().then(function () {
+    resultsEl.innerHTML = '<p class="search-count">' + esc(t("searchLoading")) + '</p>';
+    performSearch(q, { full: state.search.full, book: state.search.book, genre: state.search.genre, chapter: state.search.chapter }).then(function (html) {
       if (mySeq !== searchSeq) return;
-      var p = parseSearchQuery(raw);
-      var useFull = (searchFull && searchFull.checked) || p.textTerms.length > 0;
-      var fullWords = [];
-      p.free.concat(p.textTerms).forEach(function (term) {
-        wordsOf(term).forEach(function (w) { if (w && fullWords.indexOf(w) === -1) fullWords.push(w); });
-      });
-      var fullPromise = (useFull && fullWords.length) ? fulltextWordSets(fullWords) : Promise.resolve(null);
-      return fullPromise.then(function (wordSets) {
-        if (mySeq !== searchSeq) return;
-        var hits = [];
-        searchDocs.forEach(function (doc) {
-          var ok = true;
-          if (state.search.book && doc.book.id !== state.search.book) return;
-          if (state.search.chapter && (doc.cls.chapter || "") !== state.search.chapter) return;
-          if (state.search.genre && (doc.cls.genre || "") !== state.search.genre) return;
-          var filterKeys = Object.keys(p.filters);
-          for (var fi = 0; fi < filterKeys.length && ok; fi++) {
-            var fk = filterKeys[fi];
-            var fvals = p.filters[fk];
-            for (var vi = 0; vi < fvals.length; vi++) {
-              var fv = fvals[vi];
-              if (fk === "atu") {
-                var codes = (doc.cls.atu || []).map(function (a) { return normalize(a.code + " " + (a.name || "")); }).join(" ");
-                if (codes.indexOf(fv) === -1) { ok = false; break; }
-              } else if ((doc.fields[fk] || "").indexOf(fv) === -1) { ok = false; break; }
-            }
-          }
-          if (!ok) return;
-          for (var ti = 0; ti < p.free.length && ok; ti++) {
-            var term = p.free[ti];
-            var metaHit = doc.fields.all.indexOf(term) !== -1;
-            var textHit = useFull && termInBody(wordSets, term, doc.idx);
-            if (!metaHit && !textHit) ok = false;
-          }
-          for (var xi = 0; xi < p.textTerms.length && ok; xi++) {
-            if (!useFull || !termInBody(wordSets, p.textTerms[xi], doc.idx)) ok = false;
-          }
-          if (!ok) return;
-          var score = 0;
-          var allFree = p.free.join(" ");
-          if (allFree && doc.fields.title === allFree) score += 100;
-          p.free.forEach(function (term) {
-            if (doc.fields.title.indexOf(term) !== -1) score += 35;
-            if (doc.fields.atu.indexOf(term) !== -1) score += 45;
-            if (doc.fields.tag.indexOf(term) !== -1 || doc.fields.genre.indexOf(term) !== -1 || doc.fields.chapter.indexOf(term) !== -1) score += 18;
-            if (doc.fields.summary.indexOf(term) !== -1) score += 10;
-            if (doc.fields.region.indexOf(term) !== -1 || doc.fields.source.indexOf(term) !== -1) score += 12;
-            if (doc.fields.book.indexOf(term) !== -1) score += 8;
-            if (useFull && termInBody(wordSets, term, doc.idx)) score += 4;
-          });
-          if (p.textTerms.length) p.textTerms.forEach(function (term) { if (termInBody(wordSets, term, doc.idx)) score += 4; });
-          if (p.filters.atu) score += 12;
-          hits.push({ doc: doc, score: score });
-        });
-        hits.sort(function (a, b) { return (b.score - a.score) || (a.doc.idx - b.doc.idx); });
-        var html = '<p class="search-count" role="status">' + hits.length + ' ' + esc(t("results")) + '</p>';
-        if (hits.length === 0) {
-          html += '<div class="noResults empty-note"><p>' + esc(t("noResults")) + '</p>';
-          if (hasFilters) html += '<p><button type="button" class="search-chip" data-clear-filters>' + esc(t("clearFilters")) + '</button></p>';
-          if (p.free.length) {
-            var sugg = suggestWords(p.free[0]);
-            if (sugg.length) {
-              html += '<p class="search-suggest-label">' + esc(t("searchSuggest")) + '</p><div class="search-chips">';
-              sugg.forEach(function (word) {
-                html += '<button type="button" class="search-chip" data-search-suggest="' + esc(word) + '">' + esc(word) + '</button>';
-              });
-              html += '</div>';
-            }
-          }
-          html += '</div>';
-        }
-        hits.slice(0, 60).forEach(function (hit) {
-          var doc = hit.doc;
-          var sm = summaryFor(doc.book.id, doc.story.slug);
-          html += '<button type="button" class="result-item" data-result-book="' + esc(doc.book.id) + '" data-result-slug="' + esc(doc.story.slug) + '">'
-            + '<span class="r-book">' + esc(bookTitle(doc.book)) + ', ' + doc.book.year + '</span>'
-            + '<span class="r-title">' + esc(storyTitle(doc.story)) + '</span>'
-            + '<span class="r-other" lang="' + otherLang() + '">' + esc(peerStoryTitle(doc.story)) + '</span>'
-            + (sm.text ? '<span class="r-summary"' + (sm.lang !== state.lang ? ' lang="' + sm.lang + '"' : '') + '>' + esc(sm.text) + '</span>' : '')
-            + '<span class="r-badges">' + classBadgesHtml(doc.cls, false) + '</span>'
-            + '<span class="r-action">' + esc(doc.book.pdf ? t("openPdf") : t("readTale")) + ' <span aria-hidden="true">→</span></span>'
-            + '</button>';
-        });
-        if (hits.length > 60) html += '<p class="search-count">' + esc(t("searchHint")) + '</p>';
-        searchResults.innerHTML = html;
-      });
+      resultsEl.innerHTML = html;
     });
+  }
+  function syncSearchUrl() {
+    if (state.route.name !== "search") return;
+    var q = (state.search.q || "").trim();
+    var hash = "#/search" + (q ? "?q=" + encodeURIComponent(q) : "");
+    try { window.history.replaceState(null, "", window.location.pathname + window.location.search + hash); } catch (e) { /* ignore */ }
+  }
+  function goToSearch(q) {
+    var h = "#/search" + (q ? "?q=" + encodeURIComponent(q) : "");
+    if (window.location.hash === h) renderRoute();
+    else window.location.hash = h;
+    if (isMobileSidebar()) closeSidebar();
+  }
+  function renderSearchPage(route) {
+    if (route && route.qProvided) state.search.q = route.q;
+    view.innerHTML = '<div class="page-search"><section class="hero opens"><h1>' + esc(t("searchHead")) + '</h1>'
+      + '<p class="standfirst">' + esc(t("searchStand")) + '</p></section>'
+      + '<div class="search-page-panel">'
+      + '<form class="page-search-form" id="pageSearchForm" role="search">'
+      + '<label for="pageSearch">' + esc(t("searchLabel")) + '</label>'
+      + '<div class="search-row search-row--page">'
+      + '<input id="pageSearch" type="search" autocomplete="off" spellcheck="false" placeholder="' + esc(t("searchPh")) + '" value="' + esc(state.search.q || "") + '">'
+      + '<button type="button" class="btn btn--secondary btn--small" id="pageSearchClear">' + esc(t("clear")) + '</button>'
+      + '</div></form>'
+      + '<p class="search-keys-hint">' + esc(t("searchPageHint")) + '</p>'
+      + '<div class="search-chips" id="pageSearchChips"></div>'
+      + '<label class="search-toggle"><input type="checkbox" id="pageSearchFull"' + (state.search.full ? " checked" : "") + '> <span>' + esc(t("searchFull")) + '</span></label>'
+      + '<div class="search-filter-grid search-filter-grid--page">'
+      + '<label>' + esc(t("filterBook")) + '<select id="pageSearchBook"></select></label>'
+      + '<label>' + esc(t("filterGenre")) + '<select id="pageSearchGenre"></select></label>'
+      + '<label>' + esc(t("filterChapter")) + '<select id="pageSearchChapter"></select></label>'
+      + '</div></div>'
+      + '<p class="search-count" id="pageSearchStatus" role="status"></p>'
+      + '<div class="search-results search-results--page" id="pageSearchResults" aria-live="polite"></div>'
+      + '<p class="archive-crosslink"><a href="#/summaries">' + esc(t("browseSummaries")) + '</a></p>'
+      + '</div>';
+    populateSearchFilters();
+    renderSearchChips();
+    renderPageSearch();
+    var inp = document.getElementById("pageSearch");
+    if (inp && route && route.qProvided) {
+      try { inp.focus(); inp.setSelectionRange(inp.value.length, inp.value.length); } catch (e) { /* ignore */ }
+    }
   }
 
   function fillReaderSummary(book, story) {
@@ -1710,6 +1820,10 @@
       + '<div><p class="hero-actions">'
       + (first ? '<a class="btn btn--primary" href="#/read/blue/' + encodeURIComponent(first.stories[0].slug) + '">' + esc(t("startReading")) + '</a>' : "")
       + '<a class="btn btn--secondary" href="#/guide">' + esc(t("readGuide")) + '</a></p></div></div>'
+      + '<form class="home-search" id="homeSearchForm" role="search">'
+      + '<label for="homeSearch">' + esc(t("homeSearchLabel")) + '</label>'
+      + '<div class="home-search-row"><input id="homeSearch" type="search" autocomplete="off" spellcheck="false" placeholder="' + esc(t("homeSearchPh")) + '">'
+      + '<button type="submit" class="btn btn--primary">' + esc(t("searchSubmit")) + '</button></div></form>'
       + '</section>'
       + '<section class="figures-band" aria-label="' + esc(t("statTales")) + '">'
       + '<div class="figure-cell"><div class="figure-num">' + LIB.meta.bookCount + '</div><div class="figure-label">' + esc(t("statBooks")) + '</div></div>'
@@ -2840,6 +2954,7 @@
     else if (r.name === "lang") renderEssay("lang");
     else if (r.name === "guide") renderEssay("guide");
     else if (r.name === "summaries") renderSummaries();
+    else if (r.name === "search") renderSearchPage(r);
     else renderNotFound();
     if (typeof opts.keepScroll === "number") {
       viewer.scrollTop = opts.keepScroll;
@@ -2908,24 +3023,45 @@
         applyFontSize();
         return;
       }
+      if (event.target.closest("#pageSearchClear")) {
+        state.search.q = "";
+        resetSearchFilters();
+        var pi = document.getElementById("pageSearch");
+        if (pi) { pi.value = ""; pi.focus(); }
+        syncSearchUrl();
+        renderPageSearch();
+        return;
+      }
       var chip = event.target.closest("[data-search-chip]");
       if (chip) {
         resetSearchFilters();
-        searchInput.value = chip.getAttribute("data-search-chip");
-        searchInput.dispatchEvent(new Event("input"));
-        searchInput.focus();
+        var ci = document.getElementById("pageSearch");
+        if (ci) {
+          ci.value = chip.getAttribute("data-search-chip");
+          state.search.q = ci.value;
+          syncSearchUrl();
+          loadAux().then(renderPageSearch);
+          ci.focus();
+        } else {
+          goToSearch(chip.getAttribute("data-search-chip"));
+        }
         return;
       }
       var sugg = event.target.closest("[data-search-suggest]");
       if (sugg) {
-        searchInput.value = sugg.getAttribute("data-search-suggest");
-        searchInput.dispatchEvent(new Event("input"));
-        searchInput.focus();
+        var si = document.getElementById("pageSearch");
+        if (si) {
+          si.value = sugg.getAttribute("data-search-suggest");
+          state.search.q = si.value;
+          syncSearchUrl();
+          loadAux().then(renderPageSearch);
+          si.focus();
+        }
         return;
       }
       if (event.target.closest("[data-clear-filters]")) {
         resetSearchFilters();
-        loadAux().then(renderSearchResults);
+        renderPageSearch();
         return;
       }
       var result = event.target.closest("[data-result-book]");
@@ -2979,10 +3115,12 @@
         }
         return;
       }
-      if (event.key === "Escape" && event.target === searchInput) {
-        searchInput.value = "";
+      if (event.key === "Escape" && event.target && event.target.id === "pageSearch") {
+        event.target.value = "";
+        state.search.q = "";
         resetSearchFilters();
-        renderSearchResults();
+        syncSearchUrl();
+        renderPageSearch();
         return;
       }
       if (event.key === "Escape") {
@@ -2996,33 +3134,36 @@
     });
     if (scrim) scrim.addEventListener("click", closeSidebar);
 
-    var deb = null;
-    if (searchInput) {
-      searchInput.addEventListener("focus", function () { loadAux(); });
-      searchInput.addEventListener("input", function () {
-        if (deb) clearTimeout(deb);
-        deb = setTimeout(function () { loadAux().then(renderSearchResults); }, 120);
-      });
-    }
-    if (searchFull) searchFull.addEventListener("change", function () { loadAux().then(renderSearchResults); });
+    var searchDeb = null;
+    document.addEventListener("submit", function (event) {
+      var form = event.target;
+      if (!form || (form.id !== "homeSearchForm" && form.id !== "sidebarSearchForm")) return;
+      event.preventDefault();
+      var inp = form.querySelector("input[type=search]");
+      var q = inp ? inp.value.trim() : "";
+      if (form.id === "sidebarSearchForm" && inp) inp.value = "";
+      goToSearch(q);
+    });
     document.addEventListener("change", function (event) {
       var el = event.target;
       if (!el) return;
       if (el.id === "archiveBook") { state.archive.book = el.value; updateArchiveGrid(); }
       else if (el.id === "archiveChapter") { state.archive.chapter = el.value; updateArchiveGrid(); }
       else if (el.id === "archiveGenre") { state.archive.genre = el.value; updateArchiveGrid(); }
-      else if (el.id === "searchBook") { state.search.book = el.value; loadAux().then(renderSearchResults); }
-      else if (el.id === "searchGenre") { state.search.genre = el.value; loadAux().then(renderSearchResults); }
-      else if (el.id === "searchChapter") { state.search.chapter = el.value; loadAux().then(renderSearchResults); }
+      else if (el.id === "pageSearchFull") { state.search.full = el.checked; renderPageSearch(); }
+      else if (el.id === "pageSearchBook") { state.search.book = el.value; renderPageSearch(); }
+      else if (el.id === "pageSearchGenre") { state.search.genre = el.value; renderPageSearch(); }
+      else if (el.id === "pageSearchChapter") { state.search.chapter = el.value; renderPageSearch(); }
     });
     document.addEventListener("input", function (event) {
-      if (event.target && event.target.id === "archiveSearch") { state.archive.q = event.target.value; updateArchiveGrid(); }
-    });
-    if (searchClear) searchClear.addEventListener("click", function () {
-      searchInput.value = "";
-      resetSearchFilters();
-      renderSearchResults();
-      searchInput.focus();
+      var el = event.target;
+      if (!el) return;
+      if (el.id === "archiveSearch") { state.archive.q = el.value; updateArchiveGrid(); }
+      else if (el.id === "pageSearch") {
+        state.search.q = el.value;
+        if (searchDeb) clearTimeout(searchDeb);
+        searchDeb = setTimeout(function () { syncSearchUrl(); loadAux().then(renderPageSearch); }, 140);
+      }
     });
 
     if (viewer) viewer.addEventListener("scroll", updateProgress, { passive: true });

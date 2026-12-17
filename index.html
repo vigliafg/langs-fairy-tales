@@ -27,8 +27,14 @@
   </a>
   <nav class="topnav" aria-label="Site">
     <a href="#/" data-nav="home" data-i18n="navHome">Books</a>
+    <a href="#/search" data-nav="search" data-i18n="navSearch">Search</a>
     <a href="#/lang" data-nav="lang" data-i18n="navLang">Lang and his times</a>
     <a href="#/guide" data-nav="guide" data-i18n="navGuide">Reading guide</a>
+    <a href="#/summaries" data-nav="summaries" data-i18n="navSummaries">Summaries</a>
+  </nav>
+  <nav class="mobile-nav" aria-label="Site">
+    <a href="#/" data-nav="home" data-i18n="navHome">Books</a>
+    <a href="#/search" data-nav="search" data-i18n="navSearch">Search</a>
     <a href="#/summaries" data-nav="summaries" data-i18n="navSummaries">Summaries</a>
   </nav>
   <div class="lang-switch" role="group" aria-label="Language"><button type="button" data-lang-choice="en" aria-pressed="true" aria-label="English">EN</button><button type="button" data-lang-choice="it" aria-pressed="false" aria-label="Italiano">IT</button><button type="button" data-lang-choice="fr" aria-pressed="false" aria-label="Français">FR</button><button type="button" data-lang-choice="de" aria-pressed="false" aria-label="Deutsch">DE</button><button type="button" data-lang-choice="es" aria-pressed="false" aria-label="Español">ES</button><button type="button" data-lang-choice="pt" aria-pressed="false" aria-label="Português">PT</button></div>
@@ -39,26 +45,15 @@
     <div class="sidebar-head">
       <p class="sidebar-title" data-i18n="sidebarTitle">All the tales</p>
       <p class="sidebar-note" data-i18n="sidebarNote">Twenty-five books in two groups. Tap a book title to open its page. Use + to see every tale.</p>
-      <div class="search-field">
-        <label for="taleSearch" data-i18n="searchLabel">Search tales in all six languages</label>
+      <form class="search-field" id="sidebarSearchForm" role="search">
+        <label for="taleSearch" data-i18n="searchLabel">Search for a tale</label>
         <div class="search-row">
-          <input id="taleSearch" type="search" autocomplete="off" spellcheck="false" placeholder="Cinderella, Cenerentola">
-          <button type="button" class="btn btn--secondary btn--small" id="searchClear" hidden data-i18n="clear">Clear</button>
+          <input id="taleSearch" type="search" autocomplete="off" spellcheck="false" placeholder="Try: Cinderella, wolf, magic…">
+          <button type="submit" class="btn btn--primary btn--small" data-i18n="searchSubmit">Search</button>
         </div>
-        <p class="search-keys-hint" data-i18n="searchKeysHint">Type any word: a title, a character, a place. Or pick a filter below.</p>
-        <div class="search-chips" id="searchChips" aria-label="Search examples"></div>
-        <label class="search-toggle"><input type="checkbox" id="searchFull"> <span data-i18n="searchFull">Search the full texts too</span></label>
-        <details class="search-filters" id="searchFiltersBox">
-          <summary data-i18n="searchFilters">Filters</summary>
-          <div class="search-filter-grid">
-            <label><span data-i18n="filterBook">Book</span><select id="searchBook"></select></label>
-            <label><span data-i18n="filterGenre">Genre</span><select id="searchGenre"></select></label>
-            <label><span data-i18n="filterChapter">ATU chapter</span><select id="searchChapter"></select></label>
-          </div>
-        </details>
-      </div>
+        <p class="search-keys-hint" data-i18n="sidebarSearchHint">Press Enter or Search to open the full search page.</p>
+      </form>
     </div>
-    <div class="search-results" id="searchResults" aria-live="polite" hidden></div>
     <div id="sidebarNav">
       <nav class="side-links" aria-label="Sections">
         <a href="#/" data-nav="home"><span data-i18n="navHome">Books</span><span aria-hidden="true">25</span></a>
