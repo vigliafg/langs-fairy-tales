@@ -152,6 +152,8 @@
   "sourceTitle": "Sources and credits",
   "sourceText": "The Lang books come from Project Gutenberg eBooks of the Longmans editions, with covers and title pages scanned from early Longmans editions; their Italian, French, German, Spanish and Portuguese texts are companion translations prepared for this site. The Beyond Lang collections come from Project Gutenberg, Wikisource, the Internet Archive and the Internet Sacred Text Archive; their English texts are public domain and their translations were prepared for this site. Book years are first publication years.",
   "langCredit": "Edited by Andrew Lang, with much of the translation and adaptation credited in his prefaces to Leonora Blanche Lang.",
+  "langPhotoAlt": "Andrew Lang and Leonora Blanche Lang in a reimagined portrait",
+  "langPhotoCaption": "Reimagined image: an imaginary reconstruction made from a photograph of Andrew Lang and a portrait of Leonora Blanche Lang.",
   "openBook": "Open",
   "year": "Year",
   "sourceEbook": "Project Gutenberg eBook",
@@ -327,6 +329,8 @@
   "sourceTitle": "Fonti e crediti",
   "sourceText": "I libri di Lang vengono dagli eBook del Progetto Gutenberg delle edizioni Longmans, con copertine e pagine del titolo scansionate da antiche edizioni Longmans; i testi italiani, francesi, tedeschi, spagnoli e portoghesi sono traduzioni compagne preparate per questo sito. Le raccolte Beyond Lang provengono da Project Gutenberg, Wikisource, Internet Archive e Internet Sacred Text Archive; i testi inglesi sono di pubblico dominio e le traduzioni sono state preparate per questo sito. Gli anni indicati sono gli anni di prima pubblicazione.",
   "langCredit": "Curati da Andrew Lang, con gran parte della traduzione e dell'adattamento accreditata nelle sue prefazioni a Leonora Blanche Lang.",
+  "langPhotoAlt": "Andrew Lang e Leonora Blanche Lang in un ritratto rievocato",
+  "langPhotoCaption": "Immagine rievocata: ricostruzione immaginaria realizzata a partire da una fotografia di Andrew Lang e da un ritratto di Leonora Blanche Lang.",
   "openBook": "Apri",
   "year": "Anno",
   "sourceEbook": "eBook del Progetto Gutenberg",
@@ -501,6 +505,8 @@
   "sourceTitle": "Sources et crédits",
   "sourceText": "Les livres de Lang proviennent des eBooks Project Gutenberg des éditions Longmans, avec des couvertures et pages de titre numérisées d’anciennes éditions Longmans ; leurs textes italiens, français, allemands, espagnols et portugais sont des traductions d’accompagnement préparées pour ce site. Les recueils Beyond Lang proviennent de Project Gutenberg, Wikisource, Internet Archive et Internet Sacred Text Archive ; leurs textes anglais sont du domaine public et leurs traductions ont été préparées pour ce site. Les années des livres sont celles de leur première publication.",
   "langCredit": "Édité par Andrew Lang, une grande partie de la traduction et de l’adaptation étant attribuée dans ses préfaces à Leonora Blanche Lang.",
+  "langPhotoAlt": "Andrew Lang et Leonora Blanche Lang dans un portrait réimaginé",
+  "langPhotoCaption": "Image réimaginée : reconstitution imaginaire réalisée à partir d’une photographie d’Andrew Lang et d’un portrait de Leonora Blanche Lang.",
   "openBook": "Ouvrir",
   "year": "Année",
   "sourceEbook": "eBook Project Gutenberg",
@@ -676,6 +682,8 @@
   "sourceTitle": "Quellen und Nachweise",
   "sourceText": "Die Lang-Bücher stammen aus Project-Gutenberg-eBooks der Longmans-Ausgaben, mit Umschlägen und Titelseiten aus Scans früher Longmans-Ausgaben; ihre italienischen, französischen, deutschen, spanischen und portugiesischen Texte sind für diese Seite erstellte Begleitübersetzungen. Die Beyond-Lang-Sammlungen stammen aus Project Gutenberg, Wikisource, dem Internet Archive und dem Internet Sacred Text Archive; ihre englischen Texte sind gemeinfrei, ihre Übersetzungen wurden für diese Seite erstellt. Die Buchjahre sind die Jahre der Erstveröffentlichung.",
   "langCredit": "Herausgegeben von Andrew Lang, wobei ein Großteil der Übersetzung und Bearbeitung in seinen Vorworten Leonora Blanche Lang zugeschrieben wird.",
+  "langPhotoAlt": "Andrew Lang und Leonora Blanche Lang in einem neu interpretierten Porträt",
+  "langPhotoCaption": "Neu interpretiertes Bild: eine imaginäre Rekonstruktion auf der Grundlage eines Fotos von Andrew Lang und eines Porträts von Leonora Blanche Lang.",
   "openBook": "Öffnen",
   "year": "Jahr",
   "sourceEbook": "Project Gutenberg eBook",
@@ -851,6 +859,8 @@
   "sourceTitle": "Fuentes y créditos",
   "sourceText": "Los libros de Lang proceden de los eBooks de Project Gutenberg de las ediciones de Longmans, con cubiertas y portadas escaneadas de antiguas ediciones de Longmans; sus textos en italiano, francés, alemán, español y portugués son traducciones complementarias preparadas para este sitio. Las colecciones Beyond Lang proceden de Project Gutenberg, Wikisource, Internet Archive e Internet Sacred Text Archive; sus textos ingleses son de dominio público y sus traducciones se prepararon para este sitio. Los años de los libros corresponden a su primera publicación.",
   "langCredit": "Editado por Andrew Lang, quien en sus prefacios atribuye gran parte de la traducción y la adaptación a Leonora Blanche Lang.",
+  "langPhotoAlt": "Andrew Lang y Leonora Blanche Lang en un retrato reimaginado",
+  "langPhotoCaption": "Imagen reimaginada: reconstrucción imaginaria realizada a partir de una fotografía de Andrew Lang y de un retrato de Leonora Blanche Lang.",
   "openBook": "Abrir",
   "year": "Año",
   "sourceEbook": "Project Gutenberg eBook",
@@ -1026,6 +1036,8 @@
   "sourceTitle": "Fontes e créditos",
   "sourceText": "Os livros de Lang provêm dos eBooks do Project Gutenberg das edições Longmans, com capas e folhas de rosto digitalizadas de antigas edições Longmans; os seus textos em italiano, francês, alemão, espanhol e português são traduções complementares preparadas para este sítio. As coleções Beyond Lang provêm do Project Gutenberg, Wikisource, Internet Archive e Internet Sacred Text Archive; os seus textos ingleses são do domínio público e as traduções foram preparadas para este sítio. Os anos indicados são os anos de primeira publicação.",
   "langCredit": "Editado por Andrew Lang, com grande parte da tradução e adaptação atribuída nos seus prefácios a Leonora Blanche Lang.",
+  "langPhotoAlt": "Andrew Lang e Leonora Blanche Lang num retrato reimaginado",
+  "langPhotoCaption": "Imagem reimaginada: reconstrução imaginária realizada a partir de uma fotografia de Andrew Lang e de um retrato de Leonora Blanche Lang.",
   "openBook": "Abrir",
   "year": "Ano",
   "sourceEbook": "Project Gutenberg eBook",
@@ -2170,6 +2182,14 @@
      ]
     },
     {
+     "head": "Leonora Blanche Lang",
+     "paras": [
+      "Leonora Blanche ‘Nora’ Lang, née Alleyne, was born at Clifton, Bristol, on 8 March 1851, the seventh child and youngest daughter of Charles Thomas Alleyne, whose family estates lay in Barbados. She married Andrew Lang in Clifton in April 1875; the marriage obliged him to give up his fellowship at Merton College, Oxford, and they settled in Kensington, London. They had no children. The couple later spent winters in St Andrews for Andrew’s health, and it was there, in the cathedral precincts, that Leonora was buried after her death in Kensington on 10 July 1933.",
+      "She was a writer, editor and translator, and the closest collaborator in the fairy-book project. The early volumes were presented as Andrew Lang’s, but in The Green Fairy Book (1892) he thanked ‘Mrs. Lang’ among the translators, and by the 1890s she had taken charge of the series, working with a team of women that included May Kendall, Violet Hunt, Alma Alleyne, Eleanor Sellar and May Sellar. In the preface to The Lilac Fairy Book (1910) he wrote that the fairy books had been ‘almost wholly the work of Mrs. Lang, who has translated and adapted them from the French, German, Portuguese, Italian, Spanish, Catalan, and other languages’, and he compared his own part to Adam’s in the Garden of Eden: Eve worked, Adam supervised.",
+      "Beyond the twelve colour books she worked on many companion volumes, and later children’s books such as The Red Book of Heroes (1909) and The Book of Saints and Heroes (1912) appeared under the name ‘Mrs. Lang’; she also wrote essays, collected in Men, Women and Minxes (1912), and translated from several languages. After Andrew’s death she learned Russian and corresponded with Russian soldiers in British hospitals and camps. Modern scholarship has restored her as co-author and editor of the series, and Tolkien’s praise of the twelve colour books as books ‘we owe to Andrew Lang and to his wife’ is a fitting summary of their partnership."
+     ]
+    },
+    {
      "head": "Folklore before the fairy books",
      "paras": [
       "Lang did not invent the published fairy tale. The Grimms had collected German tales in the nineteenth century, Perrault had literary versions ready by 1697, and Madame d'Aulnoy and other French writers had made the form fashionable long before. What changed in Lang's lifetime was the claim that tales were evidence. The Folklore Society was founded in London in 1878, its journal gave collectors a place to print variants, and Lang, its president from 1888 to 1892, argued in Custom and Myth and later books that a tale told by a grandmother in one country could illuminate a custom or a belief in another.",
@@ -2321,6 +2341,14 @@
      "paras": [
       "Il libro blu uscì nel 1889, pubblicato da Longmans, Green and Co. Seguono undici libri colorati, fino al libro lilla del 1910, e Le mille e una notte uscì nel 1898. Ogni volume raccoglie trenta o più fiabe da molti paesi e da molte raccolte precedenti. Furono curati, tradotti e adattati per i bambini di lingua inglese, che è cosa diversa dal raccoglierli grezzi sul campo.",
       "Lo disse Lang stesso. Le sue prefazioni accreditano alla moglie Leonora, linguista dotata, gran parte della traduzione e dell'adattamento. Nella prefazione al libro lilla descrive i libri di fiabe come quasi interamente opera sua, con il proprio ruolo di supervisore. Quella divisione del lavoro era normale nell'editoria vittoriana, ed è anche il motivo per cui i libri scorrono con tanta uniformità: una mano editoriale, e poi una seconda in crescita, tiene insieme l'intero scaffale."
+     ]
+    },
+    {
+     "head": "Leonora Blanche Lang",
+     "paras": [
+      "Leonora Blanche «Nora» Lang, nata Alleyne, nacque a Clifton, Bristol, l’8 marzo 1851, settima figlia e ultima femmina di Charles Thomas Alleyne, le cui tenute di famiglia si trovavano a Barbados. Sposò Andrew Lang a Clifton nell’aprile 1875; il matrimonio lo obbligò a lasciare il fellowship del Merton College di Oxford, e i due si stabilirono a Kensington, Londra. Non ebbero figli. Più tardi la coppia trascorse gli inverni a St Andrews per la salute di Andrew, e proprio lì, nel recinto della cattedrale, Leonora fu sepolta dopo la morte avvenuta a Kensington il 10 luglio 1933.",
+      "Fu scrittrice, curatrice e traduttrice, e la più stretta collaboratrice del progetto dei libri colorati. I primi volumi furono presentati come libri di Andrew Lang, ma in The Green Fairy Book (1892) egli ringraziò «Mrs. Lang» tra i traduttori, e già negli anni Novanta dell’Ottocento lei aveva assunto la direzione della serie, lavorando con un gruppo di donne che comprendeva May Kendall, Violet Hunt, Alma Alleyne, Eleanor Sellar e May Sellar. Nella prefazione a The Lilac Fairy Book (1910) scrisse che i libri di fiabe erano stati «quasi interamente opera di Mrs. Lang, che li ha tradotti e adattati dal francese, dal tedesco, dal portoghese, dall’italiano, dallo spagnolo, dal catalano e da altre lingue», e paragonò il proprio ruolo a quello di Adamo nel giardino dell’Eden: Eva lavorava, Adamo sovrintendeva.",
+      "Oltre ai dodici libri colorati, lavorò a molti volumi compagni, e più tardi libri per ragazzi come The Red Book of Heroes (1909) e The Book of Saints and Heroes (1912) uscirono sotto il nome di «Mrs. Lang»; scrisse anche saggi, raccolti in Men, Women and Minxes (1912), e tradusse da diverse lingue. Dopo la morte di Andrew imparò il russo e corrispose con soldati russi ricoverati in ospedali e campi britannici. La ricerca moderna l’ha restituita come coautrice e curatrice della serie, e l’elogio di Tolkien dei dodici libri colorati come libri «che dobbiamo ad Andrew Lang e a sua moglie» riassume bene la loro partnership."
      ]
     },
     {
@@ -2478,6 +2506,14 @@
      ]
     },
     {
+     "head": "Leonora Blanche Lang",
+     "paras": [
+      "Leonora Blanche « Nora » Lang, née Alleyne, naquit à Clifton, Bristol, le 8 mars 1851, septième enfant et plus jeune fille de Charles Thomas Alleyne, dont les domaines familiaux se trouvaient à la Barbade. Elle épousa Andrew Lang à Clifton en avril 1875 ; le mariage l’obligea à renoncer à son fellowship du Merton College d’Oxford, et le couple s’installa à Kensington, Londres. Ils n’eurent pas d’enfants. Plus tard, ils passèrent leurs hivers à St Andrews pour la santé d’Andrew, et c’est là, dans l’enceinte de la cathédrale, que Leonora fut enterrée après sa mort à Kensington le 10 juillet 1933.",
+      "Écrivaine, éditrice et traductrice, elle fut la plus proche collaboratrice du projet des livres colorés. Les premiers volumes étaient présentés comme ceux d’Andrew Lang, mais dans The Green Fairy Book (1892) celui-ci remercia « Mrs. Lang » parmi les traducteurs, et dès les années 1890 elle prit la direction de la série, travaillant avec une équipe de femmes comprenant May Kendall, Violet Hunt, Alma Alleyne, Eleanor Sellar et May Sellar. Dans la préface de The Lilac Fairy Book (1910), il écrivit que les livres de fées avaient été « presque entièrement l’œuvre de Mrs. Lang, qui les a traduits et adaptés du français, de l’allemand, du portugais, de l’italien, de l’espagnol, du catalan et d’autres langues », et compara son propre rôle à celui d’Adam dans le jardin d’Éden : Ève travaillait, Adam supervisait.",
+      "Outre les douze livres colorés, elle travailla à de nombreux volumes complémentaires, et des livres pour enfants comme The Red Book of Heroes (1909) et The Book of Saints and Heroes (1912) parurent sous le nom de « Mrs. Lang » ; elle écrivit aussi des essais, réunis dans Men, Women and Minxes (1912), et traduisit de plusieurs langues. Après la mort d’Andrew, elle apprit le russe et correspondit avec des soldats russes dans les hôpitaux et les camps britanniques. Les recherches récentes lui ont rendu son rôle de coautrice et d’éditrice de la série, et l’éloge de Tolkien des douze livres colorés, « que nous devons à Andrew Lang et à sa femme », résume bien leur partenariat."
+     ]
+    },
+    {
      "head": "Le folklore avant les livres de fées",
      "paras": [
       "Lang n’a pas inventé le conte de fées publié. Les Grimms avaient collecté des contes allemands au XIXe siècle, Perrault avait des versions littéraires prêtes dès 1697, et Madame d’Aulnoy et d’autres écrivains français avaient rendu le genre à la mode bien avant. Ce qui changea du vivant de Lang, c’est l’idée que les contes étaient des preuves. La Folklore Society fut fondée à Londres en 1878, sa revue offrit aux collecteurs un lieu pour publier des variantes, et Lang, son président de 1888 à 1892, soutint dans Custom and Myth et dans des livres ultérieurs qu’un conte raconté par une grand-mère dans un pays pouvait éclairer une coutume ou une croyance dans un autre.",
@@ -2629,6 +2665,14 @@
      "paras": [
       "The Blue Fairy Book erschien 1889, veröffentlicht von Longmans, Green and Co. Elf weitere Colour Books folgten, endend mit dem Lilac Fairy Book im Jahr 1910, und The Arabian Nights Entertainments wurde 1898 veröffentlicht. Jeder Band versammelte dreißig oder mehr Erzählungen aus vielen Ländern und vielen früheren Sammlungen. Sie wurden für englischsprachige Kinder herausgegeben, übersetzt und nacherzählt, was etwas anderes ist, als sie roh im Feld zu sammeln.",
       "Lang sagte es selbst. Seine Vorworte schreiben seiner Frau Leonora, selbst einer begabten Linguistin, einen großen Teil der Übersetzung und Bearbeitung zu. Im Vorwort zum Lilac Fairy Book beschreibt er die Fairy Books als fast vollständig ihr Werk, wobei sein Anteil in der Aufsicht bestand. Diese Arbeitsteilung war im viktorianischen Verlagswesen normal, und sie ist auch der Grund, warum sich die Bücher so einheitlich lesen: eine redaktionelle Hand, und dann eine wachsende, hält das ganze Regal zusammen."
+     ]
+    },
+    {
+     "head": "Leonora Blanche Lang",
+     "paras": [
+      "Leonora Blanche „Nora“ Lang, geborene Alleyne, wurde am 8. März 1851 in Clifton, Bristol, als siebtes Kind und jüngste Tochter von Charles Thomas Alleyne geboren, dessen Familiengüter auf Barbados lagen. Im April 1875 heiratete sie Andrew Lang in Clifton; die Heirat zwang ihn, sein Fellowship am Merton College in Oxford aufzugeben, und das Paar ließ sich in Kensington, London, nieder. Sie hatten keine Kinder. Später verbrachten sie die Winter wegen Andrews Gesundheit in St Andrews, und dort, im Bezirk der Kathedrale, wurde Leonora nach ihrem Tod in Kensington am 10. Juli 1933 beigesetzt.",
+      "Sie war Schriftstellerin, Herausgeberin und Übersetzerin und die engste Mitarbeiterin des Märchenbuch-Projekts. Die frühen Bände erschienen als Andrew Langs Bücher, doch in The Green Fairy Book (1892) dankte er unter den Übersetzern „Mrs. Lang“, und in den 1890er Jahren übernahm sie die Leitung der Reihe und arbeitete mit einem Frauenteam, zu dem May Kendall, Violet Hunt, Alma Alleyne, Eleanor Sellar und May Sellar gehörten. Im Vorwort zu The Lilac Fairy Book (1910) schrieb er, die Märchenbücher seien „fast ganz das Werk von Mrs. Lang, die sie aus dem Französischen, Deutschen, Portugiesischen, Italienischen, Spanischen, Katalanischen und anderen Sprachen übersetzt und bearbeitet hat“, und verglich seine Rolle mit Adams im Garten Eden: Eva arbeitete, Adam beaufsichtigte.",
+      "Neben den zwölf Farbbüchern arbeitete sie an vielen Begleitbänden, und spätere Kinderbücher wie The Red Book of Heroes (1909) und The Book of Saints and Heroes (1912) erschienen unter dem Namen „Mrs. Lang“; sie schrieb außerdem Essays, gesammelt in Men, Women and Minxes (1912), und übersetzte aus mehreren Sprachen. Nach Andrews Tod lernte sie Russisch und korrespondierte mit russischen Soldaten in britischen Krankenhäusern und Lagern. Die neuere Forschung hat sie als Mitautorin und Herausgeberin der Reihe wieder sichtbar gemacht, und Tolkiens Lob der zwölf Farbbücher als Bücher, die „wir Andrew Lang und seiner Frau verdanken“, fasst ihre Partnerschaft gut zusammen."
      ]
     },
     {
@@ -2786,6 +2830,14 @@
      ]
     },
     {
+     "head": "Leonora Blanche Lang",
+     "paras": [
+      "Leonora Blanche «Nora» Lang, de soltera Alleyne, nació en Clifton, Bristol, el 8 de marzo de 1851, séptima hija y la menor de Charles Thomas Alleyne, cuyas propiedades familiares estaban en Barbados. Se casó con Andrew Lang en Clifton en abril de 1875; el matrimonio le obligó a renunciar a su fellowship del Merton College de Oxford, y la pareja se estableció en Kensington, Londres. No tuvieron hijos. Más tarde pasaron los inviernos en St Andrews por la salud de Andrew, y allí, en el recinto de la catedral, fue enterrada Leonora tras su muerte en Kensington el 10 de julio de 1933.",
+      "Fue escritora, editora y traductora, y la colaboradora más cercana del proyecto de los libros de hadas. Los primeros volúmenes se presentaban como libros de Andrew Lang, pero en The Green Fairy Book (1892) él agradeció a «Mrs. Lang» entre los traductores, y en la década de 1890 ella ya dirigía la serie, trabajando con un equipo de mujeres que incluía a May Kendall, Violet Hunt, Alma Alleyne, Eleanor Sellar y May Sellar. En el prefacio de The Lilac Fairy Book (1910) escribió que los libros de hadas habían sido «casi por completo obra de Mrs. Lang, que los ha traducido y adaptado del francés, alemán, portugués, italiano, español, catalán y otras lenguas», y comparó su propio papel con el de Adán en el jardín del Edén: Eva trabajaba, Adán supervisaba.",
+      "Además de los doce libros de colores, trabajó en muchos volúmenes complementarios, y libros infantiles posteriores como The Red Book of Heroes (1909) y The Book of Saints and Heroes (1912) aparecieron con el nombre de «Mrs. Lang»; escribió también ensayos, reunidos en Men, Women and Minxes (1912), y tradujo de varias lenguas. Tras la muerte de Andrew aprendió ruso y se carteó con soldados rusos en hospitales y campamentos británicos. La investigación reciente ha recuperado su papel de coautora y editora de la serie, y el elogio de Tolkien a los doce libros de colores como libros «que debemos a Andrew Lang y a su esposa» resume bien su asociación."
+     ]
+    },
+    {
      "head": "El folclore antes de los fairy books",
      "paras": [
       "Lang no inventó el cuento de hadas publicado. Los Grimms habían recopilado cuentos alemanes en el siglo XIX, Perrault ya tenía listas versiones literarias en 1697, y Madame d'Aulnoy y otros escritores franceses habían puesto de moda el género mucho antes. Lo que cambió en vida de Lang fue la idea de que los cuentos eran pruebas. La Folklore Society se fundó en London en 1878, su revista ofreció a los recopiladores un lugar donde publicar variantes, y Lang, su presidente de 1888 a 1892, sostuvo en Custom and Myth y en libros posteriores que un cuento narrado por una abuela en un país podía iluminar una costumbre o una creencia en otro.",
@@ -2940,6 +2992,14 @@
      ]
     },
     {
+     "head": "Leonora Blanche Lang",
+     "paras": [
+      "Leonora Blanche «Nora» Lang, nascida Alleyne, nasceu em Clifton, Bristol, a 8 de março de 1851, sétima filha e filha mais nova de Charles Thomas Alleyne, cujas propriedades da família ficavam em Barbados. Casou com Andrew Lang em Clifton, em abril de 1875; o casamento obrigou-o a abandonar o seu fellowship do Merton College, em Oxford, e o casal instalou-se em Kensington, Londres. Não tiveram filhos. Mais tarde passaram os invernos em St Andrews, por causa da saúde de Andrew, e foi ali, no recinto da catedral, que Leonora foi sepultada depois de morrer em Kensington a 10 de julho de 1933.",
+      "Foi escritora, editora e tradutora, e a mais próxima colaboradora do projeto dos livros de fadas. Os primeiros volumes eram apresentados como livros de Andrew Lang, mas em The Green Fairy Book (1892) ele agradeceu a «Mrs. Lang» entre os tradutores, e nos anos 1890 ela já dirigia a série, trabalhando com uma equipa de mulheres que incluía May Kendall, Violet Hunt, Alma Alleyne, Eleanor Sellar e May Sellar. No prefácio de The Lilac Fairy Book (1910) escreveu que os livros de fadas tinham sido «quase inteiramente obra de Mrs. Lang, que os traduziu e adaptou do francês, alemão, português, italiano, espanhol, catalão e outras línguas», e comparou o seu próprio papel ao de Adão no jardim do Éden: Eva trabalhava, Adão supervisionava.",
+      "Além dos doze livros coloridos, trabalhou em muitos volumes companheiros, e livros infantis posteriores como The Red Book of Heroes (1909) e The Book of Saints and Heroes (1912) saíram com o nome de «Mrs. Lang»; escreveu também ensaios, reunidos em Men, Women and Minxes (1912), e traduziu de várias línguas. Depois da morte de Andrew aprendeu russo e correspondeu-se com soldados russos em hospitais e campos britânicos. A investigação recente recuperou o seu papel de coautora e editora da série, e o elogio de Tolkien aos doze livros coloridos como livros «que devemos a Andrew Lang e à sua mulher» resume bem a sua parceria."
+     ]
+    },
+    {
      "head": "O folclore antes dos livros de fadas",
      "paras": [
       "Lang não inventou o conto de fadas publicado. Os Grimms tinham recolhido contos alemães no século XIX, Perrault já tinha versões literárias prontas em 1697, e Madame d'Aulnoy e outros escritores franceses tinham posto a forma na moda muito antes. O que mudou durante a vida de Lang foi a ideia de que os contos eram prova. A Folklore Society foi fundada em Londres em 1878, a sua revista deu aos coletores um lugar para publicarem variantes, e Lang, seu presidente de 1888 a 1892, defendeu em Custom and Myth e em livros posteriores que um conto contado por uma avó num país podia iluminar um costume ou uma crença noutro.",
@@ -3079,7 +3139,11 @@
   function renderEssay(kind) {
     var doc = ESSAYS[state.lang][kind];
     var html = '<div class="page-essay"><section class="opens"><h1>' + esc(doc.head) + '</h1>'
-      + '<p class="standfirst" style="margin-top:1rem;max-width:24ch">' + esc(doc.stand) + '</p></section>';
+      + '<p class="standfirst" style="margin-top:1rem;max-width:24ch">' + esc(doc.stand) + '</p>';
+    if (kind === "lang") {
+      html += '<figure class="essay-hero-figure"><img src="assets/images/lang/andrew-leonora-reimagined.jpg" width="1344" height="756" alt="' + esc(t("langPhotoAlt")) + '" decoding="async"><figcaption>' + esc(t("langPhotoCaption")) + '</figcaption></figure>';
+    }
+    html += '</section>';
     doc.sections.forEach(function (sec, i) {
       html += '<section class="essay-body" style="margin-top:2.5rem"><h2>' + esc(sec.head) + '</h2>';
       (sec.paras || []).forEach(function (p) { html += '<p>' + esc(p) + '</p>'; });

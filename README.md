@@ -112,3 +112,7 @@ Note on *West African Folk-Tales*: the work is public domain in the USA
 it as public domain. No death date is recorded in the Library of Congress or
 VIAF authority records for Cecilia Sinclair, so the EU life+70 status should
 be checked separately before any commercial EU reuse.
+
+The biography page uses a reimagined portrait of Andrew and Leonora Lang,
+produced from a photograph of Lang and a portrait of his wife; it is an
+imaginary reconstruction, not a historical photograph.
