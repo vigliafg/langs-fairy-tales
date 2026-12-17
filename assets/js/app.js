@@ -9,6 +9,10 @@
   var searchClear = document.getElementById("searchClear");
   var searchResults = document.getElementById("searchResults");
   var searchFull = document.getElementById("searchFull");
+  var searchBook = document.getElementById("searchBook");
+  var searchGenre = document.getElementById("searchGenre");
+  var searchChapter = document.getElementById("searchChapter");
+  var searchChips = document.getElementById("searchChips");
   var sidebarNav = document.getElementById("sidebarNav");
   var contentsToggle = document.getElementById("contentsToggle");
   var scrim = document.getElementById("scrim");
@@ -51,7 +55,8 @@
     route: { name: "home" },
     expandedBook: null,
     fontStep: 1,
-    archive: { book: "", chapter: "", genre: "" }
+    search: { book: "", genre: "", chapter: "" },
+    archive: { book: "", chapter: "", genre: "", q: "" }
   };
   try {
     var fs = parseInt(window.localStorage.getItem("tales-font") || "1", 10);
@@ -76,8 +81,8 @@
   "navGuide": "Reading guide",
   "sidebarTitle": "All the tales",
   "sidebarNote": "Twenty-five books in two groups. Tap a book title to open its page. Use + to see every tale.",
-  "searchLabel": "Search tales in all six languages",
-  "searchPh": "Cinderella, Cenerentola, Cendrillon",
+  "searchLabel": "Search for a tale",
+  "searchPh": "Try: Cinderella, wolf, magic…",
   "clear": "Clear",
   "close": "Close",
   "sideYears": "1844 to 1912",
@@ -157,7 +162,7 @@
   "allOption": "All",
   "searchFull": "Search the full texts too",
   "searchLoading": "Searching…",
-  "searchKeysHint": "Try: lupo, Cenerentola, atu:510A, tag:animali, genere:poesia, anno:1889",
+  "searchKeysHint": "Type any word: a title, a character, a place. Or pick a filter below.",
   "chAnimal": "Animal tales",
   "chMagic": "Tales of magic",
   "chReligious": "Religious tales",
@@ -196,7 +201,17 @@
   "tagReward": "treasure",
   "tagFaith": "faith",
   "tagHumour": "humour",
-  "tagNature": "nature"
+  "tagNature": "nature",
+  "searchFilters": "Filters",
+  "clearFilters": "Remove filters",
+  "searchSuggest": "No exact match. Did you mean:",
+  "readTale": "Read the tale",
+  "archiveSearchPh": "Filter these summaries…",
+  "chipCinderella": "Cinderella",
+  "chipMagic": "magic",
+  "chipAnimals": "animals",
+  "chipPoetry": "poetry",
+  "chipWolf": "wolf"
  },
  "it": {
   "docSub": "Andrew Lang in sei lingue",
@@ -214,8 +229,8 @@
   "navGuide": "Guida alla lettura",
   "sidebarTitle": "Tutte le fiabe",
   "sidebarNote": "Venticinque libri in due gruppi. Tocca il titolo di un libro per aprire la sua pagina. Usa + per vedere tutte le fiabe.",
-  "searchLabel": "Cerca le fiabe in tutte e sei le lingue",
-  "searchPh": "Cinderella, Cenerentola, Cendrillon",
+  "searchLabel": "Cerca una fiaba",
+  "searchPh": "Prova: Cenerentola, lupo, magia…",
   "clear": "Pulisci",
   "close": "Chiudi",
   "sideYears": "dal 1844 al 1912",
@@ -295,7 +310,7 @@
   "allOption": "Tutti",
   "searchFull": "Cerca anche nel testo completo",
   "searchLoading": "Ricerca in corso…",
-  "searchKeysHint": "Prova: lupo, Cenerentola, atu:510A, tag:animali, genere:poesia, anno:1889",
+  "searchKeysHint": "Scrivi una parola qualsiasi: un titolo, un personaggio, un luogo. Oppure scegli un filtro qui sotto.",
   "chAnimal": "Fiabe di animali",
   "chMagic": "Fiabe di magia",
   "chReligious": "Fiabe religiose",
@@ -334,7 +349,17 @@
   "tagReward": "tesoro",
   "tagFaith": "fede",
   "tagHumour": "umorismo",
-  "tagNature": "natura"
+  "tagNature": "natura",
+  "searchFilters": "Filtri",
+  "clearFilters": "Rimuovi filtri",
+  "searchSuggest": "Nessun risultato esatto. Forse cercavi:",
+  "readTale": "Leggi la fiaba",
+  "archiveSearchPh": "Filtra i sommari…",
+  "chipCinderella": "Cenerentola",
+  "chipMagic": "magia",
+  "chipAnimals": "animali",
+  "chipPoetry": "poesia",
+  "chipWolf": "lupo"
  },
  "fr": {
   "skip": "Aller à la zone de lecture",
@@ -351,8 +376,8 @@
   "navGuide": "Guide de lecture",
   "sidebarTitle": "Tous les contes",
   "sidebarNote": "Vingt-cinq livres en deux groupes. Appuyez sur le titre d’un livre pour ouvrir sa page. Utilisez + pour voir chaque conte.",
-  "searchLabel": "Rechercher des contes dans les six langues",
-  "searchPh": "Cinderella, Cenerentola, Cendrillon",
+  "searchLabel": "Chercher un conte",
+  "searchPh": "Essayez : Cendrillon, loup, magie…",
   "clear": "Effacer",
   "close": "Fermer",
   "sideYears": "1844 à 1912",
@@ -433,7 +458,7 @@
   "allOption": "Tous",
   "searchFull": "Chercher aussi dans le texte intégral",
   "searchLoading": "Recherche…",
-  "searchKeysHint": "Essayez : loup, Cendrillon, atu:510A, tag:animaux, genre:poesie, annee:1889",
+  "searchKeysHint": "Tapez n’importe quel mot : un titre, un personnage, un lieu. Ou choisissez un filtre ci-dessous.",
   "chAnimal": "Contes d’animaux",
   "chMagic": "Contes de magie",
   "chReligious": "Contes religieux",
@@ -472,7 +497,17 @@
   "tagReward": "trésor",
   "tagFaith": "foi",
   "tagHumour": "humour",
-  "tagNature": "nature"
+  "tagNature": "nature",
+  "searchFilters": "Filtres",
+  "clearFilters": "Retirer les filtres",
+  "searchSuggest": "Aucun résultat exact. Vouliez-vous dire :",
+  "readTale": "Lire le conte",
+  "archiveSearchPh": "Filtrer les résumés…",
+  "chipCinderella": "Cendrillon",
+  "chipMagic": "magie",
+  "chipAnimals": "animaux",
+  "chipPoetry": "poésie",
+  "chipWolf": "loup"
  },
  "de": {
   "skip": "Zum Lesebereich springen",
@@ -489,8 +524,8 @@
   "navGuide": "Leseführer",
   "sidebarTitle": "Alle Märchen",
   "sidebarNote": "Fünfundzwanzig Bücher in zwei Gruppen. Tippen Sie auf einen Buchtitel, um seine Seite zu öffnen. Nutzen Sie + , um jedes Märchen zu sehen.",
-  "searchLabel": "Märchen in allen sechs Sprachen suchen",
-  "searchPh": "Cinderella, Cenerentola, Cendrillon",
+  "searchLabel": "Geschichte suchen",
+  "searchPh": "Versuche: Aschenputtel, Wolf, Magie…",
   "clear": "Löschen",
   "close": "Schließen",
   "sideYears": "1844 bis 1912",
@@ -571,7 +606,7 @@
   "allOption": "Alle",
   "searchFull": "Auch im Volltext suchen",
   "searchLoading": "Suche läuft…",
-  "searchKeysHint": "Versuche: Wolf, Aschenputtel, atu:510A, tag:Tiere, genre:Dichtung, jahr:1889",
+  "searchKeysHint": "Gib irgendein Wort ein: einen Titel, eine Figur, einen Ort. Oder wähle unten einen Filter.",
   "chAnimal": "Tiergeschichten",
   "chMagic": "Zaubermärchen",
   "chReligious": "Religiöse Märchen",
@@ -610,7 +645,17 @@
   "tagReward": "Schatz",
   "tagFaith": "Glaube",
   "tagHumour": "Humor",
-  "tagNature": "Natur"
+  "tagNature": "Natur",
+  "searchFilters": "Filter",
+  "clearFilters": "Filter entfernen",
+  "searchSuggest": "Kein genauer Treffer. Meintest du:",
+  "readTale": "Geschichte lesen",
+  "archiveSearchPh": "Zusammenfassungen filtern…",
+  "chipCinderella": "Aschenputtel",
+  "chipMagic": "Magie",
+  "chipAnimals": "Tiere",
+  "chipPoetry": "Dichtung",
+  "chipWolf": "Wolf"
  },
  "es": {
   "skip": "Saltar a la zona de lectura",
@@ -627,8 +672,8 @@
   "navGuide": "Guía de lectura",
   "sidebarTitle": "Todos los cuentos",
   "sidebarNote": "Veinticinco libros en dos grupos. Pulsa el título de un libro para abrir su página. Usa + para ver todos los cuentos.",
-  "searchLabel": "Buscar cuentos en los seis idiomas",
-  "searchPh": "Cinderella, Cenerentola, Cendrillon",
+  "searchLabel": "Buscar un cuento",
+  "searchPh": "Prueba: Cenicienta, lobo, magia…",
   "clear": "Borrar",
   "close": "Cerrar",
   "sideYears": "1844 a 1912",
@@ -709,7 +754,7 @@
   "allOption": "Todos",
   "searchFull": "Buscar también en el texto completo",
   "searchLoading": "Buscando…",
-  "searchKeysHint": "Prueba: lobo, Cenicienta, atu:510A, tag:animales, genero:poesia, ano:1889",
+  "searchKeysHint": "Escribe cualquier palabra: un título, un personaje, un lugar. O elige un filtro abajo.",
   "chAnimal": "Cuentos de animales",
   "chMagic": "Cuentos de magia",
   "chReligious": "Cuentos religiosos",
@@ -748,7 +793,17 @@
   "tagReward": "tesoro",
   "tagFaith": "fe",
   "tagHumour": "humor",
-  "tagNature": "naturaleza"
+  "tagNature": "naturaleza",
+  "searchFilters": "Filtros",
+  "clearFilters": "Quitar filtros",
+  "searchSuggest": "Sin resultados exactos. ¿Querías decir:",
+  "readTale": "Leer el cuento",
+  "archiveSearchPh": "Filtrar los resúmenes…",
+  "chipCinderella": "Cenicienta",
+  "chipMagic": "magia",
+  "chipAnimals": "animales",
+  "chipPoetry": "poesía",
+  "chipWolf": "lobo"
  },
  "pt": {
   "skip": "Saltar para a área de leitura",
@@ -765,8 +820,8 @@
   "navGuide": "Guia de leitura",
   "sidebarTitle": "Todos os contos",
   "sidebarNote": "Vinte e cinco livros em dois grupos. Toque no título de um livro para abrir a sua página. Use + para ver todos os contos.",
-  "searchLabel": "Pesquisar contos nas seis línguas",
-  "searchPh": "Cinderella, Cenerentola, Cendrillon",
+  "searchLabel": "Pesquisar um conto",
+  "searchPh": "Experimente: Cinderela, lobo, magia…",
   "clear": "Limpar",
   "close": "Fechar",
   "sideYears": "1844 a 1912",
@@ -847,7 +902,7 @@
   "allOption": "Todos",
   "searchFull": "Pesquisar também no texto completo",
   "searchLoading": "A pesquisar…",
-  "searchKeysHint": "Experimente: lobo, Cinderela, atu:510A, tag:animais, genero:poesia, ano:1889",
+  "searchKeysHint": "Escreva qualquer palavra: um título, uma personagem, um lugar. Ou escolha um filtro abaixo.",
   "chAnimal": "Contos de animais",
   "chMagic": "Contos de magia",
   "chReligious": "Contos religiosos",
@@ -886,7 +941,17 @@
   "tagReward": "tesouro",
   "tagFaith": "fé",
   "tagHumour": "humor",
-  "tagNature": "natureza"
+  "tagNature": "natureza",
+  "searchFilters": "Filtros",
+  "clearFilters": "Remover filtros",
+  "searchSuggest": "Sem resultado exato. Queria dizer:",
+  "readTale": "Ler o conto",
+  "archiveSearchPh": "Filtrar os resumos…",
+  "chipCinderella": "Cinderela",
+  "chipMagic": "magia",
+  "chipAnimals": "animais",
+  "chipPoetry": "poesia",
+  "chipWolf": "lobo"
  }
 };
 
@@ -938,6 +1003,8 @@
       if (isTop) btn.setAttribute("aria-pressed", btn.getAttribute("data-lang-choice") === state.lang ? "true" : "false");
     });
     if (searchInput) searchInput.placeholder = t("searchPh");
+    populateSearchFilters();
+    renderSearchChips();
     document.title = t("brand") + ". " + (STR[state.lang].docSub || STR.en.docSub || "");
     var picker = document.querySelector(".bg-picker");
     if (picker) picker.setAttribute("aria-label", t("bgLabel"));
@@ -1084,6 +1151,7 @@
   var auxPromise = null;
   var searchSeq = 0;
   var shardCache = {};
+  var metaVocab = null;
   var FIELD_ALIASES = {
     atu: "atu", tipo: "atu", type: "atu", typ: "atu",
     cap: "chapter", capitolo: "chapter", chapter: "chapter", chapitre: "chapter", kapitel: "chapter", capitulo: "chapter", "capítulo": "chapter",
@@ -1165,6 +1233,33 @@
     return parts.join(" ");
   }
 
+  function populateSearchFilters() {
+    if (!searchBook || !searchGenre || !searchChapter) return;
+    var allOpt = '<option value="">' + esc(t("allOption")) + '</option>';
+    searchBook.innerHTML = allOpt + sortedBooks().map(function (b) {
+      return '<option value="' + esc(b.id) + '"' + (state.search.book === b.id ? " selected" : "") + '>' + esc(b.title[state.lang] || b.title.en) + '</option>';
+    }).join("");
+    searchGenre.innerHTML = allOpt + ["fairytale","animaltale","poetry","truestory","animalstory","romance","princestale","herolegend","saintlegend","strangestory","mixedstory"].map(function (g) {
+      return '<option value="' + esc(g) + '"' + (state.search.genre === g ? " selected" : "") + '>' + esc(keyLabel("genre", g)) + '</option>';
+    }).join("");
+    searchChapter.innerHTML = allOpt + ["animal","magic","religious","realistic","ogre","anecdote","formula"].map(function (c) {
+      return '<option value="' + esc(c) + '"' + (state.search.chapter === c ? " selected" : "") + '>' + esc(keyLabel("ch", c)) + '</option>';
+    }).join("");
+  }
+  function renderSearchChips() {
+    if (!searchChips) return;
+    var keys = ["chipCinderella","chipMagic","chipAnimals","chipPoetry","chipWolf"];
+    searchChips.innerHTML = keys.map(function (k) {
+      return '<button type="button" class="search-chip" data-search-chip="' + esc(t(k)) + '">' + esc(t(k)) + '</button>';
+    }).join("");
+  }
+  function resetSearchFilters() {
+    state.search.book = ""; state.search.genre = ""; state.search.chapter = "";
+    if (searchBook) searchBook.value = "";
+    if (searchGenre) searchGenre.value = "";
+    if (searchChapter) searchChapter.value = "";
+  }
+
   function loadAux() {
     if (window.TALES_SUMMARIES && window.TALES_CLASSIFICATION) { buildSearchDocs(); return Promise.resolve(); }
     if (auxPromise) return auxPromise;
@@ -1242,6 +1337,47 @@
         searchDocs.push({ idx: searchDocs.length, book: book, story: story, key: key, cls: cls, sm: sm, fields: fields });
       });
     });
+    if (!metaVocab) {
+      var vs = {};
+      searchDocs.forEach(function (doc) {
+        Object.keys(doc.fields).forEach(function (fk) {
+          doc.fields[fk].split(" ").forEach(function (w) { if (w.length >= 4 && w.length <= 18) vs[w] = true; });
+        });
+      });
+      metaVocab = Object.keys(vs);
+    }
+  }
+  function editDistanceAtMost(a, b, max) {
+    if (Math.abs(a.length - b.length) > max) return max + 1;
+    var prev = [], cur = [], i, j;
+    for (j = 0; j <= b.length; j++) prev[j] = j;
+    for (i = 1; i <= a.length; i++) {
+      cur[0] = i;
+      var rowMin = cur[0];
+      for (j = 1; j <= b.length; j++) {
+        var cost = a.charAt(i - 1) === b.charAt(j - 1) ? 0 : 1;
+        cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + cost);
+        if (cur[j] < rowMin) rowMin = cur[j];
+      }
+      if (rowMin > max) return max + 1;
+      prev = cur.slice();
+    }
+    return prev[b.length];
+  }
+  function suggestWords(term) {
+    if (!term || term.indexOf(" ") !== -1 || term.length < 4 || !metaVocab) return [];
+    var maxD = term.length >= 8 ? 2 : 1;
+    var out = [];
+    metaVocab.forEach(function (w) {
+      if (Math.abs(w.length - term.length) > maxD) return;
+      if (maxD === 1 && w.charAt(0) !== term.charAt(0)) return;
+      var d = editDistanceAtMost(term, w, maxD);
+      if (d <= maxD) out.push([d, w]);
+    });
+    out.sort(function (x, y) { return (x[0] - y[0]) || x[1].localeCompare(y[1]); });
+    var seen = {}, res = [];
+    out.forEach(function (x) { if (!seen[x[1]]) { seen[x[1]] = true; res.push(x[1]); } });
+    return res.slice(0, 5);
   }
   function parseSearchQuery(raw) {
     var tokens = String(raw || "").match(/[^\s"]+:"[^"]*"|"[^"]*"|\S+/g) || [];
@@ -1334,7 +1470,8 @@
   function renderSearchResults() {
     if (!searchInput || !searchResults) return;
     var raw = searchInput.value;
-    if (!raw.trim()) {
+    var hasFilters = !!(state.search.book || state.search.genre || state.search.chapter);
+    if (!raw.trim() && !hasFilters) {
       searchResults.hidden = true;
       searchResults.innerHTML = "";
       if (sidebarNav) sidebarNav.hidden = false;
@@ -1360,6 +1497,9 @@
         var hits = [];
         searchDocs.forEach(function (doc) {
           var ok = true;
+          if (state.search.book && doc.book.id !== state.search.book) return;
+          if (state.search.chapter && (doc.cls.chapter || "") !== state.search.chapter) return;
+          if (state.search.genre && (doc.cls.genre || "") !== state.search.genre) return;
           var filterKeys = Object.keys(p.filters);
           for (var fi = 0; fi < filterKeys.length && ok; fi++) {
             var fk = filterKeys[fi];
@@ -1400,8 +1540,22 @@
           hits.push({ doc: doc, score: score });
         });
         hits.sort(function (a, b) { return (b.score - a.score) || (a.doc.idx - b.doc.idx); });
-        var html = '<p class="search-count">' + hits.length + ' ' + esc(t("results")) + '</p>';
-        if (hits.length === 0) html += '<p class="noResults empty-note">' + esc(t("noResults")) + '</p>';
+        var html = '<p class="search-count" role="status">' + hits.length + ' ' + esc(t("results")) + '</p>';
+        if (hits.length === 0) {
+          html += '<div class="noResults empty-note"><p>' + esc(t("noResults")) + '</p>';
+          if (hasFilters) html += '<p><button type="button" class="search-chip" data-clear-filters>' + esc(t("clearFilters")) + '</button></p>';
+          if (p.free.length) {
+            var sugg = suggestWords(p.free[0]);
+            if (sugg.length) {
+              html += '<p class="search-suggest-label">' + esc(t("searchSuggest")) + '</p><div class="search-chips">';
+              sugg.forEach(function (word) {
+                html += '<button type="button" class="search-chip" data-search-suggest="' + esc(word) + '">' + esc(word) + '</button>';
+              });
+              html += '</div>';
+            }
+          }
+          html += '</div>';
+        }
         hits.slice(0, 60).forEach(function (hit) {
           var doc = hit.doc;
           var sm = summaryFor(doc.book.id, doc.story.slug);
@@ -1411,6 +1565,7 @@
             + '<span class="r-other" lang="' + otherLang() + '">' + esc(peerStoryTitle(doc.story)) + '</span>'
             + (sm.text ? '<span class="r-summary"' + (sm.lang !== state.lang ? ' lang="' + sm.lang + '"' : '') + '>' + esc(sm.text) + '</span>' : '')
             + '<span class="r-badges">' + classBadgesHtml(doc.cls, false) + '</span>'
+            + '<span class="r-action">' + esc(doc.book.pdf ? t("openPdf") : t("readTale")) + ' <span aria-hidden="true">→</span></span>'
             + '</button>';
         });
         if (hits.length > 60) html += '<p class="search-count">' + esc(t("searchHint")) + '</p>';
@@ -1458,6 +1613,12 @@
       if (f.book && doc.book.id !== f.book) return false;
       if (f.chapter && (doc.cls.chapter || "") !== f.chapter) return false;
       if (f.genre && (doc.cls.genre || "") !== f.genre) return false;
+      if (f.q && normalize(f.q)) {
+        var qterms = normalize(f.q).split(/\s+/).filter(Boolean);
+        for (var i = 0; i < qterms.length; i++) {
+          if (doc.fields.all.indexOf(qterms[i]) === -1) return false;
+        }
+      }
       return true;
     });
   }
@@ -1479,6 +1640,7 @@
         + '<p class="archive-actions"><a class="archive-link" ' + resultTarget(doc) + '>' + esc(t("openBook")) + '</a></p>'
         + '</article>';
     });
+    if (!docs.length) html = '<p class="empty-note">' + esc(t("noResults")) + '</p>';
     grid.innerHTML = html;
   }
   function renderSummaries() {
@@ -1504,6 +1666,8 @@
       }).join("");
       view.innerHTML = '<div class="page-archive"><section class="hero opens"><h1>' + esc(t("summariesHead")) + '</h1>'
         + '<p class="standfirst">' + esc(t("summariesStand")) + '</p></section>'
+        + '<div class="archive-search-row"><label for="archiveSearch">' + esc(t("searchLabel")) + '</label>'
+        + '<input id="archiveSearch" type="search" autocomplete="off" spellcheck="false" placeholder="' + esc(t("archiveSearchPh")) + '" value="' + esc(state.archive.q || "") + '"></div>'
         + '<div class="archive-filters">'
         + '<label>' + esc(t("filterBook")) + '<select id="archiveBook">' + bookOptions + '</select></label>'
         + '<label>' + esc(t("filterChapter")) + '<select id="archiveChapter">' + chapterOptions + '</select></label>'
@@ -2744,6 +2908,26 @@
         applyFontSize();
         return;
       }
+      var chip = event.target.closest("[data-search-chip]");
+      if (chip) {
+        resetSearchFilters();
+        searchInput.value = chip.getAttribute("data-search-chip");
+        searchInput.dispatchEvent(new Event("input"));
+        searchInput.focus();
+        return;
+      }
+      var sugg = event.target.closest("[data-search-suggest]");
+      if (sugg) {
+        searchInput.value = sugg.getAttribute("data-search-suggest");
+        searchInput.dispatchEvent(new Event("input"));
+        searchInput.focus();
+        return;
+      }
+      if (event.target.closest("[data-clear-filters]")) {
+        resetSearchFilters();
+        loadAux().then(renderSearchResults);
+        return;
+      }
       var result = event.target.closest("[data-result-book]");
       if (result) {
         var rbid = result.getAttribute("data-result-book");
@@ -2795,6 +2979,12 @@
         }
         return;
       }
+      if (event.key === "Escape" && event.target === searchInput) {
+        searchInput.value = "";
+        resetSearchFilters();
+        renderSearchResults();
+        return;
+      }
       if (event.key === "Escape") {
         if (!lightbox.hidden) closeLightbox();
         else if (document.body.classList.contains("sidebar-open")) closeSidebar();
@@ -2816,12 +3006,21 @@
     }
     if (searchFull) searchFull.addEventListener("change", function () { loadAux().then(renderSearchResults); });
     document.addEventListener("change", function (event) {
-      if (event.target && event.target.id === "archiveBook") { state.archive.book = event.target.value; updateArchiveGrid(); }
-      else if (event.target && event.target.id === "archiveChapter") { state.archive.chapter = event.target.value; updateArchiveGrid(); }
-      else if (event.target && event.target.id === "archiveGenre") { state.archive.genre = event.target.value; updateArchiveGrid(); }
+      var el = event.target;
+      if (!el) return;
+      if (el.id === "archiveBook") { state.archive.book = el.value; updateArchiveGrid(); }
+      else if (el.id === "archiveChapter") { state.archive.chapter = el.value; updateArchiveGrid(); }
+      else if (el.id === "archiveGenre") { state.archive.genre = el.value; updateArchiveGrid(); }
+      else if (el.id === "searchBook") { state.search.book = el.value; loadAux().then(renderSearchResults); }
+      else if (el.id === "searchGenre") { state.search.genre = el.value; loadAux().then(renderSearchResults); }
+      else if (el.id === "searchChapter") { state.search.chapter = el.value; loadAux().then(renderSearchResults); }
+    });
+    document.addEventListener("input", function (event) {
+      if (event.target && event.target.id === "archiveSearch") { state.archive.q = event.target.value; updateArchiveGrid(); }
     });
     if (searchClear) searchClear.addEventListener("click", function () {
       searchInput.value = "";
+      resetSearchFilters();
       renderSearchResults();
       searchInput.focus();
     });

@@ -45,11 +45,20 @@
           <input id="taleSearch" type="search" autocomplete="off" spellcheck="false" placeholder="Cinderella, Cenerentola">
           <button type="button" class="btn btn--secondary btn--small" id="searchClear" hidden data-i18n="clear">Clear</button>
         </div>
+        <p class="search-keys-hint" data-i18n="searchKeysHint">Type any word: a title, a character, a place. Or pick a filter below.</p>
+        <div class="search-chips" id="searchChips" aria-label="Search examples"></div>
         <label class="search-toggle"><input type="checkbox" id="searchFull"> <span data-i18n="searchFull">Search the full texts too</span></label>
-        <p class="search-keys-hint" data-i18n="searchKeysHint">Try: lupo, Cenerentola, atu:510A, tag:animali, genere:poesia, anno:1889</p>
+        <details class="search-filters" id="searchFiltersBox">
+          <summary data-i18n="searchFilters">Filters</summary>
+          <div class="search-filter-grid">
+            <label><span data-i18n="filterBook">Book</span><select id="searchBook"></select></label>
+            <label><span data-i18n="filterGenre">Genre</span><select id="searchGenre"></select></label>
+            <label><span data-i18n="filterChapter">ATU chapter</span><select id="searchChapter"></select></label>
+          </div>
+        </details>
       </div>
     </div>
-    <div class="search-results" id="searchResults" hidden></div>
+    <div class="search-results" id="searchResults" aria-live="polite" hidden></div>
     <div id="sidebarNav">
       <nav class="side-links" aria-label="Sections">
         <a href="#/" data-nav="home"><span data-i18n="navHome">Books</span><span aria-hidden="true">25</span></a>
