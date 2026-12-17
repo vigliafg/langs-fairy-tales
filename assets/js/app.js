@@ -60,7 +60,7 @@
 
   var STR = {
  "en": {
-  "docSub": "Andrew Lang in six languages",
+  "docSub": "Andrew Lang and Beyond Lang in six languages",
   "skip": "Skip to reading area",
   "contents": "Contents",
   "brand": "Lang’s Fairy Tales",
@@ -69,7 +69,7 @@
   "bgSepia": "Sepia paper",
   "bgSage": "Sage paper",
   "bgNotte": "Night background",
-  "brandSub": "Andrew Lang, in six languages",
+  "brandSub": "Andrew Lang and Beyond Lang, in six languages",
   "navHome": "Books",
   "navLang": "Lang and his times",
   "navBeyond": "Beyond Lang",
@@ -77,11 +77,21 @@
   "beyondShelfHead": "The collections",
   "beyondStand": "Nineteen collections of fairy tales and legends from beyond Andrew Lang’s coloured books: from China, Korea and Japan to Finland, Denmark, West Africa, the Philippines, Turkey, Tibet, Latin America, Australia and Romania, in six languages.",
   "beyondNote": "Collections outside Lang’s twenty-five books. The sidebar shows only this section.",
-  "beyondText": "Nineteen public-domain collections published between 1896 and 1925, translated into English, Italian, French, German, Spanish and Portuguese. Each tale opens in the same reader and can be searched with the rest of the library.",
+  "beyondText": "Nineteen public-domain collections and 744 tales, from China and Korea to Finland, Denmark, West Africa, the Philippines, Turkey, Tibet, Latin America, Australia and Romania — all read in six languages.",
   "beyondBack": "Back to Lang’s Fairy Tales",
+  "beyondPresentHead": "About this section",
+  "beyondPresentP1": "Beyond Lang is a shelf of its own: nineteen public-domain collections of fairy tales and legends that stand outside Andrew Lang’s twenty-five books. They are not retellings of Lang, but independent collections published between 1896 and 1925, chosen because they extend the map of the coloured fairy books towards China, Korea, Japan, the Philippines, the Jewish tradition, Turkey, Tibet, Mexico and Peru, Australia, Romania, Finland, Denmark and West Africa.",
+  "beyondPresentP2": "The section holds 744 tales. Every tale is available in all six languages of the site — English, Italian, French, German, Spanish and Portuguese — with the same reader, the same typographic controls, summaries, ATU classification where known, and the same search index as the Lang library. Each collection has its own book page, cover and contents; the sidebar on these pages shows only Beyond Lang titles, so the new shelf can be read on its own.",
+  "beyondPresentP3": "The English texts come from Project Gutenberg, Wikisource, the Internet Archive and the Internet Sacred Text Archive; they are public domain. The translations were prepared for this site. Use the Search page to search the whole library, or open one of the collections below and begin reading.",
+  "beyondStatCollections": "collections",
+  "beyondStatTales": "tales",
+  "beyondStatLanguages": "languages",
+  "beyondStatYears": "publication years",
+  "beyondCredit": "Beyond Lang · public-domain collections, translated for this site in six languages.",
+
   "navGuide": "Reading guide",
   "sidebarTitle": "All the tales",
-  "sidebarNote": "Twenty-five books in two groups. Tap a book title to open its page. Use + to see every tale.",
+  "sidebarNote": "Andrew Lang's twenty-five books in two groups. Tap a book title to open its page. Use + to see every tale.",
   "searchLabel": "Search for a tale",
   "searchPh": "Try: Cinderella, wolf, magic…",
   "clear": "Clear",
@@ -140,7 +150,7 @@
   "coverHead": "The covers",
   "coverText": "The Lang books show their early covers or title pages, scanned from Longmans editions; the Beyond Lang volumes carry new covers made for this section. Most Lang volumes also include Henry J. Ford's interior illustrations.",
   "sourceTitle": "Sources and credits",
-  "sourceText": "English texts and illustrations come from Project Gutenberg eBooks of the Longmans editions. Covers and title pages are scans of early Longmans editions from Project Gutenberg and the Internet Archive. The Italian, French, German, Spanish and Portuguese texts are the companion translations prepared for this collection. Book years are first publication years.",
+  "sourceText": "The Lang books come from Project Gutenberg eBooks of the Longmans editions, with covers and title pages scanned from early Longmans editions; their Italian, French, German, Spanish and Portuguese texts are companion translations prepared for this site. The Beyond Lang collections come from Project Gutenberg, Wikisource, the Internet Archive and the Internet Sacred Text Archive; their English texts are public domain and their translations were prepared for this site. Book years are first publication years.",
   "langCredit": "Edited by Andrew Lang, with much of the translation and adaptation credited in his prefaces to Leonora Blanche Lang.",
   "openBook": "Open",
   "year": "Year",
@@ -225,7 +235,7 @@
   "searchPageHint": "Type any word: a title, a character, a place. The filters below work even without typing."
  },
  "it": {
-  "docSub": "Andrew Lang in sei lingue",
+  "docSub": "Andrew Lang e Beyond Lang in sei lingue",
   "skip": "Vai alla zona di lettura",
   "contents": "Indice",
   "brand": "Lang’s Fairy Tales",
@@ -234,7 +244,7 @@
   "bgSepia": "Carta seppia",
   "bgSage": "Carta salvia",
   "bgNotte": "Sfondo notte",
-  "brandSub": "Andrew Lang, in sei lingue",
+  "brandSub": "Andrew Lang e Beyond Lang, in sei lingue",
   "navHome": "Libri",
   "navLang": "Lang e i suoi tempi",
   "navBeyond": "Beyond Lang",
@@ -242,11 +252,21 @@
   "beyondShelfHead": "Le raccolte",
   "beyondStand": "Diciannove raccolte di fiabe e leggende fuori dai libri colorati di Andrew Lang: dalla Cina alla Corea e al Giappone, dalla Finlandia alla Danimarca, dall’Africa occidentale alle Filippine, dalla Turchia al Tibet, dall’America latina all’Australia e alla Romania, in sei lingue.",
   "beyondNote": "Raccolte esterne ai venticinque libri di Lang. La barra laterale mostra solo questa sezione.",
-  "beyondText": "Diciannove raccolte di pubblico dominio pubblicate tra il 1896 e il 1925, tradotte in inglese, italiano, francese, tedesco, spagnolo e portoghese. Ogni fiaba si apre nello stesso lettore ed è cercabile insieme al resto della biblioteca.",
+  "beyondText": "Diciannove raccolte di pubblico dominio e 744 fiabe, dalla Cina alla Corea, dalla Finlandia alla Danimarca, dall’Africa occidentale alle Filippine, dalla Turchia al Tibet, dall’America latina all’Australia e alla Romania — tutte da leggere in sei lingue.",
   "beyondBack": "Torna a Lang’s Fairy Tales",
+  "beyondPresentHead": "La sezione",
+  "beyondPresentP1": "Beyond Lang è uno scaffale a sé: diciannove raccolte di fiabe e leggende di pubblico dominio che stanno fuori dai venticinque libri di Andrew Lang. Non sono riscritture di Lang, ma raccolte indipendenti pubblicate tra il 1896 e il 1925, scelte per allargare la mappa dei libri colorati verso Cina, Corea, Giappone, Filippine, tradizione ebraica, Turchia, Tibet, Messico e Perù, Australia, Romania, Finlandia, Danimarca e Africa occidentale.",
+  "beyondPresentP2": "La sezione raccoglie 744 fiabe. Ogni fiaba è disponibile in tutte e sei le lingue del sito — inglese, italiano, francese, tedesco, spagnolo e portoghese — con lo stesso lettore, gli stessi controlli tipografici, sommari, classificazione ATU dove nota e lo stesso indice di ricerca della biblioteca Lang. Ogni raccolta ha la propria pagina, copertina e indice; la barra laterale di queste pagine mostra solo i titoli Beyond Lang, così il nuovo scaffale si può leggere da solo.",
+  "beyondPresentP3": "I testi inglesi provengono da Project Gutenberg, Wikisource, Internet Archive e Internet Sacred Text Archive; sono di pubblico dominio. Le traduzioni sono state preparate per questo sito. Usa la pagina Cerca per cercare in tutta la biblioteca, oppure apri una delle raccolte qui sotto e comincia a leggere.",
+  "beyondStatCollections": "raccolte",
+  "beyondStatTales": "fiabe",
+  "beyondStatLanguages": "lingue",
+  "beyondStatYears": "anni di pubblicazione",
+  "beyondCredit": "Beyond Lang · raccolte di pubblico dominio, tradotte per questo sito in sei lingue.",
+
   "navGuide": "Guida alla lettura",
   "sidebarTitle": "Tutte le fiabe",
-  "sidebarNote": "Venticinque libri in due gruppi. Tocca il titolo di un libro per aprire la sua pagina. Usa + per vedere tutte le fiabe.",
+  "sidebarNote": "I venticinque libri di Andrew Lang in due gruppi. Tocca il titolo di un libro per aprire la sua pagina. Usa + per vedere tutte le fiabe.",
   "searchLabel": "Cerca una fiaba",
   "searchPh": "Prova: Cenerentola, lupo, magia…",
   "clear": "Pulisci",
@@ -305,7 +325,7 @@
   "coverHead": "Le copertine",
   "coverText": "I libri di Lang mostrano le loro antiche copertine o pagine del titolo, scansionate da edizioni Longmans; i volumi Beyond Lang hanno nuove copertine create per questa sezione. La maggior parte dei volumi di Lang include anche le illustrazioni interne di Henry J. Ford.",
   "sourceTitle": "Fonti e crediti",
-  "sourceText": "I testi inglesi e le illustrazioni vengono dagli eBook del Progetto Gutenberg delle edizioni Longmans. Copertine e pagine del titolo sono scansioni di edizioni Longmans antiche dal Progetto Gutenberg e dall'Internet Archive. I testi italiani, francesi, tedeschi, spagnoli e portoghesi sono le traduzioni compagne preparate per questa raccolta. Gli anni indicati sono gli anni di prima pubblicazione.",
+  "sourceText": "I libri di Lang vengono dagli eBook del Progetto Gutenberg delle edizioni Longmans, con copertine e pagine del titolo scansionate da antiche edizioni Longmans; i testi italiani, francesi, tedeschi, spagnoli e portoghesi sono traduzioni compagne preparate per questo sito. Le raccolte Beyond Lang provengono da Project Gutenberg, Wikisource, Internet Archive e Internet Sacred Text Archive; i testi inglesi sono di pubblico dominio e le traduzioni sono state preparate per questo sito. Gli anni indicati sono gli anni di prima pubblicazione.",
   "langCredit": "Curati da Andrew Lang, con gran parte della traduzione e dell'adattamento accreditata nelle sue prefazioni a Leonora Blanche Lang.",
   "openBook": "Apri",
   "year": "Anno",
@@ -398,7 +418,7 @@
   "bgSepia": "Papier sépia",
   "bgSage": "Papier sauge",
   "bgNotte": "Fond nuit",
-  "brandSub": "Andrew Lang, en six langues",
+  "brandSub": "Andrew Lang et Beyond Lang, en six langues",
   "navHome": "Livres",
   "navLang": "Lang et son époque",
   "navBeyond": "Beyond Lang",
@@ -406,11 +426,21 @@
   "beyondShelfHead": "Les recueils",
   "beyondStand": "Dix-neuf recueils de contes et de légendes hors des livres colorés d’Andrew Lang : de la Chine, de la Corée et du Japon à la Finlande, au Danemark, à l’Afrique de l’Ouest, aux Philippines, à la Turquie, au Tibet, à l’Amérique latine, à l’Australie et à la Roumanie, en six langues.",
   "beyondNote": "Recueils extérieurs aux vingt-cinq livres de Lang. La barre latérale n’affiche que cette section.",
-  "beyondText": "Dix-neuf recueils du domaine public publiés entre 1896 et 1925, traduits en anglais, italien, français, allemand, espagnol et portugais. Chaque conte s’ouvre dans le même lecteur et se recherche avec le reste de la bibliothèque.",
+  "beyondText": "Dix-neuf recueils du domaine public et 744 contes, de la Chine à la Corée, de la Finlande au Danemark, de l’Afrique de l’Ouest aux Philippines, de la Turquie au Tibet, de l’Amérique latine à l’Australie et à la Roumanie — à lire en six langues.",
   "beyondBack": "Retour à Lang’s Fairy Tales",
+  "beyondPresentHead": "La section",
+  "beyondPresentP1": "Beyond Lang est une étagère à part : dix-neuf recueils de contes et de légendes du domaine public qui se situent hors des vingt-cinq livres d’Andrew Lang. Ce ne sont pas des réécritures de Lang, mais des recueils indépendants publiés entre 1896 et 1925, choisis pour élargir la carte des livres colorés vers la Chine, la Corée, le Japon, les Philippines, la tradition juive, la Turquie, le Tibet, le Mexique et le Pérou, l’Australie, la Roumanie, la Finlande, le Danemark et l’Afrique de l’Ouest.",
+  "beyondPresentP2": "La section réunit 744 contes. Chaque conte est disponible dans les six langues du site — anglais, italien, français, allemand, espagnol et portugais — avec le même lecteur, les mêmes réglages typographiques, des résumés, la classification ATU lorsqu’elle est connue et le même index de recherche que la bibliothèque Lang. Chaque recueil a sa propre page, sa couverture et son sommaire ; la barre latérale de ces pages n’affiche que les titres Beyond Lang, afin que cette nouvelle étagère puisse se lire seule.",
+  "beyondPresentP3": "Les textes anglais proviennent de Project Gutenberg, Wikisource, Internet Archive et Internet Sacred Text Archive ; ils sont du domaine public. Les traductions ont été préparées pour ce site. Utilisez la page Recherche pour chercher dans toute la bibliothèque, ou ouvrez l’un des recueils ci-dessous pour commencer.",
+  "beyondStatCollections": "recueils",
+  "beyondStatTales": "contes",
+  "beyondStatLanguages": "langues",
+  "beyondStatYears": "années de publication",
+  "beyondCredit": "Beyond Lang · recueils du domaine public, traduits pour ce site en six langues.",
+
   "navGuide": "Guide de lecture",
   "sidebarTitle": "Tous les contes",
-  "sidebarNote": "Vingt-cinq livres en deux groupes. Appuyez sur le titre d’un livre pour ouvrir sa page. Utilisez + pour voir chaque conte.",
+  "sidebarNote": "Les vingt-cinq livres d’Andrew Lang en deux groupes. Appuyez sur le titre d’un livre pour ouvrir sa page. Utilisez + pour voir chaque conte.",
   "searchLabel": "Chercher un conte",
   "searchPh": "Essayez : Cendrillon, loup, magie…",
   "clear": "Effacer",
@@ -469,13 +499,13 @@
   "coverHead": "Les couvertures",
   "coverText": "Les livres de Lang montrent leur couverture ou page de titre d’époque, numérisée d’après une édition Longmans ; les volumes Beyond Lang ont de nouvelles couvertures créées pour cette section. La plupart des volumes de Lang reprennent aussi les illustrations intérieures d’Henry J. Ford.",
   "sourceTitle": "Sources et crédits",
-  "sourceText": "Les textes et illustrations en anglais proviennent des eBooks Project Gutenberg des éditions Longmans. Les couvertures et pages de titre sont des reproductions d’anciennes éditions Longmans issues de Project Gutenberg et d’Internet Archive. Les textes italiens, français, allemands, espagnols et portugais sont les traductions d’accompagnement préparées pour cette collection. Les années des livres correspondent à leur première publication.",
+  "sourceText": "Les livres de Lang proviennent des eBooks Project Gutenberg des éditions Longmans, avec des couvertures et pages de titre numérisées d’anciennes éditions Longmans ; leurs textes italiens, français, allemands, espagnols et portugais sont des traductions d’accompagnement préparées pour ce site. Les recueils Beyond Lang proviennent de Project Gutenberg, Wikisource, Internet Archive et Internet Sacred Text Archive ; leurs textes anglais sont du domaine public et leurs traductions ont été préparées pour ce site. Les années des livres sont celles de leur première publication.",
   "langCredit": "Édité par Andrew Lang, une grande partie de la traduction et de l’adaptation étant attribuée dans ses préfaces à Leonora Blanche Lang.",
   "openBook": "Ouvrir",
   "year": "Année",
   "sourceEbook": "eBook Project Gutenberg",
   "inText": "Illustrations intérieures des textes de lecture",
-  "docSub": "Andrew Lang en six langues",
+  "docSub": "Andrew Lang et Beyond Lang en six langues",
   "navSummaries": "Résumés",
   "summariesHead": "L’archive des résumés",
   "summariesStand": "Chaque conte de la bibliothèque avec un court résumé de l’intrigue, sa langue, son type ATU lorsqu’il est connu, ses motifs et son origine.",
@@ -563,7 +593,7 @@
   "bgSepia": "Sepiapapier",
   "bgSage": "Salbeipapier",
   "bgNotte": "Nachthintergrund",
-  "brandSub": "Andrew Lang, in sechs Sprachen",
+  "brandSub": "Andrew Lang und Beyond Lang, in sechs Sprachen",
   "navHome": "Bücher",
   "navLang": "Lang und seine Zeit",
   "navBeyond": "Beyond Lang",
@@ -571,11 +601,21 @@
   "beyondShelfHead": "Die Sammlungen",
   "beyondStand": "Neunzehn Sammlungen von Märchen und Legenden jenseits von Andrew Langs bunten Büchern: von China, Korea und Japan bis Finnland, Dänemark, Westafrika, die Philippinen, die Türkei, Tibet, Lateinamerika, Australien und Rumänien, in sechs Sprachen.",
   "beyondNote": "Sammlungen außerhalb von Langs fünfundzwanzig Büchern. Die Seitenleiste zeigt nur diesen Abschnitt.",
-  "beyondText": "Neunzehn gemeinfreie Sammlungen aus den Jahren 1896 bis 1925, übersetzt ins Englische, Italienische, Französische, Deutsche, Spanische und Portugiesische. Jedes Märchen öffnet im selben Leser und ist mit der übrigen Bibliothek durchsuchbar.",
+  "beyondText": "Neunzehn gemeinfreie Sammlungen und 744 Märchen, von China und Korea bis Finnland und Dänemark, von Westafrika bis zu den Philippinen, von der Türkei bis Tibet, von Lateinamerika bis Australien und Rumänien — alle in sechs Sprachen zu lesen.",
   "beyondBack": "Zurück zu Lang’s Fairy Tales",
+  "beyondPresentHead": "Der Abschnitt",
+  "beyondPresentP1": "Beyond Lang ist ein eigenes Regal: neunzehn gemeinfreie Sammlungen von Märchen und Legenden außerhalb der fünfundzwanzig Bücher von Andrew Lang. Es sind keine Nacherzählungen Langs, sondern eigenständige Sammlungen aus den Jahren 1896 bis 1925, ausgewählt, um die Landkarte der bunten Märchenbücher nach China, Korea, Japan, auf die Philippinen, in die jüdische Tradition, in die Türkei, nach Tibet, Mexiko und Peru, Australien, Rumänien, Finnland, Dänemark und Westafrika zu erweitern.",
+  "beyondPresentP2": "Der Abschnitt versammelt 744 Märchen. Jedes Märchen ist in allen sechs Sprachen der Seite verfügbar — Englisch, Italienisch, Französisch, Deutsch, Spanisch und Portugiesisch — mit demselben Leser, denselben typografischen Steuerungen, Zusammenfassungen, ATU-Klassifikation, wo bekannt, und demselben Suchindex wie die Lang-Bibliothek. Jede Sammlung hat ihre eigene Buchseite, ihren Umschlag und ihr Inhaltsverzeichnis; die Seitenleiste auf diesen Seiten zeigt nur Beyond-Lang-Titel, sodass das neue Regal für sich gelesen werden kann.",
+  "beyondPresentP3": "Die englischen Texte stammen aus Project Gutenberg, Wikisource, dem Internet Archive und dem Internet Sacred Text Archive; sie sind gemeinfrei. Die Übersetzungen wurden für diese Seite erstellt. Nutzen Sie die Suchseite, um die ganze Bibliothek zu durchsuchen, oder öffnen Sie eine der Sammlungen unten und beginnen Sie zu lesen.",
+  "beyondStatCollections": "Sammlungen",
+  "beyondStatTales": "Märchen",
+  "beyondStatLanguages": "Sprachen",
+  "beyondStatYears": "Erscheinungsjahre",
+  "beyondCredit": "Beyond Lang · gemeinfreie Sammlungen, für diese Seite in sechs Sprachen übersetzt.",
+
   "navGuide": "Leseführer",
   "sidebarTitle": "Alle Märchen",
-  "sidebarNote": "Fünfundzwanzig Bücher in zwei Gruppen. Tippen Sie auf einen Buchtitel, um seine Seite zu öffnen. Nutzen Sie + , um jedes Märchen zu sehen.",
+  "sidebarNote": "Andrew Langs fünfundzwanzig Bücher in zwei Gruppen. Tippen Sie auf einen Buchtitel, um seine Seite zu öffnen. Nutzen Sie + , um jedes Märchen zu sehen.",
   "searchLabel": "Geschichte suchen",
   "searchPh": "Versuche: Aschenputtel, Wolf, Magie…",
   "clear": "Löschen",
@@ -634,13 +674,13 @@
   "coverHead": "Die Einbände",
   "coverText": "Die Lang-Bände zeigen ihre frühen Cover oder Titelseiten aus Longmans-Ausgaben; die Beyond-Lang-Bände tragen neue, für diesen Abschnitt gestaltete Cover. Die meisten Lang-Bände enthalten zudem die Innenillustrationen von Henry J. Ford.",
   "sourceTitle": "Quellen und Nachweise",
-  "sourceText": "Englische Texte und Illustrationen stammen aus Project Gutenberg eBooks der Longmans-Ausgaben. Umschläge und Titelseiten sind Scans früher Longmans-Ausgaben von Project Gutenberg und dem Internet Archive. Italienische, französische, deutsche, spanische und portugiesische Texte sind die für diese Sammlung erstellten Begleitübersetzungen. Die Buchjahre sind die Jahre der Erstveröffentlichung.",
+  "sourceText": "Die Lang-Bücher stammen aus Project-Gutenberg-eBooks der Longmans-Ausgaben, mit Umschlägen und Titelseiten aus Scans früher Longmans-Ausgaben; ihre italienischen, französischen, deutschen, spanischen und portugiesischen Texte sind für diese Seite erstellte Begleitübersetzungen. Die Beyond-Lang-Sammlungen stammen aus Project Gutenberg, Wikisource, dem Internet Archive und dem Internet Sacred Text Archive; ihre englischen Texte sind gemeinfrei, ihre Übersetzungen wurden für diese Seite erstellt. Die Buchjahre sind die Jahre der Erstveröffentlichung.",
   "langCredit": "Herausgegeben von Andrew Lang, wobei ein Großteil der Übersetzung und Bearbeitung in seinen Vorworten Leonora Blanche Lang zugeschrieben wird.",
   "openBook": "Öffnen",
   "year": "Jahr",
   "sourceEbook": "Project Gutenberg eBook",
   "inText": "Innenillustrationen in den Lesetexten",
-  "docSub": "Andrew Lang in sechs Sprachen",
+  "docSub": "Andrew Lang und Beyond Lang in sechs Sprachen",
   "navSummaries": "Zusammenfassungen",
   "summariesHead": "Das Zusammenfassungsarchiv",
   "summariesStand": "Jede Geschichte der Bibliothek mit einer kurzen Inhaltsangabe, ihrer Sprache, ihrem ATU-Typ, wo bekannt, ihren Motiven und ihrer Herkunft.",
@@ -728,7 +768,7 @@
   "bgSepia": "Papel sepia",
   "bgSage": "Papel salvia",
   "bgNotte": "Fondo nocturno",
-  "brandSub": "Andrew Lang, en seis idiomas",
+  "brandSub": "Andrew Lang y Beyond Lang, en seis idiomas",
   "navHome": "Libros",
   "navLang": "Lang y su época",
   "navBeyond": "Beyond Lang",
@@ -736,11 +776,21 @@
   "beyondShelfHead": "Las colecciones",
   "beyondStand": "Diecinueve colecciones de cuentos y leyendas fuera de los libros de colores de Andrew Lang: de China, Corea y Japón a Finlandia, Dinamarca, África occidental, Filipinas, Turquía, Tíbet, América latina, Australia y Rumanía, en seis lenguas.",
   "beyondNote": "Colecciones ajenas a los veinticinco libros de Lang. La barra lateral muestra solo esta sección.",
-  "beyondText": "Diecinueve colecciones de dominio público publicadas entre 1896 y 1925, traducidas al inglés, italiano, francés, alemán, español y portugués. Cada cuento se abre en el mismo lector y se puede buscar con el resto de la biblioteca.",
+  "beyondText": "Diecinueve colecciones de dominio público y 744 cuentos, de China y Corea a Finlandia y Dinamarca, de África occidental a Filipinas, de Turquía a Tíbet, de América latina a Australia y Rumanía — todos para leer en seis lenguas.",
   "beyondBack": "Volver a Lang’s Fairy Tales",
+  "beyondPresentHead": "La sección",
+  "beyondPresentP1": "Beyond Lang es una estantería propia: diecinueve colecciones de cuentos y leyendas de dominio público que quedan fuera de los veinticinco libros de Andrew Lang. No son recreaciones de Lang, sino colecciones independientes publicadas entre 1896 y 1925, elegidas para ampliar el mapa de los libros de colores hacia China, Corea, Japón, Filipinas, la tradición judía, Turquía, Tíbet, México y Perú, Australia, Rumanía, Finlandia, Dinamarca y África occidental.",
+  "beyondPresentP2": "La sección reúne 744 cuentos. Cada cuento está disponible en las seis lenguas del sitio —inglés, italiano, francés, alemán, español y portugués— con el mismo lector, los mismos controles tipográficos, resúmenes, clasificación ATU cuando se conoce y el mismo índice de búsqueda que la biblioteca Lang. Cada colección tiene su propia página, portada e índice; la barra lateral de estas páginas muestra solo los títulos de Beyond Lang, para que la nueva estantería pueda leerse por separado.",
+  "beyondPresentP3": "Los textos ingleses proceden de Project Gutenberg, Wikisource, Internet Archive e Internet Sacred Text Archive; son de dominio público. Las traducciones se prepararon para este sitio. Usa la página Buscar para buscar en toda la biblioteca, o abre una de las colecciones de abajo y empieza a leer.",
+  "beyondStatCollections": "colecciones",
+  "beyondStatTales": "cuentos",
+  "beyondStatLanguages": "lenguas",
+  "beyondStatYears": "años de publicación",
+  "beyondCredit": "Beyond Lang · colecciones de dominio público, traducidas para este sitio en seis lenguas.",
+
   "navGuide": "Guía de lectura",
   "sidebarTitle": "Todos los cuentos",
-  "sidebarNote": "Veinticinco libros en dos grupos. Pulsa el título de un libro para abrir su página. Usa + para ver todos los cuentos.",
+  "sidebarNote": "Los veinticinco libros de Andrew Lang en dos grupos. Pulsa el título de un libro para abrir su página. Usa + para ver todos los cuentos.",
   "searchLabel": "Buscar un cuento",
   "searchPh": "Prueba: Cenicienta, lobo, magia…",
   "clear": "Borrar",
@@ -799,13 +849,13 @@
   "coverHead": "Las portadas",
   "coverText": "Los libros de Lang muestran su portada o portadilla original, escaneada de una edición de Longmans; los volúmenes Beyond Lang llevan nuevas portadas creadas para esta sección. La mayoría de los volúmenes de Lang incluyen también las ilustraciones interiores de Henry J. Ford.",
   "sourceTitle": "Fuentes y créditos",
-  "sourceText": "Los textos e ilustraciones en inglés proceden de los eBooks de Project Gutenberg de las ediciones de Longmans. Las cubiertas y portadas son escaneos de ediciones antiguas de Longmans de Project Gutenberg y de Internet Archive. Los textos en italiano, francés, alemán, español y portugués son las traducciones complementarias preparadas para esta colección. Los años de los libros corresponden a la primera publicación.",
+  "sourceText": "Los libros de Lang proceden de los eBooks de Project Gutenberg de las ediciones de Longmans, con cubiertas y portadas escaneadas de antiguas ediciones de Longmans; sus textos en italiano, francés, alemán, español y portugués son traducciones complementarias preparadas para este sitio. Las colecciones Beyond Lang proceden de Project Gutenberg, Wikisource, Internet Archive e Internet Sacred Text Archive; sus textos ingleses son de dominio público y sus traducciones se prepararon para este sitio. Los años de los libros corresponden a su primera publicación.",
   "langCredit": "Editado por Andrew Lang, quien en sus prefacios atribuye gran parte de la traducción y la adaptación a Leonora Blanche Lang.",
   "openBook": "Abrir",
   "year": "Año",
   "sourceEbook": "Project Gutenberg eBook",
   "inText": "Ilustraciones interiores en los textos de lectura",
-  "docSub": "Andrew Lang en seis idiomas",
+  "docSub": "Andrew Lang y Beyond Lang en seis idiomas",
   "navSummaries": "Resúmenes",
   "summariesHead": "El archivo de resúmenes",
   "summariesStand": "Cada cuento de la biblioteca con un breve resumen de la trama, su lengua, su tipo ATU cuando se conoce, sus motivos y su origen.",
@@ -893,7 +943,7 @@
   "bgSepia": "Papel sépia",
   "bgSage": "Papel sálvia",
   "bgNotte": "Fundo noturno",
-  "brandSub": "Andrew Lang, em seis línguas",
+  "brandSub": "Andrew Lang e Beyond Lang, em seis línguas",
   "navHome": "Livros",
   "navLang": "Lang e o seu tempo",
   "navBeyond": "Beyond Lang",
@@ -901,11 +951,21 @@
   "beyondShelfHead": "As coleções",
   "beyondStand": "Dezanove coleções de contos e lendas fora dos livros coloridos de Andrew Lang: da China, da Coreia e do Japão à Finlândia, Dinamarca, África Ocidental, Filipinas, Turquia, Tibete, América Latina, Austrália e Roménia, em seis línguas.",
   "beyondNote": "Coleções exteriores aos vinte e cinco livros de Lang. A barra lateral mostra apenas esta secção.",
-  "beyondText": "Dezanove coleções do domínio público publicadas entre 1896 e 1925, traduzidas em inglês, italiano, francês, alemão, espanhol e português. Cada conto abre no mesmo leitor e pode ser pesquisado com o resto da biblioteca.",
+  "beyondText": "Dezanove coleções do domínio público e 744 contos, da China e da Coreia à Finlândia e à Dinamarca, da África Ocidental às Filipinas, da Turquia ao Tibete, da América Latina à Austrália e à Roménia — todos para ler em seis línguas.",
   "beyondBack": "Voltar a Lang’s Fairy Tales",
+  "beyondPresentHead": "A secção",
+  "beyondPresentP1": "Beyond Lang é uma estante à parte: dezanove coleções de contos e lendas do domínio público que ficam fora dos vinte e cinco livros de Andrew Lang. Não são recontos de Lang, mas coleções independentes publicadas entre 1896 e 1925, escolhidas para alargar o mapa dos livros coloridos à China, Coreia, Japão, Filipinas, tradição judaica, Turquia, Tibete, México e Peru, Austrália, Roménia, Finlândia, Dinamarca e África Ocidental.",
+  "beyondPresentP2": "A secção reúne 744 contos. Cada conto está disponível nas seis línguas do sítio — inglês, italiano, francês, alemão, espanhol e português — com o mesmo leitor, os mesmos controlos tipográficos, resumos, classificação ATU quando conhecida e o mesmo índice de pesquisa da biblioteca Lang. Cada coleção tem a sua própria página, capa e índice; a barra lateral destas páginas mostra apenas os títulos Beyond Lang, para que a nova estante possa ser lida por si só.",
+  "beyondPresentP3": "Os textos ingleses provêm do Project Gutenberg, Wikisource, Internet Archive e Internet Sacred Text Archive; são do domínio público. As traduções foram preparadas para este sítio. Use a página Pesquisar para pesquisar em toda a biblioteca, ou abra uma das coleções abaixo e comece a ler.",
+  "beyondStatCollections": "coleções",
+  "beyondStatTales": "contos",
+  "beyondStatLanguages": "línguas",
+  "beyondStatYears": "anos de publicação",
+  "beyondCredit": "Beyond Lang · coleções do domínio público, traduzidas para este sítio em seis línguas.",
+
   "navGuide": "Guia de leitura",
   "sidebarTitle": "Todos os contos",
-  "sidebarNote": "Vinte e cinco livros em dois grupos. Toque no título de um livro para abrir a sua página. Use + para ver todos os contos.",
+  "sidebarNote": "Os vinte e cinco livros de Andrew Lang em dois grupos. Toque no título de um livro para abrir a sua página. Use + para ver todos os contos.",
   "searchLabel": "Pesquisar um conto",
   "searchPh": "Experimente: Cinderela, lobo, magia…",
   "clear": "Limpar",
@@ -964,13 +1024,13 @@
   "coverHead": "As capas",
   "coverText": "Os livros de Lang mostram a sua capa ou página de rosto inicial, digitalizada a partir de uma edição da Longmans; os volumes Beyond Lang têm novas capas criadas para esta secção. A maioria dos volumes de Lang inclui também as ilustrações interiores de Henry J. Ford.",
   "sourceTitle": "Fontes e créditos",
-  "sourceText": "Os textos e ilustrações em inglês provêm dos eBooks do Project Gutenberg das edições Longmans. As capas e folhas de rosto são digitalizações de antigas edições Longmans do Project Gutenberg e do Internet Archive. Os textos italianos, franceses, alemães, espanhóis e portugueses são as traduções complementares preparadas para esta coleção. Os anos dos livros são os anos da primeira publicação.",
+  "sourceText": "Os livros de Lang provêm dos eBooks do Project Gutenberg das edições Longmans, com capas e folhas de rosto digitalizadas de antigas edições Longmans; os seus textos em italiano, francês, alemão, espanhol e português são traduções complementares preparadas para este sítio. As coleções Beyond Lang provêm do Project Gutenberg, Wikisource, Internet Archive e Internet Sacred Text Archive; os seus textos ingleses são do domínio público e as traduções foram preparadas para este sítio. Os anos indicados são os anos de primeira publicação.",
   "langCredit": "Editado por Andrew Lang, com grande parte da tradução e adaptação atribuída nos seus prefácios a Leonora Blanche Lang.",
   "openBook": "Abrir",
   "year": "Ano",
   "sourceEbook": "Project Gutenberg eBook",
   "inText": "Ilustrações interiores nos textos de leitura",
-  "docSub": "Andrew Lang em seis línguas",
+  "docSub": "Andrew Lang e Beyond Lang em seis línguas",
   "navSummaries": "Resumos",
   "summariesHead": "O arquivo de resumos",
   "summariesStand": "Cada conto da biblioteca com um breve resumo da trama, a sua língua, o seu tipo ATU quando conhecido, os seus motivos e a sua origem.",
@@ -1869,8 +1929,10 @@
   }
 
   function footerNote() {
+    var beyond = routeIsBeyond();
+    var second = beyond ? esc(t("beyondCredit")) : (esc(t("langCredit")) + '<br><span lang="en">Longmans, Green and Co.</span>');
     return '<div class="footer-note"><div><strong>' + esc(t("sourceTitle")) + '</strong><br>' + esc(t("sourceText")) + '</div>'
-      + '<div>' + esc(t("langCredit")) + '<br><span lang="en">Longmans, Green and Co.</span></div></div>';
+      + '<div>' + second + '</div></div>';
   }
 
   function coverImg(book, cls) {
@@ -1892,10 +1954,21 @@
 
   function renderBeyond() {
     var books = sectionBooks("beyond");
+    var tales = books.reduce(function (n, b) { return n + (b.storyCount || 0); }, 0);
+    var firstYear = books.length ? books[0].year : "";
+    var lastYear = books.length ? books[books.length - 1].year : "";
     var html = '<div class="page-home page-beyond"><section class="hero opens">'
       + '<h1>' + esc(t("beyondHead")) + '</h1>'
       + '<div class="hero-row"><p class="standfirst">' + esc(t("beyondStand")) + '</p></div>'
       + '</section>'
+      + '<section class="figures-band" aria-label="' + esc(t("beyondHead")) + '">'
+      + '<div class="figure-cell"><div class="figure-num">' + books.length + '</div><div class="figure-label">' + esc(t("beyondStatCollections")) + '</div></div>'
+      + '<div class="figure-cell"><div class="figure-num">' + fmtNum(tales) + '</div><div class="figure-label">' + esc(t("beyondStatTales")) + '</div></div>'
+      + '<div class="figure-cell"><div class="figure-num">6</div><div class="figure-label">' + esc(t("beyondStatLanguages")) + '</div></div>'
+      + '<div class="figure-cell"><div class="figure-num" style="font-size:clamp(1.9rem,2.4vw,2.7rem);line-height:1.15;padding-top:0.35rem">' + esc(firstYear + "–" + lastYear) + '</div><div class="figure-label">' + esc(t("beyondStatYears")) + '</div></div>'
+      + '</section>'
+      + '<section class="section-block beyond-present"><div class="section-head opens"><h2>' + esc(t("beyondPresentHead")) + '</h2></div>'
+      + '<div class="essay-body"><p>' + esc(t("beyondPresentP1")) + '</p><p>' + esc(t("beyondPresentP2")) + '</p><p>' + esc(t("beyondPresentP3")) + '</p></div></section>'
       + '<section class="section-block"><div class="section-head opens"><h2>' + esc(t("beyondShelfHead")) + '</h2><p>' + esc(t("beyondText")) + '</p></div><div class="book-index">';
     books.forEach(function (book) { html += bookRowHtml(book); });
     html += '</div></section>' + footerNote() + '</div>';
@@ -2107,7 +2180,7 @@
      "head": "Pictures, print and a wider shelf",
      "paras": [
       "The colour in the titles was first of all a bookseller's device, a way to name a growing series in a shop or a nursery. Henry Justice Ford became its defining illustrator, and his black and white plates give the Brown and Olive books on this site their interior pictures. Other hands share the earliest volumes. Colour plates, present from the Violet book onward in the printed series, belong to the physical books and are not reproduced inside the tales here, and this site shows cover and title page scans in their place, with the text illustrations of Brown and Olive inside the tales.",
-      "The shelf widened as it grew. The Blue volume leans on Perrault, the Grimms and Madame d'Aulnoy. Later volumes reach further: Japanese tales in the Pink book, African and Native American stories in the Brown and Orange books, and a long Hungarian and Polish strain in the Yellow book. Read in order, the thirteen colour books move from the nursery canon of Europe toward a world collection, told in the same even voice. Beside them stand twelve companion volumes, from The Blue Poetry Book of 1891 to The Strange Story Book of 1913, three of them preserved only as original scans; together they make the twenty-five books on this site, widening the shelf through poetry, true stories, animal stories, romance and hero tales."
+      "The shelf widened as it grew. The Blue volume leans on Perrault, the Grimms and Madame d'Aulnoy. Later volumes reach further: Japanese tales in the Pink book, African and Native American stories in the Brown and Orange books, and a long Hungarian and Polish strain in the Yellow book. Read in order, the thirteen colour books move from the nursery canon of Europe toward a world collection, told in the same even voice. Beside them stand twelve companion volumes, from The Blue Poetry Book of 1891 to The Strange Story Book of 1913, three of them preserved only as original scans; together they form the Lang library, the twenty-five books of the coloured and companion series, widening the shelf through poetry, true stories, animal stories, romance and hero tales. The Beyond Lang section adds nineteen more public-domain collections and 744 tales, with its own sidebar and the same six-language reader."
      ]
     },
     {
@@ -2177,7 +2250,7 @@
     {
      "head": "Finding a tale",
      "paras": [
-      "The sidebar lists all twenty-five books. Open a book and every tale in it appears in order, numbered as it stands in the book. Click a title and the tale opens in the area to the right of the sidebar. On a phone the sidebar becomes a drawer: use the Contents button at the top left, and it closes itself once you choose a tale.",
+      "The sidebar lists all twenty-five Lang books; the Beyond Lang section has its own separate sidebar with its nineteen collections. Open a book and every tale in it appears in order, numbered as it stands in the book. Click a title and the tale opens in the area to the right of the sidebar. On a phone the sidebar becomes a drawer: use the Contents button at the top left, and it closes itself once you choose a tale.",
       "The search box above the list searches tale titles and book titles in all six languages at once. Search for Cenerentola or Cinderella and the same tale answers. Accents do not matter, so Perche finds Perché."
      ],
      "list": [
@@ -2223,7 +2296,7 @@
     {
      "head": "Counts, grouping and small print",
      "paras": [
-      "This reader holds 952 entries: the 472 of the thirteen opening books, 381 in the nine Other Tales volumes, and 99 more in the three PDF volumes that close this section. That number is a reading count, not a claim about the printed contents pages. In the Project Gutenberg Yellow eBook, fourteen tales are printed under three headings with no separate heading anchor. They are separated here under their own titles, the Donkey Cabbage, the Wizard King and the rest, so that the sidebar promises no more than it can open.",
+      "This reader holds 1,696 entries: 952 in the Lang library — the 472 of the thirteen opening books, 381 in the nine Other Tales volumes and 99 more in the three PDF volumes that close this section — and 744 in the nineteen Beyond Lang collections. That number is a reading count, not a claim about the printed contents pages. In the Project Gutenberg Yellow eBook, fourteen tales are printed under three headings with no separate heading anchor. They are separated here under their own titles, the Donkey Cabbage, the Wizard King and the rest, so that the sidebar promises no more than it can open.",
       "In the Arabian Nights, the seven voyages of Sindbad keep their own entries, as they are printed. Two frame discussions, a preface and a contents list, stay out of the tale count. Texts come from Project Gutenberg eBooks. Covers and title pages are Internet Archive scans of early Longmans editions, except the Blue and Red covers preserved in their eBooks. The Italian, French, German, Spanish and Portuguese tales are the companion translations of the same English stories, tale for tale."
      ]
     }
@@ -2261,7 +2334,7 @@
      "head": "Immagini, stampa e uno scaffale più vasto",
      "paras": [
       "Il colore nei titoli fu prima di tutto uno strumento dei librai, un modo per nominare una serie crescente in un negozio o in una nursery. Henry Justice Ford ne divenne l'illustratore che definisce la serie, e le sue tavole in bianco e nero danno ai libri marrone e oliva di questo sito le loro immagini interne. Altre mani condividono i primissimi volumi. Le tavole a colori, presenti dal libro viola in avanti nella serie a stampa, appartengono ai volumi fisici e non sono riprodotte dentro le fiabe qui, e questo sito mostra scansioni di copertine e pagine del titolo al loro posto, con le illustrazioni nel testo di marrone e oliva dentro le fiabe.",
-      "Lo scaffale si allargò crescendo. Il volume blu si appoggia a Perrault, ai Grimm e a Madame d'Aulnoy. I volumi successivi arrivano più lontano: fiabe giapponesi nel libro rosa, storie africane e dei nativi americani nei libri marrone e arancione, e una lunga vena ungherese e polacca nel libro giallo. Letti in ordine, i tredici libri colorati si spostano dal canone europeo della nursery verso una raccolta mondiale, raccontata con la stessa voce piana. Accanto a loro stanno dodici volumi compagni, dal Libro delle poesie blu del 1891 al Libro delle storie strane del 1913, tre dei quali conservati solo come scansioni originali: insieme formano i venticinque libri di questo sito, allargando lo scaffale tra poesia, storie vere, storie di animali, romanzi e racconti di eroi."
+      "Lo scaffale si allargò crescendo. Il volume blu si appoggia a Perrault, ai Grimm e a Madame d'Aulnoy. I volumi successivi arrivano più lontano: fiabe giapponesi nel libro rosa, storie africane e dei nativi americani nei libri marrone e arancione, e una lunga vena ungherese e polacca nel libro giallo. Letti in ordine, i tredici libri colorati si spostano dal canone europeo della nursery verso una raccolta mondiale, raccontata con la stessa voce piana. Accanto a loro stanno dodici volumi compagni, dal Libro delle poesie blu del 1891 al Libro delle storie strane del 1913, tre dei quali conservati solo come scansioni originali: insieme formano la biblioteca Lang, i venticinque libri delle serie colorata e compagna, allargando lo scaffale tra poesia, storie vere, storie di animali, romanzi e racconti di eroi. La sezione Beyond Lang aggiunge altre diciannove raccolte di pubblico dominio e 744 fiabe, con una barra laterale propria e lo stesso lettore in sei lingue."
      ]
     },
     {
@@ -2331,7 +2404,7 @@
     {
      "head": "Trovare una fiaba",
      "paras": [
-      "La barra laterale elenca tutti i venticinque libri. Apri un libro e ogni fiaba appare in ordine, numerata come sta nel libro. Clicca un titolo e la fiaba si apre nella zona a destra della barra. Su un telefono la barra diventa un cassetto: usa il pulsante Indice in alto a sinistra, e il cassetto si chiude da solo quando scegli una fiaba.",
+      "La barra laterale elenca tutti i venticinque libri di Lang; la sezione Beyond Lang ha una barra laterale propria con le sue diciannove raccolte. Apri un libro e ogni fiaba appare in ordine, numerata come sta nel libro. Clicca un titolo e la fiaba si apre nella zona a destra della barra. Su un telefono la barra diventa un cassetto: usa il pulsante Indice in alto a sinistra, e il cassetto si chiude da solo quando scegli una fiaba.",
       "La casella di ricerca sopra l'elenco cerca i titoli delle fiabe e dei libri in tutte e sei le lingue insieme. Cerca Cenerentola o Cinderella e risponde la stessa fiaba. Gli accenti non contano, quindi Perche trova Perché."
      ],
      "list": [
@@ -2377,7 +2450,7 @@
     {
      "head": "Conteggi, raggruppamenti e caratteri piccoli",
      "paras": [
-      "Questo lettore contiene 952 voci: le 472 dei tredici libri iniziali, 381 nei nove volumi delle Altre storie e altre 99 nei tre volumi PDF che chiudono questa sezione. Quel numero è un conteggio di lettura, non una pretesa sugli indici a stampa. Nell'eBook giallo del Progetto Gutenberg, quattordici fiabe sono stampate sotto tre titoli senza un'ancora separata. Qui sono separate con i loro titoli, Il cavolo dell'asino, Il re mago e le altre, così che la barra laterale non prometta più di quanto possa aprire.",
+      "Questo lettore contiene 1.696 voci: 952 nella biblioteca Lang — le 472 dei tredici libri iniziali, 381 nei nove volumi delle Altre storie e 99 nei tre volumi PDF che chiudono questa sezione — e 744 nelle diciannove raccolte Beyond Lang. Quel numero è un conteggio di lettura, non una pretesa sugli indici a stampa. Nell'eBook giallo del Progetto Gutenberg, quattordici fiabe sono stampate sotto tre titoli senza un'ancora separata. Qui sono separate con i loro titoli, Il cavolo dell'asino, Il re mago e le altre, così che la barra laterale non prometta più di quanto possa aprire.",
       "Ne Le mille e una notte, i sette viaggi di Sindbad conservano le loro voci, come sono stampati. Una prefazione e un indice restano fuori dal conteggio delle fiabe. I testi vengono dagli eBook del Progetto Gutenberg. Copertine e pagine del titolo sono scansioni dell'Internet Archive di edizioni Longmans antiche, tranne le copertine blu e rossa conservate nei loro eBook. Le fiabe italiane, francesi, tedesche, spagnole e portoghesi sono le traduzioni compagne delle stesse storie inglesi, fiaba per fiaba."
      ]
     }
@@ -2415,7 +2488,7 @@
      "head": "Images, impression et une étagère élargie",
      "paras": [
       "La couleur des titres était d’abord un procédé de libraire, une façon de désigner une série en expansion dans une boutique ou une chambre d’enfant. Henry Justice Ford en est devenu l’illustrateur emblématique, et ses planches en noir et blanc fournissent à ce site les images intérieures des livres Brown et Olive. D’autres mains se partagent les premiers volumes. Les planches en couleur, présentes à partir du Violet book dans la série imprimée, appartiennent aux livres physiques et ne sont pas reproduites à l’intérieur des contes ici, et ce site montre à leur place des reproductions des couvertures et des pages de titre, avec les illustrations du texte de Brown et Olive à l’intérieur des contes.",
-      "L’étagère s’est élargie à mesure qu’elle s’étoffait. Le volume Blue s’appuie sur Perrault, les Grimm et Madame d’Aulnoy. Les volumes suivants vont plus loin : des contes japonais dans le Pink book, des récits africains et amérindiens dans les livres Brown et Orange, et une longue veine hongroise et polonaise dans le Yellow book. Lus dans l’ordre, les treize livres en couleurs passent du canon européen de la chambre d’enfant à une collection mondiale, racontée de la même voix égale. À côté d’eux se trouvent douze volumes complémentaires, du Blue Poetry Book de 1891 au Strange Story Book de 1913, dont trois ne subsistent que sous forme de numérisations originales : ensemble, ils forment les vingt-cinq livres de ce site, élargissant l’étagère à la poésie, aux histoires vraies, aux histoires d’animaux, aux romans et aux récits de héros."
+      "L’étagère s’est élargie à mesure qu’elle s’étoffait. Le volume Blue s’appuie sur Perrault, les Grimm et Madame d’Aulnoy. Les volumes suivants vont plus loin : des contes japonais dans le Pink book, des récits africains et amérindiens dans les livres Brown et Orange, et une longue veine hongroise et polonaise dans le Yellow book. Lus dans l’ordre, les treize livres en couleurs passent du canon européen de la chambre d’enfant à une collection mondiale, racontée de la même voix égale. À côté d’eux se trouvent douze volumes complémentaires, du Blue Poetry Book de 1891 au Strange Story Book de 1913, dont trois ne subsistent que sous forme de numérisations originales : ensemble, ils forment la bibliothèque Lang, les vingt-cinq livres des séries colorée et complémentaire, élargissant l’étagère à la poésie, aux histoires vraies, aux histoires d’animaux, aux romans et aux récits de héros. La section Beyond Lang ajoute dix-neuf autres recueils du domaine public et 744 contes, avec sa propre barre latérale et le même lecteur en six langues."
      ]
     },
     {
@@ -2485,7 +2558,7 @@
     {
      "head": "Trouver un conte",
      "paras": [
-      "La barre latérale énumère les vingt-cinq livres. Ouvrez un livre et tous les contes qu’il contient apparaissent dans l’ordre, numérotés tels qu’ils figurent dans le livre. Cliquez sur un titre et le conte s’ouvre dans la zone à droite de la barre latérale. Sur téléphone, la barre latérale devient un tiroir : utilisez le bouton « Contents » en haut à gauche, et il se referme dès que vous choisissez un conte.",
+      "La barre latérale énumère les vingt-cinq livres de Lang ; la section Beyond Lang a sa propre barre latérale avec ses dix-neuf recueils. Ouvrez un livre et tous les contes qu’il contient apparaissent dans l’ordre, numérotés tels qu’ils figurent dans le livre. Cliquez sur un titre et le conte s’ouvre dans la zone à droite de la barre latérale. Sur téléphone, la barre latérale devient un tiroir : utilisez le bouton « Contents » en haut à gauche, et il se referme dès que vous choisissez un conte.",
       "Le champ de recherche au-dessus de la liste interroge à la fois les titres de contes et les titres de livres dans les six langues. Cherchez « Cenerentola » ou « Cinderella » et le même conte répond. Les accents n’ont pas d’importance, ainsi « Perche » trouve « Perché »."
      ],
      "list": [
@@ -2531,7 +2604,7 @@
     {
      "head": "Chiffres, regroupement et petits caractères",
      "paras": [
-      "Ce lecteur comprend 952 entrées : les 472 des treize livres d’ouverture, 381 dans les neuf volumes « Other Tales », et 99 de plus dans les trois volumes PDF qui ferment cette section. Ce nombre est un compte de lecture, non une affirmation sur les sommaires imprimés. Dans le livre numérique « Yellow » de Project Gutenberg, quatorze contes sont imprimés sous trois rubriques sans ancre de rubrique distincte. Ils sont ici séparés sous leurs propres titres, « Donkey Cabbage », « Wizard King » et les autres, afin que la barre latérale ne promette pas plus qu’elle ne peut ouvrir.",
+      "Ce lecteur comprend 1 696 entrées : 952 dans la bibliothèque Lang — les 472 des treize livres d’ouverture, 381 dans les neuf volumes « Other Tales » et 99 de plus dans les trois volumes PDF qui ferment cette section — et 744 dans les dix-neuf recueils Beyond Lang. Ce nombre est un compte de lecture, non une affirmation sur les sommaires imprimés. Dans le livre numérique « Yellow » de Project Gutenberg, quatorze contes sont imprimés sous trois rubriques sans ancre de rubrique distincte. Ils sont ici séparés sous leurs propres titres, « Donkey Cabbage », « Wizard King » et les autres, afin que la barre latérale ne promette pas plus qu’elle ne peut ouvrir.",
       "Dans « Les Mille et Une Nuits », les sept voyages de Sindbad conservent leurs propres entrées, comme dans l’édition imprimée. Deux discussions d’encadrement, une préface et une table des matières restent exclues du compte des contes. Les textes proviennent des livres numériques Project Gutenberg. Les couvertures et pages de titre sont des numérisations Internet Archive d’anciennes éditions Longmans, à l’exception des couvertures « Blue » et « Red » conservées dans leurs livres numériques. Les contes italiens, français, allemands, espagnols et portugais sont les traductions d’accompagnement des mêmes histoires anglaises, conte pour conte."
      ]
     }
@@ -2569,7 +2642,7 @@
      "head": "Bilder, Druck und ein breiteres Regal",
      "paras": [
       "Die Farbe in den Titeln war zunächst ein Kunstgriff der Buchhändler, eine Möglichkeit, eine wachsende Reihe im Laden oder im Kinderzimmer zu benennen. Henry Justice Ford wurde ihr prägender Illustrator, und seine schwarz-weißen Tafeln geben den Braunen und Oliven Büchern auf dieser Seite ihre Innenbilder. Andere Hände teilen sich die frühesten Bände. Farbtafeln, die in der gedruckten Reihe ab dem Violetten Buch vorhanden sind, gehören zu den physischen Büchern und werden hier in den Märchen nicht wiedergegeben, und diese Seite zeigt an ihrer Stelle Scans von Einband und Titelseite, mit den Textillustrationen von Braun und Olive in den Märchen.",
-      "Das Regal verbreiterte sich mit dem Wachstum. Der Blaue Band stützt sich auf Perrault, die Grimms und Madame d'Aulnoy. Spätere Bände reichen weiter: japanische Märchen im Rosa Buch, afrikanische und amerikanisch-indigene Erzählungen in den Braunen und Orangen Büchern sowie ein langer ungarischer und polnischer Strang im Gelben Buch. In der Reihenfolge gelesen, bewegen sich die dreizehn farbigen Bücher vom Kinderkanon Europas hin zu einer Weltsammlung, erzählt in derselben ebenmäßigen Stimme. Daneben stehen zwölf Begleitbände, vom Blue Poetry Book von 1891 bis zum Strange Story Book von 1913, drei davon nur als Original-Scans erhalten: zusammen bilden sie die fünfundzwanzig Bücher dieser Seite und erweitern das Regal um Lyrik, wahre Geschichten, Tiergeschichten, Romane und Heldensagen."
+      "Das Regal verbreiterte sich mit dem Wachstum. Der Blaue Band stützt sich auf Perrault, die Grimms und Madame d'Aulnoy. Spätere Bände reichen weiter: japanische Märchen im Rosa Buch, afrikanische und amerikanisch-indigene Erzählungen in den Braunen und Orangen Büchern sowie ein langer ungarischer und polnischer Strang im Gelben Buch. In der Reihenfolge gelesen, bewegen sich die dreizehn farbigen Bücher vom Kinderkanon Europas hin zu einer Weltsammlung, erzählt in derselben ebenmäßigen Stimme. Daneben stehen zwölf Begleitbände, vom Blue Poetry Book von 1891 bis zum Strange Story Book von 1913, drei davon nur als Original-Scans erhalten: zusammen bilden sie die Lang-Bibliothek, die fünfundzwanzig Bücher der farbigen Reihe und der Begleitbände, und erweitern das Regal um Lyrik, wahre Geschichten, Tiergeschichten, Romane und Heldensagen. Der Abschnitt Beyond Lang fügt neunzehn weitere gemeinfreie Sammlungen und 744 Märchen hinzu, mit eigener Seitenleiste und demselben Leser in sechs Sprachen."
      ]
     },
     {
@@ -2639,7 +2712,7 @@
     {
      "head": "Ein Märchen finden",
      "paras": [
-      "Die Seitenleiste listet alle fünfundzwanzig Bücher auf. Öffnen Sie ein Buch, und jedes Märchen darin erscheint in Reihenfolge, nummeriert wie im Buch. Klicken Sie auf einen Titel, und das Märchen öffnet sich im Bereich rechts neben der Seitenleiste. Auf einem Telefon wird die Seitenleiste zu einer Schublade: Verwenden Sie die Schaltfläche Inhalte oben links, und sie schließt sich von selbst, sobald Sie ein Märchen wählen.",
+      "Die Seitenleiste listet alle fünfundzwanzig Lang-Bücher auf; der Abschnitt Beyond Lang hat eine eigene Seitenleiste mit seinen neunzehn Sammlungen. Öffnen Sie ein Buch, und jedes Märchen darin erscheint in Reihenfolge, nummeriert wie im Buch. Klicken Sie auf einen Titel, und das Märchen öffnet sich im Bereich rechts neben der Seitenleiste. Auf einem Telefon wird die Seitenleiste zu einer Schublade: Verwenden Sie die Schaltfläche Inhalte oben links, und sie schließt sich von selbst, sobald Sie ein Märchen wählen.",
       "Das Suchfeld über der Liste durchsucht Märchentitel und Buchtitel in allen sechs Sprachen gleichzeitig. Suchen Sie nach Cenerentola oder Cinderella, und dasselbe Märchen erscheint. Akzente spielen keine Rolle, sodass Perche auch Perché findet."
      ],
      "list": [
@@ -2685,7 +2758,7 @@
     {
      "head": "Zählungen, Gruppierung und Kleingedrucktes",
      "paras": [
-      "Dieses Lesebuch enthält 952 Einträge: die 472 der dreizehn einleitenden Bücher, 381 in den neun Bänden der Other Tales und 99 weitere in den drei PDF-Bänden, die diesen Abschnitt abschließen. Diese Zahl ist eine Lesezählung, kein Anspruch über die gedruckten Inhaltsseiten. Im Project Gutenberg Yellow eBook sind vierzehn Erzählungen unter drei Überschriften ohne eigenen Anker für die Überschrift gedruckt. Sie sind hier unter ihren eigenen Titeln getrennt, the Donkey Cabbage, the Wizard King und die Übrigen, damit die Seitenleiste nicht mehr verspricht, als sie öffnen kann.",
+      "Dieses Lesebuch enthält 1.696 Einträge: 952 in der Lang-Bibliothek — die 472 der dreizehn einleitenden Bücher, 381 in den neun Bänden der Other Tales und 99 weitere in den drei PDF-Bänden, die diesen Abschnitt abschließen — und 744 in den neunzehn Beyond-Lang-Sammlungen. Diese Zahl ist eine Lesezählung, kein Anspruch über die gedruckten Inhaltsseiten. Im Project Gutenberg Yellow eBook sind vierzehn Erzählungen unter drei Überschriften ohne eigenen Anker für die Überschrift gedruckt. Sie sind hier unter ihren eigenen Titeln getrennt, the Donkey Cabbage, the Wizard King und die Übrigen, damit die Seitenleiste nicht mehr verspricht, als sie öffnen kann.",
       "In den Arabian Nights behalten die sieben Reisen des Sindbad ihre eigenen Einträge, so wie sie gedruckt sind. Zwei Rahmengespräche, ein Vorwort und ein Inhaltsverzeichnis bleiben von der Erzählungszählung ausgeschlossen. Die Texte stammen aus Project Gutenberg eBooks. Umschläge und Titelseiten sind Internet Archive Scans früher Longmans Ausgaben, mit Ausnahme der in ihren eBooks erhaltenen Blue und Red Umschläge. Die italienischen, französischen, deutschen, spanischen und portugiesischen Erzählungen sind die begleitenden Übersetzungen derselben englischen Geschichten, Erzählung für Erzählung."
      ]
     }
@@ -2723,7 +2796,7 @@
      "head": "Ilustraciones, imprenta y una estantería más amplia",
      "paras": [
       "El color de los títulos fue ante todo un recurso de librero, una forma de nombrar una serie creciente en una tienda o en un cuarto de niños. Henry Justice Ford se convirtió en su ilustrador definitorio, y sus láminas en blanco y negro aportan a los libros Brown y Olive de este sitio sus ilustraciones interiores. Otras manos comparten los primeros volúmenes. Las láminas en color, presentes desde el libro Violet en adelante en la serie impresa, pertenecen a los libros físicos y no se reproducen dentro de los cuentos aquí, y este sitio muestra en su lugar escaneos de la cubierta y la portada, con las ilustraciones de texto de Brown y Olive dentro de los cuentos.",
-      "La estantería se amplió a medida que crecía. El volumen Blue se apoya en Perrault, los Grimm y Madame d'Aulnoy. Los volúmenes posteriores llegan más lejos: cuentos japoneses en el libro Pink, historias africanas y de nativos americanos en los libros Brown y Orange, y una larga veta húngara y polaca en el libro Yellow. Leídos en orden, los trece libros de colores pasan del canon infantil europeo a una colección mundial, contada con la misma voz serena. Junto a ellos están doce volúmenes complementarios, desde The Blue Poetry Book de 1891 hasta The Strange Story Book de 1913, tres de ellos conservados solo como escaneos originales: juntos forman los veinticinco libros de este sitio, ampliando la estantería con poesía, historias verdaderas, historias de animales, romances y relatos de héroes."
+      "La estantería se amplió a medida que crecía. El volumen Blue se apoya en Perrault, los Grimm y Madame d'Aulnoy. Los volúmenes posteriores llegan más lejos: cuentos japoneses en el libro Pink, historias africanas y de nativos americanos en los libros Brown y Orange, y una larga veta húngara y polaca en el libro Yellow. Leídos en orden, los trece libros de colores pasan del canon infantil europeo a una colección mundial, contada con la misma voz serena. Junto a ellos están doce volúmenes complementarios, desde The Blue Poetry Book de 1891 hasta The Strange Story Book de 1913, tres de ellos conservados solo como escaneos originales: juntos forman la biblioteca Lang, los veinticinco libros de las series de colores y complementaria, ampliando la estantería con poesía, historias verdaderas, historias de animales, romances y relatos de héroes. La sección Beyond Lang añade otras diecinueve colecciones de dominio público y 744 cuentos, con su propia barra lateral y el mismo lector en seis lenguas."
      ]
     },
     {
@@ -2793,7 +2866,7 @@
     {
      "head": "Encontrar un cuento",
      "paras": [
-      "La barra lateral enumera los veinticinco libros. Abre un libro y todos sus cuentos aparecen en orden, numerados tal como figuran en el libro. Haz clic en un título y el cuento se abrirá en la zona a la derecha de la barra lateral. En el móvil, la barra lateral se convierte en un panel desplegable: usa el botón Contenido, arriba a la izquierda, que se cierra solo cuando eliges un cuento.",
+      "La barra lateral enumera los veinticinco libros de Lang; la sección Beyond Lang tiene su propia barra lateral con sus diecinueve colecciones. Abre un libro y todos sus cuentos aparecen en orden, numerados tal como figuran en el libro. Haz clic en un título y el cuento se abrirá en la zona a la derecha de la barra lateral. En el móvil, la barra lateral se convierte en un panel desplegable: usa el botón Contenido, arriba a la izquierda, que se cierra solo cuando eliges un cuento.",
       "El cuadro de búsqueda situado encima de la lista busca a la vez en los títulos de los cuentos y en los títulos de los libros en los seis idiomas. Busca Cenerentola o Cinderella y responderá el mismo cuento. Los acentos no importan, así que Perche encuentra Perché."
      ],
      "list": [
@@ -2839,7 +2912,7 @@
     {
      "head": "Recuentos, agrupación y letra pequeña",
      "paras": [
-      "Este lector contiene 952 entradas: las 472 de los trece libros iniciales, 381 en los nueve volúmenes de Other Tales y 99 más en los tres volúmenes en PDF que cierran esta sección. Esa cifra es un recuento de lectura, no una afirmación sobre los índices impresos. En el eBook Yellow de Project Gutenberg, catorce cuentos aparecen impresos bajo tres encabezamientos sin ancla separada para el encabezamiento. Aquí se separan bajo sus propios títulos, Donkey Cabbage, Wizard King y los demás, para que el menú lateral no prometa más de lo que puede abrir.",
+      "Este lector contiene 1.696 entradas: 952 en la biblioteca Lang — las 472 de los trece libros iniciales, 381 en los nueve volúmenes de Other Tales y 99 más en los tres volúmenes en PDF que cierran esta sección — y 744 en las diecinueve colecciones Beyond Lang. Esa cifra es un recuento de lectura, no una afirmación sobre los índices impresos. En el eBook Yellow de Project Gutenberg, catorce cuentos aparecen impresos bajo tres encabezamientos sin ancla separada para el encabezamiento. Aquí se separan bajo sus propios títulos, Donkey Cabbage, Wizard King y los demás, para que el menú lateral no prometa más de lo que puede abrir.",
       "En Arabian Nights, los siete viajes de Sindbad conservan sus propias entradas, tal como aparecen impresos. Dos discusiones del marco, un prefacio y un índice de contenidos quedan fuera del recuento de cuentos. Los textos proceden de los eBooks de Project Gutenberg. Las cubiertas y portadas son escaneos de Internet Archive de las primeras ediciones de Longmans, excepto las cubiertas Blue y Red conservadas en sus eBooks. Los cuentos italianos, franceses, alemanes, españoles y portugueses son las traducciones complementarias de las mismas historias inglesas, cuento por cuento."
      ]
     }
@@ -2877,7 +2950,7 @@
      "head": "Imagens, impressão e uma estante mais ampla",
      "paras": [
       "A cor nos títulos foi, antes de mais, um artifício de livreiro, uma forma de nomear uma série em crescimento numa loja ou num quarto de crianças. Henry Justice Ford tornou-se o seu ilustrador por excelência, e as suas pranchas a preto e branco dão aos livros Brown e Olive neste sítio as suas ilustrações interiores. Outras mãos partilham os volumes mais antigos. As pranchas a cores, presentes a partir do livro Violet na série impressa, pertencem aos livros físicos e não são aqui reproduzidas dentro dos contos, e este sítio apresenta em seu lugar digitalizações da capa e da folha de rosto, com as ilustrações de texto de Brown e Olive dentro dos contos.",
-      "A estante alargou-se à medida que crescia. O volume Blue apoia-se em Perrault, nos Grimms e em Madame d'Aulnoy. Os volumes posteriores vão mais longe: contos japoneses no livro Pink, histórias africanas e nativo-americanas nos livros Brown e Orange, e uma longa veia húngara e polaca no livro Yellow. Lidos por ordem, os treze livros coloridos passam do cânone infantil da Europa para uma coleção mundial, contada na mesma voz serena. Ao lado deles estão doze volumes companheiros, do The Blue Poetry Book de 1891 ao The Strange Story Book de 1913, três deles conservados apenas como digitalizações originais: juntos formam os vinte e cinco livros deste sítio, alargando a estante à poesia, às histórias verdadeiras, às histórias de animais, aos romances e aos contos de heróis."
+      "A estante alargou-se à medida que crescia. O volume Blue apoia-se em Perrault, nos Grimms e em Madame d'Aulnoy. Os volumes posteriores vão mais longe: contos japoneses no livro Pink, histórias africanas e nativo-americanas nos livros Brown e Orange, e uma longa veia húngara e polaca no livro Yellow. Lidos por ordem, os treze livros coloridos passam do cânone infantil da Europa para uma coleção mundial, contada na mesma voz serena. Ao lado deles estão doze volumes companheiros, do The Blue Poetry Book de 1891 ao The Strange Story Book de 1913, três deles conservados apenas como digitalizações originais: juntos formam a biblioteca Lang, os vinte e cinco livros das séries colorida e companheira, alargando a estante à poesia, às histórias verdadeiras, às histórias de animais, aos romances e aos contos de heróis. A secção Beyond Lang acrescenta outras dezanove coleções do domínio público e 744 contos, com uma barra lateral própria e o mesmo leitor em seis línguas."
      ]
     },
     {
@@ -2947,7 +3020,7 @@
     {
      "head": "Encontrar um conto",
      "paras": [
-      "A barra lateral lista os vinte e cinco livros. Abra um livro e todos os contos nele aparecem por ordem, numerados tal como estão no livro. Clique num título e o conto abre-se na área à direita da barra lateral. No telemóvel, a barra lateral torna-se uma gaveta: use o botão Índice no canto superior esquerdo, e fecha-se sozinha depois de escolher um conto.",
+      "A barra lateral lista os vinte e cinco livros de Lang; a secção Beyond Lang tem a sua própria barra lateral com as suas dezanove coleções. Abra um livro e todos os contos nele aparecem por ordem, numerados tal como estão no livro. Clique num título e o conto abre-se na área à direita da barra lateral. No telemóvel, a barra lateral torna-se uma gaveta: use o botão Índice no canto superior esquerdo, e fecha-se sozinha depois de escolher um conto.",
       "A caixa de pesquisa acima da lista pesquisa títulos de contos e títulos de livros nas seis línguas ao mesmo tempo. Pesquise por Cenerentola ou Cinderella e o mesmo conto responde. Os acentos não importam, por isso Perche encontra Perché."
      ],
      "list": [
@@ -2993,7 +3066,7 @@
     {
      "head": "Contagens, agrupamento e letras pequenas",
      "paras": [
-      "Este leitor contém 952 entradas: as 472 dos treze livros iniciais, 381 nos nove volumes Other Tales, e mais 99 nos três volumes PDF que encerram esta secção. Esse número é uma contagem de leitura, não uma afirmação sobre as páginas de índice impressas. No eBook Yellow do Project Gutenberg, catorze contos surgem impressos sob três títulos sem âncora separada para o título. Estão aqui separados sob os seus próprios títulos, the Donkey Cabbage, the Wizard King e os restantes, para que a barra lateral não prometa mais do que consegue abrir.",
+      "Este leitor contém 1.696 entradas: 952 na biblioteca Lang — as 472 dos treze livros iniciais, 381 nos nove volumes Other Tales e mais 99 nos três volumes PDF que encerram esta secção — e 744 nas dezanove coleções Beyond Lang. Esse número é uma contagem de leitura, não uma afirmação sobre as páginas de índice impressas. No eBook Yellow do Project Gutenberg, catorze contos surgem impressos sob três títulos sem âncora separada para o título. Estão aqui separados sob os seus próprios títulos, the Donkey Cabbage, the Wizard King e os restantes, para que a barra lateral não prometa mais do que consegue abrir.",
       "Em Arabian Nights, as sete viagens de Sindbad mantêm as suas próprias entradas, tal como estão impressas. Duas discussões de enquadramento, um prefácio e uma lista de conteúdos ficam fora da contagem dos contos. Os textos provêm dos eBooks do Project Gutenberg. As capas e as folhas de rosto são digitalizações do Internet Archive de edições antigas da Longmans, exceto as capas Blue e Red preservadas nos seus eBooks. Os contos italianos, franceses, alemães, espanhóis e portugueses são as traduções companheiras das mesmas histórias inglesas, conto por conto."
      ]
     }
