@@ -24,7 +24,17 @@ Book* (1920), *Forty-Four Turkish Fairy Tales* (1913), *Tibetan Folk Tales*
 (1908), *The Danish Fairy Book* (1922) and *West African Folk-Tales* (1917).
 The section has its own
 sidebar listing only its own books and tales; its 744 tales are translated
-into all six site languages (1,696 entries in total).
+into all six site languages (2,042 entries in total across 48 books).
+
+The site also has a **Before Lang** section with four foundational
+collections behind the fairy tale: Giovanni Francesco Straparola's *Le
+piacevoli notti* (1550–1553, 75 favole), Giambattista Basile's *Lo cunto de
+li cunti / Pentamerone* (1634–1636, 50 fiabe), Charles Perrault's *Histoires
+ou contes du temps passé* (1697, 11 texts) and Jacob and Wilhelm Grimm's
+*Kinder- und Hausmärchen* (1812–1857, 200 tales and 10 legends). Its 346
+tales are translated into all six site languages (2,042 entries and 48
+books in total) and have their own sidebar, which shows only the four
+Before Lang collections on the section, book and reader pages.
 
 Sito bilingue inglese/italiano con venticinque libri di Andrew e Leonora
 Blanche Lang: i dodici libri colorati (1889–1910) e *Le mille e una notte*
@@ -32,6 +42,17 @@ Blanche Lang: i dodici libri colorati (1889–1910) e *Le mille e una notte*
 (1891–1913), letti voce per voce in entrambe le lingue (952 voci,
 417 illustrazioni nel testo). Gli ultimi tre volumi sono scansioni PDF
 fedeli delle edizioni originali, aperte nel visualizzatore PDF del browser.
+
+Il sito include inoltre la sezione **Before Lang**, con quattro raccolte
+fondative alle origini della fiaba letteraria: *Le piacevoli notti* di
+Giovanni Francesco Straparola (1550–1553, 75 favole), *Lo cunto de li cunti /
+Pentamerone* di Giambattista Basile (1634–1636, 50 fiabe), *Histoires ou
+contes du temps passé* di Charles Perrault (1697, 11 testi) e *Kinder- und
+Hausmärchen* di Jacob e Wilhelm Grimm (1812–1857, 200 fiabe e 10 leggende).
+Le 346 fiabe sono tradotte in tutte e sei le lingue del sito (2.042 voci e
+48 libri in totale) e hanno una propria barra laterale, che mostra solo le
+quattro raccolte Before Lang nelle pagine della sezione, dei libri e del
+lettore.
 
 Il sito include inoltre la sezione **Beyond Lang**, con diciannove raccolte di
 pubblico dominio esterne ai venticinque libri di Lang: *The Chinese Fairy
@@ -46,16 +67,17 @@ Legendary Tales* (1896), *Rumanian Bird and Beast Stories* (1915),
 Folk-Tales* (1917). La
 sezione ha una propria barra laterale con il solo indice dei propri libri e
 delle proprie fiabe; le 744 fiabe sono tradotte in tutte e sei le lingue del
-sito (1.696 voci in totale).
+sito (2.042 voci in totale in 48 libri).
 
 **Live site / Sito pubblicato:** https://vigliafg.github.io/langs-fairy-tales/
 
 ## Structure / Struttura
 
 - `index.html`, `assets/css`, `assets/js` — the website (sidebar in two
-  groups, Coloured Fairy Books and Other Tales, plus the Beyond Lang
-  section; reader with English/Italian tabs; book pages with prefaces;
-  "Lang and his times" essay; reading guide).
+  groups, Coloured Fairy Books and Other Tales, plus the Before Lang and
+  Beyond Lang sections with dedicated sidebars; reader with six language
+  tabs; book pages with prefaces; "Lang and his times" essay; reading
+  guide).
 - `data/library.js`, `data/books/<book>/<language>.js` — story texts in
   English, Italian, French, German, Spanish and Portuguese, split by book and
   language so the reader loads only the text it needs.
@@ -83,6 +105,15 @@ of early Longmans editions from Project Gutenberg and the Internet Archive.
 Italian texts are the companion translations prepared for this collection
 (the Other Tales text volumes were translated with the Noesis ebook
 translator engine via OpenRouter).
+
+The Before Lang collections come from public-domain editions on Project
+Gutenberg and Wikisource: Straparola from Wikisource (edition Rua) and
+Project Gutenberg; Basile from Project Gutenberg (#77385–#77386); Perrault
+from Wikisource (1697 and 1902 editions) and Project Gutenberg; Grimm from
+Wikisource (1857 edition). Their six-language translations were produced for
+this site with Meta Muse Ember 1.1 via OpenRouter (minimal reasoning) and
+revised editorially with Gemini 3.1 Flash Lite via OpenRouter. The Before
+Lang covers are new typographic covers created for this section.
 
 The nineteen Beyond Lang collections come from Project Gutenberg, Wikisource
 and the Internet Sacred Text Archive:

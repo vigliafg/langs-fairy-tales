@@ -1196,6 +1196,177 @@
  }
 };
 
+
+  var BEFORE_STRINGS = {
+    en: {
+      docSub: "Andrew Lang, Before Lang and Beyond Lang in six languages",
+      brandSub: "Andrew Lang, Before Lang and Beyond Lang, in six languages",
+      navBefore: "Before Lang",
+      beforeHead: "Before Lang",
+      beforeShelfHead: "The four collections",
+      beforeStand: "The sources behind the fairy tale: Straparola’s Le piacevoli notti, Basile’s Lo cunto de li cunti, Perrault’s Histoires ou contes du temps passé and the Brothers Grimm’s Kinder- und Hausmärchen, read in six languages.",
+      beforeNote: "Foundational collections before Andrew Lang. The sidebar shows only this section.",
+      beforeText: "Four foundational collections and 346 tales, from Renaissance Italy to the Brothers Grimm — all read in six languages.",
+      beforeBack: "Back to Lang’s Fairy Tales",
+      beforePresentHead: "About this section",
+      beforePresentP1: "Before Lang gathers the collections that prepared the ground for Andrew Lang’s coloured fairy books: Giovanni Francesco Straparola’s Le piacevoli notti (1550–1553), Giambattista Basile’s Lo cunto de li cunti (1634–1636), Charles Perrault’s Histoires ou contes du temps passé (1697) and Jacob and Wilhelm Grimm’s Kinder- und Hausmärchen (1812–1857).",
+      beforePresentP2: "The section holds 346 tales in six languages. Every tale has its own reader, summary, classification and search entry; the sidebar on these pages shows only the four Before Lang collections, so this shelf can be read on its own.",
+      beforePresentP3: "The source texts are public domain. The translations were prepared for this site with Meta Muse Ember 1.1 (minimal reasoning) and editorially revised with Gemini 3.1 Flash Lite via OpenRouter. Use Search to look across the whole library, or open a collection below and begin reading.",
+      beforeStatCollections: "collections",
+      beforeStatTales: "tales",
+      beforeStatLanguages: "languages",
+      beforeStatYears: "publication years",
+      beforeCredit: "Before Lang · foundational collections, translated for this site in six languages.",
+      homeHead: "Forty-eight books, one reading room.",
+      statRange: "1550 to 1925",
+      homeStand: "Andrew Lang’s colour fairy books, The Arabian Nights, the twelve companion volumes, the four Before Lang collections and the nineteen Beyond Lang collections, read side by side in six languages.",
+      homeContents: "The twenty-five books of Andrew and Leonora Lang — the twelve colour fairy books, The Arabian Nights and the twelve Other Tales volumes — the four foundational Before Lang collections (Straparola, Basile, Perrault and Grimm) and the nineteen Beyond Lang collections. Every tale is here in English, Italian, French, German, Spanish and Portuguese: 2,042 entries, with illustrations from the original editions and three volumes kept as PDF scans.",
+      sidebarNote: "Andrew Lang’s twenty-five books in two groups, plus the Before Lang and Beyond Lang shelves in the links above. Tap a book title to open its page. Use + to see every tale.",
+      coverText: "The Lang books show their early covers or title pages, scanned from Longmans editions; the Before Lang and Beyond Lang volumes carry new typographic covers made for this site. Most Lang volumes also include Henry J. Ford’s interior illustrations.",
+      sourceText: "The Lang books come from Project Gutenberg eBooks of the Longmans editions, with covers and title pages scanned from early Longmans editions; their companion translations were prepared for this site. The Before Lang collections come from Project Gutenberg and Wikisource (Straparola, Basile, Perrault, Grimm), translated into six languages with Meta Muse Ember 1.1 and editorial revision with Gemini 3.1 Flash Lite. The Beyond Lang collections come from Project Gutenberg, Wikisource, the Internet Archive and the Internet Sacred Text Archive. Book years are first publication years."
+    },
+    it: {
+      docSub: "Andrew Lang, Before Lang e Beyond Lang in sei lingue",
+      brandSub: "Andrew Lang, Before Lang e Beyond Lang, in sei lingue",
+      navBefore: "Before Lang",
+      beforeHead: "Before Lang",
+      beforeShelfHead: "Le quattro raccolte",
+      beforeStand: "Le fonti dietro la fiaba: Le piacevoli notti di Straparola, Lo cunto de li cunti di Basile, gli Histoires ou contes du temps passé di Perrault e i Kinder- und Hausmärchen dei fratelli Grimm, in sei lingue.",
+      beforeNote: "Raccolte fondative prima di Andrew Lang. La barra laterale mostra solo questa sezione.",
+      beforeText: "Quattro raccolte fondative e 346 fiabe, dall’Italia rinascimentale ai fratelli Grimm — tutte in sei lingue.",
+      beforeBack: "Torna a Lang’s Fairy Tales",
+      beforePresentHead: "La sezione",
+      beforePresentP1: "Before Lang riunisce le raccolte che hanno preparato il terreno ai libri colorati di Andrew Lang: Le piacevoli notti di Giovanni Francesco Straparola (1550–1553), Lo cunto de li cunti di Giambattista Basile (1634–1636), gli Histoires ou contes du temps passé di Charles Perrault (1697) e i Kinder- und Hausmärchen di Jacob e Wilhelm Grimm (1812–1857).",
+      beforePresentP2: "La sezione raccoglie 346 fiabe in sei lingue. Ogni fiaba ha il proprio lettore, sommario, classificazione e voce di ricerca; la barra laterale di queste pagine mostra solo le quattro raccolte Before Lang, così lo scaffale si può leggere da solo.",
+      beforePresentP3: "I testi fonte sono di pubblico dominio. Le traduzioni sono state preparate per questo sito con Meta Muse Ember 1.1 (ragionamento minimo) e riviste editorialmente con Gemini 3.1 Flash Lite via OpenRouter. Usa Cerca per cercare in tutta la biblioteca, oppure apri una raccolta qui sotto e inizia a leggere.",
+      beforeStatCollections: "raccolte",
+      beforeStatTales: "fiabe",
+      beforeStatLanguages: "lingue",
+      beforeStatYears: "anni di pubblicazione",
+      beforeCredit: "Before Lang · raccolte fondative, tradotte per questo sito in sei lingue.",
+      homeHead: "Quarantotto libri, una sola sala di lettura.",
+      statRange: "1550–1925",
+      homeStand: "I libri colorati di fiabe di Andrew Lang, Le mille e una notte, i dodici volumi compagni, le quattro raccolte Before Lang e le diciannove raccolte Beyond Lang, letti fianco a fianco in sei lingue.",
+      homeContents: "I venticinque libri di Andrew e Leonora Lang — i dodici libri colorati, Le mille e una notte e i dodici volumi delle Altre storie — le quattro raccolte fondative Before Lang (Straparola, Basile, Perrault e Grimm) e le diciannove raccolte Beyond Lang. Ogni fiaba è qui in inglese, italiano, francese, tedesco, spagnolo e portoghese: 2.042 voci, con le illustrazioni delle edizioni originali e tre volumi in scansione PDF.",
+      sidebarNote: "I venticinque libri di Andrew Lang in due gruppi, più gli scaffali Before Lang e Beyond Lang nei collegamenti qui sopra. Tocca il titolo di un libro per aprire la sua pagina. Usa + per vedere tutte le fiabe.",
+      coverText: "I libri di Lang mostrano le loro antiche copertine o pagine del titolo, scansionate da edizioni Longmans; i volumi Before Lang e Beyond Lang hanno nuove copertine tipografiche create per questo sito. La maggior parte dei volumi di Lang include anche le illustrazioni interne di Henry J. Ford.",
+      sourceText: "I libri di Lang vengono dagli eBook del Progetto Gutenberg delle edizioni Longmans, con copertine e pagine del titolo scansionate da antiche edizioni Longmans; le traduzioni compagne sono state preparate per questo sito. Le raccolte Before Lang provengono da Project Gutenberg e Wikisource (Straparola, Basile, Perrault, Grimm), tradotte in sei lingue con Meta Muse Ember 1.1 e revisione editoriale con Gemini 3.1 Flash Lite. Le raccolte Beyond Lang provengono da Project Gutenberg, Wikisource, Internet Archive e Internet Sacred Text Archive. Gli anni indicati sono gli anni di prima pubblicazione."
+    },
+    fr: {
+      docSub: "Andrew Lang, Before Lang et Beyond Lang en six langues",
+      brandSub: "Andrew Lang, Before Lang et Beyond Lang, en six langues",
+      navBefore: "Before Lang",
+      beforeHead: "Before Lang",
+      beforeShelfHead: "Les quatre recueils",
+      beforeStand: "Les sources derrière le conte : Les Nuits plaisantes de Straparola, Le Conte des contes de Basile, les Histoires ou contes du temps passé de Perrault et les Kinder- und Hausmärchen des frères Grimm, en six langues.",
+      beforeNote: "Recueils fondateurs antérieurs à Andrew Lang. La barre latérale n’affiche que cette section.",
+      beforeText: "Quatre recueils fondateurs et 346 contes, de l’Italie de la Renaissance aux frères Grimm — à lire en six langues.",
+      beforeBack: "Retour à Lang’s Fairy Tales",
+      beforePresentHead: "La section",
+      beforePresentP1: "Before Lang réunit les recueils qui ont préparé le terrain aux livres de fées en couleurs d’Andrew Lang : Le piacevoli notti de Giovanni Francesco Straparola (1550–1553), Lo cunto de li cunti de Giambattista Basile (1634–1636), les Histoires ou contes du temps passé de Charles Perrault (1697) et les Kinder- und Hausmärchen de Jacob et Wilhelm Grimm (1812–1857).",
+      beforePresentP2: "La section réunit 346 contes en six langues. Chaque conte a son lecteur, son résumé, sa classification et son entrée de recherche ; la barre latérale de ces pages n’affiche que les quatre recueils Before Lang, afin que ce rayon se lise seul.",
+      beforePresentP3: "Les textes sources sont du domaine public. Les traductions ont été préparées pour ce site avec Meta Muse Ember 1.1 (raisonnement minimal) et révisées éditorialement avec Gemini 3.1 Flash Lite via OpenRouter. Utilisez Recherche pour parcourir toute la bibliothèque, ou ouvrez un recueil ci-dessous et commencez à lire.",
+      beforeStatCollections: "recueils",
+      beforeStatTales: "contes",
+      beforeStatLanguages: "langues",
+      beforeStatYears: "années de publication",
+      beforeCredit: "Before Lang · recueils fondateurs, traduits pour ce site en six langues.",
+      homeHead: "Quarante-huit livres, une seule salle de lecture.",
+      statRange: "1550 à 1925",
+      homeStand: "Les livres de fées en couleurs d’Andrew Lang, « The Arabian Nights », les douze volumes complémentaires, les quatre recueils Before Lang et les dix-neuf recueils Beyond Lang, à lire côte à côte en six langues.",
+      homeContents: "Les vingt-cinq livres d’Andrew et Leonora Lang — les douze livres de fées en couleurs, Les Mille et Une Nuits et les douze volumes d’Autres contes — les quatre recueils fondateurs Before Lang (Straparola, Basile, Perrault et Grimm) et les dix-neuf recueils Beyond Lang. Chaque conte est ici en anglais, italien, français, allemand, espagnol et portugais : 2 042 entrées, avec les illustrations des éditions originales et trois volumes conservés en PDF.",
+      sidebarNote: "Les vingt-cinq livres d’Andrew Lang en deux groupes, plus les rayons Before Lang et Beyond Lang dans les liens ci-dessus. Appuyez sur le titre d’un livre pour ouvrir sa page. Utilisez + pour voir chaque conte.",
+      coverText: "Les livres de Lang montrent leur couverture ou page de titre d’époque, numérisée d’après une édition Longmans ; les volumes Before Lang et Beyond Lang ont de nouvelles couvertures typographiques créées pour ce site. La plupart des volumes de Lang reprennent aussi les illustrations intérieures d’Henry J. Ford.",
+      sourceText: "Les livres de Lang proviennent des eBooks Project Gutenberg des éditions Longmans, avec des couvertures et pages de titre numérisées d’anciennes éditions Longmans ; leurs traductions d’accompagnement ont été préparées pour ce site. Les recueils Before Lang proviennent de Project Gutenberg et de Wikisource (Straparola, Basile, Perrault, Grimm), traduits en six langues avec Meta Muse Ember 1.1 et révisés par Gemini 3.1 Flash Lite. Les recueils Beyond Lang proviennent de Project Gutenberg, Wikisource, Internet Archive et Internet Sacred Text Archive. Les années des livres sont celles de leur première publication."
+    },
+    de: {
+      docSub: "Andrew Lang, Before Lang und Beyond Lang in sechs Sprachen",
+      brandSub: "Andrew Lang, Before Lang und Beyond Lang, in sechs Sprachen",
+      navBefore: "Before Lang",
+      beforeHead: "Before Lang",
+      beforeShelfHead: "Die vier Sammlungen",
+      beforeStand: "Die Quellen hinter dem Märchen: Straparolas Le piacevoli notti, Basiles Lo cunto de li cunti, Perraults Histoires ou contes du temps passé und die Kinder- und Hausmärchen der Brüder Grimm, in sechs Sprachen.",
+      beforeNote: "Grundlegende Sammlungen vor Andrew Lang. Die Seitenleiste zeigt nur diesen Abschnitt.",
+      beforeText: "Vier grundlegende Sammlungen und 346 Märchen, vom Italien der Renaissance bis zu den Brüdern Grimm — alle in sechs Sprachen.",
+      beforeBack: "Zurück zu Lang’s Fairy Tales",
+      beforePresentHead: "Der Abschnitt",
+      beforePresentP1: "Before Lang versammelt die Sammlungen, die den Boden für Andrew Langs bunte Märchenbücher bereitet haben: Giovanni Francesco Straparolas Le piacevoli notti (1550–1553), Giambattista Basiles Lo cunto de li cunti (1634–1636), Charles Perraults Histoires ou contes du temps passé (1697) und Jacob und Wilhelm Grimms Kinder- und Hausmärchen (1812–1857).",
+      beforePresentP2: "Der Abschnitt umfasst 346 Märchen in sechs Sprachen. Jedes Märchen hat seinen eigenen Leser, eine Zusammenfassung, eine Klassifikation und einen Sucheintrag; die Seitenleiste dieser Seiten zeigt nur die vier Before-Lang-Sammlungen, sodass dieses Regal für sich gelesen werden kann.",
+      beforePresentP3: "Die Quellentexte sind gemeinfrei. Die Übersetzungen wurden für diese Seite mit Meta Muse Ember 1.1 (minimales Denken) erstellt und redaktionell mit Gemini 3.1 Flash Lite via OpenRouter überarbeitet. Nutzen Sie die Suche für die ganze Bibliothek oder öffnen Sie eine Sammlung unten und beginnen Sie zu lesen.",
+      beforeStatCollections: "Sammlungen",
+      beforeStatTales: "Märchen",
+      beforeStatLanguages: "Sprachen",
+      beforeStatYears: "Erscheinungsjahre",
+      beforeCredit: "Before Lang · grundlegende Sammlungen, für diese Seite in sechs Sprachen übersetzt.",
+      homeHead: "Achtundvierzig Bücher, ein Lesesaal.",
+      statRange: "1550 bis 1925",
+      homeStand: "Die farbigen Märchenbücher von Andrew Lang, The Arabian Nights, die zwölf Begleitbände, die vier Before-Lang-Sammlungen und die neunzehn Beyond-Lang-Sammlungen, Seite an Seite in sechs Sprachen gelesen.",
+      homeContents: "Die fünfundzwanzig Bücher von Andrew und Leonora Lang — die zwölf bunten Märchenbücher, Die Geschichten aus Tausendundeiner Nacht und die zwölf Bände der Anderen Erzählungen — die vier grundlegenden Before-Lang-Sammlungen (Straparola, Basile, Perrault und Grimm) und die neunzehn Beyond-Lang-Sammlungen. Jedes Märchen gibt es hier auf Englisch, Italienisch, Französisch, Deutsch, Spanisch und Portugiesisch: 2.042 Einträge, mit den Illustrationen der Originalausgaben und drei Bänden als PDF-Scans.",
+      sidebarNote: "Andrew Langs fünfundzwanzig Bücher in zwei Gruppen, dazu die Before-Lang- und Beyond-Lang-Regale in den Links oben. Tippen Sie auf einen Buchtitel, um seine Seite zu öffnen. Nutzen Sie +, um jedes Märchen zu sehen.",
+      coverText: "Die Lang-Bände zeigen ihre frühen Cover oder Titelseiten aus Longmans-Ausgaben; die Before-Lang- und Beyond-Lang-Bände tragen neue typografische Cover, die für diese Seite gestaltet wurden. Die meisten Lang-Bände enthalten zudem die Innenillustrationen von Henry J. Ford.",
+      sourceText: "Die Lang-Bücher stammen aus Project-Gutenberg-eBooks der Longmans-Ausgaben, mit Umschlägen und Titelseiten aus Scans früher Longmans-Ausgaben; ihre Begleitübersetzungen wurden für diese Seite erstellt. Die Before-Lang-Sammlungen stammen aus Project Gutenberg und Wikisource (Straparola, Basile, Perrault, Grimm), übersetzt in sechs Sprachen mit Meta Muse Ember 1.1 und redaktionell überarbeitet mit Gemini 3.1 Flash Lite. Die Beyond-Lang-Sammlungen stammen aus Project Gutenberg, Wikisource, dem Internet Archive und dem Internet Sacred Text Archive. Die Buchjahre sind die Jahre der Erstveröffentlichung."
+    },
+    es: {
+      docSub: "Andrew Lang, Before Lang y Beyond Lang en seis lenguas",
+      brandSub: "Andrew Lang, Before Lang y Beyond Lang, en seis lenguas",
+      navBefore: "Before Lang",
+      beforeHead: "Before Lang",
+      beforeShelfHead: "Las cuatro colecciones",
+      beforeStand: "Las fuentes detrás del cuento: Las noches placenteras de Straparola, El cuento de los cuentos de Basile, las Historias o cuentos del tiempo pasado de Perrault y los Cuentos de niños y del hogar de los hermanos Grimm, en seis lenguas.",
+      beforeNote: "Colecciones fundacionales anteriores a Andrew Lang. La barra lateral solo muestra esta sección.",
+      beforeText: "Cuatro colecciones fundacionales y 346 cuentos, de la Italia renacentista a los hermanos Grimm — todos en seis lenguas.",
+      beforeBack: "Volver a Lang’s Fairy Tales",
+      beforePresentHead: "La sección",
+      beforePresentP1: "Before Lang reúne las colecciones que prepararon el terreno para los libros de hadas de colores de Andrew Lang: Le piacevoli notti de Giovanni Francesco Straparola (1550–1553), Lo cunto de li cunti de Giambattista Basile (1634–1636), las Histoires ou contes du temps passé de Charles Perrault (1697) y los Kinder- und Hausmärchen de Jacob y Wilhelm Grimm (1812–1857).",
+      beforePresentP2: "La sección reúne 346 cuentos en seis lenguas. Cada cuento tiene su propio lector, resumen, clasificación y entrada de búsqueda; la barra lateral de estas páginas solo muestra las cuatro colecciones Before Lang, para que este estante se pueda leer por separado.",
+      beforePresentP3: "Los textos fuente son de dominio público. Las traducciones se prepararon para este sitio con Meta Muse Ember 1.1 (razonamiento mínimo) y se revisaron editorialmente con Gemini 3.1 Flash Lite a través de OpenRouter. Usa Buscar para recorrer toda la biblioteca o abre una colección abajo y empieza a leer.",
+      beforeStatCollections: "colecciones",
+      beforeStatTales: "cuentos",
+      beforeStatLanguages: "lenguas",
+      beforeStatYears: "años de publicación",
+      beforeCredit: "Before Lang · colecciones fundacionales, traducidas para este sitio en seis lenguas.",
+      homeHead: "Cuarenta y ocho libros, una sola sala de lectura.",
+      statRange: "1550 a 1925",
+      homeStand: "Los libros de hadas de colores de Andrew Lang, Las mil y una noches, los doce volúmenes compañeros, las cuatro colecciones Before Lang y las diecinueve colecciones Beyond Lang, leídos juntos en seis lenguas.",
+      homeContents: "Los veinticinco libros de Andrew y Leonora Lang — los doce libros de hadas de colores, Las mil y una noches y los doce volúmenes de Otros cuentos — las cuatro colecciones fundacionales Before Lang (Straparola, Basile, Perrault y Grimm) y las diecinueve colecciones Beyond Lang. Cada cuento está aquí en inglés, italiano, francés, alemán, español y portugués: 2.042 entradas, con las ilustraciones de las ediciones originales y tres volúmenes en PDF.",
+      sidebarNote: "Los veinticinco libros de Andrew Lang en dos grupos, además de los estantes Before Lang y Beyond Lang en los enlaces de arriba. Pulsa el título de un libro para abrir su página. Usa + para ver cada cuento.",
+      coverText: "Los libros de Lang muestran sus antiguas cubiertas o portadas, escaneadas de ediciones Longmans; los volúmenes Before Lang y Beyond Lang llevan nuevas cubiertas tipográficas creadas para este sitio. La mayoría de los volúmenes de Lang incluyen además las ilustraciones interiores de Henry J. Ford.",
+      sourceText: "Los libros de Lang proceden de los eBooks de Project Gutenberg de las ediciones Longmans, con cubiertas y portadas escaneadas de antiguas ediciones Longmans; sus traducciones compañeras se prepararon para este sitio. Las colecciones Before Lang proceden de Project Gutenberg y Wikisource (Straparola, Basile, Perrault, Grimm), traducidas a seis lenguas con Meta Muse Ember 1.1 y revisadas editorialmente con Gemini 3.1 Flash Lite. Las colecciones Beyond Lang proceden de Project Gutenberg, Wikisource, Internet Archive e Internet Sacred Text Archive. Los años de los libros son los de su primera publicación."
+    },
+    pt: {
+      docSub: "Andrew Lang, Before Lang e Beyond Lang em seis línguas",
+      brandSub: "Andrew Lang, Before Lang e Beyond Lang, em seis línguas",
+      navBefore: "Before Lang",
+      beforeHead: "Before Lang",
+      beforeShelfHead: "As quatro coleções",
+      beforeStand: "As fontes por trás do conto: As Noites Agradáveis de Straparola, O Conto dos Contos de Basile, as Histórias ou Contos do Tempo Passado de Perrault e os Contos para a Infância e para a Casa dos irmãos Grimm, em seis línguas.",
+      beforeNote: "Coleções fundadoras anteriores a Andrew Lang. A barra lateral mostra apenas esta seção.",
+      beforeText: "Quatro coleções fundadoras e 346 contos, da Itália renascentista aos irmãos Grimm — todos em seis línguas.",
+      beforeBack: "Voltar a Lang’s Fairy Tales",
+      beforePresentHead: "A seção",
+      beforePresentP1: "Before Lang reúne as coleções que prepararam o terreno para os livros de fadas coloridos de Andrew Lang: Le piacevoli notti de Giovanni Francesco Straparola (1550–1553), Lo cunto de li cunti de Giambattista Basile (1634–1636), as Histoires ou contes du temps passé de Charles Perrault (1697) e os Kinder- und Hausmärchen de Jacob e Wilhelm Grimm (1812–1857).",
+      beforePresentP2: "A seção reúne 346 contos em seis línguas. Cada conto tem o seu leitor, resumo, classificação e entrada de pesquisa; a barra lateral destas páginas mostra apenas as quatro coleções Before Lang, para que esta prateleira possa ser lida por si só.",
+      beforePresentP3: "Os textos fuente são de domínio público. As traduções foram preparadas para este site com Meta Muse Ember 1.1 (raciocínio mínimo) e revistas editorialmente com Gemini 3.1 Flash Lite através do OpenRouter. Usa Pesquisar para percorrer toda a biblioteca, ou abre uma coleção abaixo e começa a ler.",
+      beforeStatCollections: "coleções",
+      beforeStatTales: "contos",
+      beforeStatLanguages: "línguas",
+      beforeStatYears: "anos de publicação",
+      beforeCredit: "Before Lang · coleções fundadoras, traduzidas para este site em seis línguas.",
+      homeHead: "Quarenta e oito livros, uma só sala de leitura.",
+      statRange: "1550 a 1925",
+      homeStand: "Os livros de fadas coloridos de Andrew Lang, As Mil e Uma Noites, os doze volumes companheiros, as quatro coleções Before Lang e as dezanove coleções Beyond Lang, lidos lado a lado em seis línguas.",
+      homeContents: "Os vinte e cinco livros de Andrew e Leonora Lang — os doze livros de fadas coloridos, As Mil e Uma Noites e os doze volumes de Outros Contos — as quatro coleções fundadoras Before Lang (Straparola, Basile, Perrault e Grimm) e as dezanove coleções Beyond Lang. Cada conto está aqui em inglês, italiano, francês, alemão, espanhol e português: 2 042 entradas, com as ilustrações das edições originais e três volumes em PDF.",
+      sidebarNote: "Os vinte e cinco livros de Andrew Lang em dois grupos, mais as prateleiras Before Lang e Beyond Lang nas ligações acima. Toca no título de um livro para abrir a sua página. Usa + para ver cada conto.",
+      coverText: "Os livros de Lang mostram as suas antigas capas ou páginas de título, digitalizadas de edições Longmans; os volumes Before Lang e Beyond Lang têm novas capas tipográficas criadas para este site. A maioria dos volumes de Lang inclui também as ilustrações interiores de Henry J. Ford.",
+      sourceText: "Os livros de Lang vêm dos eBooks do Project Gutenberg das edições Longmans, com capas e páginas de título digitalizadas de antigas edições Longmans; as suas traduções companheiras foram preparadas para este site. As coleções Before Lang vêm do Project Gutenberg e da Wikisource (Straparola, Basile, Perrault, Grimm), traduzidas em seis línguas com Meta Muse Ember 1.1 e revistas editorialmente com Gemini 3.1 Flash Lite. As coleções Beyond Lang vêm do Project Gutenberg, Wikisource, Internet Archive e Internet Sacred Text Archive. Os anos dos livros são os da primeira publicação."
+    }
+  };
+  Object.keys(BEFORE_STRINGS).forEach(function (lc) {
+    var add = BEFORE_STRINGS[lc];
+    var dst = STR[lc] || (STR[lc] = {});
+    Object.keys(add).forEach(function (k) { dst[k] = add[k]; });
+  });
+
   function t(key) { return (STR[state.lang] && STR[state.lang][key]) || STR.en[key] || key; }
   function otherLang() { return state.lang === "en" ? "it" : "en"; }
   function esc(s) {
@@ -1212,20 +1383,25 @@
       return (a.year - b.year) || (a.order - b.order);
     });
   }
-  function sectionOf(book) { return book.section === "other" ? "other" : (book.section === "beyond" ? "beyond" : "coloured"); }
+  function sectionOf(book) {
+    if (book.section === "other" || book.section === "beyond" || book.section === "before") return book.section;
+    return "coloured";
+  }
   function sectionBooks(section) {
     return sortedBooks().filter(function (b) { return sectionOf(b) === section; });
   }
-  function routeIsBeyond(route) {
+  function routeIsSection(route, section) {
     route = route || state.route;
     if (!route) return false;
-    if (route.name === "beyond") return true;
+    if (route.name === section) return true;
     if ((route.name === "book" || route.name === "read") && route.bid) {
       var b = bookById(route.bid);
-      return !!(b && sectionOf(b) === "beyond");
+      return !!(b && sectionOf(b) === section);
     }
     return false;
   }
+  function routeIsBeyond(route) { return routeIsSection(route, "beyond"); }
+  function routeIsBefore(route) { return routeIsSection(route, "before"); }
   function countWord(book) {
     if (book.id === "bluepoetry") return t("poems");
     return book.storyCount === 1 ? t("tale") : t("tales");
@@ -1329,6 +1505,7 @@
     });
     if (parts.length === 0) return { name: "home" };
     if (parts[0] === "beyond") return { name: "beyond" };
+    if (parts[0] === "before") return { name: "before" };
     if (parts[0] === "lang") return { name: "lang" };
     if (parts[0] === "guide") return { name: "guide" };
     if (parts[0] === "book" && parts[1]) return { name: "book", bid: parts[1] };
@@ -1347,8 +1524,9 @@
     document.querySelectorAll("[data-nav]").forEach(function (a) {
       var nav = a.getAttribute("data-nav");
       var beyond = routeIsBeyond(route);
-      var current = (nav === "home" && !beyond && (route.name === "home" || route.name === "book" || route.name === "read")) ||
-        (nav === "beyond" && beyond) ||
+      var before = routeIsBefore(route);
+      var current = (nav === "home" && !beyond && !before && (route.name === "home" || route.name === "book" || route.name === "read")) ||
+        (nav === "beyond" && beyond) || (nav === "before" && before) ||
         (nav === "lang" && route.name === "lang") || (nav === "guide" && route.name === "guide") ||
         (nav === "summaries" && route.name === "summaries") || (nav === "search" && route.name === "search");
       if (current) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
@@ -1387,7 +1565,7 @@
       var expanded = state.expandedBook === book.id;
       var talesWord = countWord(book);
       var toggleLabel = t("showHideTales") + " " + bookTitle(book);
-      var html = '<div class="book-group">'
+      var html = '<div class="book-group" data-book="' + esc(book.id) + '">'
         + '<div class="book-head">'
         + '<a class="book-title-link" href="#/book/' + esc(book.id) + '" title="' + esc(peerTitle(book)) + '">'
         + '<span class="bt-title">' + esc(bookTitle(book)) + '</span>'
@@ -1420,12 +1598,24 @@
     if (!LIB || !sidebarBooks) return;
     var route = state.route;
     var beyondMode = routeIsBeyond(route);
-    if (sidebar) sidebar.classList.toggle("beyond-mode", beyondMode);
+    var beforeMode = routeIsBefore(route);
+    if (sidebar) {
+      sidebar.classList.toggle("beyond-mode", beyondMode);
+      sidebar.classList.toggle("before-mode", beforeMode);
+    }
     var st = document.querySelector(".sidebar-title");
     var sn = document.querySelector(".sidebar-note");
-    if (st) st.textContent = beyondMode ? t("beyondHead") : t("sidebarTitle");
-    if (sn) sn.textContent = beyondMode ? t("beyondNote") : t("sidebarNote");
+    if (st) st.textContent = beforeMode ? t("beforeHead") : (beyondMode ? t("beyondHead") : t("sidebarTitle"));
+    if (sn) sn.textContent = beforeMode ? t("beforeNote") : (beyondMode ? t("beyondNote") : t("sidebarNote"));
     var html = "";
+    if (beforeMode) {
+      html = '<p class="side-section-title">' + esc(t("beforeHead")) + '</p>'
+        + '<p class="side-section-note">' + esc(t("beforeNote")) + '</p>';
+      sectionBooks("before").forEach(function (book) { html += sidebarBookHtml(book, route); });
+      html += '<p class="side-back"><a href="#/">← ' + esc(t("beforeBack")) + '</a></p>';
+      sidebarBooks.innerHTML = html;
+      return;
+    }
     if (beyondMode) {
       html = '<p class="side-section-title">' + esc(t("beyondHead")) + '</p>'
         + '<p class="side-section-note">' + esc(t("beyondNote")) + '</p>';
@@ -1855,7 +2045,7 @@
       hits.slice(0, 60).forEach(function (hit) {
         var doc = hit.doc;
         var sm = summaryFor(doc.book.id, doc.story.slug);
-        html += '<button type="button" class="result-item" data-result-book="' + esc(doc.book.id) + '" data-result-slug="' + esc(doc.story.slug) + '">'
+        html += '<button type="button" class="result-item" data-book="' + esc(doc.book.id) + '" data-result-book="' + esc(doc.book.id) + '" data-result-slug="' + esc(doc.story.slug) + '">'
           + '<span class="r-book">' + esc(bookTitle(doc.book)) + ', ' + doc.book.year + '</span>'
           + '<span class="r-title">' + esc(storyTitle(doc.story)) + '</span>'
           + '<span class="r-other" lang="' + otherLang() + '">' + esc(peerStoryTitle(doc.story)) + '</span>'
@@ -1989,7 +2179,7 @@
     var html = "";
     shown.forEach(function (doc) {
       var sm = summaryFor(doc.book.id, doc.story.slug);
-      html += '<article class="archive-card">'
+      html += '<article class="archive-card" data-book="' + esc(doc.book.id) + '">'
         + '<p class="archive-book">' + esc(bookTitle(doc.book)) + ' · ' + doc.book.year + '</p>'
         + '<h2 class="archive-title"><a ' + resultTarget(doc) + '>' + esc(storyTitle(doc.story)) + '</a></h2>'
         + '<p class="archive-peer" lang="' + otherLang() + '">' + esc(peerStoryTitle(doc.story)) + '</p>'
@@ -2043,7 +2233,8 @@
 
   function footerNote() {
     var beyond = routeIsBeyond();
-    var second = beyond ? esc(t("beyondCredit")) : (esc(t("langCredit")) + '<br><span lang="en">Longmans, Green and Co.</span>');
+    var before = routeIsBefore();
+    var second = before ? esc(t("beforeCredit")) : (beyond ? esc(t("beyondCredit")) : (esc(t("langCredit")) + '<br><span lang="en">Longmans, Green and Co.</span>'));
     return '<footer class="footer-note"><div><strong>' + esc(t("sourceTitle")) + '</strong><br>' + esc(t("sourceText")) + '</div>'
       + '<div>' + second + '</div></footer>';
   }
@@ -2056,7 +2247,7 @@
 
   function bookRowHtml(book) {
     var talesWord = countWord(book);
-    return '<a class="book-row" href="#/book/' + esc(book.id) + '">'
+    return '<a class="book-row" data-book="' + esc(book.id) + '" href="#/book/' + esc(book.id) + '">'
       + coverImg(book, "")
       + '<span class="book-row-main"><span class="book-row-title">' + esc(bookTitle(book)) + '</span>'
       + '<span class="book-row-peer" lang="' + otherLang() + '">' + esc(peerTitle(book)) + '</span>'
@@ -2088,10 +2279,32 @@
     view.innerHTML = html;
   }
 
+  function renderBefore() {
+    var books = sectionBooks("before");
+    var tales = books.reduce(function (n, b) { return n + (b.storyCount || 0); }, 0);
+    var html = '<div class="page-home page-before"><section class="hero opens">'
+      + '<h1>' + esc(t("beforeHead")) + '</h1>'
+      + '<div class="hero-row"><p class="standfirst">' + esc(t("beforeStand")) + '</p></div>'
+      + '</section>'
+      + '<section class="figures-band" aria-label="' + esc(t("beforeHead")) + '">'
+      + '<div class="figure-cell"><div class="figure-num">' + books.length + '</div><div class="figure-label">' + esc(t("beforeStatCollections")) + '</div></div>'
+      + '<div class="figure-cell"><div class="figure-num">' + fmtNum(tales) + '</div><div class="figure-label">' + esc(t("beforeStatTales")) + '</div></div>'
+      + '<div class="figure-cell"><div class="figure-num">6</div><div class="figure-label">' + esc(t("beforeStatLanguages")) + '</div></div>'
+      + '<div class="figure-cell"><div class="figure-num" style="font-size:clamp(1.9rem,2.4vw,2.7rem);line-height:1.15;padding-top:0.35rem">1550–1857</div><div class="figure-label">' + esc(t("beforeStatYears")) + '</div></div>'
+      + '</section>'
+      + '<section class="section-block before-present"><div class="section-head opens"><h2>' + esc(t("beforePresentHead")) + '</h2></div>'
+      + '<div class="essay-body"><p>' + esc(t("beforePresentP1")) + '</p><p>' + esc(t("beforePresentP2")) + '</p><p>' + esc(t("beforePresentP3")) + '</p></div></section>'
+      + '<section class="section-block"><div class="section-head opens"><h2>' + esc(t("beforeShelfHead")) + '</h2><p>' + esc(t("beforeText")) + '</p></div><div class="book-index">';
+    books.forEach(function (book) { html += bookRowHtml(book); });
+    html += '</div></section>' + footerNote() + '</div>';
+    view.innerHTML = html;
+  }
+
   function renderHome() {
     var first = bookById("blue");
     var books = sectionBooks("coloured");
     var otherBooks = sectionBooks("other");
+    var beforeBooks = sectionBooks("before");
     var beyondBooks = sectionBooks("beyond");
     var allBooks = sortedBooks();
     var figures = allBooks.reduce(function (sum, b) { return sum + (b.figures || 0); }, 0);
@@ -2126,6 +2339,11 @@
       otherBooks.forEach(function (book) { html += bookRowHtml(book); });
       html += '</div></section>';
     }
+    if (beforeBooks.length) {
+      html += '<section class="section-block"><div class="section-head opens"><h2>' + esc(t("beforeHead")) + '</h2><p>' + esc(t("beforeText")) + '</p></div><div class="book-index">';
+      beforeBooks.forEach(function (book) { html += bookRowHtml(book); });
+      html += '</div></section>';
+    }
     if (beyondBooks.length) {
       html += '<section class="section-block"><div class="section-head opens"><h2>' + esc(t("beyondHead")) + '</h2><p>' + esc(t("beyondText")) + '</p></div><div class="book-index">';
       beyondBooks.forEach(function (book) { html += bookRowHtml(book); });
@@ -2133,7 +2351,7 @@
     }
     html += '<section class="section-block"><div class="section-head opens"><h2>' + esc(t("coverHead")) + '</h2><p>' + esc(t("coverText")) + '</p></div><div class="cover-shelf">';
     allBooks.forEach(function (book) {
-      html += '<figure><a href="#/book/' + esc(book.id) + '" aria-label="' + esc(bookTitle(book)) + '">' + coverImg(book, "") + '</a><figcaption>' + esc(bookTitle(book)) + '<br>' + book.year + '</figcaption></figure>';
+      html += '<figure data-book="' + esc(book.id) + '"><a href="#/book/' + esc(book.id) + '" aria-label="' + esc(bookTitle(book)) + '">' + coverImg(book, "") + '</a><figcaption>' + esc(bookTitle(book)) + '<br>' + book.year + '</figcaption></figure>';
     });
     html += '</div></section>' + footerNote() + '</div>';
     view.innerHTML = html;
@@ -2144,14 +2362,14 @@
     if (!book) { renderNotFound(); return; }
     var first = book.stories[0];
     var gid = book.gid ? '<a href="https://www.gutenberg.org/ebooks/' + esc(book.gid) + '" target="_blank" rel="noopener noreferrer">Project Gutenberg #' + esc(book.gid) + '</a>' : "";
-    var html = '<div class="page-book"><section class="book-hero opens"><div>' + coverImg(book, "cover-img") + '</div>'
+    var html = '<div class="page-book" data-book="' + esc(book.id) + '"><section class="book-hero opens"><div>' + coverImg(book, "cover-img") + '</div>'
       + '<div><h1>' + esc(bookTitle(book)) + '</h1><p class="reader-peer" lang="' + otherLang() + '">' + esc(peerTitle(book)) + '</p>'
       + '<p style="margin-top:1rem;max-width:58ch">' + esc(t("bookIntro")) + '</p>'
       + '<p class="hero-actions" style="margin-top:1rem">'
       + (book.pdf
         ? '<a class="btn btn--primary" href="' + esc(book.pdf) + '" target="_blank" rel="noopener noreferrer">' + esc(t("openPdf")) + '</a>'
         : '<a class="btn btn--primary" href="#/read/' + esc(book.id) + '/' + encodeURIComponent(first.slug) + '">' + esc(t("readFirst")) + '</a>')
-      + '<a class="btn btn--secondary" href="' + (sectionOf(book) === "beyond" ? "#/beyond" : "#/") + '">' + esc(t("backBooks")) + '</a></p>'
+      + '<a class="btn btn--secondary" href="' + (sectionOf(book) === "beyond" ? "#/beyond" : (sectionOf(book) === "before" ? "#/before" : "#/")) + '">' + esc(t("backBooks")) + '</a></p>'
       + '<dl class="book-meta-list">'
       + '<div><dt>' + esc(t("year")) + '</dt><dd>' + book.year + '</dd></div>'
       + '<div><dt>' + esc(t(book.id === "bluepoetry" ? "poems" : "tales")) + '</dt><dd>' + book.storyCount + '</dd></div>'
@@ -2195,7 +2413,7 @@
       var sel = state.lang === lc;
       return '<button type="button" role="tab" id="tab-' + lc + '" aria-selected="' + (sel ? "true" : "false") + '" aria-controls="storyPanel" tabindex="' + (sel ? "0" : "-1") + '" data-lang-choice="' + lc + '" lang="' + lc + '" aria-label="' + esc(LANG_LABELS[lc]) + '">' + LANG_CODES[lc] + '</button>';
     }).join("");
-    return '<div class="reader-toolbar" role="group" aria-label="' + esc(t("readingLangGroup")) + '">'
+    return '<div class="reader-toolbar" data-book="' + esc(book.id) + '" role="group" aria-label="' + esc(t("readingLangGroup")) + '">'
       + '<div class="lang-tabs" role="tablist" aria-label="' + esc(t("storyLanguage")) + '">'
       + tabsHtml
       + '</div>'
@@ -2225,7 +2443,7 @@
 
   function renderReaderSkeleton(book, story) {
     return readerToolbar(book, story)
-      + '<article class="reader-article"><header class="reader-head opens">'
+      + '<article class="reader-article" data-book="' + esc(book.id) + '"><header class="reader-head opens">'
       + '<p class="reader-bookline"><a href="#/book/' + esc(book.id) + '">' + esc(bookTitle(book)) + '</a><span class="toolbar-meta">' + book.year + ', ' + esc(t("storyOf")) + ' ' + story.n + ' ' + esc(t("inThisBook")) + '</span></p>'
       + '<h1>' + esc(storyTitle(story)) + '</h1>'
       + '<p class="reader-peer" lang="' + otherLang() + '">' + esc(peerStoryTitle(story)) + '</p>'
@@ -2424,7 +2642,7 @@
     {
      "head": "Counts, grouping and small print",
      "paras": [
-      "This reader holds 1,696 entries: 952 in the Lang library — the 472 of the thirteen opening books, 381 in the nine Other Tales volumes and 99 more in the three PDF volumes that close this section — and 744 in the nineteen Beyond Lang collections. That number is a reading count, not a claim about the printed contents pages. In the Project Gutenberg Yellow eBook, fourteen tales are printed under three headings with no separate heading anchor. They are separated here under their own titles, the Donkey Cabbage, the Wizard King and the rest, so that the sidebar promises no more than it can open.",
+      "This reader holds 2,042 entries: 952 in the Lang library — the 472 of the thirteen opening books, 381 in the nine Other Tales volumes and 99 more in the three PDF volumes that close this section — 744 in the nineteen Beyond Lang collections and 346 in the four Before Lang collections. That number is a reading count, not a claim about the printed contents pages. In the Project Gutenberg Yellow eBook, fourteen tales are printed under three headings with no separate heading anchor. They are separated here under their own titles, the Donkey Cabbage, the Wizard King and the rest, so that the sidebar promises no more than it can open.",
       "In the Arabian Nights, the seven voyages of Sindbad keep their own entries, as they are printed. Two frame discussions, a preface and a contents list, stay out of the tale count. Texts come from Project Gutenberg eBooks. Covers and title pages are Internet Archive scans of early Longmans editions, except the Blue and Red covers preserved in their eBooks. The Italian, French, German, Spanish and Portuguese tales are the companion translations of the same English stories, tale for tale."
      ]
     }
@@ -2586,7 +2804,7 @@
     {
      "head": "Conteggi, raggruppamenti e caratteri piccoli",
      "paras": [
-      "Questo lettore contiene 1.696 voci: 952 nella biblioteca Lang — le 472 dei tredici libri iniziali, 381 nei nove volumi delle Altre storie e 99 nei tre volumi PDF che chiudono questa sezione — e 744 nelle diciannove raccolte Beyond Lang. Quel numero è un conteggio di lettura, non una pretesa sugli indici a stampa. Nell'eBook giallo del Progetto Gutenberg, quattordici fiabe sono stampate sotto tre titoli senza un'ancora separata. Qui sono separate con i loro titoli, Il cavolo dell'asino, Il re mago e le altre, così che la barra laterale non prometta più di quanto possa aprire.",
+      "Questo lettore contiene 2.042 voci: 952 nella biblioteca Lang — le 472 dei tredici libri iniziali, 381 nei nove volumi delle Altre storie e 99 nei tre volumi PDF che chiudono questa sezione — 744 nelle diciannove raccolte Beyond Lang e 346 nelle quattro raccolte Before Lang. Quel numero è un conteggio di lettura, non una pretesa sugli indici a stampa. Nell'eBook giallo del Progetto Gutenberg, quattordici fiabe sono stampate sotto tre titoli senza un'ancora separata. Qui sono separate con i loro titoli, Il cavolo dell'asino, Il re mago e le altre, così che la barra laterale non prometta più di quanto possa aprire.",
       "Ne Le mille e una notte, i sette viaggi di Sindbad conservano le loro voci, come sono stampati. Una prefazione e un indice restano fuori dal conteggio delle fiabe. I testi vengono dagli eBook del Progetto Gutenberg. Copertine e pagine del titolo sono scansioni dell'Internet Archive di edizioni Longmans antiche, tranne le copertine blu e rossa conservate nei loro eBook. Le fiabe italiane, francesi, tedesche, spagnole e portoghesi sono le traduzioni compagne delle stesse storie inglesi, fiaba per fiaba."
      ]
     }
@@ -2748,7 +2966,7 @@
     {
      "head": "Chiffres, regroupement et petits caractères",
      "paras": [
-      "Ce lecteur comprend 1 696 entrées : 952 dans la bibliothèque Lang — les 472 des treize livres d’ouverture, 381 dans les neuf volumes « Other Tales » et 99 de plus dans les trois volumes PDF qui ferment cette section — et 744 dans les dix-neuf recueils Beyond Lang. Ce nombre est un compte de lecture, non une affirmation sur les sommaires imprimés. Dans le livre numérique « Yellow » de Project Gutenberg, quatorze contes sont imprimés sous trois rubriques sans ancre de rubrique distincte. Ils sont ici séparés sous leurs propres titres, « Donkey Cabbage », « Wizard King » et les autres, afin que la barre latérale ne promette pas plus qu’elle ne peut ouvrir.",
+      "Ce lecteur comprend 2 042 entrées : 952 dans la bibliothèque Lang — les 472 des treize livres d’ouverture, 381 dans les neuf volumes « Other Tales » et 99 de plus dans les trois volumes PDF qui ferment cette section — 744 dans les dix-neuf recueils Beyond Lang et 346 dans les quatre recueils Before Lang. Ce nombre est un compte de lecture, non une affirmation sur les sommaires imprimés. Dans le livre numérique « Yellow » de Project Gutenberg, quatorze contes sont imprimés sous trois rubriques sans ancre de rubrique distincte. Ils sont ici séparés sous leurs propres titres, « Donkey Cabbage », « Wizard King » et les autres, afin que la barre latérale ne promette pas plus qu’elle ne peut ouvrir.",
       "Dans « Les Mille et Une Nuits », les sept voyages de Sindbad conservent leurs propres entrées, comme dans l’édition imprimée. Deux discussions d’encadrement, une préface et une table des matières restent exclues du compte des contes. Les textes proviennent des livres numériques Project Gutenberg. Les couvertures et pages de titre sont des numérisations Internet Archive d’anciennes éditions Longmans, à l’exception des couvertures « Blue » et « Red » conservées dans leurs livres numériques. Les contes italiens, français, allemands, espagnols et portugais sont les traductions d’accompagnement des mêmes histoires anglaises, conte pour conte."
      ]
     }
@@ -2910,7 +3128,7 @@
     {
      "head": "Zählungen, Gruppierung und Kleingedrucktes",
      "paras": [
-      "Dieses Lesebuch enthält 1.696 Einträge: 952 in der Lang-Bibliothek — die 472 der dreizehn einleitenden Bücher, 381 in den neun Bänden der Other Tales und 99 weitere in den drei PDF-Bänden, die diesen Abschnitt abschließen — und 744 in den neunzehn Beyond-Lang-Sammlungen. Diese Zahl ist eine Lesezählung, kein Anspruch über die gedruckten Inhaltsseiten. Im Project Gutenberg Yellow eBook sind vierzehn Erzählungen unter drei Überschriften ohne eigenen Anker für die Überschrift gedruckt. Sie sind hier unter ihren eigenen Titeln getrennt, the Donkey Cabbage, the Wizard King und die Übrigen, damit die Seitenleiste nicht mehr verspricht, als sie öffnen kann.",
+      "Dieses Lesebuch enthält 2.042 Einträge: 952 in der Lang-Bibliothek — die 472 der dreizehn einleitenden Bücher, 381 in den neun Bänden der Other Tales und 99 weitere in den drei PDF-Bänden, die diesen Abschnitt abschließen — 744 in den neunzehn Beyond-Lang-Sammlungen und 346 in den vier Before-Lang-Sammlungen. Diese Zahl ist eine Lesezählung, kein Anspruch über die gedruckten Inhaltsseiten. Im Project Gutenberg Yellow eBook sind vierzehn Erzählungen unter drei Überschriften ohne eigenen Anker für die Überschrift gedruckt. Sie sind hier unter ihren eigenen Titeln getrennt, the Donkey Cabbage, the Wizard King und die Übrigen, damit die Seitenleiste nicht mehr verspricht, als sie öffnen kann.",
       "In den Arabian Nights behalten die sieben Reisen des Sindbad ihre eigenen Einträge, so wie sie gedruckt sind. Zwei Rahmengespräche, ein Vorwort und ein Inhaltsverzeichnis bleiben von der Erzählungszählung ausgeschlossen. Die Texte stammen aus Project Gutenberg eBooks. Umschläge und Titelseiten sind Internet Archive Scans früher Longmans Ausgaben, mit Ausnahme der in ihren eBooks erhaltenen Blue und Red Umschläge. Die italienischen, französischen, deutschen, spanischen und portugiesischen Erzählungen sind die begleitenden Übersetzungen derselben englischen Geschichten, Erzählung für Erzählung."
      ]
     }
@@ -3072,7 +3290,7 @@
     {
      "head": "Recuentos, agrupación y letra pequeña",
      "paras": [
-      "Este lector contiene 1.696 entradas: 952 en la biblioteca Lang — las 472 de los trece libros iniciales, 381 en los nueve volúmenes de Other Tales y 99 más en los tres volúmenes en PDF que cierran esta sección — y 744 en las diecinueve colecciones Beyond Lang. Esa cifra es un recuento de lectura, no una afirmación sobre los índices impresos. En el eBook Yellow de Project Gutenberg, catorce cuentos aparecen impresos bajo tres encabezamientos sin ancla separada para el encabezamiento. Aquí se separan bajo sus propios títulos, Donkey Cabbage, Wizard King y los demás, para que el menú lateral no prometa más de lo que puede abrir.",
+      "Este lector contiene 2.042 entradas: 952 en la biblioteca Lang — las 472 de los trece libros iniciales, 381 en los nueve volúmenes de Other Tales y 99 más en los tres volúmenes en PDF que cierran esta sección — 744 en las diecinueve colecciones Beyond Lang y 346 en las cuatro colecciones Before Lang. Esa cifra es un recuento de lectura, no una afirmación sobre los índices impresos. En el eBook Yellow de Project Gutenberg, catorce cuentos aparecen impresos bajo tres encabezamientos sin ancla separada para el encabezamiento. Aquí se separan bajo sus propios títulos, Donkey Cabbage, Wizard King y los demás, para que el menú lateral no prometa más de lo que puede abrir.",
       "En Arabian Nights, los siete viajes de Sindbad conservan sus propias entradas, tal como aparecen impresos. Dos discusiones del marco, un prefacio y un índice de contenidos quedan fuera del recuento de cuentos. Los textos proceden de los eBooks de Project Gutenberg. Las cubiertas y portadas son escaneos de Internet Archive de las primeras ediciones de Longmans, excepto las cubiertas Blue y Red conservadas en sus eBooks. Los cuentos italianos, franceses, alemanes, españoles y portugueses son las traducciones complementarias de las mismas historias inglesas, cuento por cuento."
      ]
     }
@@ -3234,7 +3452,7 @@
     {
      "head": "Contagens, agrupamento e letras pequenas",
      "paras": [
-      "Este leitor contém 1.696 entradas: 952 na biblioteca Lang — as 472 dos treze livros iniciais, 381 nos nove volumes Other Tales e mais 99 nos três volumes PDF que encerram esta secção — e 744 nas dezanove coleções Beyond Lang. Esse número é uma contagem de leitura, não uma afirmação sobre as páginas de índice impressas. No eBook Yellow do Project Gutenberg, catorze contos surgem impressos sob três títulos sem âncora separada para o título. Estão aqui separados sob os seus próprios títulos, the Donkey Cabbage, the Wizard King e os restantes, para que a barra lateral não prometa mais do que consegue abrir.",
+      "Este leitor contém 2.042 entradas: 952 na biblioteca Lang — as 472 dos treze livros iniciais, 381 nos nove volumes Other Tales e mais 99 nos três volumes PDF que encerram esta secção — 744 nas dezanove coleções Beyond Lang e 346 nas quatro coleções Before Lang. Esse número é uma contagem de leitura, não uma afirmação sobre as páginas de índice impressas. No eBook Yellow do Project Gutenberg, catorze contos surgem impressos sob três títulos sem âncora separada para o título. Estão aqui separados sob os seus próprios títulos, the Donkey Cabbage, the Wizard King e os restantes, para que a barra lateral não prometa mais do que consegue abrir.",
       "Em Arabian Nights, as sete viagens de Sindbad mantêm as suas próprias entradas, tal como estão impressas. Duas discussões de enquadramento, um prefácio e uma lista de conteúdos ficam fora da contagem dos contos. Os textos provêm dos eBooks do Project Gutenberg. As capas e as folhas de rosto são digitalizações do Internet Archive de edições antigas da Longmans, exceto as capas Blue e Red preservadas nos seus eBooks. Os contos italianos, franceses, alemães, espanhóis e portugueses são as traduções companheiras das mesmas histórias inglesas, conto por conto."
      ]
     }
@@ -3297,6 +3515,7 @@
     if (route.name === "search") return t("searchHead") + " · " + brand;
     if (route.name === "summaries") return t("summariesHead") + " · " + brand;
     if (route.name === "beyond") return t("beyondHead") + " · " + brand;
+    if (route.name === "before") return t("beforeHead") + " · " + brand;
     if (route.name === "lang") {
       var langDoc = ESSAYS[state.lang] && ESSAYS[state.lang].lang;
       return (langDoc && langDoc.head ? langDoc.head : t("navLang")) + " · " + brand;
@@ -3324,6 +3543,7 @@
     var r = state.route;
     if (r.name === "home") renderHome();
     else if (r.name === "beyond") renderBeyond();
+    else if (r.name === "before") renderBefore();
     else if (r.name === "book") renderBook(r.bid);
     else if (r.name === "read") renderReader(r.bid, r.slug);
     else if (r.name === "lang") renderEssay("lang");
