@@ -50,8 +50,9 @@
     expandedBook: null,
     fontStep: 1,
     search: { book: "", genre: "", chapter: "", full: false, q: "" },
-    archive: { book: "", chapter: "", genre: "", q: "" }
+    archive: { book: "", chapter: "", genre: "", q: "", limit: 60 }
   };
+  var ARCHIVE_PAGE = 60;
   try {
     var fs = parseInt(window.localStorage.getItem("tales-font") || "1", 10);
     if (fs >= 0 && fs <= 3) state.fontStep = fs;
@@ -60,6 +61,13 @@
 
   var STR = {
  "en": {
+  "showHideTales": "Show or hide the tales in",
+  "readingLangGroup": "Language and reading",
+  "storyLanguage": "Story language",
+  "textSize": "Text size",
+  "bookIntro": "Open a tale from the contents below, or begin with the first and continue through the book with the links at the foot of each tale.",
+  "openIllustration": "Open illustration",
+  "loadMore": "Show more tales",
   "docSub": "Andrew Lang and Beyond Lang in six languages",
   "skip": "Skip to reading area",
   "contents": "Contents",
@@ -127,6 +135,11 @@
   "searchHint": "Titles, summaries, ATU types, motifs and origins are searched in all six languages. Add full-text search with the box below.",
   "homeHead": "Forty-four books, one reading room.",
   "homeStand": "Andrew Lang's colour fairy books, The Arabian Nights, the twelve companion volumes and the nineteen Beyond Lang collections, read side by side in six languages.",
+  "homeMotto": "Fairy tales are the oldest way we humans have of telling each other who we are, where we come from and what we hope for.",
+  "homePurposeHead": "Why this site exists",
+  "homePurpose": "This site brings together the fairy tales edited by Andrew and Leonora Lang and other folk collections from around the world, so they can be read, compared and passed on in six languages. The purpose is simple: keep these stories within reach of anyone who wants to read them.",
+  "homeContentsHead": "What you will find here",
+  "homeContents": "The twenty-five books of Andrew and Leonora Lang — the twelve colour fairy books, The Arabian Nights and the twelve Other Tales volumes — and the nineteen Beyond Lang collections. Every tale is here in English, Italian, French, German, Spanish and Portuguese, with illustrations from the original editions and three volumes kept as PDF scans.",
   "homeNote": "Choose a book from the shelf, or open the sidebar and pick a tale. The language tabs at the top of the reader change both the tale and the language of the site around it.",
   "startReading": "Start reading",
   "readGuide": "How to read this site",
@@ -237,6 +250,13 @@
   "searchPageHint": "Type any word: a title, a character, a place. The filters below work even without typing."
  },
  "it": {
+  "showHideTales": "Mostra o nascondi le fiabe di",
+  "readingLangGroup": "Lingua e lettura",
+  "storyLanguage": "Lingua della fiaba",
+  "textSize": "Corpo del testo",
+  "bookIntro": "Apri una fiaba dall'indice qui sotto, oppure comincia dalla prima e continua libro per libro con i collegamenti in fondo a ogni fiaba.",
+  "openIllustration": "Apri illustrazione",
+  "loadMore": "Mostra altre fiabe",
   "docSub": "Andrew Lang e Beyond Lang in sei lingue",
   "skip": "Vai alla zona di lettura",
   "contents": "Indice",
@@ -304,6 +324,11 @@
   "searchHint": "Si cercano titoli, sommari, tipi ATU, motivi e origini in tutte e sei le lingue. Attiva la ricerca nel testo completo con la casella qui sotto.",
   "homeHead": "Quarantaquattro libri, una sola sala di lettura.",
   "homeStand": "I libri colorati di fiabe di Andrew Lang, Le mille e una notte, i dodici volumi compagni e le diciannove raccolte Beyond Lang, letti fianco a fianco in sei lingue.",
+  "homeMotto": "Le favole sono il modo più antico che noi esseri umani abbiamo per raccontarci chi siamo, da dove veniamo e cosa speriamo.",
+  "homePurposeHead": "Perché questo sito",
+  "homePurpose": "Questo sito riunisce le fiabe curate da Andrew e Leonora Lang e altre raccolte popolari di tutto il mondo, per leggerle, confrontarle e tramandarle in sei lingue. Lo scopo è semplice: tenere queste storie alla portata di chiunque voglia leggerle.",
+  "homeContentsHead": "Cosa trovi qui",
+  "homeContents": "I venticinque libri di Andrew e Leonora Lang — i dodici libri colorati, Le mille e una notte e i dodici volumi delle Altre storie — e le diciannove raccolte Beyond Lang. Ogni fiaba è qui in inglese, italiano, francese, tedesco, spagnolo e portoghese, con le illustrazioni delle edizioni originali e tre volumi in scansione PDF.",
   "homeNote": "Scegli un libro dallo scaffale, oppure apri la barra laterale e scegli una fiaba. I tab di lingua in alto al lettore cambiano sia la fiaba sia la lingua del sito che la circonda.",
   "startReading": "Comincia a leggere",
   "readGuide": "Come leggere questo sito",
@@ -414,6 +439,13 @@
   "searchPageHint": "Scrivi una parola qualsiasi: un titolo, un personaggio, un luogo. I filtri qui sotto funzionano anche senza digitare."
  },
  "fr": {
+  "showHideTales": "Afficher ou masquer les contes de",
+  "readingLangGroup": "Langue et lecture",
+  "storyLanguage": "Langue du conte",
+  "textSize": "Taille du texte",
+  "bookIntro": "Ouvrez un conte dans le sommaire ci-dessous, ou commencez par le premier et poursuivez le volume grâce aux liens au bas de chaque conte.",
+  "openIllustration": "Ouvrir l’illustration",
+  "loadMore": "Afficher plus de contes",
   "skip": "Aller à la zone de lecture",
   "contents": "Sommaire",
   "brand": "Lang’s Fairy Tales",
@@ -480,6 +512,11 @@
   "searchHint": "Titres, résumés, types ATU, motifs et origines sont cherchés dans les six langues. Activez la recherche dans le texte intégral ci-dessous.",
   "homeHead": "Quarante-quatre livres, une seule salle de lecture.",
   "homeStand": "Les livres de fées en couleurs d’Andrew Lang, « The Arabian Nights », les douze volumes complémentaires et les dix-neuf recueils Beyond Lang, à lire côte à côte en six langues.",
+  "homeMotto": "Les contes sont la plus ancienne façon que nous ayons, nous les humains, de nous raconter qui nous sommes, d’où nous venons et ce que nous espérons.",
+  "homePurposeHead": "Pourquoi ce site existe",
+  "homePurpose": "Ce site réunit les contes édités par Andrew et Leonora Lang et d’autres recueils populaires du monde entier, pour qu’on puisse les lire, les comparer et les transmettre en six langues. Le but est simple : garder ces histoires à la portée de tous ceux qui veulent les lire.",
+  "homeContentsHead": "Ce que vous trouverez ici",
+  "homeContents": "Les vingt-cinq livres d’Andrew et Leonora Lang — les douze livres de fées en couleurs, Les Mille et Une Nuits et les douze volumes d’Autres contes — et les dix-neuf recueils Beyond Lang. Chaque conte est ici en anglais, italien, français, allemand, espagnol et portugais, avec les illustrations des éditions originales et trois volumes conservés en PDF.",
   "homeNote": "Choisissez un livre sur l’étagère, ou ouvrez le panneau latéral et choisissez un conte. Les onglets de langue en haut du lecteur changent à la fois le conte et la langue du site qui l’entoure.",
   "startReading": "Commencer la lecture",
   "readGuide": "Comment lire ce site",
@@ -591,6 +628,13 @@
   "searchPageHint": "Tapez n’importe quel mot : un titre, un personnage, un lieu. Les filtres ci-dessous fonctionnent même sans texte."
  },
  "de": {
+  "showHideTales": "Geschichten ein- oder ausblenden in",
+  "readingLangGroup": "Sprache und Lesen",
+  "storyLanguage": "Sprache der Geschichte",
+  "textSize": "Textgröße",
+  "bookIntro": "Öffne eine Geschichte aus dem Inhaltsverzeichnis unten oder beginne mit der ersten und folge dem Buch über die Links am Ende jeder Geschichte.",
+  "openIllustration": "Illustration öffnen",
+  "loadMore": "Mehr Geschichten anzeigen",
   "skip": "Zum Lesebereich springen",
   "contents": "Inhalt",
   "brand": "Lang’s Fairy Tales",
@@ -657,6 +701,11 @@
   "searchHint": "Titel, Zusammenfassungen, ATU-Typen, Motive und Herkünfte werden in allen sechs Sprachen durchsucht. Volltextsuche über das Kästchen unten.",
   "homeHead": "Vierundvierzig Bücher, ein Lesesaal.",
   "homeStand": "Die farbigen Märchenbücher von Andrew Lang, The Arabian Nights, die zwölf Begleitbände und die neunzehn Beyond-Lang-Sammlungen, Seite an Seite in sechs Sprachen gelesen.",
+  "homeMotto": "Märchen sind die älteste Art, wie wir Menschen einander erzählen, wer wir sind, woher wir kommen und worauf wir hoffen.",
+  "homePurposeHead": "Wozu diese Seite da ist",
+  "homePurpose": "Diese Seite versammelt die Märchen, die Andrew und Leonora Lang herausgegeben haben, und andere Volkserzählungen aus aller Welt, damit man sie in sechs Sprachen lesen, vergleichen und weitergeben kann. Das Ziel ist einfach: Diese Geschichten sollen für alle erreichbar bleiben, die sie lesen möchten.",
+  "homeContentsHead": "Was du hier findest",
+  "homeContents": "Die fünfundzwanzig Bücher von Andrew und Leonora Lang — die zwölf bunten Märchenbücher, Die Geschichten aus Tausendundeiner Nacht und die zwölf Bände der Anderen Erzählungen — dazu die neunzehn Beyond-Lang-Sammlungen. Jedes Märchen gibt es hier auf Englisch, Italienisch, Französisch, Deutsch, Spanisch und Portugiesisch, mit den Illustrationen der Originalausgaben und drei Bänden als PDF-Scans.",
   "homeNote": "Wählen Sie ein Buch aus dem Regal oder öffnen Sie die Seitenleiste und wählen Sie ein Märchen aus. Die Sprach-Tabs oben im Lesebereich wechseln sowohl das Märchen als auch die Sprache der Seite darum herum.",
   "startReading": "Jetzt lesen",
   "readGuide": "So lesen Sie diese Seite",
@@ -768,6 +817,13 @@
   "searchPageHint": "Gib irgendein Wort ein: einen Titel, eine Figur, einen Ort. Die Filter unten funktionieren auch ohne Eingabe."
  },
  "es": {
+  "showHideTales": "Mostrar u ocultar los cuentos de",
+  "readingLangGroup": "Lengua y lectura",
+  "storyLanguage": "Lengua del cuento",
+  "textSize": "Tamaño del texto",
+  "bookIntro": "Abre un cuento del índice de abajo, o empieza por el primero y sigue el libro con los enlaces al final de cada cuento.",
+  "openIllustration": "Abrir ilustración",
+  "loadMore": "Mostrar más cuentos",
   "skip": "Saltar a la zona de lectura",
   "contents": "Índice",
   "brand": "Lang’s Fairy Tales",
@@ -834,6 +890,11 @@
   "searchHint": "Se buscan títulos, resúmenes, tipos ATU, motivos y orígenes en las seis lenguas. Activa la búsqueda en el texto completo abajo.",
   "homeHead": "Cuarenta y cuatro libros, una sala de lectura.",
   "homeStand": "Los libros de hadas de colores de Andrew Lang, The Arabian Nights, los doce volúmenes complementarios y las diecinueve colecciones Beyond Lang, para leer en paralelo en seis idiomas.",
+  "homeMotto": "Los cuentos son la forma más antigua que tenemos los seres humanos de contar quiénes somos, de dónde venimos y qué esperamos.",
+  "homePurposeHead": "Para qué sirve este sitio",
+  "homePurpose": "Este sitio reúne los cuentos editados por Andrew y Leonora Lang y otras colecciones populares de todo el mundo, para que se puedan leer, comparar y transmitir en seis idiomas. La idea es sencilla: que estas historias sigan al alcance de cualquiera que quiera leerlas.",
+  "homeContentsHead": "Qué vas a encontrar aquí",
+  "homeContents": "Los veinticinco libros de Andrew y Leonora Lang — los doce libros de hadas de colores, Las mil y una noches y los doce volúmenes de Otros cuentos — y las diecinueve colecciones Beyond Lang. Todos los cuentos están aquí en inglés, italiano, francés, alemán, español y portugués, con las ilustraciones de las ediciones originales y tres volúmenes en PDF.",
   "homeNote": "Elige un libro de la estantería o abre la barra lateral y escoge un cuento. Las pestañas de idioma de la parte superior del lector cambian tanto el cuento como el idioma del sitio que lo rodea.",
   "startReading": "Empezar a leer",
   "readGuide": "Cómo leer este sitio",
@@ -945,6 +1006,13 @@
   "searchPageHint": "Escribe cualquier palabra: un título, un personaje, un lugar. Los filtros de abajo funcionan incluso sin escribir."
  },
  "pt": {
+  "showHideTales": "Mostrar ou ocultar os contos de",
+  "readingLangGroup": "Língua e leitura",
+  "storyLanguage": "Língua do conto",
+  "textSize": "Tamanho do texto",
+  "bookIntro": "Abra um conto no índice abaixo, ou comece pelo primeiro e siga o livro pelos links no fim de cada conto.",
+  "openIllustration": "Abrir ilustração",
+  "loadMore": "Mostrar mais contos",
   "skip": "Saltar para a área de leitura",
   "contents": "Índice",
   "brand": "Lang’s Fairy Tales",
@@ -1011,6 +1079,11 @@
   "searchHint": "Pesquisam-se títulos, resumos, tipos ATU, motivos e origens nas seis línguas. Ative a pesquisa no texto completo na caixa abaixo.",
   "homeHead": "Quarenta e quatro livros, uma sala de leitura.",
   "homeStand": "Os livros coloridos de contos de fadas de Andrew Lang, The Arabian Nights, os doze volumes companheiros e as dezanove coleções Beyond Lang, para ler lado a lado em seis línguas.",
+  "homeMotto": "Os contos são a forma mais antiga que nós, seres humanos, temos de contar uns aos outros quem somos, de onde viemos e o que esperamos.",
+  "homePurposeHead": "Para que serve este site",
+  "homePurpose": "Este site reúne os contos editados por Andrew e Leonora Lang e outras coleções populares de todo o mundo, para que possam ser lidos, comparados e transmitidos em seis línguas. O objetivo é simples: manter estas histórias ao alcance de quem as quiser ler.",
+  "homeContentsHead": "O que pode encontrar aqui",
+  "homeContents": "Os vinte e cinco livros de Andrew e Leonora Lang — os doze livros de fadas coloridos, As mil e uma noites e os doze volumes de Outros Contos — e as dezanove coleções Beyond Lang. Todos os contos estão aqui em inglês, italiano, francês, alemão, espanhol e português, com as ilustrações das edições originais e três volumes em PDF.",
   "homeNote": "Escolha um livro da estante, ou abra a barra lateral e escolha um conto. Os separadores de idioma no topo do leitor mudam tanto o conto como a língua do sítio em redor.",
   "startReading": "Começar a ler",
   "readGuide": "Como ler este site",
@@ -1223,20 +1296,27 @@
     renderRoute({ keepScroll: keepScroll ? st : null });
   }
 
-  function loadBook(bid) {
-    if (window.TALES_BOOKS && window.TALES_BOOKS[bid]) return Promise.resolve(window.TALES_BOOKS[bid]);
-    if (loadPromises[bid]) return loadPromises[bid];
-    loadPromises[bid] = new Promise(function (resolve, reject) {
+  function getBook(bid, lang) {
+    return (window.TALES_BOOKS && window.TALES_BOOKS[bid] && window.TALES_BOOKS[bid][lang]) || null;
+  }
+  function loadBook(bid, lang) {
+    lang = lang || state.lang;
+    var cached = getBook(bid, lang);
+    if (cached) return Promise.resolve(cached);
+    var key = bid + ":" + lang;
+    if (loadPromises[key]) return loadPromises[key];
+    loadPromises[key] = new Promise(function (resolve, reject) {
       var script = document.createElement("script");
-      script.src = "data/books/" + encodeURIComponent(bid) + ".js";
+      script.src = "data/books/" + encodeURIComponent(bid) + "/" + encodeURIComponent(lang) + ".js";
       script.onload = function () {
-        if (window.TALES_BOOKS && window.TALES_BOOKS[bid]) resolve(window.TALES_BOOKS[bid]);
-        else reject(new Error("Book data missing"));
+        var data = getBook(bid, lang);
+        if (data) resolve(data);
+        else { delete loadPromises[key]; reject(new Error("Book data missing")); }
       };
-      script.onerror = function () { reject(new Error("Book data failed")); };
+      script.onerror = function () { delete loadPromises[key]; reject(new Error("Book data failed")); };
       document.body.appendChild(script);
     });
-    return loadPromises[bid];
+    return loadPromises[key];
   }
 
   function parseRoute() {
@@ -1275,26 +1355,38 @@
     });
   }
 
-  function closeSidebar() {
+  function setInert(selector, on) {
+    document.querySelectorAll(selector).forEach(function (el) {
+      if (on) el.setAttribute("inert", "");
+      else el.removeAttribute("inert");
+    });
+  }
+  function closeSidebar(opts) {
+    opts = opts || {};
+    var wasOpen = document.body.classList.contains("sidebar-open");
     document.body.classList.remove("sidebar-open");
     scrim.hidden = true;
     scrim.classList.remove("is-open");
     contentsToggle.setAttribute("aria-expanded", "false");
+    setInert(".topbar, .viewer, .skip-link", false);
+    if (wasOpen && opts.restoreFocus !== false && isMobileSidebar() && contentsToggle) {
+      contentsToggle.focus({ preventScroll: true });
+    }
   }
   function openSidebar() {
     document.body.classList.add("sidebar-open");
     scrim.hidden = false;
     requestAnimationFrame(function () { scrim.classList.add("is-open"); });
     contentsToggle.setAttribute("aria-expanded", "true");
+    setInert(".topbar, .viewer, .skip-link", true);
+    if (sidebar) sidebar.focus({ preventScroll: true });
   }
   function isMobileSidebar() { return window.matchMedia("(max-width: 56rem)").matches; }
 
   function sidebarBookHtml(book, route) {
       var expanded = state.expandedBook === book.id;
       var talesWord = countWord(book);
-      var toggleLabel = state.lang === "it"
-        ? "Mostra o nascondi le fiabe di " + bookTitle(book)
-        : "Show or hide the tales in " + bookTitle(book);
+      var toggleLabel = t("showHideTales") + " " + bookTitle(book);
       var html = '<div class="book-group">'
         + '<div class="book-head">'
         + '<a class="book-title-link" href="#/book/' + esc(book.id) + '" title="' + esc(peerTitle(book)) + '">'
@@ -1803,7 +1895,7 @@
     var h = "#/search" + (q ? "?q=" + encodeURIComponent(q) : "");
     if (window.location.hash === h) renderRoute();
     else window.location.hash = h;
-    if (isMobileSidebar()) closeSidebar();
+    if (isMobileSidebar()) closeSidebar({ restoreFocus: false });
   }
   function renderSearchPage(route) {
     if (route && route.qProvided) state.search.q = route.q;
@@ -1888,15 +1980,18 @@
   function updateArchiveGrid() {
     var grid = document.getElementById("archiveGrid");
     var count = document.getElementById("archiveCount");
+    var more = document.getElementById("archiveMore");
     if (!grid || !searchDocs) return;
     var docs = archiveFilteredDocs();
     if (count) count.textContent = docs.length + " " + t("results");
+    var limit = state.archive.limit || ARCHIVE_PAGE;
+    var shown = docs.slice(0, limit);
     var html = "";
-    docs.forEach(function (doc) {
+    shown.forEach(function (doc) {
       var sm = summaryFor(doc.book.id, doc.story.slug);
       html += '<article class="archive-card">'
         + '<p class="archive-book">' + esc(bookTitle(doc.book)) + ' · ' + doc.book.year + '</p>'
-        + '<h3 class="archive-title"><a ' + resultTarget(doc) + '>' + esc(storyTitle(doc.story)) + '</a></h3>'
+        + '<h2 class="archive-title"><a ' + resultTarget(doc) + '>' + esc(storyTitle(doc.story)) + '</a></h2>'
         + '<p class="archive-peer" lang="' + otherLang() + '">' + esc(peerStoryTitle(doc.story)) + '</p>'
         + '<p class="summary-text"' + (sm.lang !== state.lang ? ' lang="' + sm.lang + '"' : '') + '>' + esc(sm.text) + '</p>'
         + '<div class="class-badges">' + classBadgesHtml(doc.cls, true) + '</div>'
@@ -1905,6 +2000,11 @@
     });
     if (!docs.length) html = '<p class="empty-note">' + esc(t("noResults")) + '</p>';
     grid.innerHTML = html;
+    if (more) {
+      var remaining = docs.length - shown.length;
+      more.hidden = remaining <= 0;
+      more.textContent = remaining > 0 ? t("loadMore") + " (" + remaining + ")" : "";
+    }
   }
   function renderSummaries() {
     var html = '<div class="page-archive"><section class="hero opens"><h1>' + esc(t("summariesHead")) + '</h1>'
@@ -1935,7 +2035,8 @@
         + '<label>' + esc(t("filterBook")) + '<select id="archiveBook">' + bookOptions + '</select></label>'
         + '<label>' + esc(t("filterChapter")) + '<select id="archiveChapter">' + chapterOptions + '</select></label>'
         + '<label>' + esc(t("filterGenre")) + '<select id="archiveGenre">' + genreOptions + '</select></label>'
-        + '</div><p class="search-count" id="archiveCount"></p><div class="archive-grid" id="archiveGrid"></div></div>';
+        + '</div><p class="search-count" id="archiveCount" role="status"></p><div class="archive-grid" id="archiveGrid"></div>'
+        + '<div class="archive-more"><button type="button" class="btn btn--secondary btn--small" id="archiveMore" hidden></button></div></div>';
       updateArchiveGrid();
     });
   }
@@ -1943,8 +2044,8 @@
   function footerNote() {
     var beyond = routeIsBeyond();
     var second = beyond ? esc(t("beyondCredit")) : (esc(t("langCredit")) + '<br><span lang="en">Longmans, Green and Co.</span>');
-    return '<div class="footer-note"><div><strong>' + esc(t("sourceTitle")) + '</strong><br>' + esc(t("sourceText")) + '</div>'
-      + '<div>' + second + '</div></div>';
+    return '<footer class="footer-note"><div><strong>' + esc(t("sourceTitle")) + '</strong><br>' + esc(t("sourceText")) + '</div>'
+      + '<div>' + second + '</div></footer>';
   }
 
   function coverImg(book, cls) {
@@ -2005,6 +2106,12 @@
       + '<div class="home-search-row"><input id="homeSearch" type="search" autocomplete="off" spellcheck="false" placeholder="' + esc(t("homeSearchPh")) + '">'
       + '<button type="submit" class="btn btn--primary">' + esc(t("searchSubmit")) + '</button></div></form>'
       + '</section>'
+      + '<section class="home-about opens">'
+      + '<p class="home-motto">' + esc(t("homeMotto")) + '</p>'
+      + '<div class="home-about-grid">'
+      + '<div><h2>' + esc(t("homePurposeHead")) + '</h2><p>' + esc(t("homePurpose")) + '</p></div>'
+      + '<div><h2>' + esc(t("homeContentsHead")) + '</h2><p>' + esc(t("homeContents")) + '</p></div>'
+      + '</div></section>'
       + '<section class="figures-band" aria-label="' + esc(t("statTales")) + '">'
       + '<div class="figure-cell"><div class="figure-num">' + LIB.meta.bookCount + '</div><div class="figure-label">' + esc(t("statBooks")) + '</div></div>'
       + '<div class="figure-cell"><div class="figure-num">' + fmtNum(LIB.meta.storyCount) + '</div><div class="figure-label">' + esc(t("statTales")) + '</div></div>'
@@ -2039,9 +2146,7 @@
     var gid = book.gid ? '<a href="https://www.gutenberg.org/ebooks/' + esc(book.gid) + '" target="_blank" rel="noopener noreferrer">Project Gutenberg #' + esc(book.gid) + '</a>' : "";
     var html = '<div class="page-book"><section class="book-hero opens"><div>' + coverImg(book, "cover-img") + '</div>'
       + '<div><h1>' + esc(bookTitle(book)) + '</h1><p class="reader-peer" lang="' + otherLang() + '">' + esc(peerTitle(book)) + '</p>'
-      + '<p style="margin-top:1rem;max-width:58ch">' + (state.lang === "it"
-        ? "Apri una fiaba dall'indice qui sotto, oppure comincia dalla prima e continua libro per libro con i collegamenti in fondo a ogni fiaba."
-        : "Open a tale from the contents below, or begin with the first and continue through the book with the links at the foot of each tale.") + '</p>'
+      + '<p style="margin-top:1rem;max-width:58ch">' + esc(t("bookIntro")) + '</p>'
       + '<p class="hero-actions" style="margin-top:1rem">'
       + (book.pdf
         ? '<a class="btn btn--primary" href="' + esc(book.pdf) + '" target="_blank" rel="noopener noreferrer">' + esc(t("openPdf")) + '</a>'
@@ -2073,9 +2178,9 @@
     html += '</div></section>' + footerNote() + '</div>';
     view.innerHTML = html;
     if (book.pdf) return;
-    loadBook(book.id).then(function (data) {
+    loadBook(book.id, state.lang).then(function (data) {
       if (state.route.name !== "book" || state.route.bid !== book.id) return;
-      var pf = data.preface && data.preface[state.lang];
+      var pf = data.preface;
       var sec = document.getElementById("bookPreface");
       if (!sec || !pf || !pf.html) return;
       sec.innerHTML = '<div class="section-head opens"><h2>' + esc(t("preface")) + '</h2></div>'
@@ -2090,13 +2195,13 @@
       var sel = state.lang === lc;
       return '<button type="button" role="tab" id="tab-' + lc + '" aria-selected="' + (sel ? "true" : "false") + '" aria-controls="storyPanel" tabindex="' + (sel ? "0" : "-1") + '" data-lang-choice="' + lc + '" lang="' + lc + '" aria-label="' + esc(LANG_LABELS[lc]) + '">' + LANG_CODES[lc] + '</button>';
     }).join("");
-    return '<div class="reader-toolbar" role="group" aria-label="' + esc(state.lang === "it" ? "Lingua e lettura" : "Language and reading") + '">'
-      + '<div class="lang-tabs" role="tablist" aria-label="' + esc(state.lang === "it" ? "Lingua della fiaba" : "Story language") + '">'
+    return '<div class="reader-toolbar" role="group" aria-label="' + esc(t("readingLangGroup")) + '">'
+      + '<div class="lang-tabs" role="tablist" aria-label="' + esc(t("storyLanguage")) + '">'
       + tabsHtml
       + '</div>'
       + '<span class="toolbar-meta">' + esc(bookTitle(book)) + ', ' + esc(t("storyOf")) + ' ' + story.n + ' ' + esc(t("inThisBook")) + '</span>'
       + '<span class="toolbar-actions">'
-      + '<span class="font-controls" role="group" aria-label="' + esc(state.lang === "it" ? "Corpo del testo" : "Text size") + '">'
+      + '<span class="font-controls" role="group" aria-label="' + esc(t("textSize")) + '">'
       + '<button type="button" data-font-step="-1" aria-label="' + esc(t("decrease")) + '" ' + (state.fontStep === 0 ? "disabled" : "") + '>A−</button>'
       + '<button type="button" data-font-step="1" aria-label="' + esc(t("increase")) + '" ' + (state.fontStep === FONT_SIZES.length - 1 ? "disabled" : "") + '>A+</button>'
       + '</span>'
@@ -2141,14 +2246,17 @@
     if (book.pdf) { renderBook(bid); return; }
     view.innerHTML = renderReaderSkeleton(book, story);
     updateProgress();
-    fillReaderSummary(book, story);
-    loadBook(bid).then(function (data) {
+    loadBook(bid, state.lang).then(function (data) {
       if (state.route.name !== "read" || state.route.bid !== bid || state.route.slug !== slug) return;
-      var item = data.stories[slug];
+      var html = data.stories ? data.stories[slug] : "";
       var panel = document.getElementById("storyPanel");
-      if (!item || !panel) return;
-      panel.innerHTML = '<div class="story-body" lang="' + state.lang + '">' + (item.content[state.lang] || item.content.en || '') + '</div>';
-      // Keep toolbar tab focus semantics after a language switch.
+      if (!panel) return;
+      if (typeof html !== "string") throw new Error("Story content missing");
+      panel.innerHTML = '<div class="story-body" lang="' + state.lang + '">' + html + '</div>';
+      panel.querySelectorAll("a.fig-zoom").forEach(function (a) {
+        a.setAttribute("aria-label", t("openIllustration"));
+      });
+      fillReaderSummary(book, story);
       updateProgress();
     }).catch(function () {
       if (state.route.name !== "read") return;
@@ -3173,9 +3281,38 @@
     bar.style.transform = "scaleX(" + ratio + ")";
   }
 
+  function documentTitleForRoute(route) {
+    var brand = t("brand");
+    if (!route) return brand;
+    if (route.name === "book") {
+      var book = bookById(route.bid);
+      return (book ? bookTitle(book) + " · " : "") + brand;
+    }
+    if (route.name === "read") {
+      var readBook = bookById(route.bid);
+      var readStory = null;
+      if (readBook) readBook.stories.forEach(function (s) { if (s.slug === route.slug) readStory = s; });
+      return (readStory ? storyTitle(readStory) + " · " : "") + (readBook ? bookTitle(readBook) + " · " : "") + brand;
+    }
+    if (route.name === "search") return t("searchHead") + " · " + brand;
+    if (route.name === "summaries") return t("summariesHead") + " · " + brand;
+    if (route.name === "beyond") return t("beyondHead") + " · " + brand;
+    if (route.name === "lang") {
+      var langDoc = ESSAYS[state.lang] && ESSAYS[state.lang].lang;
+      return (langDoc && langDoc.head ? langDoc.head : t("navLang")) + " · " + brand;
+    }
+    if (route.name === "guide") {
+      var guideDoc = ESSAYS[state.lang] && ESSAYS[state.lang].guide;
+      return (guideDoc && guideDoc.head ? guideDoc.head : t("navGuide")) + " · " + brand;
+    }
+    if (route.name === "notfound") return t("notFound") + " · " + brand;
+    return brand + ". " + (STR[state.lang].docSub || STR.en.docSub || "");
+  }
+
   function renderRoute(opts) {
     opts = opts || {};
     state.route = parseRoute();
+    document.title = documentTitleForRoute(state.route);
     if (state.route.name === "book" || state.route.name === "read") state.expandedBook = state.route.bid;
     setCurrentNav();
     renderSidebar();
@@ -3200,7 +3337,14 @@
       viewer.scrollTop = 0;
     }
     updateProgress();
-    if (isMobileSidebar()) closeSidebar();
+    if (isMobileSidebar()) closeSidebar({ restoreFocus: false });
+    if (opts.navigated) {
+      var heading = view.querySelector("h1");
+      if (heading) {
+        heading.setAttribute("tabindex", "-1");
+        heading.focus({ preventScroll: true });
+      }
+    }
   }
 
   function applyFontSize() {
@@ -3214,7 +3358,7 @@
   }
 
   function openLightbox(img) {
-    lastFocus = document.activeElement;
+    lastFocus = img.closest("a.fig-zoom") || document.activeElement;
     var src = img.getAttribute("src") || "";
     lightboxImg.src = src;
     lightboxImg.alt = img.getAttribute("alt") || "";
@@ -3223,26 +3367,43 @@
     lightboxCaption.textContent = cap ? cap.textContent.trim() : (img.getAttribute("alt") || "");
     lightbox.hidden = false;
     lightbox.classList.add("is-open");
-    var closeBtn = lightbox.querySelector("[data-close-lightbox]");
-    if (closeBtn) closeBtn.focus();
+    setInert(".topbar, .app-shell, .skip-link", true);
+    var closeBtn = lightbox.querySelector(".lightbox-close");
+    if (closeBtn) {
+      closeBtn.focus();
+      requestAnimationFrame(function () { closeBtn.focus(); });
+    }
   }
   function closeLightbox() {
     if (lightbox.hidden) return;
     lightbox.hidden = true;
     lightbox.classList.remove("is-open");
     lightboxImg.src = "";
+    setInert(".topbar, .app-shell, .skip-link", false);
     if (lastFocus && typeof lastFocus.focus === "function") lastFocus.focus();
   }
 
   function initEvents() {
-    window.addEventListener("hashchange", function () { renderRoute(); });
+    window.addEventListener("hashchange", function () { renderRoute({ navigated: true }); });
     document.addEventListener("click", function (event) {
       var bgBtn = event.target.closest("[data-bg-choice]");
       if (bgBtn) { applyBg(bgBtn.getAttribute("data-bg-choice")); return; }
       var langBtn = event.target.closest("[data-lang-choice]");
       if (langBtn) {
         event.preventDefault();
+        var isReaderTab = langBtn.getAttribute("role") === "tab";
         setLang(langBtn.getAttribute("data-lang-choice"), true);
+        if (isReaderTab) {
+          var nt = document.getElementById("tab-" + state.lang);
+          if (nt) nt.focus();
+        }
+        return;
+      }
+      var sidebarLink = event.target.closest("#sidebarBooks a");
+      if (sidebarLink && isMobileSidebar() && document.body.classList.contains("sidebar-open")) {
+        var linkHref = sidebarLink.getAttribute("href") || "";
+        var willNavigate = linkHref.indexOf("#/") === 0 && linkHref !== window.location.hash;
+        closeSidebar({ restoreFocus: !willNavigate });
         return;
       }
       var toggle = event.target.closest("[data-book-toggle]");
@@ -3314,7 +3475,13 @@
         } else {
           window.location.hash = "#/read/" + encodeURIComponent(rbid) + "/" + encodeURIComponent(rslug);
         }
-        if (isMobileSidebar()) closeSidebar();
+        if (isMobileSidebar()) closeSidebar({ restoreFocus: false });
+        return;
+      }
+      var archiveMore = event.target.closest("#archiveMore");
+      if (archiveMore) {
+        state.archive.limit = (state.archive.limit || ARCHIVE_PAGE) + ARCHIVE_PAGE;
+        updateArchiveGrid();
         return;
       }
       if (event.target.closest("[data-retry]")) { renderRoute(); return; }
@@ -3370,12 +3537,21 @@
     if (contentsToggle) contentsToggle.addEventListener("click", function () {
       if (document.body.classList.contains("sidebar-open")) closeSidebar(); else openSidebar();
     });
-    if (scrim) scrim.addEventListener("click", closeSidebar);
+    if (scrim) scrim.addEventListener("click", function () { closeSidebar(); });
 
     var searchDeb = null;
     document.addEventListener("submit", function (event) {
       var form = event.target;
-      if (!form || (form.id !== "homeSearchForm" && form.id !== "sidebarSearchForm")) return;
+      if (!form) return;
+      if (form.id === "pageSearchForm") {
+        event.preventDefault();
+        var pageInput = form.querySelector("input[type=search]");
+        state.search.q = pageInput ? pageInput.value : "";
+        syncSearchUrl();
+        renderPageSearch();
+        return;
+      }
+      if (form.id !== "homeSearchForm" && form.id !== "sidebarSearchForm") return;
       event.preventDefault();
       var inp = form.querySelector("input[type=search]");
       var q = inp ? inp.value.trim() : "";
@@ -3385,9 +3561,9 @@
     document.addEventListener("change", function (event) {
       var el = event.target;
       if (!el) return;
-      if (el.id === "archiveBook") { state.archive.book = el.value; updateArchiveGrid(); }
-      else if (el.id === "archiveChapter") { state.archive.chapter = el.value; updateArchiveGrid(); }
-      else if (el.id === "archiveGenre") { state.archive.genre = el.value; updateArchiveGrid(); }
+      if (el.id === "archiveBook") { state.archive.book = el.value; state.archive.limit = ARCHIVE_PAGE; updateArchiveGrid(); }
+      else if (el.id === "archiveChapter") { state.archive.chapter = el.value; state.archive.limit = ARCHIVE_PAGE; updateArchiveGrid(); }
+      else if (el.id === "archiveGenre") { state.archive.genre = el.value; state.archive.limit = ARCHIVE_PAGE; updateArchiveGrid(); }
       else if (el.id === "pageSearchFull") { state.search.full = el.checked; renderPageSearch(); }
       else if (el.id === "pageSearchBook") { state.search.book = el.value; renderPageSearch(); }
       else if (el.id === "pageSearchGenre") { state.search.genre = el.value; renderPageSearch(); }
@@ -3396,7 +3572,7 @@
     document.addEventListener("input", function (event) {
       var el = event.target;
       if (!el) return;
-      if (el.id === "archiveSearch") { state.archive.q = el.value; updateArchiveGrid(); }
+      if (el.id === "archiveSearch") { state.archive.q = el.value; state.archive.limit = ARCHIVE_PAGE; updateArchiveGrid(); }
       else if (el.id === "pageSearch") {
         state.search.q = el.value;
         if (searchDeb) clearTimeout(searchDeb);
@@ -3406,7 +3582,7 @@
 
     if (viewer) viewer.addEventListener("scroll", updateProgress, { passive: true });
     window.addEventListener("resize", function () {
-      if (!isMobileSidebar()) closeSidebar();
+      if (!isMobileSidebar()) closeSidebar({ restoreFocus: false });
       syncLangLabels();
       updateProgress();
     });

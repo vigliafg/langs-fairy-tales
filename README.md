@@ -56,8 +56,9 @@ sito (1.696 voci in totale).
   groups, Coloured Fairy Books and Other Tales, plus the Beyond Lang
   section; reader with English/Italian tabs; book pages with prefaces;
   "Lang and his times" essay; reading guide).
-- `data/library.js`, `data/books/` — story texts in English, Italian,
-  French, German, Spanish and Portuguese.
+- `data/library.js`, `data/books/<book>/<language>.js` — story texts in
+  English, Italian, French, German, Spanish and Portuguese, split by book and
+  language so the reader loads only the text it needs.
 - `assets/covers/`, `assets/images/` — covers, title pages and interior
   illustrations, including the new Beyond Lang covers.
 - `tales/` — the EPUB books, in English and Italian (22 books in both
