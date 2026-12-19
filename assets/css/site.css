@@ -502,6 +502,13 @@ small, figcaption, th, nav, label, .btn, .tag, .label-face {
 .viewer { min-width: 0; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scroll-behavior: smooth; }
 .viewer-inner { padding: var(--space-xl) var(--gutter) var(--space-3xl); }
 .page-home, .page-book, .page-essay { max-width: var(--container); margin-inline: auto; padding: var(--space-xl) var(--gutter) var(--space-3xl); }
+@keyframes route-enter {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #view.is-route-entering > * { animation: route-enter var(--dur-long) var(--ease-out) both; }
+}
 .hero { display: grid; gap: var(--space-xl); padding-top: var(--space-md); padding-bottom: var(--space-xl); }
 .hero h1 { max-width: 15ch; font-size: clamp(2.6rem, 3.4vw + 1rem, 4.6rem); }
 .hero-row { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--gap-columns); align-items: end; }
@@ -835,9 +842,19 @@ small, figcaption, th, nav, label, .btn, .tag, .label-face {
   place-items: center;
   padding: var(--space-lg);
 }
-.lightbox.is-open { display: grid; }
+.lightbox.is-open, .lightbox.is-closing { display: grid; }
 .lightbox-backdrop { position: absolute; inset: 0; background: color-mix(in oklab, var(--color-ink) 92%, transparent); }
-.lightbox-panel { position: relative; max-width: min(980px, 100%); max-height: 100%; display: grid; gap: var(--space-sm); justify-items: center; }
+.lightbox-panel { position: relative; max-width: min(980px, 100%); max-height: 100%; display: grid; gap: var(--space-sm); justify-items: center; transform-origin: 50% 45%; }
+@keyframes lightbox-fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes lightbox-fade-out { from { opacity: 1; } to { opacity: 0; } }
+@keyframes lightbox-panel-in { from { opacity: 0; transform: translateY(8px) scale(0.96); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@keyframes lightbox-panel-out { from { opacity: 1; transform: translateY(0) scale(1); } to { opacity: 0; transform: translateY(4px) scale(0.98); } }
+@media (prefers-reduced-motion: no-preference) {
+  .lightbox.is-open .lightbox-backdrop { animation: lightbox-fade-in var(--dur-long) var(--ease-out) both; }
+  .lightbox.is-open .lightbox-panel { animation: lightbox-panel-in var(--dur-long) var(--ease-out) both; }
+  .lightbox.is-closing .lightbox-backdrop { animation: lightbox-fade-out var(--dur-short) var(--ease-in) both; }
+  .lightbox.is-closing .lightbox-panel { animation: lightbox-panel-out var(--dur-short) var(--ease-in) both; }
+}
 .lightbox-panel img { max-height: calc(100dvh - 160px); width: auto; max-width: 100%; object-fit: contain; background: var(--color-paper); color: var(--color-ink); }
 .lightbox-caption { color: var(--color-paper); text-align: center; max-width: 70ch; font-size: var(--text-sm); }
 .lightbox-close { position: absolute; top: 0; inset-inline-end: 0; }
@@ -1033,6 +1050,10 @@ small, figcaption, th, nav, label, .btn, .tag, .label-face {
 .presentation-toc { display: grid; margin-bottom: var(--space-sm); }
 .presentation-toc a { display: grid; grid-template-columns: 2rem minmax(0, 1fr); gap: var(--space-xs); align-items: baseline; padding: 9px 0; min-height: 44px; font-family: var(--font-display); font-size: var(--text-sm); line-height: 1.35; color: var(--color-ink-2); text-decoration: none; border-bottom: var(--rule-hair) solid var(--color-rule); }
 .presentation-toc a:hover { color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-accent); }
+.presentation-toc a { transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out); }
+.presentation-toc a[aria-current="location"] { background: var(--color-ink); color: var(--color-paper); border-bottom-color: var(--color-ink); }
+.presentation-toc a[aria-current="location"]:hover { color: var(--color-paper); text-decoration-color: var(--color-paper); }
+.presentation-toc a[aria-current="location"] .toc-num { color: var(--color-paper); opacity: 0.72; }
 .presentation-toc .toc-num { color: var(--color-muted); font-variant-numeric: tabular-nums; }
 .page-presentation { max-width: var(--container); margin-inline: auto; padding: var(--space-xl) var(--gutter) var(--space-3xl); }
 .presentation-hero { border-bottom: var(--rule-heavy) solid var(--color-ink); padding-bottom: var(--space-xl); }

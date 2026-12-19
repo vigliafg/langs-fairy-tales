@@ -15,6 +15,8 @@
   var lightboxCaption = document.getElementById("lightboxCaption");
   var lastFocus = null;
   var loadPromises = {};
+  var lightboxCloseTimer = null;
+  var presSpy = null;
 
   var LANGS = ["en", "it", "fr", "de", "es", "pt"];
   var LANG_LABELS = { en: "English", it: "Italiano", fr: "Fran\u00e7ais", de: "Deutsch", es: "Espa\u00f1ol", pt: "Portugu\u00eas" };
@@ -1481,6 +1483,20 @@
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
     });
   }
+  function prefersReducedMotion() {
+    try { return window.matchMedia("(prefers-reduced-motion: reduce)").matches; }
+    catch (e) { return false; }
+  }
+  function animateRouteEntrance() {
+    if (!view || prefersReducedMotion()) return;
+    view.classList.remove("is-route-entering");
+    void view.offsetWidth;
+    view.classList.add("is-route-entering");
+    var child = view.firstElementChild;
+    if (child) child.addEventListener("animationend", function () {
+      view.classList.remove("is-route-entering");
+    }, { once: true });
+  }
   function fmtNum(n) {
     try { return new Intl.NumberFormat(LOCALES[state.lang] || "en-US").format(n); }
     catch (e) { return String(n); }
@@ -2495,6 +2511,50 @@
       }).join("") + '</div>';
     }
     return "";
+  }
+
+  function setPresentationActive(id) {
+    if (!sidebarBooks) return;
+    sidebarBooks.querySelectorAll(".presentation-toc a[data-pres-jump]").forEach(function (link) {
+      if (link.getAttribute("data-pres-jump") === id) link.setAttribute("aria-current", "location");
+      else link.removeAttribute("aria-current");
+    });
+  }
+  function disconnectPresentationSpy() {
+    if (presSpy) {
+      presSpy.disconnect();
+      presSpy = null;
+    }
+  }
+  function initPresentationSpy() {
+    disconnectPresentationSpy();
+    if (!viewer || !view || state.route.name !== "presentation") return;
+    var links = sidebarBooks ? Array.prototype.slice.call(sidebarBooks.querySelectorAll(".presentation-toc a[data-pres-jump]")) : [];
+    if (!links.length) return;
+    var sections = [];
+    links.forEach(function (link) {
+      var sec = document.getElementById("pres-" + link.getAttribute("data-pres-jump"));
+      if (sec) sections.push(sec);
+    });
+    if (!sections.length) return;
+    setPresentationActive(sections[0].id.replace(/^pres-/, ""));
+    if (typeof IntersectionObserver === "undefined") return;
+    var visible = {};
+    presSpy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) { visible[entry.target.id] = entry.isIntersecting; });
+      var active = null;
+      for (var i = 0; i < sections.length; i++) {
+        if (visible[sections[i].id]) { active = sections[i]; break; }
+      }
+      if (!active) {
+        var line = viewer.getBoundingClientRect().top + Math.max(80, viewer.clientHeight * 0.28);
+        for (var j = 0; j < sections.length; j++) {
+          if (sections[j].getBoundingClientRect().top <= line) active = sections[j];
+        }
+      }
+      if (active) setPresentationActive(active.id.replace(/^pres-/, ""));
+    }, { root: viewer, rootMargin: "-8% 0px -72% 0px", threshold: 0 });
+    sections.forEach(function (sec) { presSpy.observe(sec); });
   }
 
   function renderPresentation() {
@@ -4054,6 +4114,8 @@
     opts = opts || {};
     state.showOriginal = false;
     state.route = parseRoute();
+    disconnectPresentationSpy();
+    if (view) view.classList.remove("is-route-entering");
     document.title = documentTitleForRoute(state.route);
     if (state.route.name === "book" || state.route.name === "read") state.expandedBook = state.route.bid;
     setCurrentNav();
@@ -4082,6 +4144,8 @@
     }
     updateProgress();
     updateSeo();
+    if (state.route.name === "presentation") initPresentationSpy();
+    if (opts.navigated) animateRouteEntrance();
     if (isMobileSidebar()) closeSidebar({ restoreFocus: false });
     if (opts.navigated) {
       var heading = view.querySelector("h1");
@@ -4102,7 +4166,18 @@
     });
   }
 
+  function finishLightboxClose() {
+    lightbox.hidden = true;
+    lightbox.classList.remove("is-open", "is-closing");
+    lightboxImg.src = "";
+    setInert(".topbar, .app-shell, .skip-link", false);
+    if (lastFocus && typeof lastFocus.focus === "function") lastFocus.focus();
+  }
   function openLightbox(img) {
+    if (lightboxCloseTimer) {
+      clearTimeout(lightboxCloseTimer);
+      lightboxCloseTimer = null;
+    }
     lastFocus = img.closest("a.fig-zoom") || document.activeElement;
     var src = img.getAttribute("src") || "";
     lightboxImg.src = src;
@@ -4110,6 +4185,7 @@
     var figure = img.closest("figure");
     var cap = figure ? figure.querySelector("figcaption") : null;
     lightboxCaption.textContent = cap ? cap.textContent.trim() : (img.getAttribute("alt") || "");
+    lightbox.classList.remove("is-closing");
     lightbox.hidden = false;
     lightbox.classList.add("is-open");
     setInert(".topbar, .app-shell, .skip-link", true);
@@ -4120,12 +4196,17 @@
     }
   }
   function closeLightbox() {
-    if (lightbox.hidden) return;
-    lightbox.hidden = true;
+    if (lightbox.hidden || lightbox.classList.contains("is-closing")) return;
+    if (prefersReducedMotion()) {
+      finishLightboxClose();
+      return;
+    }
     lightbox.classList.remove("is-open");
-    lightboxImg.src = "";
-    setInert(".topbar, .app-shell, .skip-link", false);
-    if (lastFocus && typeof lastFocus.focus === "function") lastFocus.focus();
+    lightbox.classList.add("is-closing");
+    lightboxCloseTimer = window.setTimeout(function () {
+      lightboxCloseTimer = null;
+      finishLightboxClose();
+    }, 220);
   }
 
   function initEvents() {
@@ -4170,9 +4251,10 @@
         var ptarget = document.getElementById("pres-" + pid);
         if (isMobileSidebar()) closeSidebar({ restoreFocus: false });
         if (ptarget) {
-          ptarget.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+          ptarget.scrollIntoView({ behavior: prefersReducedMotion() ? "auto" : "smooth", block: "start" });
           ptarget.setAttribute("tabindex", "-1");
           ptarget.focus({ preventScroll: true });
+          setPresentationActive(pid);
         }
         return;
       }
