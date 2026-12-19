@@ -21,7 +21,22 @@ Lo scaffale è diviso in tre grandi movimenti:
 
 In tutto: lettura continua in sei lingue, non una vetrina di autori.
 
-## 2. Il nucleo: Andrew Lang e le sue raccolte
+## 2. Folktales e fiabe d’autore: perché solo racconti popolari
+
+Questo sito non raccoglie “tutte le belle storie” né la storia della fiaba letteraria. Raccoglie **folktales**: racconti tradizionali di origine orale, anonimi, trasmessi di voce in voce e esistiti per secoli in molte varianti prima di essere fissati per iscritto da un curatore. La fiaba d’autore è un’altra cosa: un’opera scritta da qualcuno che ne firma lingua, stile, intenzione e mondo — da Andersen a Wilde, da Hoffmann a un autore contemporaneo — e che appartiene a un’opera, non a una catena di varianti.
+
+La differenza non è di qualità, ma di **natura del testo**:
+
+- il **folktale** non ha un originale unico né un autore riconoscibile: appartiene a una comunità e vive in versioni; il curatore che lo raccoglie fissa una fotografia di quella catena;
+- la **fiaba d’autore** nasce scritta e firmata: ha un lessico, un ritmo e una visione che sono di chi la scrive; le sue riscritture sono imitazioni o variazioni letterarie, non varianti orali;
+- tradurre un **folktale** significa far passare la stessa trama, gli stessi personaggi e le stesse funzioni da una lingua all’altra;
+- tradurre una **fiaba d’autore** significa anche rendere lo stile di un autore, e quindi il vincolo di fedeltà principale si sposta dalla struttura alla voce.
+
+Per questo il sito si limita rigorosamente ai folktales e alle raccolte storiche che li hanno trasmessi o fissati — compresi i grandi curatori e intermediari come Straparola, Basile e Perrault, studiati come passaggi della catena, non come proprietari di un mondo narrativo. Aggiungere una fiaba d’autore significherebbe cambiare criterio: non si confrontano più versioni di uno stesso racconto, ma opere diverse. Qui ogni titolo, ogni variante, ogni traduzione servono invece a mostrare che cosa resta di una storia quando cambia lingua.
+
+È un limite dichiarato, ed è la ragione della sua forza. **The Lang Folktale Library è la più importante raccolta multilingue al mondo di folktales**: 2.342 voci in sei lingue, il nucleo Lang, cinque raccolte Before Lang e diciannove Beyond Lang, leggibili, cercabili e confrontabili sullo stesso scaffale.
+
+## 4. Il nucleo: Andrew Lang e le sue raccolte
 
 Andrew Lang è stato un curatore, un editore e un traduttore, non l’autore delle fiabe che portano il suo nome. I suoi *Coloured Fairy Books*, pubblicati tra il 1889 e il 1910, sono antologie di racconti provenienti da tradizioni orali e da raccolte precedenti. Il suo nome sulla copertina indica un’impresa editoriale — con un ruolo decisivo di Leonora Blanche Lang e di altre collaboratrici — non una paternità letteraria.
 
@@ -43,13 +58,17 @@ La sezione **Beyond Lang** fa il resto della mappa: diciannove raccolte tra Cina
 
 Le cinque raccolte Before Lang e le diciannove Beyond Lang raccontano la stessa cosa: **la fiaba non esiste come originale unico; esiste come catena di versioni**. Ogni curatore fissa una variante, la adatta ai suoi tempi, ai suoi lettori, alla sua lingua, e aggiunge un livello: note, varianti, riscontri, prefazioni.
 
-## 4. La fiaba non è un testo: è una struttura
+## 5. La fiaba non è un testo: è una struttura
 
 Una fiaba è nata per essere raccontata, non per essere letta parola per parola in un’edizione critica. Prima di diventare libro, ha viaggiato per secoli a voce: cambiando nomi, luoghi, oggetti e accenti, ma conservando i suoi snodi essenziali — chi parte, che cosa deve fare, chi aiuta o ostacola, come la storia si scioglie.
 
 La scrittura è un supporto, non l’essenza. Quando Pitrè registra un racconto a Palermo o i Grimm fissano una variante tedesca, non “salvano la fiaba in sé”: salvano **una fotografia di una versione**, con l’adattamento del curatore, del tempo e della cultura a cui il curatore parla. Le note di Pitrè e le varianti dei Grimm mostrano chiaramente che il racconto è vivo e mobile: la stessa storia torna con un finale diverso, con un personaggio in più o con una morale adattata.
 
+La prima grande risposta strutturale viene da **Vladimir Propp**. Nella *Morfologia della fiaba* (1928) egli mostra che le fiabe di magia condividono una grammatica: i personaggi cambiano nomi, paesi e aspetti, ma le loro azioni — le **funzioni** — sono costanti e ricorrono nello stesso ordine. Propp individua trentuno funzioni (dal divieto e dalla sua violazione alla prova, al dono dell’oggetto magico, alla lotta, al riconoscimento e alle nozze) e sette **sfere d’azione** (eroe, antagonista, donatore, aiutante, principessa e suo padre, mandante, falso eroe). La fiaba non è dunque un insieme di episodi casuali: è una **morfologia**, una forma che si può descrivere anche quando la lingua e i volti cambiano. Ed è per questo che una variante siciliana, una tedesca e una russa possono essere riconosciute come la stessa storia.
+
 E c’è un altro strato, forse il più profondo. Se la trama è lo scheletro, **i personaggi ne sono il cuore**. La lettura di Algirdas Julien Greimas ci ha insegnato a non guardare alle fiabe come a un semplice elenco di avvenimenti, ma come a una geometria di relazioni: c’è chi desidera (il Soggetto), c’è ciò che è desiderato (l’Oggetto), chi manda alla prova (il Destinatore), chi riceve il senso dell’impresa (il Destinatario), chi aiuta e chi ostacola. Queste posizioni non sono etichette rigide: sono forze che tengono insieme il racconto e lo fanno avanzare. Da questo punto di vista la fiaba è già un piccolo teatro della coscienza: il personaggio non è una persona psicologica chiusa, ma una maschera attraverso cui il desiderio, la paura, il divieto, l’inganno, la prova e il dono trovano forma e parola.
+
+A fianco dello sguardo strutturale sta quello di **Carl Gustav Jung**. Per Jung le fiabe sono uno dei linguaggi più antichi con cui la psiche dice le proprie strutture profonde: non autobiografia di un autore, ma espressione dell’**inconscio collettivo** e dei suoi **archetipi**. Le figure della fiaba — la Grande Madre, il Vecchio saggio, l’Ombra, l’Anima e l’Animus, il Bambino divino, il Sé — sono maschere ricorrenti attraverso cui ogni cultura mette in scena i grandi movimenti della vita psichica: la paura di essere divorati, il divieto, l’inganno, la prova, la morte e la rinascita, la ricerca del proprio posto nel mondo. La trama, in questa lettura, è un **percorso di trasformazione** della coscienza, e la fiaba è insieme racconto e sogno condiviso dell’umanità.
 
 Per questo la fiaba è insieme **struttura e galleria**: è una struttura di trame e di relazioni che si può studiare, e una vetrina degli archetipi più profondi della coscienza del genere umano — il re, l’orco, la fata, la matrigna, il più piccolo, la fanciulla perseguitata, il compagno fedele, il traditore — figure che attraversano secoli, lingue e continenti e continuano a parlarci perché incarnano posizioni umane ricorrenti: il bisogno di protezione, la paura di essere divorati, l’inganno, il passaggio all’età adulta, la ricerca del proprio posto nel mondo.
 
@@ -67,7 +86,7 @@ Per questo **il vincolo di fedeltà delle traduzioni del sito è la struttura de
 
 La lingua cambia. La struttura della storia resta riconoscibile. Una traduzione può camminare con parole proprie, ma non può cambiare chi desidera, chi ostacola, chi aiuta, chi cambia, né il senso del passaggio che i personaggi compiono. Perché tradurre una fiaba significa far arrivare intatta la sua trama, la sua evoluzione e la sua galleria di figure umane.
 
-## 5. Tradurre una fiaba non è un esercizio di stile
+## 6. Tradurre una fiaba non è un esercizio di stile
 
 Una traduzione letteraria classica chiede di imitare la voce di un autore: il periodare, il lessico, la patina stilistica. Ma la fiaba non vive della firma di un autore: vive di una trama che attraversa culture. Per questo il sito tratta la traduzione come **trasferimento di struttura narrativa**, non come esercizio di imitazione stilistica.
 
@@ -78,7 +97,7 @@ Questo non significa indifferenza alla lingua. Significa cambiare la priorità:
 
 Il curatore è un livello intermedio: dobbiamo essere fedeli **alla sua versione** (la versione dell’edizione che stiamo leggendo), non a un “originale orale” che non possediamo. Se Perrault addolcisce o moralizza, la traduzione deve rendere quel Perrault. Se Pitrè registra una variante siciliana con note e riscontri, la traduzione deve rendere quella variante, non una versione normalizzata e “pulita” per il lettore moderno.
 
-## 6. Il livello linguistico del 2026
+## 7. Il livello linguistico del 2026
 
 Per secoli il collo di bottiglia della traduzione è stato il **codice linguistico**: la competenza lessicale e sintattica necessaria per passare da una lingua all’altra. Oggi non è più così.
 
@@ -95,7 +114,7 @@ Il lavoro umano si sposta allora di livello:
 
 Nel sito il traduttore è **Meta Muse Ember 1.1**, usato in modalità di ragionamento minimo; la revisione editoriale è affidata a **Gemini 3.1 Flash Lite**. Per Pitrè il percorso è ancora più esplicito: prima siciliano → italiano corrente, poi italiano corrente → altre cinque lingue. La trasparenza fa parte del metodo: la macchina è uno strumento di trasferimento linguistico, non l’autrice del progetto. La responsabilità editoriale resta di chi seleziona, organizza, controlla, confronta.
 
-## 7. Il lavoro fatto
+## 8. Il lavoro fatto
 
 Il progetto di oggi è la somma di tre strati.
 
@@ -122,7 +141,7 @@ Il progetto di oggi è la somma di tre strati.
 - copertine tipografiche nuove per Before Lang e Beyond Lang;
 - **ciascuna raccolta Before Lang è un progetto editoriale a sé**, con la propria scheda di stile e il proprio controllo di struttura.
 
-## 8. L’obiettivo
+## 9. L’obiettivo
 
 L’obiettivo non è sostituire le edizioni critiche né nascondere il lavoro dei curatori. È abbattere le barriere linguistiche che impediscono di leggere, confrontare e far circolare lo stesso patrimonio di storie.
 
@@ -135,7 +154,7 @@ Vogliamo che un lettore anglofono, italiano, francese, tedesco, spagnolo o porto
 
 **Una biblioteca di racconti, non di autori.** Una biblioteca che tiene insieme il nucleo Lang, ciò che lo precede e ciò che lo segue, e che usa la traduzione non per imitare una voce, ma per far viaggiare una storia.
 
-## 9. Metodo, limiti, apertura
+## 10. Metodo, limiti, apertura
 
 - I testi sono di pubblico dominio o provengono da edizioni liberamente accessibili (Project Gutenberg, Wikisource, Liber Liber / Progetto Manuzio, Internet Archive, Internet Sacred Text Archive).
 - Le traduzioni sono **versioni del progetto**, non edizioni critiche: servono a leggere e comparare, così come sono state prodotte e controllate.
