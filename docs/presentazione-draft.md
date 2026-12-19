@@ -1,0 +1,143 @@
+# The Lang Folktale Library
+## Presentazione del progetto
+
+*Bozza di lavoro — italiano · destinata a diventare una sezione del sito in sei lingue*
+
+> **Tesi.** Questo sito non è una galleria di autori. È una biblioteca di racconti che passano di bocca in bocca, di curatore in curatore, di lingua in lingua. Ciò che teniamo fermo non è la frase, ma la struttura del racconto: personaggi, sequenze, motivi, funzione narrativa.
+
+---
+
+## 1. Che cos’è questo sito
+
+**The Lang Folktale Library** è una biblioteca digitale di *folktales*: storie che appartengono a una tradizione orale prima ancora che a un libro. Non è organizzata intorno alla personalità di chi scrive, ma intorno a ciò che resta quando una storia attraversa lingue, secoli e paesi: la sua trama.
+
+Il sito riunisce **49 libri** e **2.342 voci** in sei lingue — inglese, italiano, francese, tedesco, spagnolo e portoghese — con 417 illustrazioni e tre volumi conservati come scansioni PDF. Ogni storia ha un lettore, un titolo confrontabile tra le lingue, un riassunto, una classificazione e una voce di ricerca.
+
+Lo scaffale è diviso in tre grandi movimenti:
+
+- **Lang**: i venticinque libri di Andrew e Leonora Blanche Lang — i tredici *Coloured Fairy Books* e i dodici volumi delle *Other Tales*, 952 voci;
+- **Before Lang**: cinque raccolte fondative che vengono prima o fuori dal canone Lang — Straparola, Basile, Perrault, Grimm e Pitrè, 646 voci;
+- **Beyond Lang**: diciannove raccolte di pubblico dominio esterne ai libri colorati, 744 voci.
+
+In tutto: lettura continua in sei lingue, non una vetrina di autori.
+
+## 2. Il nucleo: Andrew Lang e le sue raccolte
+
+Andrew Lang è stato un curatore, un editore e un traduttore, non l’autore delle fiabe che portano il suo nome. I suoi *Coloured Fairy Books*, pubblicati tra il 1889 e il 1910, sono antologie di racconti provenienti da tradizioni orali e da raccolte precedenti. Il suo nome sulla copertina indica un’impresa editoriale — con un ruolo decisivo di Leonora Blanche Lang e di altre collaboratrici — non una paternità letteraria.
+
+Questo è il primo principio del sito: **Lang non è l’origine del racconto; è il suo passaggio editoriale**. La raccolta è già un’antologia di versioni, non un’opera chiusa. Parlare di “fiabe di Lang” significa quindi parlare di un taglio, di una selezione, di un intermediario. Ed è proprio questo che rende il corpus un laboratorio di comparazione.
+
+## 3. Prima e dopo Lang: i curatori della fiaba
+
+Se Lang è un curatore, non è l’unico. La sezione **Before Lang** mette in fila cinque passaggi storici:
+
+| Raccolta | Curatore / autore | Anno | Voci | Cosa aggiunge alla storia |
+|---|---|---:|---:|---|
+| *Le piacevoli notti* | Giovanni Francesco Straparola | 1550–1553 | 75 favole | L’Italia rinascimentale, la novella colta che rielabora il racconto popolare |
+| *Lo cunto de li cunti / Pentamerone* | Giambattista Basile | 1634–1636 | 50 fiabe | Il barocco napoletano, la lingua del popolo elevata a materia letteraria |
+| *Histoires ou contes du temps passé* | Charles Perrault | 1697 | 11 testi | La corte francese, la fiaba come genere “moderno” e morale |
+| *Kinder- und Hausmärchen* | Jacob e Wilhelm Grimm | 1812–1857 | 210 testi | La filologia tedesca, le varianti, le leggende, la voce popolare fissata per iscritto |
+| *Fiabe, novelle e racconti popolari siciliani* | Giuseppe Pitrè | 1875 | 300 fiabe | La Sicilia, l’inchiesta folklorica, le varianti e le note del curatore |
+
+La sezione **Beyond Lang** fa il resto della mappa: diciannove raccolte tra Cina, Corea, Giappone, Filippine, Israele, Turchia, Tibet, Messico, Perù, Australia, Romania, Finlandia, Danimarca e Africa occidentale. Sono raccolte “dopo” Lang per data e per geografia: non riscritture dei suoi libri, ma altri depositi di storie.
+
+Le cinque raccolte Before Lang e le diciannove Beyond Lang raccontano la stessa cosa: **la fiaba non esiste come originale unico; esiste come catena di versioni**. Ogni curatore fissa una variante, la adatta ai suoi tempi, ai suoi lettori, alla sua lingua, e aggiunge un livello: note, varianti, riscontri, prefazioni.
+
+## 4. La fiaba non è un testo: è una struttura
+
+Una fiaba è nata per essere raccontata, non per essere letta parola per parola in un’edizione critica. Prima di diventare libro, ha viaggiato per secoli a voce: cambiando nomi, luoghi, oggetti e accenti, ma conservando i suoi snodi essenziali — chi parte, che cosa deve fare, chi aiuta o ostacola, come la storia si scioglie.
+
+La scrittura è un supporto, non l’essenza. Quando Pitrè registra un racconto a Palermo o i Grimm fissano una variante tedesca, non “salvano la fiaba in sé”: salvano **una fotografia di una versione**, con l’adattamento del curatore, del tempo e della cultura a cui il curatore parla. Le note di Pitrè e le varianti dei Grimm mostrano chiaramente che il racconto è vivo e mobile: la stessa storia torna con un finale diverso, con un personaggio in più o con una morale adattata.
+
+Per questo **il vincolo di fedeltà delle traduzioni del sito è la struttura del racconto**, non la superficie verbale:
+
+- la trama e l’ordine delle sequenze;
+- i personaggi e il loro ruolo;
+- le azioni, le prove, gli oggetti simbolici;
+- i motivi, le ripetizioni, le formule;
+- i versi e le filastrocche, quando fanno parte del racconto;
+- le varianti e gli adattamenti già compiuti dal curatore della versione di partenza.
+
+La lingua cambia. La struttura della storia resta riconoscibile. Una traduzione può camminare con parole proprie, ma non può cambiare chi fa che cosa, né il senso delle prove che i personaggi attraversano.
+
+## 5. Tradurre una fiaba non è un esercizio di stile
+
+Una traduzione letteraria classica chiede di imitare la voce di un autore: il periodare, il lessico, la patina stilistica. Ma la fiaba non vive della firma di un autore: vive di una trama che attraversa culture. Per questo il sito tratta la traduzione come **trasferimento di struttura narrativa**, non come esercizio di imitazione stilistica.
+
+Questo non significa indifferenza alla lingua. Significa cambiare la priorità:
+
+- **primario**: che la storia resti la stessa storia, leggibile, viva, senza censure, senza omissioni, senza personaggi intercambiabili;
+- **secondario**: il colore stilistico, il ritmo della frase, la scelta del sinonimo, la rima — importanti, ma al servizio della struttura e del senso.
+
+Il curatore è un livello intermedio: dobbiamo essere fedeli **alla sua versione** (la versione dell’edizione che stiamo leggendo), non a un “originale orale” che non possediamo. Se Perrault addolcisce o moralizza, la traduzione deve rendere quel Perrault. Se Pitrè registra una variante siciliana con note e riscontri, la traduzione deve rendere quella variante, non una versione normalizzata e “pulita” per il lettore moderno.
+
+## 6. Il livello linguistico del 2026
+
+Per secoli il collo di bottiglia della traduzione è stato il **codice linguistico**: la competenza lessicale e sintattica necessaria per passare da una lingua all’altra. Oggi non è più così.
+
+I modelli linguistici raggiunti nel 2026 hanno una competenza di codifica interlinguistica che rende **la traduzione automatica sufficiente per il trasferimento del codice linguistico**. Non è più necessario un traduttore umano per trasformare una frase siciliana o napoletana in inglese, tedesco, francese, spagnolo o portoghese: la macchina sa farlo con sufficiente precisione e coerenza.
+
+Il lavoro umano si sposta allora di livello:
+
+1. **scelta della fonte**: quale edizione, quale curatore, quale variante;
+2. **estrazione della struttura**: capitoli, paragrafi, versi, apparati, note;
+3. **traduzione**: il passaggio linguistico, affidato a un modello;
+4. **controllo della struttura**: verifica che nulla sia scomparso, che i versi restino versi, che i paragrafi coincidano;
+5. **revisione editoriale**: una passata finale di senso, tono e leggibilità;
+6. **pubblicazione**: il testo diventa una voce nel lettore, comparabile con le altre lingue.
+
+Nel sito il traduttore è **Meta Muse Ember 1.1**, usato in modalità di ragionamento minimo; la revisione editoriale è affidata a **Gemini 3.1 Flash Lite**. Per Pitrè il percorso è ancora più esplicito: prima siciliano → italiano corrente, poi italiano corrente → altre cinque lingue. La trasparenza fa parte del metodo: la macchina è uno strumento di trasferimento linguistico, non l’autrice del progetto. La responsabilità editoriale resta di chi seleziona, organizza, controlla, confronta.
+
+## 7. Il lavoro fatto
+
+Il progetto di oggi è la somma di tre strati.
+
+### Lo scaffale
+
+- **49 libri**;
+- **2.342 voci**;
+- **6 lingue** del sito: inglese, italiano, francese, tedesco, spagnolo, portoghese;
+- **417 illustrazioni**;
+- **3 volumi PDF** conservati come scansioni originali.
+
+### Le sezioni
+
+- **Lang**: 25 libri, 952 voci;
+- **Before Lang**: 5 raccolte, 646 voci — Straparola 75, Basile 50, Perrault 11, Grimm 210, Pitrè 300;
+- **Beyond Lang**: 19 raccolte, 744 voci.
+
+### I testi e gli strumenti
+
+- dati divisi per libro e per lingua, caricati solo quando servono;
+- lettore a sei schede linguistiche, con la lingua originale e la versione corrente dove previsto;
+- sommari, classificazione, ricerca full-text rigenerata per tutte le voci;
+- per Pitrè: testo originale siciliano, italiano corrente, altre cinque lingue, *Varianti e riscontri* e note del curatore in italiano;
+- copertine tipografiche nuove per Before Lang e Beyond Lang;
+- **ciascuna raccolta Before Lang è un progetto editoriale a sé**, con la propria scheda di stile e il proprio controllo di struttura.
+
+## 8. L’obiettivo
+
+L’obiettivo non è sostituire le edizioni critiche né nascondere il lavoro dei curatori. È abbattere le barriere linguistiche che impediscono di leggere, confrontare e far circolare lo stesso patrimonio di storie.
+
+Vogliamo che un lettore anglofono, italiano, francese, tedesco, spagnolo o portoghese possa:
+
+- incontrare la stessa fiaba in più lingue e vedere che cosa resta identico e che cosa cambia;
+- leggere le raccolte di Lang accanto alle loro fonti e alle loro propaggini;
+- attraversare le varianti dei curatori senza smarrire la trama;
+- usare il sito come strumento di studio, di lettura e di restituzione pubblica.
+
+**Una biblioteca di racconti, non di autori.** Una biblioteca che tiene insieme il nucleo Lang, ciò che lo precede e ciò che lo segue, e che usa la traduzione non per imitare una voce, ma per far viaggiare una storia.
+
+## 9. Metodo, limiti, apertura
+
+- I testi sono di pubblico dominio o provengono da edizioni liberamente accessibili (Project Gutenberg, Wikisource, Liber Liber / Progetto Manuzio, Internet Archive, Internet Sacred Text Archive).
+- Le traduzioni sono **versioni del progetto**, non edizioni critiche: servono a leggere e comparare, così come sono state prodotte e controllate.
+- Le annotazioni del curatore sono mantenute in italiano dove rappresentano un apparato erudito originale; non sono riscritte in ogni lingua.
+- Le traduzioni sono state prodotte con modelli linguistici e revisionate editorialmente; ogni lotto è passato attraverso verifiche di struttura.
+- Il sito è un lavoro in evoluzione: nuove raccolte, correzioni e segnalazioni possono essere aggiunte senza tradire il principio di partenza.
+
+---
+
+### In una frase
+
+> **Le fiabe non sono proprietà di chi le scrive, ma di chi le racconta e di chi le sa riconoscere quando tornano. Questo sito le tiene insieme, in più lingue, senza chiedere loro di rinunciare a ciò che sono: una trama che viaggia.**

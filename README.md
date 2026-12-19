@@ -1,6 +1,6 @@
-# The Lang Fairy Books · I libri delle fate di Andrew Lang
+# The Lang Folktale Library · La biblioteca delle fiabe di Lang
 
-A bilingual English/Italian static website with **49 books** and **2,342
+**The Lang Folktale Library** is a six-language static website with **49 books** and **2,342
 entries** in six site languages (English, Italian, French, German, Spanish
 and Portuguese), plus Giuseppe Pitrè's original Sicilian texts:
 
@@ -34,7 +34,7 @@ and Portuguese), plus Giuseppe Pitrè's original Sicilian texts:
   (1915), *Japanese Fairy Tales* (1908), *The Danish Fairy Book* (1922) and
   *West African Folk-Tales* (1917).
 
-Sito statico bilingue inglese/italiano con **49 libri** e **2.342 voci** in
+**The Lang Folktale Library** è un sito statico in sei lingue con **49 libri** e **2.342 voci** in
 sei lingue del sito (inglese, italiano, francese, tedesco, spagnolo e
 portoghese), più i testi originali siciliani di Giuseppe Pitrè:
 

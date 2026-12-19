@@ -1,4 +1,4 @@
-# Contesto di ripresa — Lang’s Fairy Tales / Before Lang
+# Contesto di ripresa — The Lang Folktale Library / Before Lang
 
 Ultimo aggiornamento: 18 dicembre 2026.
 
