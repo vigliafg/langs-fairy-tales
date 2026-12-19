@@ -1655,27 +1655,53 @@
       else el.removeAttribute("inert");
     });
   }
+  function syncSidebarA11y() {
+    if (!sidebar) return;
+    var mobile = isMobileSidebar();
+    var open = document.body.classList.contains("sidebar-open");
+    if (mobile) {
+      if (open) {
+        sidebar.removeAttribute("inert");
+        sidebar.removeAttribute("aria-hidden");
+        sidebar.setAttribute("role", "dialog");
+        sidebar.setAttribute("aria-modal", "true");
+      } else {
+        sidebar.setAttribute("inert", "");
+        sidebar.setAttribute("aria-hidden", "true");
+        sidebar.removeAttribute("role");
+        sidebar.removeAttribute("aria-modal");
+      }
+    } else {
+      sidebar.removeAttribute("inert");
+      sidebar.removeAttribute("aria-hidden");
+      sidebar.removeAttribute("role");
+      sidebar.removeAttribute("aria-modal");
+    }
+    if (contentsToggle) contentsToggle.setAttribute("aria-expanded", mobile && open ? "true" : "false");
+  }
+
   function closeSidebar(opts) {
     opts = opts || {};
     var wasOpen = document.body.classList.contains("sidebar-open");
     document.body.classList.remove("sidebar-open");
     scrim.hidden = true;
     scrim.classList.remove("is-open");
-    contentsToggle.setAttribute("aria-expanded", "false");
     setInert(".topbar, .viewer, .skip-link", false);
+    syncSidebarA11y();
     if (wasOpen && opts.restoreFocus !== false && isMobileSidebar() && contentsToggle) {
       contentsToggle.focus({ preventScroll: true });
     }
   }
   function openSidebar() {
+    if (!isMobileSidebar()) return;
     document.body.classList.add("sidebar-open");
     scrim.hidden = false;
     requestAnimationFrame(function () { scrim.classList.add("is-open"); });
-    contentsToggle.setAttribute("aria-expanded", "true");
     setInert(".topbar, .viewer, .skip-link", true);
+    syncSidebarA11y();
     if (sidebar) sidebar.focus({ preventScroll: true });
   }
-  function isMobileSidebar() { return window.matchMedia("(max-width: 56rem)").matches; }
+  function isMobileSidebar() { return window.matchMedia("(max-width: 64rem)").matches; }
 
   function sidebarBookHtml(book, route) {
       var expanded = state.expandedBook === book.id;
@@ -3792,6 +3818,10 @@
         }
         return;
       }
+      if (event.target.closest("[data-close-sidebar]")) {
+        closeSidebar();
+        return;
+      }
       var sidebarLink = event.target.closest("#sidebarBooks a");
       if (sidebarLink && isMobileSidebar() && document.body.classList.contains("sidebar-open")) {
         var linkHref = sidebarLink.getAttribute("href") || "";
@@ -3921,6 +3951,21 @@
         renderPageSearch();
         return;
       }
+      if (event.key === "Tab" && document.body.classList.contains("sidebar-open") && isMobileSidebar() && sidebar) {
+        var focusables = Array.prototype.slice.call(sidebar.querySelectorAll('a[href], button:not([disabled]), input, select, textarea, [tabindex]:not([tabindex="-1"])')).filter(function (el) {
+          return !el.hasAttribute("hidden") && el.getClientRects().length > 0 && !el.closest("[inert]");
+        });
+        if (focusables.length) {
+          var firstF = focusables[0], lastF = focusables[focusables.length - 1];
+          if (event.shiftKey && (document.activeElement === firstF || document.activeElement === sidebar)) {
+            event.preventDefault();
+            lastF.focus();
+          } else if (!event.shiftKey && document.activeElement === lastF) {
+            event.preventDefault();
+            firstF.focus();
+          }
+        }
+      }
       if (event.key === "Escape") {
         if (!lightbox.hidden) closeLightbox();
         else if (document.body.classList.contains("sidebar-open")) closeSidebar();
@@ -3976,6 +4021,7 @@
     if (viewer) viewer.addEventListener("scroll", updateProgress, { passive: true });
     window.addEventListener("resize", function () {
       if (!isMobileSidebar()) closeSidebar({ restoreFocus: false });
+      syncSidebarA11y();
       syncLangLabels();
       updateProgress();
     });
@@ -3990,9 +4036,11 @@
     applyStaticStrings();
     applyFontSize();
     initEvents();
+    syncSidebarA11y();
     renderRoute();
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
   else init();
+  syncSidebarA11y();
 })();
