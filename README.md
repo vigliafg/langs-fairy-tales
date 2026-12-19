@@ -22,6 +22,11 @@ and Portuguese), plus Giuseppe Pitrè's original Sicilian texts:
   the curator's *Varianti e riscontri* and lexical notes in Italian. The
   section sidebar shows only these five collections on the section, book and
   reader pages.
+- **Presentation** (`#/presentation`) — the project's statement in six
+  languages: a library of folktales rather than authors, the Lang nucleus,
+  Before Lang and Beyond Lang, narrative structure and character relations
+  after Greimas, translation as structural transmission, and the 2026
+  linguistic level. The section has its own sidebar with the nine chapters.
 - **Beyond Lang** — nineteen public-domain collections outside Lang's
   twenty-five books, 744 tales, with their own sidebar: *The Chinese Fairy
   Book* (1921), *Korean Folk Tales* (1913), *Czechoslovak Fairy Tales*
@@ -56,6 +61,12 @@ portoghese), più i testi originali siciliani di Giuseppe Pitrè:
   sito, con le *Varianti e riscontri* e le note lessicali del curatore in
   italiano. La barra laterale mostra solo queste cinque raccolte nelle pagine
   della sezione, dei libri e del lettore.
+- **Presentazione** (`#/presentation`) — il testo di presentazione del
+  progetto in sei lingue: una biblioteca di racconti, non di autori; il nucleo
+  Lang, Before Lang e Beyond Lang; struttura, personaggi e relazioni
+  (Greimas); la traduzione come trasferimento strutturale; il livello
+  linguistico del 2026. La sezione ha una propria barra laterale con i nove
+  capitoli.
 - **Beyond Lang** — diciannove raccolte di pubblico dominio esterne ai
   venticinque libri di Lang, 744 fiabe, con una propria barra laterale: *The
   Chinese Fairy Book* (1921), *Korean Folk Tales* (1913), *Czechoslovak
@@ -77,6 +88,7 @@ portoghese), più i testi originali siciliani di Giuseppe Pitrè:
   Beyond Lang sections with dedicated sidebars; reader with six language
   tabs; book pages with prefaces; "Lang and his times" essay; reading
   guide).
+- `data/presentation.js` — the project presentation in the six site languages.
 - `data/library.js`, `data/books/<book>/<language>.js` — story texts in
   English, Italian, French, German, Spanish and Portuguese, split by book and
   language so the reader loads only the text it needs.

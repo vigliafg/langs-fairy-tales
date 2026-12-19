@@ -18,6 +18,7 @@ Sito statico bilingue/multilingue in `/home/vigliafg/Documenti/GitHub/langs-fair
 - Sezioni con sidebar dedicata:
   - Lang: Coloured + Other Tales
   - Beyond Lang: 19 raccolte (sidebar propria, 744 fiabe)
+  - Presentazione del progetto (`#/presentation`): 9 capitoli in sei lingue in `data/presentation.js`, sidebar con indice dei capitoli e salto diretto; fondata sulla bozza `docs/presentazione-draft.md`.
 - `Beyond Lang` è definita come raccolte 1896–1925 esterne a Lang.
 
 ## 2. Lavoro già completato e committato

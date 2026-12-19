@@ -1460,6 +1460,20 @@
     Object.keys(add).forEach(function (k) { dst[k] = add[k]; });
   });
 
+  var PRESENTATION_UI_STRINGS = {
+    en: { navPresentation: "Presentation", presentationHead: "Presentation", presentationNote: "The idea, the method, the aim.", presentationBack: "Back to the library", presentationCredit: "The Lang Folktale Library · project presentation", presentationTocLabel: "Chapters", sidePresentation: "The idea" },
+    it: { navPresentation: "Presentazione", presentationHead: "Presentazione", presentationNote: "L’idea, il metodo, l’obiettivo.", presentationBack: "Torna alla biblioteca", presentationCredit: "The Lang Folktale Library · presentazione del progetto", presentationTocLabel: "Capitoli", sidePresentation: "L’idea" },
+    fr: { navPresentation: "Présentation", presentationHead: "Présentation", presentationNote: "L’idée, la méthode, le but.", presentationBack: "Retour à la bibliothèque", presentationCredit: "The Lang Folktale Library · présentation du projet", presentationTocLabel: "Chapitres", sidePresentation: "L’idée" },
+    de: { navPresentation: "Präsentation", presentationHead: "Präsentation", presentationNote: "Die Idee, die Methode, das Ziel.", presentationBack: "Zurück zur Bibliothek", presentationCredit: "The Lang Folktale Library · Projektvorstellung", presentationTocLabel: "Kapitel", sidePresentation: "Die Idee" },
+    es: { navPresentation: "Presentación", presentationHead: "Presentación", presentationNote: "La idea, el método, el objetivo.", presentationBack: "Volver a la biblioteca", presentationCredit: "The Lang Folktale Library · presentación del proyecto", presentationTocLabel: "Capítulos", sidePresentation: "La idea" },
+    pt: { navPresentation: "Apresentação", presentationHead: "Apresentação", presentationNote: "A ideia, o método, o objetivo.", presentationBack: "Voltar à biblioteca", presentationCredit: "The Lang Folktale Library · apresentação do projeto", presentationTocLabel: "Capítulos", sidePresentation: "A ideia" }
+  };
+  Object.keys(PRESENTATION_UI_STRINGS).forEach(function (lc) {
+    var add = PRESENTATION_UI_STRINGS[lc];
+    var dst = STR[lc] || (STR[lc] = {});
+    Object.keys(add).forEach(function (k) { dst[k] = add[k]; });
+  });
+
   function t(key) { return (STR[state.lang] && STR[state.lang][key]) || STR.en[key] || key; }
   function otherLang() { return state.lang === "en" ? "it" : "en"; }
   function esc(s) {
@@ -1495,6 +1509,7 @@
   }
   function routeIsBeyond(route) { return routeIsSection(route, "beyond"); }
   function routeIsBefore(route) { return routeIsSection(route, "before"); }
+  function routeIsPresentation(route) { return !!(route && route.name === "presentation"); }
   function countWord(book) {
     if (book.id === "bluepoetry") return t("poems");
     return book.storyCount === 1 ? t("tale") : t("tales");
@@ -1622,6 +1637,7 @@
     if (parts.length === 0) return { name: "home" };
     if (parts[0] === "beyond") return { name: "beyond" };
     if (parts[0] === "before") return { name: "before" };
+    if (parts[0] === "presentation") return { name: "presentation" };
     if (parts[0] === "lang") return { name: "lang" };
     if (parts[0] === "guide") return { name: "guide" };
     if (parts[0] === "book" && parts[1]) return { name: "book", bid: parts[1] };
@@ -1641,8 +1657,9 @@
       var nav = a.getAttribute("data-nav");
       var beyond = routeIsBeyond(route);
       var before = routeIsBefore(route);
-      var current = (nav === "home" && !beyond && !before && (route.name === "home" || route.name === "book" || route.name === "read")) ||
-        (nav === "beyond" && beyond) || (nav === "before" && before) ||
+      var presentation = routeIsPresentation(route);
+      var current = (nav === "home" && !beyond && !before && !presentation && (route.name === "home" || route.name === "book" || route.name === "read")) ||
+        (nav === "beyond" && beyond) || (nav === "before" && before) || (nav === "presentation" && presentation) ||
         (nav === "lang" && route.name === "lang") || (nav === "guide" && route.name === "guide") ||
         (nav === "summaries" && route.name === "summaries") || (nav === "search" && route.name === "search");
       if (current) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
@@ -1741,15 +1758,31 @@
     var route = state.route;
     var beyondMode = routeIsBeyond(route);
     var beforeMode = routeIsBefore(route);
+    var presentationMode = routeIsPresentation(route);
     if (sidebar) {
       sidebar.classList.toggle("beyond-mode", beyondMode);
       sidebar.classList.toggle("before-mode", beforeMode);
+      sidebar.classList.toggle("presentation-mode", presentationMode);
     }
     var st = document.querySelector(".sidebar-title");
     var sn = document.querySelector(".sidebar-note");
-    if (st) st.textContent = beforeMode ? t("beforeHead") : (beyondMode ? t("beyondHead") : t("sidebarTitle"));
-    if (sn) sn.textContent = beforeMode ? t("beforeNote") : (beyondMode ? t("beyondNote") : t("sidebarNote"));
+    if (st) st.textContent = presentationMode ? t("presentationHead") : (beforeMode ? t("beforeHead") : (beyondMode ? t("beyondHead") : t("sidebarTitle")));
+    if (sn) sn.textContent = presentationMode ? t("presentationNote") : (beforeMode ? t("beforeNote") : (beyondMode ? t("beyondNote") : t("sidebarNote")));
     var html = "";
+    if (presentationMode) {
+      var pres = (window.TALES_PRESENTATION && (window.TALES_PRESENTATION[state.lang] || window.TALES_PRESENTATION.en)) || null;
+      html = "";
+      if (pres && pres.sections) {
+        html += '<nav class="presentation-toc" aria-label="' + esc(t("presentationTocLabel")) + '">';
+        pres.sections.forEach(function (sec, idx) {
+          html += '<a href="#/presentation" data-pres-jump="' + esc(sec.id) + '"><span class="toc-num">' + String(idx + 1).padStart(2, "0") + '</span><span>' + esc(sec.title) + '</span></a>';
+        });
+        html += '</nav>';
+      }
+      html += '<p class="side-back"><a href="#/">← ' + esc(t("presentationBack")) + '</a></p>';
+      sidebarBooks.innerHTML = html;
+      return;
+    }
     if (beforeMode) {
       html = '<p class="side-section-title">' + esc(t("beforeHead")) + '</p>'
         + '<p class="side-section-note">' + esc(t("beforeNote")) + '</p>';
@@ -2376,7 +2409,8 @@
   function footerNote() {
     var beyond = routeIsBeyond();
     var before = routeIsBefore();
-    var second = before ? esc(t("beforeCredit")) : (beyond ? esc(t("beyondCredit")) : (esc(t("langCredit")) + '<br><span lang="en">Longmans, Green and Co.</span>'));
+    var presentation = routeIsPresentation();
+    var second = presentation ? esc(t("presentationCredit")) : (before ? esc(t("beforeCredit")) : (beyond ? esc(t("beyondCredit")) : (esc(t("langCredit")) + '<br><span lang="en">Longmans, Green and Co.</span>')));
     return '<footer class="footer-note"><div><strong>' + esc(t("sourceTitle")) + '</strong><br>' + esc(t("sourceText")) + '</div>'
       + '<div>' + second + '</div></footer>';
   }
@@ -2439,6 +2473,48 @@
       + '<section class="section-block"><div class="section-head opens"><h2>' + esc(t("beforeShelfHead")) + '</h2><p>' + esc(t("beforeText")) + '</p></div><div class="book-index">';
     books.forEach(function (book) { html += bookRowHtml(book); });
     html += '</div></section>' + footerNote() + '</div>';
+    view.innerHTML = html;
+  }
+
+  function presentationBlockHtml(block) {
+    if (!block || !block.type) return "";
+    if (block.type === "p") return "<p>" + block.text + "</p>";
+    if (block.type === "ul" || block.type === "ol") {
+      return "<" + block.type + ">" + (block.items || []).map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</" + block.type + ">";
+    }
+    if (block.type === "table") {
+      var head = (block.head || []).map(function (x) { return "<th>" + x + "</th>"; }).join("");
+      var rows = (block.rows || []).map(function (row) {
+        return "<tr>" + row.map(function (cell) { return "<td>" + cell + "</td>"; }).join("") + "</tr>";
+      }).join("");
+      return '<div class="pres-table-wrap"><table><thead><tr>' + head + '</tr></thead><tbody>' + rows + '</tbody></table></div>';
+    }
+    if (block.type === "flow") {
+      return '<div class="pres-flow">' + (block.items || []).map(function (it) {
+        return '<div class="pres-flow-item"><b>' + it.title + '</b><span>' + it.text + '</span></div>';
+      }).join("") + '</div>';
+    }
+    return "";
+  }
+
+  function renderPresentation() {
+    var pres = (window.TALES_PRESENTATION && (window.TALES_PRESENTATION[state.lang] || window.TALES_PRESENTATION.en)) || null;
+    if (!pres) {
+      view.innerHTML = '<div class="page-home"><p class="error-note">' + esc(t("loadError")) + '</p></div>';
+      return;
+    }
+    var html = '<div class="page-presentation"><section class="presentation-hero opens">'
+      + '<p class="presentation-subtitle">' + esc(pres.subtitle) + '</p>'
+      + '<h1>' + esc(pres.title) + '</h1>'
+      + '<div class="presentation-thesis"><p class="thesis-lab">' + esc(pres.thesisLabel) + '</p><p>' + pres.thesis + '</p></div>'
+      + '</section><div class="presentation-body">';
+    (pres.sections || []).forEach(function (sec) {
+      html += '<section class="presentation-section" id="pres-' + esc(sec.id) + '"><h2>' + esc(sec.title) + '</h2>';
+      (sec.blocks || []).forEach(function (b) { html += presentationBlockHtml(b); });
+      html += '</section>';
+    });
+    html += '</div><blockquote class="presentation-closing">' + pres.closing + '</blockquote>'
+      + footerNote() + '</div>';
     view.innerHTML = html;
   }
 
@@ -3699,6 +3775,10 @@
     if (route.name === "summaries") return t("summariesHead") + " · " + brand;
     if (route.name === "beyond") return t("beyondHead") + " · " + brand;
     if (route.name === "before") return t("beforeHead") + " · " + brand;
+    if (route.name === "presentation") {
+      var pd = window.TALES_PRESENTATION && (window.TALES_PRESENTATION[state.lang] || window.TALES_PRESENTATION.en);
+      return (pd && pd.title ? pd.title + " · " : "") + brand;
+    }
     if (route.name === "lang") {
       var langDoc = ESSAYS[state.lang] && ESSAYS[state.lang].lang;
       return (langDoc && langDoc.head ? langDoc.head : t("navLang")) + " · " + brand;
@@ -3728,6 +3808,7 @@
     if (r.name === "home") renderHome();
     else if (r.name === "beyond") renderBeyond();
     else if (r.name === "before") renderBefore();
+    else if (r.name === "presentation") renderPresentation();
     else if (r.name === "book") renderBook(r.bid);
     else if (r.name === "read") renderReader(r.bid, r.slug);
     else if (r.name === "lang") renderEssay("lang");
@@ -3820,6 +3901,19 @@
       }
       if (event.target.closest("[data-close-sidebar]")) {
         closeSidebar();
+        return;
+      }
+      var presJump = event.target.closest("[data-pres-jump]");
+      if (presJump) {
+        event.preventDefault();
+        var pid = presJump.getAttribute("data-pres-jump");
+        var ptarget = document.getElementById("pres-" + pid);
+        if (isMobileSidebar()) closeSidebar({ restoreFocus: false });
+        if (ptarget) {
+          ptarget.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+          ptarget.setAttribute("tabindex", "-1");
+          ptarget.focus({ preventScroll: true });
+        }
         return;
       }
       var sidebarLink = event.target.closest("#sidebarBooks a");

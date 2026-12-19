@@ -1028,6 +1028,50 @@ small, figcaption, th, nav, label, .btn, .tag, .label-face {
 .side-back a { color: var(--color-muted); text-decoration: none; }
 .side-back a:hover { color: var(--color-ink); text-decoration: underline; }
 
+/* Project presentation — dedicated page and sidebar table of contents */
+.sidebar.presentation-mode .side-links { display: none; }
+.presentation-toc { display: grid; margin-bottom: var(--space-sm); }
+.presentation-toc a { display: grid; grid-template-columns: 2rem minmax(0, 1fr); gap: var(--space-xs); align-items: baseline; padding: 9px 0; min-height: 44px; font-family: var(--font-display); font-size: var(--text-sm); line-height: 1.35; color: var(--color-ink-2); text-decoration: none; border-bottom: var(--rule-hair) solid var(--color-rule); }
+.presentation-toc a:hover { color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-accent); }
+.presentation-toc .toc-num { color: var(--color-muted); font-variant-numeric: tabular-nums; }
+.page-presentation { max-width: var(--container); margin-inline: auto; padding: var(--space-xl) var(--gutter) var(--space-3xl); }
+.presentation-hero { border-bottom: var(--rule-heavy) solid var(--color-ink); padding-bottom: var(--space-xl); }
+.presentation-subtitle { margin: 0 0 var(--space-sm); color: var(--color-muted); font-family: var(--font-display); font-size: var(--text-sm); line-height: 1.4; letter-spacing: 0.01em; }
+.presentation-hero h1 { max-width: 16ch; font-size: clamp(2.35rem, 4vw + 0.75rem, 4.25rem); line-height: 1.02; letter-spacing: var(--tracking-display); }
+.presentation-thesis { margin: var(--space-lg) 0 0; border: var(--rule-heavy) solid var(--color-ink); background: var(--color-paper-2); padding: clamp(20px, 3vw, 32px); max-width: 860px; }
+.presentation-thesis .thesis-lab { margin: 0 0 var(--space-xs); font-family: var(--font-display); font-weight: 800; font-size: var(--text-sm); letter-spacing: 0.02em; color: var(--color-ink); }
+.presentation-thesis > p:last-child { margin: 0; font-size: clamp(1.2rem, 1.6vw, 1.48rem); line-height: 1.5; color: var(--color-ink); max-width: 58ch; }
+.presentation-body { max-width: 860px; margin-top: var(--space-xl); }
+.presentation-section { padding-top: var(--space-xl); margin-top: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule-2); scroll-margin-top: var(--space-lg); }
+.presentation-section:first-child { padding-top: 0; margin-top: 0; border-top: 0; }
+.presentation-section h2 { font-size: clamp(1.65rem, 2.4vw, 2.35rem); line-height: 1.08; max-width: 26ch; margin-bottom: var(--space-md); }
+.presentation-section h3 { font-size: var(--text-lg); margin: var(--space-lg) 0 var(--space-xs); }
+.presentation-section p, .presentation-body li { font-size: 1.08rem; line-height: 1.62; }
+.presentation-section p + p { margin-top: var(--space-md); }
+.presentation-section ul, .presentation-section ol { margin: var(--space-sm) 0 var(--space-md); padding-inline-start: 1.25em; display: grid; gap: 0.45rem; }
+.presentation-section strong { color: var(--color-ink); }
+.pres-table-wrap { margin: var(--space-md) 0 var(--space-lg); overflow-x: auto; border-top: var(--rule-heavy) solid var(--color-ink); }
+.pres-table-wrap table { width: 100%; border-collapse: collapse; min-width: 660px; }
+.pres-table-wrap th, .pres-table-wrap td { text-align: left; vertical-align: top; padding: 12px 12px 12px 0; border-bottom: var(--rule-hair) solid var(--color-rule); font-size: var(--text-sm); line-height: 1.45; }
+.pres-table-wrap th { font-family: var(--font-display); font-weight: 700; color: var(--color-ink); }
+.pres-table-wrap td:first-child { color: var(--color-ink); font-style: italic; }
+.pres-flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-sm); margin: var(--space-md) 0 var(--space-lg); align-items: stretch; }
+.pres-flow-item { border: var(--rule-hair) solid var(--color-rule-2); background: var(--color-paper-2); padding: var(--space-md); }
+.pres-flow-item b { display: block; color: var(--color-ink); font-family: var(--font-display); font-size: var(--text-md); margin-bottom: 4px; }
+.pres-flow-item span { font-size: var(--text-sm); line-height: 1.45; color: var(--color-ink-2); }
+.pres-flow-item:nth-child(2) { border-color: var(--color-ink); background: var(--color-paper); }
+.presentation-closing { margin: var(--space-xl) 0 0; max-width: 62ch; border-top: var(--rule-heavy) solid var(--color-ink); padding-top: var(--space-lg); font: italic 400 clamp(1.35rem, 2vw, 1.8rem) / 1.45 var(--font-body); color: var(--color-ink); }
+@media (max-width: 64rem) {
+  .page-presentation { padding: var(--space-lg) var(--gutter) var(--space-2xl); }
+  .presentation-body { max-width: none; }
+}
+@media (max-width: 40rem) {
+  .page-presentation { padding: var(--space-lg) var(--space-md) var(--space-2xl); }
+  .presentation-hero h1 { font-size: clamp(2.1rem, 9vw, 3rem); }
+  .presentation-section p, .presentation-body li { font-size: var(--text-md); }
+  .pres-flow { grid-template-columns: minmax(0, 1fr); }
+}
+
 /* Lang biography — imagined portrait of Andrew and Leonora Lang */
 .essay-hero-figure { margin: 2rem 0 2.75rem; max-width: 68rem; }
 .essay-hero-figure img { display: block; width: 100%; height: auto; border: 1px solid var(--color-rule); }
