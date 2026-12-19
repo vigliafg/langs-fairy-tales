@@ -164,7 +164,7 @@ def call_openrouter(model, messages, max_tokens, temperature, effort=None, task_
     headers = {
         'Authorization': 'Bearer ' + KEY,
         'Content-Type': 'application/json',
-        'HTTP-Referer': 'https://vigliafg.github.io/langs-fairy-tales/',
+        'HTTP-Referer': 'https://lang-folktale-library.vigliafg.workers.dev/',
         'X-Title': 'Before Lang literary translation',
     }
     last_err = None

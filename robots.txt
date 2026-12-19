@@ -44,6 +44,6 @@ Allow: /
 User-agent: cohere-ai
 Allow: /
 
-Sitemap: https://vigliafg.github.io/langs-fairy-tales/sitemap.xml
-# LLM-friendly guide: https://vigliafg.github.io/langs-fairy-tales/llms.txt
-# Full LLM corpus: https://vigliafg.github.io/langs-fairy-tales/llms-full.txt
+Sitemap: https://lang-folktale-library.vigliafg.workers.dev/sitemap.xml
+# LLM-friendly guide: https://lang-folktale-library.vigliafg.workers.dev/llms.txt
+# Full LLM corpus: https://lang-folktale-library.vigliafg.workers.dev/llms-full.txt

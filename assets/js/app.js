@@ -3758,7 +3758,7 @@
     bar.style.transform = "scaleX(" + ratio + ")";
   }
 
-  var SEO_BASE = "https://vigliafg.github.io/langs-fairy-tales/";
+  var SEO_BASE = "https://lang-folktale-library.vigliafg.workers.dev/";
   var SEO_OG_LOCALES = { en: "en_US", it: "it_IT", fr: "fr_FR", de: "de_DE", es: "es_ES", pt: "pt_PT" };
   var SEO_LANG_NAMES = { en: "English", it: "Italiano", fr: "Français", de: "Deutsch", es: "Español", pt: "Português" };
   function seoTrim(text, max) {

@@ -169,77 +169,77 @@ A library of tales, not of authors. A library that holds together the Lang core,
 
 ### Andrew Lang — Coloured Fairy Books
 
-- **The Blue Fairy Book** (1889) — 37 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/blue/
-- **The Red Fairy Book** (1890) — 37 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/red/
-- **The Green Fairy Book** (1892) — 42 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/green/
-- **The Yellow Fairy Book** (1894) — 48 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/yellow/
-- **The Pink Fairy Book** (1897) — 41 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/pink/
-- **The Arabian Nights Entertainments** (1898) — 34 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/arabian/
-- **The Grey Fairy Book** (1900) — 35 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/grey/
-- **The Violet Fairy Book** (1901) — 35 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/violet/
-- **The Crimson Fairy Book** (1903) — 36 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/crimson/
-- **The Brown Fairy Book** (1904) — 32 entries, 49 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/brown/
-- **The Orange Fairy Book** (1906) — 33 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/orange/
-- **The Olive Fairy Book** (1907) — 29 entries, 51 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/olive/
-- **The Lilac Fairy Book** (1910) — 33 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/lilac/
+- **The Blue Fairy Book** (1889) — 37 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/blue/
+- **The Red Fairy Book** (1890) — 37 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/red/
+- **The Green Fairy Book** (1892) — 42 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/green/
+- **The Yellow Fairy Book** (1894) — 48 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/yellow/
+- **The Pink Fairy Book** (1897) — 41 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/pink/
+- **The Arabian Nights Entertainments** (1898) — 34 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/arabian/
+- **The Grey Fairy Book** (1900) — 35 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/grey/
+- **The Violet Fairy Book** (1901) — 35 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/violet/
+- **The Crimson Fairy Book** (1903) — 36 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/crimson/
+- **The Brown Fairy Book** (1904) — 32 entries, 49 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/brown/
+- **The Orange Fairy Book** (1906) — 33 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/orange/
+- **The Olive Fairy Book** (1907) — 29 entries, 51 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/olive/
+- **The Lilac Fairy Book** (1910) — 33 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/lilac/
 
 ### Andrew Lang — Other Tales
 
-- **The Blue Poetry Book** (1891) — 153 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/bluepoetry/
-- **The True Story Book** (1893) — 25 entries, 24 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/truestory/
-- **The Red True Story Book** (1895) — 30 entries, 30 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/redtruestory/
-- **The Animal Story Book** (1896) — 65 entries, 66 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/animalstory/
-- **The Red Book of Animal Stories** (1899) — 46 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/redanimal/
-- **The Book of Romance** (1902) — 19 entries, 51 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/romance/
-- **The Red Romance Book** (1905) — 29 entries, 52 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/redromance/
-- **The Book of Princes and Princesses** (1908) — 14 entries, 16 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/princes/
-- **The Red Book of Heroes** (1909) — 12 entries, 48 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/heroes/
-- **The All Sorts of Stories Book** (1911) — 30 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/allsorts/
-- **The Book of Saints and Heroes** (1912) — 23 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/saints/
-- **The Strange Story Book** (1913) — 34 entries, 30 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/strange/
+- **The Blue Poetry Book** (1891) — 153 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/bluepoetry/
+- **The True Story Book** (1893) — 25 entries, 24 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/truestory/
+- **The Red True Story Book** (1895) — 30 entries, 30 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/redtruestory/
+- **The Animal Story Book** (1896) — 65 entries, 66 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/animalstory/
+- **The Red Book of Animal Stories** (1899) — 46 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/redanimal/
+- **The Book of Romance** (1902) — 19 entries, 51 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/romance/
+- **The Red Romance Book** (1905) — 29 entries, 52 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/redromance/
+- **The Book of Princes and Princesses** (1908) — 14 entries, 16 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/princes/
+- **The Red Book of Heroes** (1909) — 12 entries, 48 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/heroes/
+- **The All Sorts of Stories Book** (1911) — 30 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/allsorts/
+- **The Book of Saints and Heroes** (1912) — 23 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/saints/
+- **The Strange Story Book** (1913) — 34 entries, 30 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/strange/
 
 ### Before Lang
 
-- **The Pleasant Nights** (1550) — 75 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/straparola/
-- **The Tale of Tales (Pentamerone)** (1634) — 50 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/basile/
-- **Histories or Tales of Past Times** (1697) — 11 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/perrault/
-- **Children’s and Household Tales** (1812) — 210 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/grimm/
-- **Fairy Tales, Novellas and Popular Sicilian Stories** (1875) — 300 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/pitre/
+- **The Pleasant Nights** (1550) — 75 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/straparola/
+- **The Tale of Tales (Pentamerone)** (1634) — 50 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/basile/
+- **Histories or Tales of Past Times** (1697) — 11 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/perrault/
+- **Children’s and Household Tales** (1812) — 210 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/grimm/
+- **Fairy Tales, Novellas and Popular Sicilian Stories** (1875) — 300 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/pitre/
 
 ### Beyond Lang
 
-- **Australian Legendary Tales: Folk-Lore of the Noongahburrahs** (1896) — 31 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/australian/
-- **Japanese Fairy Tales** (1908) — 22 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/japanesefairy/
-- **Where Animals Talk: West African Folk Lore Tales** (1912) — 64 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/whereanimalstalk/
-- **Korean Folk Tales: Imps, Ghosts and Fairies** (1913) — 53 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/koreanfolktales/
-- **Forty-Four Turkish Fairy Tales** (1913) — 44 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/turkish44/
-- **The Myths of Mexico & Peru** (1913) — 7 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/mexicoperu/
-- **Rumanian Bird and Beast Stories** (1915) — 126 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/rumanian/
-- **West African Folk-Tales** (1917) — 36 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/westafricanfolktales/
-- **Czechoslovak Fairy Tales** (1919) — 15 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/czechoslovak/
-- **A Chinese Wonder Book** (1919) — 15 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/chinesewonder/
-- **The Shoemaker's Apron: A Second Book of Czechoslovak Fairy Tales and Folk Tales** (1920) — 20 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/shoemakersapron/
-- **The Jewish Fairy Book** (1920) — 23 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/jewishfairy/
-- **The Chinese Fairy Book** (1921) — 74 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/chinesefairy/
-- **The Laughing Prince: A Book of Jugoslav Fairy Tales and Folk Tales** (1921) — 14 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/laughingprince/
-- **The Swedish Fairy Book** (1921) — 28 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/swedishfairy/
-- **Filipino Popular Tales** (1921) — 82 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/filipino/
-- **Mighty Mikko: A Book of Finnish Fairy Tales and Folk Tales** (1922) — 12 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/mightymikko/
-- **The Danish Fairy Book** (1922) — 29 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/danishfairy/
-- **Tibetan Folk Tales** (1925) — 49 entries, 0 illustrations — https://vigliafg.github.io/langs-fairy-tales/book/tibetan/
+- **Australian Legendary Tales: Folk-Lore of the Noongahburrahs** (1896) — 31 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/australian/
+- **Japanese Fairy Tales** (1908) — 22 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/japanesefairy/
+- **Where Animals Talk: West African Folk Lore Tales** (1912) — 64 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/whereanimalstalk/
+- **Korean Folk Tales: Imps, Ghosts and Fairies** (1913) — 53 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/koreanfolktales/
+- **Forty-Four Turkish Fairy Tales** (1913) — 44 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/turkish44/
+- **The Myths of Mexico & Peru** (1913) — 7 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/mexicoperu/
+- **Rumanian Bird and Beast Stories** (1915) — 126 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/rumanian/
+- **West African Folk-Tales** (1917) — 36 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/westafricanfolktales/
+- **Czechoslovak Fairy Tales** (1919) — 15 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/czechoslovak/
+- **A Chinese Wonder Book** (1919) — 15 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/chinesewonder/
+- **The Shoemaker's Apron: A Second Book of Czechoslovak Fairy Tales and Folk Tales** (1920) — 20 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/shoemakersapron/
+- **The Jewish Fairy Book** (1920) — 23 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/jewishfairy/
+- **The Chinese Fairy Book** (1921) — 74 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/chinesefairy/
+- **The Laughing Prince: A Book of Jugoslav Fairy Tales and Folk Tales** (1921) — 14 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/laughingprince/
+- **The Swedish Fairy Book** (1921) — 28 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/swedishfairy/
+- **Filipino Popular Tales** (1921) — 82 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/filipino/
+- **Mighty Mikko: A Book of Finnish Fairy Tales and Folk Tales** (1922) — 12 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/mightymikko/
+- **The Danish Fairy Book** (1922) — 29 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/danishfairy/
+- **Tibetan Folk Tales** (1925) — 49 entries, 0 illustrations — https://lang-folktale-library.vigliafg.workers.dev/book/tibetan/
 
 ## All language homes
 
-- English: https://vigliafg.github.io/langs-fairy-tales/
-- Italiano: https://vigliafg.github.io/langs-fairy-tales/it/
-- Français: https://vigliafg.github.io/langs-fairy-tales/fr/
-- Deutsch: https://vigliafg.github.io/langs-fairy-tales/de/
-- Español: https://vigliafg.github.io/langs-fairy-tales/es/
-- Português: https://vigliafg.github.io/langs-fairy-tales/pt/
+- English: https://lang-folktale-library.vigliafg.workers.dev/
+- Italiano: https://lang-folktale-library.vigliafg.workers.dev/it/
+- Français: https://lang-folktale-library.vigliafg.workers.dev/fr/
+- Deutsch: https://lang-folktale-library.vigliafg.workers.dev/de/
+- Español: https://lang-folktale-library.vigliafg.workers.dev/es/
+- Português: https://lang-folktale-library.vigliafg.workers.dev/pt/
 
 ## Canonical resources
 
-- Home: https://vigliafg.github.io/langs-fairy-tales/
-- Presentation: https://vigliafg.github.io/langs-fairy-tales/presentation/
-- Sitemap: https://vigliafg.github.io/langs-fairy-tales/sitemap.xml
-- llms.txt: https://vigliafg.github.io/langs-fairy-tales/llms.txt
+- Home: https://lang-folktale-library.vigliafg.workers.dev/
+- Presentation: https://lang-folktale-library.vigliafg.workers.dev/presentation/
+- Sitemap: https://lang-folktale-library.vigliafg.workers.dev/sitemap.xml
+- llms.txt: https://lang-folktale-library.vigliafg.workers.dev/llms.txt

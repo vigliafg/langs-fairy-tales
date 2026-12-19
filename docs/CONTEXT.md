@@ -6,7 +6,7 @@ Ultimo aggiornamento: 19 dicembre 2026.
 
 Sito statico bilingue/multilingue in `/home/vigliafg/Documenti/GitHub/langs-fairy-tales`, pubblicato su GitHub Pages:
 
-- https://vigliafg.github.io/langs-fairy-tales/
+- https://lang-folktale-library.vigliafg.workers.dev/
 - Stack: HTML/CSS/JS vanilla, nessuna build, `python3 -m http.server 8999` per il locale.
 - Dati: `data/library.js`, `data/books/<libro>/<lingua>.js`, `data/summaries.js`, `data/classification.js`, `data/search/`.
 

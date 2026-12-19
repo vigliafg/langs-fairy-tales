@@ -15,7 +15,7 @@ import vm from "node:vm";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
-const BASE = "https://vigliafg.github.io/langs-fairy-tales/";
+const BASE = "https://lang-folktale-library.vigliafg.workers.dev/";
 const LANGS = ["en", "it", "fr", "de", "es", "pt"];
 const LOCALES = { en: "en-US", it: "it-IT", fr: "fr-FR", de: "de-DE", es: "es-ES", pt: "pt-PT" };
 const OG_LOCALES = { en: "en_US", it: "it_IT", fr: "fr_FR", de: "de_DE", es: "es_ES", pt: "pt_PT" };

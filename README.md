@@ -80,7 +80,7 @@ portoghese), più i testi originali siciliani di Giuseppe Pitrè:
   Stories* (1915), *Japanese Fairy Tales* (1908), *The Danish Fairy Book*
   (1922) e *West African Folk-Tales* (1917).
 
-**Live site / Sito pubblicato:** https://vigliafg.github.io/langs-fairy-tales/
+**Live site / Sito pubblicato:** https://lang-folktale-library.vigliafg.workers.dev/
 
 ## Structure / Struttura
 
