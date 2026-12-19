@@ -3,7 +3,7 @@
 
 *Bozza di lavoro — italiano · destinata a diventare una sezione del sito in sei lingue*
 
-> **Tesi.** Questo sito non è una galleria di autori. È una biblioteca di racconti che passano di bocca in bocca, di curatore in curatore, di lingua in lingua. Ciò che teniamo fermo non è la frase, ma la struttura del racconto: personaggi, sequenze, motivi, funzione narrativa.
+> **Tesi.** Questo sito non è una galleria di autori. È una biblioteca di racconti che passano di bocca in bocca, di curatore in curatore, di lingua in lingua. Ciò che teniamo fermo non è la frase, ma la struttura viva del racconto: personaggi, relazioni, evoluzione, sequenze, motivi, funzione narrativa.
 
 ---
 
@@ -49,16 +49,23 @@ Una fiaba è nata per essere raccontata, non per essere letta parola per parola 
 
 La scrittura è un supporto, non l’essenza. Quando Pitrè registra un racconto a Palermo o i Grimm fissano una variante tedesca, non “salvano la fiaba in sé”: salvano **una fotografia di una versione**, con l’adattamento del curatore, del tempo e della cultura a cui il curatore parla. Le note di Pitrè e le varianti dei Grimm mostrano chiaramente che il racconto è vivo e mobile: la stessa storia torna con un finale diverso, con un personaggio in più o con una morale adattata.
 
+E c’è un altro strato, forse il più profondo. Se la trama è lo scheletro, **i personaggi ne sono il cuore**. La lettura di Algirdas Julien Greimas ci ha insegnato a non guardare alle fiabe come a un semplice elenco di avvenimenti, ma come a una geometria di relazioni: c’è chi desidera (il Soggetto), c’è ciò che è desiderato (l’Oggetto), chi manda alla prova (il Destinatore), chi riceve il senso dell’impresa (il Destinatario), chi aiuta e chi ostacola. Queste posizioni non sono etichette rigide: sono forze che tengono insieme il racconto e lo fanno avanzare. Da questo punto di vista la fiaba è già un piccolo teatro della coscienza: il personaggio non è una persona psicologica chiusa, ma una maschera attraverso cui il desiderio, la paura, il divieto, l’inganno, la prova e il dono trovano forma e parola.
+
+Per questo la fiaba è insieme **struttura e galleria**: è una struttura di trame e di relazioni che si può studiare, e una vetrina degli archetipi più profondi della coscienza del genere umano — il re, l’orco, la fata, la matrigna, il più piccolo, la fanciulla perseguitata, il compagno fedele, il traditore — figure che attraversano secoli, lingue e continenti e continuano a parlarci perché incarnano posizioni umane ricorrenti: il bisogno di protezione, la paura di essere divorati, l’inganno, il passaggio all’età adulta, la ricerca del proprio posto nel mondo.
+
+Nel corso della trama il personaggio non è mai statico: viene messo alla prova, cambia statura, attraversa una perdita, un riconoscimento, una vendetta, una riconciliazione. La fiaba è il racconto di una **trasformazione**: la struttura non è solo l’ordine degli eventi, ma il percorso che porta qualcuno da uno stato a un altro. E le relazioni fra i personaggi sono il motore di questo percorso: il dono dell’aiutante, l’ostacolo dell’oppositore, il patto con il destinatore, lo scambio con l’oggetto magico. Per questo conservare una fiaba non significa conservare un testo: significa conservare un sistema di relazioni, un’evoluzione, un modo di stare al mondo.
+
 Per questo **il vincolo di fedeltà delle traduzioni del sito è la struttura del racconto**, non la superficie verbale:
 
 - la trama e l’ordine delle sequenze;
-- i personaggi e il loro ruolo;
+- i personaggi, le loro relazioni e il loro posto nella vicenda;
+- l’evoluzione dei personaggi: chi cambia, come e che cosa scopre;
 - le azioni, le prove, gli oggetti simbolici;
 - i motivi, le ripetizioni, le formule;
 - i versi e le filastrocche, quando fanno parte del racconto;
 - le varianti e gli adattamenti già compiuti dal curatore della versione di partenza.
 
-La lingua cambia. La struttura della storia resta riconoscibile. Una traduzione può camminare con parole proprie, ma non può cambiare chi fa che cosa, né il senso delle prove che i personaggi attraversano.
+La lingua cambia. La struttura della storia resta riconoscibile. Una traduzione può camminare con parole proprie, ma non può cambiare chi desidera, chi ostacola, chi aiuta, chi cambia, né il senso del passaggio che i personaggi compiono. Perché tradurre una fiaba significa far arrivare intatta la sua trama, la sua evoluzione e la sua galleria di figure umane.
 
 ## 5. Tradurre una fiaba non è un esercizio di stile
 
