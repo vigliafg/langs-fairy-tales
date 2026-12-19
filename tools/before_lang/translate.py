@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Batch translation pipeline for Before Lang.
 
-Translator: Meta Muse Ember 1.1 (minimal reasoning) via OpenRouter.
-Editor:     Google Gemini 3.1 Flash Lite via OpenRouter.
+Translator: Meta Muse Ember 1.1.
+Editor:     Google Gemini 3.1 Flash Lite.
 
 Resumable: each story/language result is cached in /tmp/before-lang/results/.
 Final JSON/Markdown batches are written to docs/before-lang/batches/<book>/.

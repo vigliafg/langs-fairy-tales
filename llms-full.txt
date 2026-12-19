@@ -119,7 +119,7 @@ Human work then shifts level:
 - editorial revision : a final pass on meaning, tone, and readability;
 - publication : the text becomes an entry in the reader, comparable with the other languages.
 
-On the site, the translator is Meta Muse Ember 1.1 , used in minimal reasoning mode; editorial revision is entrusted to Gemini 3.1 Flash Lite . For Pitrè, the path is even more explicit: first Sicilian → current Italian, then current Italian → the other five languages. Transparency is part of the method: the machine is an instrument of linguistic transfer, not the author of the project. Editorial responsibility remains with whoever selects, organizes, controls, and compares.
+On the site, the translator is Meta Muse Ember 1.1 ; editorial revision is entrusted to Gemini 3.1 Flash Lite . For Pitrè, the path is even more explicit: first Sicilian → current Italian, then current Italian → the other five languages. Transparency is part of the method: the machine is an instrument of linguistic transfer, not the author of the project. Editorial responsibility remains with whoever selects, organizes, controls, and compares.
 
 ## The work done
 

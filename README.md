@@ -159,7 +159,7 @@ Gutenberg eBooks of the Longmans editions. Covers and title pages are scans
 of early Longmans editions from Project Gutenberg and the Internet Archive.
 Italian texts are the companion translations prepared for this collection
 (the Other Tales text volumes were translated with the Noesis ebook
-translator engine via OpenRouter).
+translator engine).
 
 The Before Lang collections come from public-domain editions on Project
 Gutenberg and Wikisource: Straparola from Wikisource (edition Rua) and
@@ -171,8 +171,8 @@ edition (four volumes, CC BY-NC-SA 4.0 for the digital edition; the original
 1875 work is in the public domain), including the *Varianti e riscontri* and
 footnotes kept as the curator’s Italian apparatus. Pitrè’s tales were
 translated in two stages (Sicilian → current Italian → English, French,
-German, Spanish, Portuguese) with Meta Muse Ember 1.1 (minimal reasoning)
-and editorial revision with Gemini 3.1 Flash Lite via OpenRouter. The Before
+German, Spanish, Portuguese) with Meta Muse Ember 1.1 and editorial
+revision with Gemini 3.1 Flash Lite. The Before
 Lang covers are new typographic covers created for this section.
 
 The nineteen Beyond Lang collections come from Project Gutenberg, Wikisource
@@ -192,12 +192,9 @@ and the Internet Sacred Text Archive:
   *Tibetan Folk Tales* (1925).
 
 Their English texts are public domain; their translations into Italian,
-French, German, Spanish and Portuguese were produced for this site via
-OpenRouter. The originally requested `meta/muse-spark-1.3-contributor` model
-was unavailable on OpenRouter (HTTP 404 / provider deprecation), so the
-translations used its official successor `meta/muse-ember-1.1` on the same
-OpenRouter key. The Beyond Lang covers are new typographic covers created
-for this section.
+French, German, Spanish and Portuguese were produced for this site with
+Meta Muse Ember 1.1. The Beyond Lang covers are new typographic covers
+created for this section.
 
 Note on *West African Folk-Tales*: the work is public domain in the USA
 (published 1917; W. H. Barker died in 1929), and Project Gutenberg distributes

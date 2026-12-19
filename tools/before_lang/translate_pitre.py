@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Translate Pitrè's 300 Sicilian tales in two stages:
 
-1. Sicilian -> current Italian (Meta Muse Ember 1.1, minimal reasoning; Gemini 3.1 Flash Lite editor).
+1. Sicilian -> current Italian (Meta Muse Ember 1.1; Gemini 3.1 Flash Lite editor).
 2. Current Italian -> English, French, German, Spanish, Portuguese.
 
 Curator annotations (VARIANTI E RISCONTRI + Pitrè's footnotes) are kept in their

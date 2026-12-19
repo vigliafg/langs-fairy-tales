@@ -10,7 +10,7 @@
 - **Beyond Lang:** nineteen public-domain collections — 744 tales.
 - **Languages:** English, Italian, French, German, Spanish and Portuguese for every entry; additional original Sicilian for Pitrè.
 - **Extras:** 417 interior illustrations; three Lang volumes kept as faithful PDF scans; summaries, ATU classification, motifs and full-text search for every entry.
-- **Method:** translations preserve plot structure, characters, relations and narrative functions rather than literary style, following Vladimir Propp, Algirdas Julien Greimas and Carl Gustav Jung; translations were produced with Meta Muse Ember 1.1 (minimal reasoning) and editorially revised with Gemini 3.1 Flash Lite via OpenRouter.
+- **Method:** translations preserve plot structure, characters, relations and narrative functions rather than literary style, following Vladimir Propp, Algirdas Julien Greimas and Carl Gustav Jung; translations were produced with Meta Muse Ember 1.1 and editorially revised with Gemini 3.1 Flash Lite.
 - **Sources and rights:** public-domain texts from Project Gutenberg, Wikisource, Internet Archive, Internet Sacred Text Archive and Liber Liber / Progetto Manuzio (Pitrè); the site is free to read.
 
 ## Start here

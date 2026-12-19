@@ -112,7 +112,7 @@ Il lavoro umano si sposta allora di livello:
 5. **revisione editoriale**: una passata finale di senso, tono e leggibilità;
 6. **pubblicazione**: il testo diventa una voce nel lettore, comparabile con le altre lingue.
 
-Nel sito il traduttore è **Meta Muse Ember 1.1**, usato in modalità di ragionamento minimo; la revisione editoriale è affidata a **Gemini 3.1 Flash Lite**. Per Pitrè il percorso è ancora più esplicito: prima siciliano → italiano corrente, poi italiano corrente → altre cinque lingue. La trasparenza fa parte del metodo: la macchina è uno strumento di trasferimento linguistico, non l’autrice del progetto. La responsabilità editoriale resta di chi seleziona, organizza, controlla, confronta.
+Nel sito il traduttore è **Meta Muse Ember 1.1**; la revisione editoriale è affidata a **Gemini 3.1 Flash Lite**. Per Pitrè il percorso è ancora più esplicito: prima siciliano → italiano corrente, poi italiano corrente → altre cinque lingue. La trasparenza fa parte del metodo: la macchina è uno strumento di trasferimento linguistico, non l’autrice del progetto. La responsabilità editoriale resta di chi seleziona, organizza, controlla, confronta.
 
 ## 8. Il lavoro fatto
 
