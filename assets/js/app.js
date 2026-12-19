@@ -3758,12 +3758,271 @@
     bar.style.transform = "scaleX(" + ratio + ")";
   }
 
+  var SEO_BASE = "https://vigliafg.github.io/langs-fairy-tales/";
+  var SEO_OG_LOCALES = { en: "en_US", it: "it_IT", fr: "fr_FR", de: "de_DE", es: "es_ES", pt: "pt_PT" };
+  var SEO_LANG_NAMES = { en: "English", it: "Italiano", fr: "Français", de: "Deutsch", es: "Español", pt: "Português" };
+  function seoTrim(text, max) {
+    var t = String(text == null ? "" : text).replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
+    if (t.length <= max) return t;
+    return t.slice(0, max - 1).replace(/\s+\S*$/, "") + "…";
+  }
+  function seoKindForRoute(route) {
+    if (!route || route.name === "home") return { kind: "home", id: null };
+    if (route.name === "presentation") return { kind: "presentation", id: null };
+    if (route.name === "before") return { kind: "before", id: null };
+    if (route.name === "beyond") return { kind: "beyond", id: null };
+    if (route.name === "guide") return { kind: "guide", id: null };
+    if (route.name === "lang") return { kind: "lang", id: null };
+    if (route.name === "book" || route.name === "read") return { kind: "book", id: route.bid };
+    return null;
+  }
+  function seoPrefix(lang) { return lang === "en" ? "" : lang + "/"; }
+  function seoStaticUrl(lang, kind, id) {
+    var p = SEO_BASE + seoPrefix(lang);
+    if (kind === "home") return p;
+    if (kind === "book") return p + "book/" + encodeURIComponent(id) + "/";
+    return p + kind + "/";
+  }
+  function seoDescriptionForRoute(route) {
+    var lc = state.lang;
+    var r = STR[lc] || STR.en;
+    if (!route) return r.homeStand || "";
+    if (route.name === "home") return r.homeStand || r.docSub || "";
+    if (route.name === "before") return r.beforeStand || r.beforeText || "";
+    if (route.name === "beyond") return r.beyondStand || r.beyondText || "";
+    if (route.name === "presentation") {
+      var pres = window.TALES_PRESENTATION && (window.TALES_PRESENTATION[lc] || window.TALES_PRESENTATION.en);
+      return pres ? seoTrim(pres.thesis, 190) : t("navPresentation");
+    }
+    if (route.name === "guide" || route.name === "lang") {
+      var doc = ESSAYS[lc] && ESSAYS[lc][route.name];
+      return doc ? (doc.stand || doc.head) : t(route.name === "guide" ? "navGuide" : "navLang");
+    }
+    if (route.name === "book" || route.name === "read") {
+      var book = bookById(route.bid);
+      if (!book) return r.homeStand || "";
+      if (route.name === "read") {
+        var story = null;
+        book.stories.forEach(function (s) { if (s.slug === route.slug) story = s; });
+        var stitle = story ? storyTitle(story) : bookTitle(book);
+        return stitle + " · " + bookTitle(book) + " — " + t("brand");
+      }
+      return bookTitle(book) + " (" + book.year + ") — " + book.storyCount + " " + countWord(book) + " · " + t("brand");
+    }
+    if (route.name === "search") return t("searchHead") + " — " + t("brand");
+    if (route.name === "summaries") return t("summariesStand") || t("summariesHead");
+    return t("brand");
+  }
+  function seoSetMeta(attr, key, content) {
+    var sel = "meta[" + attr + "=\"" + key.replace(/"/g, '\\"') + "\"]";
+    var el = document.head.querySelector(sel);
+    if (!el) {
+      el = document.createElement("meta");
+      el.setAttribute(attr, key);
+      document.head.appendChild(el);
+    }
+    el.setAttribute("content", content || "");
+  }
+  function seoSetCanonical(href) {
+    var el = document.head.querySelector('link[rel="canonical"]');
+    if (!el) {
+      el = document.createElement("link");
+      el.setAttribute("rel", "canonical");
+      document.head.appendChild(el);
+    }
+    el.setAttribute("href", href);
+  }
+  function seoUpdateHreflang(kindInfo) {
+    var links = document.head.querySelectorAll('link[rel="alternate"][hreflang]');
+    if (!links.length) return;
+    var info = kindInfo || { kind: "home", id: null };
+    links.forEach(function (link) {
+      var hl = link.getAttribute("hreflang");
+      var target = hl === "x-default" ? "en" : hl;
+      if (LANGS.indexOf(target) === -1) return;
+      link.setAttribute("href", seoStaticUrl(target, info.kind, info.id));
+      link.setAttribute("data-seo-hreflang", hl);
+    });
+  }
+  function seoRouteJsonLd(route, kindInfo, canonical, desc) {
+    var lc = state.lang;
+    var orgRef = { "@id": SEO_BASE + "#organization" };
+    var siteRef = { "@id": SEO_BASE + "#website" };
+    var script = document.getElementById("routeJsonLd");
+    if (route.name === "search" || route.name === "notfound") {
+      if (script) script.remove();
+      return;
+    }
+    var graph = null;
+    if (route.name === "home") {
+      graph = {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "CollectionPage",
+            "@id": canonical + "#webpage",
+            "url": canonical,
+            "name": document.title,
+            "description": desc,
+            "inLanguage": lc,
+            "isPartOf": siteRef,
+            "about": { "@id": SEO_BASE + "#dataset" }
+          },
+          {
+            "@type": "ItemList",
+            "@id": canonical + "#books",
+            "name": (STR[lc] || STR.en).navHome,
+            "numberOfItems": sortedBooks().length,
+            "itemListElement": sortedBooks().map(function (book, idx) {
+              return { "@type": "ListItem", "position": idx + 1, "name": bookTitle(book), "url": seoStaticUrl(lc, "book", book.id) };
+            })
+          }
+        ]
+      };
+    } else if (kindInfo && kindInfo.kind === "presentation") {
+      graph = {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "@id": canonical + "#article",
+        "headline": document.title,
+        "description": desc,
+        "inLanguage": lc,
+        "author": orgRef,
+        "publisher": orgRef,
+        "mainEntityOfPage": { "@type": "WebPage", "@id": canonical },
+        "isPartOf": siteRef,
+        "about": [
+          { "@type": "Thing", "name": "Folktales" },
+          { "@type": "Thing", "name": "Literary fairy tale" },
+          { "@type": "Person", "name": "Vladimir Propp" },
+          { "@type": "Person", "name": "Carl Gustav Jung" },
+          { "@type": "Person", "name": "Algirdas Julien Greimas" }
+        ]
+      };
+    } else if (kindInfo && kindInfo.kind === "book") {
+      var book = bookById(kindInfo.id);
+      if (book) {
+        graph = {
+          "@context": "https://schema.org",
+          "@type": "Book",
+          "@id": canonical + "#book",
+          "name": bookTitle(book),
+          "alternateName": LANGS.filter(function (l) { return l !== lc; }).map(function (l) { return (book.title && (book.title[l] || book.title.en)) || book.id; }),
+          "inLanguage": lc,
+          "url": canonical,
+          "description": desc,
+          "image": /\.svg$/i.test(book.cover) ? SEO_BASE + "assets/images/lang/andrew-leonora-reimagined.jpg" : SEO_BASE + book.cover,
+          "datePublished": String(book.year),
+          "bookFormat": "https://schema.org/EBook",
+          "isAccessibleForFree": true,
+          "publisher": orgRef,
+          "isPartOf": { "@id": siteRef }
+        };
+      }
+    } else if (kindInfo && (kindInfo.kind === "before" || kindInfo.kind === "beyond")) {
+      var books = sectionBooks(kindInfo.kind);
+      graph = {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "CollectionPage",
+            "@id": canonical + "#webpage",
+            "url": canonical,
+            "name": document.title,
+            "description": desc,
+            "inLanguage": lc,
+            "isPartOf": siteRef,
+            "about": { "@id": SEO_BASE + "#dataset" }
+          },
+          {
+            "@type": "ItemList",
+            "@id": canonical + "#books",
+            "numberOfItems": books.length,
+            "itemListElement": books.map(function (b, idx) {
+              return { "@type": "ListItem", "position": idx + 1, "name": bookTitle(b), "url": seoStaticUrl(lc, "book", b.id) };
+            })
+          }
+        ]
+      };
+    } else if (kindInfo && (kindInfo.kind === "guide" || kindInfo.kind === "lang")) {
+      graph = {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "@id": canonical + "#article",
+        "headline": document.title,
+        "description": desc,
+        "inLanguage": lc,
+        "author": orgRef,
+        "publisher": orgRef,
+        "mainEntityOfPage": { "@type": "WebPage", "@id": canonical },
+        "isPartOf": siteRef
+      };
+    } else if (route.name === "read") {
+      graph = {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": canonical + "#reader",
+        "url": canonical,
+        "name": document.title,
+        "description": desc,
+        "inLanguage": lc,
+        "isPartOf": siteRef
+      };
+    }
+    if (!graph) { if (script) script.remove(); return; }
+    if (!script) {
+      script = document.createElement("script");
+      script.type = "application/ld+json";
+      script.id = "routeJsonLd";
+      document.head.appendChild(script);
+    }
+    script.textContent = JSON.stringify(graph).replace(/</g, "\\u003c");
+  }
+  function updateSeo() {
+    if (!document.head) return;
+    var route = state.route || { name: "home" };
+    var lc = state.lang;
+    var kindInfo = seoKindForRoute(route);
+    var canonical = kindInfo ? seoStaticUrl(lc, kindInfo.kind, kindInfo.id) : seoStaticUrl(lc, "home", null);
+    var desc = seoDescriptionForRoute(route);
+    var image = SEO_BASE + "assets/images/lang/andrew-leonora-reimagined.jpg";
+    var imageAlt = (STR[lc] && STR[lc].langPhotoAlt) || "The Lang Folktale Library";
+    if (kindInfo && kindInfo.kind === "book") {
+      var b = bookById(kindInfo.id);
+      if (b) {
+        image = /\.svg$/i.test(b.cover) ? SEO_BASE + "assets/images/lang/andrew-leonora-reimagined.jpg" : SEO_BASE + b.cover;
+        imageAlt = (STR[lc].coverHead || "Cover") + ": " + bookTitle(b);
+      }
+    }
+    var noindex = route.name === "search" || route.name === "notfound";
+    seoSetMeta("name", "robots", noindex ? "noindex,follow" : "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1");
+    seoSetMeta("name", "description", desc);
+    seoSetMeta("property", "og:type", (route.name === "presentation" || route.name === "guide" || route.name === "lang" || route.name === "book") ? "article" : "website");
+    seoSetMeta("property", "og:title", document.title);
+    seoSetMeta("property", "og:description", desc);
+    seoSetMeta("property", "og:url", canonical);
+    seoSetMeta("property", "og:image", image);
+    seoSetMeta("property", "og:image:alt", imageAlt);
+    seoSetMeta("property", "og:locale", SEO_OG_LOCALES[lc] || "en_US");
+    seoSetMeta("name", "twitter:card", "summary_large_image");
+    seoSetMeta("name", "twitter:title", document.title);
+    seoSetMeta("name", "twitter:description", desc);
+    seoSetMeta("name", "twitter:image", image);
+    seoSetMeta("name", "twitter:image:alt", imageAlt);
+    seoSetCanonical(canonical);
+    seoUpdateHreflang(kindInfo);
+    seoRouteJsonLd(route, kindInfo, canonical, desc);
+  }
+
   function documentTitleForRoute(route) {
     var brand = t("brand");
     if (!route) return brand;
+    if (route.name === "home") {
+      return brand + " — " + t("homeHead").replace(/\.$/, "") + " · " + (t("docSub") || "");
+    }
     if (route.name === "book") {
       var book = bookById(route.bid);
-      return (book ? bookTitle(book) + " · " : "") + brand;
+      return (book ? bookTitle(book) + " (" + book.year + ") · " : "") + brand;
     }
     if (route.name === "read") {
       var readBook = bookById(route.bid);
@@ -3822,6 +4081,7 @@
       viewer.scrollTop = 0;
     }
     updateProgress();
+    updateSeo();
     if (isMobileSidebar()) closeSidebar({ restoreFocus: false });
     if (opts.navigated) {
       var heading = view.querySelector("h1");

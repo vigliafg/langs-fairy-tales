@@ -1,6 +1,6 @@
 # Contesto di ripresa — The Lang Folktale Library / Before Lang
 
-Ultimo aggiornamento: 18 dicembre 2026.
+Ultimo aggiornamento: 19 dicembre 2026.
 
 ## 1. Progetto
 
@@ -94,6 +94,14 @@ L’utente ha approvato una **nuova sezione “Before Lang”** separata da Lang
 - **Basile**: napoletano Wikisource (Croce 1891), PG #77385/#77386; italiano Croce PG #79919/#79920; inglese Taylor PG #2198 (solo 31/50).
 - **Perrault**: francese Wikisource 1697 / PG #28891 (testo moderno, attenzione: manca qualche testo/moralità in quell’edizione); EN PG #29021; IT Collodi Wikisource (`I racconti delle fate`).
 - **Grimm**: tedesco Wikisource ed. 1857; EN Margaret Hunt PG #5314 (200 + 10 leggende).
+
+## 6bis. SEO classico e SEO per AI
+
+- Generatore: `tools/seo/build_seo.mjs` (rieseguire dopo modifiche a dati, traduzioni, presentazione o copy dell'app).
+- Output generati: `sitemap.xml` (330 URL con hreflang), `robots.txt`, `llms.txt`, `llms-full.txt`, `.nojekyll`, `assets/css/seo.css`, cartelle statiche `presentation/`, `before/`, `beyond/`, `guide/`, `lang/`, `book/<id>/` e `{it,fr,de,es,pt}/...`.
+- `index.html` contiene marker `SEO:HEAD`, `SEO:HOME`, `SEO:NOSCRIPT` rigenerati dallo script e un fallback statico per crawler senza JavaScript.
+- `assets/js/app.js` aggiorna dinamicamente title, description, canonical, hreflang, Open Graph/Twitter e JSON-LD per rotta e lingua; la rotta `search` e le pagine non trovate sono `noindex,follow`.
+- Dati strutturati: `WebSite`, `Organization`, `Dataset`, `CollectionPage`, `ItemList`, `Book`, `Article`.
 
 ## 7. Comandi utili
 
