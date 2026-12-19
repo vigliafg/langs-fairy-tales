@@ -1,0 +1,90 @@
+{
+  "status": "translated-v1",
+  "book": "pitre",
+  "order": 213,
+  "slug": "213-tumma-gallia",
+  "source_language": "scn",
+  "source": {
+    "scn": "Giuseppe Pitrè, Fiabe, novelle e racconti popolari siciliani (1875), Liber Liber / Progetto Manuzio",
+    "it": "Traduzione italiana corrente dal siciliano"
+  },
+  "titles": {
+    "scn": "Tumma-Gallia",
+    "en": "The Frenchmen's Grave",
+    "it": "Tomba dei Francesi",
+    "fr": "La Tombe des Français",
+    "de": "Das Grab der Franzosen",
+    "es": "Tumba de los Franceses",
+    "pt": "Túmulo dos Franceses"
+  },
+  "contents": {
+    "scn": "<p>Vonnu diri ca quannu li Siciliani ficiru lu serra-serra di li Francisi ccà a Miníu lu ficiru puru. Tutti li Francisi ch'ammazzaru 'un li vòsiru vurbicari a lu campusantu. Ddocu, a lu chianu di Sant'Austinu scavàru 'na fossa e cci li jittàru comu vosi Diu, e pi cchiù sfregiu ognunu cci jittò di supra la sò petra. Di chistu nni vinni lu scìvulu ca chiamanu Tumma-Gallia.</p>\n<p>Mineo.</p>",
+    "en": "<p>They say that when the Sicilians carried out the \"serra-serra\" against the French, they did the same here in Mineo. They would not bury the Frenchmen they killed in the churchyard. Out on the plain of Sant'Agostino, they dug a pit and tossed them in as God willed, and to heap further insult upon them, everyone threw a stone on top. That is how the slope came to be called the Frenchmen's Grave.</p><p>Mineo.</p>",
+    "it": "<p>Dicono che quando i Siciliani fecero il «serra-serra» dei Francesi, qui a Mineo la fecero pure. Tutti i Francesi che ammazzarono non li vollero seppellire al camposanto. Lì, al piano di Sant'Agostino, scavarono una fossa e ce li buttarono come volle Dio, e per maggior sfregio ognuno ci buttò sopra la sua pietra. Da questo venne lo scivolo che chiamano Tomba dei Francesi.</p><p>Mineo.</p>",
+    "fr": "<p>On raconte que lorsque les Siciliens firent le « serra-serra » aux Français, ici à Mineo, ils ne manquèrent pas d'en faire autant. Tous les Français qu'ils occirent, ils ne voulurent point les enterrer au cimetière. Là, sur le plateau de Sant'Agostino, ils creusèrent une fosse et les y jetèrent comme Dieu voulut, et pour plus grand outrage, chacun y jeta sa pierre par-dessus. C'est de là que vient ce talus qu'on appelle la Tombe des Français.</p><p>Mineo.</p>",
+    "de": "<p>Man erzählt sich, dass die Sizilianer, als sie das große «Serra-Serra» unter den Franzosen anrichteten, dies auch hier in Mineo taten. Alle Franzosen, die sie erschlugen, wollten sie nicht auf dem Friedhof bestatten. Dort, auf der Ebene von Sant'Agostino, gruben sie eine Grube und warfen sie hinein, wie Gott es wollte, und zur größeren Schmach warf ein jeder seinen Stein darauf. Davon rührt der Abhang her, den sie das Grab der Franzosen nennen.</p><p>Mineo.</p>",
+    "es": "<p>Dicen que cuando los sicilianos hicieron el «serra-serra» de los franceses, aquí en Mineo también lo hicieron. A todos los franceses que mataron no quisieron enterrarlos en el camposanto. Allí, en el llano de San Agustín, cavaron una fosa y los echaron como Dios quiso, y para mayor escarnio cada uno echó encima su piedra. De ahí vino el talud que llaman Tumba de los Franceses.</p><p>Mineo.</p>",
+    "pt": "<p>Dizem que, quando os Sicilianos fizeram o «serra-serra» aos Franceses, aqui em Mineo também o fizeram. Todos os Franceses que mataram, não os quiseram enterrar no cemitério. Ali, no plano de Santo Agostinho, cavaram uma cova e atiraram-nos lá para dentro como Deus quis, e, para maior afronta, cada um atirou-lhe uma pedra por cima. Daí veio o declive a que chamam Túmulo dos Franceses.</p><p>Mineo.</p>"
+  },
+  "annotations": {
+    "it": "<h3>Note</h3>\n<p>100. Nella tradizione di Tarpani si dice lu tagghia-tagghia di li Francisi, che è lo stesso.</p>\n<p>101. Tutti i Francesi dai Mineoti uccisi non vennero seppelliti nel camposanto.</p>\n<p>102. Da questo ne venne quello scivolo che dicono Tomba Gallia, cioè Tomba galla o di Gallia.</p>\n<p>103. Raccolta dal sig. Luigi Capuana.</p>"
+  },
+  "stats": {
+    "scn": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 67
+    },
+    "en": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 74
+    },
+    "it": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 64
+    },
+    "fr": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 76
+    },
+    "de": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 74
+    },
+    "es": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 67
+    },
+    "pt": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 66
+    }
+  },
+  "meta": {
+    "vol": 4,
+    "idref": "Section0006.xhtml",
+    "annotation_paragraphs": 0,
+    "footnote_count": 4,
+    "roman": "CCXIII"
+  }
+}

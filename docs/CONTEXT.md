@@ -12,9 +12,9 @@ Sito statico bilingue/multilingue in `/home/vigliafg/Documenti/GitHub/langs-fair
 
 ### Stato editoriale attuale del sito
 
-- 48 libri: 25 Lang (13 Coloured + 12 Other Tales) + 4 Before Lang (Straparola, Basile, Perrault, Grimm) + 19 Beyond Lang.
-- 2.042 voci totali, 6 lingue (`en`, `it`, `fr`, `de`, `es`, `pt`), 417 illustrazioni.
-- Sezione Before Lang integrata: rotta `#/before`, sidebar dedicata, 346 testi tradotti e indicizzati.
+- 49 libri: 25 Lang (13 Coloured + 12 Other Tales) + 5 Before Lang (Straparola, Basile, Perrault, Grimm, Pitrè) + 19 Beyond Lang.
+- 2.342 voci totali, 6 lingue (`en`, `it`, `fr`, `de`, `es`, `pt`) + originale siciliano `scn` per Pitrè, 417 illustrazioni.
+- Sezione Before Lang integrata: rotta `#/before`, sidebar dedicata, 646 testi (346 + 300 Pitrè) tradotti/indicizzati; Pitrè ha originale siciliano, italiano corrente, altre 5 lingue e annotazioni del curatore in italiano.
 - Sezioni con sidebar dedicata:
   - Lang: Coloured + Other Tales
   - Beyond Lang: 19 raccolte (sidebar propria, 744 fiabe)

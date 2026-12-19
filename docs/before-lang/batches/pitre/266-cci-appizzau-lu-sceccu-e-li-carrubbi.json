@@ -1,0 +1,90 @@
+{
+  "status": "translated-v1",
+  "book": "pitre",
+  "order": 266,
+  "slug": "266-cci-appizzau-lu-sceccu-e-li-carrubbi",
+  "source_language": "scn",
+  "source": {
+    "scn": "Giuseppe Pitrè, Fiabe, novelle e racconti popolari siciliani (1875), Liber Liber / Progetto Manuzio",
+    "it": "Traduzione italiana corrente dal siciliano"
+  },
+  "titles": {
+    "scn": "Cci appizzau lu sceccu e li carrubbi",
+    "en": "He Lost Both Donkey and Carobs",
+    "it": "Ci rimise l'asino e le carrube",
+    "fr": "Il y perdit l'âne et les caroubes",
+    "de": "Da verlor er Esel und Johannisbrot",
+    "es": "Perdió el burro y las algarrobas",
+    "pt": "Perdeu o burro e as alfarrobas"
+  },
+  "contents": {
+    "scn": "<p>Cc'era 'na vota un Capaciotu, unu di chisti cu la pagghia-luonga, e purtava un sceccu càrricu di carrubbi. 'Ncugna un malufujutu di chisti chi vannu strati strati, 'nfila la manu, e cci pigghia un pugnu di carrubbi. Lu Capaciotu cci abbía c'un càuciu 'nta li sigreti, e lu stinnicchia 'n terra. Cùrrinu li genti: – «Mischinu, mischinu!... Stu viddannazzu! ca pi nenti ammazza li genti!...» e cci vulía chiantari di manu a lu Capaciotu. 'Nta mentri, vennu li sbirri, unu accùcchia a lu Capaciotu, n'àutru si pigghia lu picciottu assintumatu, e n'àutru lu sceccu. Causa; Patrucinaturi, Avucati, cumprimentu a chistu, terzu a chiddu; lu poviru Capaciotu nni niscíu pi puru miraculu; ma 'nta tricchi e barracchi cci appizzò lu sceccu e li carrubbi.</p>\n<p>Palermo.</p>",
+    "en": "<p>Once upon a time there was a man from Capaci, one of those fellows with a long reach, and he was leading a donkey loaded with carobs. He met one of those rascals who wander the roads, who reached out and snatched a handful of carobs from him. The man from Capaci let him have a kick in the groin and laid him flat on the ground. People came running: \"Poor soul, poor soul! This brute! Killing people for nothing!\" and they wanted to lay hands on the man from Capaci. Meanwhile, the guards arrived; one grabbed the man from Capaci, another took the fainted boy, and a third took the donkey. A lawsuit followed; solicitors, lawyers, compliments to this one, tips to that one; the poor man from Capaci escaped by a pure miracle, but when all was said and done, he had lost both his donkey and his carobs.</p><p>Palermo.</p>",
+    "it": "<p>C'era una volta un uomo di Capaci, uno di quelli con la paglia lunga, e portava un asino carico di carrube. Incontra un malandrino di quelli che vanno a zonzo per le strade, infila la mano e gli prende una manciata di carrube. L'uomo di Capaci gli molla un calcio nelle parti basse e lo stende a terra. Corre la gente: – «Poveretto, poveretto!... Questo villanaccio! Che per niente ammazza la gente!...» e volevano menare le mani all'uomo di Capaci. Intanto arrivano le guardie, una acchiappa l'uomo di Capaci, un'altra si prende il ragazzo svenuto, e un'altra l'asino. Causa; patrocinatori, avvocati, complimenti a questo, mance a quello; il povero uomo di Capaci ne uscì per puro miracolo; ma tra tricchi e barracchi ci rimise l'asino e le carrube.</p><p>Palermo.</p>",
+    "fr": "<p>Il était une fois un homme de Capaci, un de ces types à la paille longue, qui menait un âne chargé de caroubes. Il croise un vaurien de ceux qui traînent sur les chemins, lequel glisse la main et lui chipe une poignée de caroubes. L'homme de Capaci lui décoche un coup de pied dans les parties et l'étend raide par terre. Les gens accourent : – « Le pauvre, le pauvre !... Ce rustre ! Qui tue les gens pour un rien !... » et ils voulaient en venir aux mains avec l'homme de Capaci. Entre-temps, les gardes arrivent : l'un empoigne l'homme de Capaci, un autre s'occupe du garçon évanoui, et un troisième prend l'âne. Procès ; avocats, défenseurs, compliments à celui-ci, pourboires à celui-là ; le pauvre homme de Capaci s'en tira par pur miracle ; mais, entre les frais et les embrouilles, il y perdit l'âne et les caroubes.</p><p>Palerme.</p>",
+    "de": "<p>Es war einmal ein Mann aus Capaci, einer von der Sorte mit dem langen Stroh, der führte einen Esel, beladen mit Johannisbrot. Er trifft einen Strolch von denen, die auf den Straßen herumlungern; der steckt die Hand hinein und nimmt sich eine Handvoll Johannisbrot. Der Mann aus Capaci versetzt ihm einen Tritt in die Weichteile und streckt ihn zu Boden. Die Leute laufen zusammen: – „Der Arme, der Arme!... Dieser Bauernlümmel! Der bringt die Leute für nichts um!...“ und sie wollten den Mann aus Capaci verprügeln. Inzwischen kommen die Wachen, eine schnappt sich den Mann aus Capaci, eine andere nimmt den ohnmächtigen Jungen und eine dritte den Esel. Prozess; Fürsprecher, Anwälte, Schmiergelder hier, Trinkgelder dort; der arme Mann aus Capaci kam nur wie durch ein Wunder davon; aber bei dem ganzen Hin und Her verlor er Esel und Johannisbrot.</p><p>Palermo.</p>",
+    "es": "<p>Érase una vez un hombre de Capaci, uno de esos de la paja larga, que llevaba un burro cargado de algarrobas. Se encuentra con un malandrín de esos que andan vagando por los caminos, mete la mano y le coge un puñado de algarrobas. El hombre de Capaci le suelta una patada en las partes bajas y lo tumba en el suelo. Corre la gente: – «¡Pobrecito, pobrecito!... ¡Este villano! ¡Que por nada mata a la gente!...» y querían echarle las manos encima al hombre de Capaci. Mientras tanto llegan las guardias, una agarra al hombre de Capaci, otra se lleva al muchacho desmayado, y otra al burro. Juicio; procuradores, abogados, cumplidos a este, propinas a aquel; el pobre hombre de Capaci salió por puro milagro; pero entre pitos y flautas perdió el burro y las algarrobas.</p><p>Palermo.</p>",
+    "pt": "<p>Era uma vez um homem de Capaci, um daqueles de palha comprida, que levava um burro carregado de alfarrobas. Encontra um malandro, daqueles que andam a vaguear pelas estradas, que mete a mão e lhe tira um punhado de alfarrobas. O homem de Capaci dá-lhe um pontapé nas partes baixas e estende-o no chão. Corre a gente: – «Coitadinho, coitadinho!... Este vilão! Que por nada mata a gente!...» e queriam dar uma carga de pancada ao homem de Capaci. Entretanto chegam as guardas, uma agarra o homem de Capaci, outra pega no rapaz desmaiado, e outra no burro. Causa; patrocinadores, advogados, cumprimentos a este, gorjetas àquele; o pobre homem de Capaci saiu por puro milagre; mas, entre uma coisa e outra, perdeu o burro e as alfarrobas.</p><p>Palermo.</p>"
+  },
+  "annotations": {
+    "it": "<h3>VARIANTI E RISCONTRI</h3>\n<p>Una versione un po' differente in principio è in A. Longo, Aneddoti siciliani n. 111.</p>\n<h3>Note</h3>\n<p>343. C'era una volta uno di Capaci, uno di questi (che vanno vendendo e gridando per Palermo) la paglia lunga. Vedi vol. III, n. CLI: Lu Capaciotu.</p>\n<p>344. Avvicina un furbacchiuolo, uno di questi che vanno per le strade.</p>\n<p>345. Infila la mano.</p>\n<p>346. È naturale nel popolino di Palermo l'ingiuria di villano a chi non è palermitano, figuriamoci poi quando questo non palermitano, è uno de' contadini o villici d'un comune come Capaci. Del resto se qui si compatisce il ladroncello e non il Capacioto, egli è perchè il ladroncello non è morto, e la Giustizia non è intervenuta. Quando è venuta la Giustizia, il feritore, l'uccisore è sempre messo al coperto, e la Giustizia per interrogare che faccia non riesce mai ad appurar nulla che interessi alla verità e al diritto. V'entra la omertà, il silenzio che prende colore di prudenza, la coscienza che aborrisce dallo spionaggio. Ecco il perchè dell'immorale proverbio Lu mortu è mortu; s'havi a dari ajutu a lu vivu.</p>\n<p>347. Un altro si prende il giovinotto svenuto.</p>\n<p>348. Complimento a questo, palmario a quell'altro.</p>\n<p>349. 'Nta tricchi e barracchi, computato tutto, al sommar delle spese, alla conclusione de' fatti, tra úgioli e barùgioli.</p>\n<p>350. Raccontata da Agatuzza Messía.</p>"
+  },
+  "stats": {
+    "scn": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 123
+    },
+    "en": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 152
+    },
+    "it": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 128
+    },
+    "fr": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 143
+    },
+    "de": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 139
+    },
+    "es": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 137
+    },
+    "pt": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 127
+    }
+  },
+  "meta": {
+    "vol": 4,
+    "idref": "Section0007.xhtml",
+    "annotation_paragraphs": 1,
+    "footnote_count": 8,
+    "roman": "CCLXVI"
+  }
+}

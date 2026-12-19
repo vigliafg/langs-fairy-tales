@@ -1,0 +1,90 @@
+{
+  "status": "translated-v1",
+  "book": "pitre",
+  "order": 240,
+  "slug": "240-la-muntagna-di-lu-raja",
+  "source_language": "scn",
+  "source": {
+    "scn": "Giuseppe Pitrè, Fiabe, novelle e racconti popolari siciliani (1875), Liber Liber / Progetto Manuzio",
+    "it": "Traduzione italiana corrente dal siciliano"
+  },
+  "titles": {
+    "scn": "La muntagna di lu Raja",
+    "en": "The Raja's Mountain",
+    "it": "La montagna del Raja",
+    "fr": "La montagne du Raja",
+    "de": "Der Berg des Raja",
+    "es": "La montaña del Raja",
+    "pt": "A montanha do Raja"
+  },
+  "contents": {
+    "scn": "<p>A la muntagna di Raja cc'è un bucu, e ssu bucu è tagghiatu tuttu a garbu di sorfàra. Li porti su' di stu garbu: 'na purticedda ogni tantu. Cc'èni comu un pezzu di saja d'acqua; passannu l'acqua s'attrova 'na casa sdirrubbata, e poi, passannu la muntagna, l'acqua è stimpata, e cc'è 'na truvatura, ca sunnu dinari di li Saracini.</p>\n<p>Salaparuta.</p>",
+    "en": "<p>At the Raja's Mountain there is a hole, and this hole is dug just like a sulphur mine. The doors are made this way: a little door every so often. There is something like a stretch of water channel; once past the water you find a ruined house, and then, crossing through the mountain, the water is stagnant, and there is a hidden treasure, which is Saracen coin.</p><p>Salaparuta.</p>",
+    "it": "<p>Alla montagna del Raja c'è un buco, e questo buco è scavato tutto a modo di zolfara. Le porte sono fatte così: una porticina ogni tanto. C'è come un tratto di canale d'acqua; superata l'acqua si trova una casa diroccata, e poi, attraversando la montagna, l'acqua è stagnante, e c'è un tesoro nascosto, che sono denari dei Saraceni.</p><p>Salaparuta.</p>",
+    "fr": "<p>À la montagne du Raja, il y a un trou, et ce trou est creusé tout entier comme une mine de soufre. Les portes sont faites ainsi : une petite porte de temps à autre. Il y a comme un tronçon de canal d'eau ; une fois l'eau passée, on trouve une maison en ruine, et puis, en traversant la montagne, l'eau est stagnante, et il y a un trésor caché, qui consiste en des deniers des Sarrasins.</p><p>Salaparuta.</p>",
+    "de": "<p>Am Berg des Raja gibt es ein Loch, und dieses Loch ist ganz wie eine Schwefelmine ausgehöhlt. Die Eingänge sind so angelegt: hier und da eine kleine Tür. Es gibt dort eine Art Wasserkanal; hat man das Wasser überwunden, stößt man auf ein verfallenes Haus, und dann, wenn man den Berg durchquert, steht das Wasser still, und dort liegt ein verborgener Schatz, das sind Gelder der Sarazenen.</p><p>Salaparuta.</p>",
+    "es": "<p>En la montaña del Raja hay un agujero, y este agujero está excavado a modo de azufrera. Las puertas están hechas así: una puertecita de vez en cuando. Hay como un tramo de canal de agua; superada el agua se encuentra una casa derruida, y luego, atravesando la montaña, el agua está estancada, y hay un tesoro escondido, que son dineros de los sarracenos.</p><p>Salaparuta.</p>",
+    "pt": "<p>Na montanha do Raja há um buraco, e esse buraco está escavado todo à maneira de uma mina de enxofre. As portas são feitas assim: uma portinha de vez em quando. Há como que um troço de canal de água; passada a água encontra-se uma casa em ruínas, e depois, atravessando a montanha, a água está estagnada, e há um tesouro escondido, que são dinheiros dos Sarracenos.</p><p>Salaparuta.</p>"
+  },
+  "annotations": {
+    "it": "<h3>Note</h3>\n<p>246. È tagliata a forma di zolfaja.</p>\n<p>247. V'è come un pezzo di canale d'acqua. Saja, gora.</p>\n<p>248. Stimpata, senza argine.</p>\n<p>249. Raccontatami da Pietro Loría soprannominato Bònchiaro, il quale conchiudeva così: «Jeu cci trasivi un pizzuddu; si trasi vasciuliddu, poi è altu, a currituri. L'acqua è fridda un gelu. Poi 'un potti jiri cchiù avanti.» Si sa da altri che vi sono entrati che nelle pareti del corridoio si trovano di quando in quando come de' posi di lumi, e verso la volta vestigi di fumo.</p>"
+  },
+  "stats": {
+    "scn": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 60
+    },
+    "en": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 69
+    },
+    "it": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 59
+    },
+    "fr": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 77
+    },
+    "de": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 68
+    },
+    "es": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 65
+    },
+    "pt": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 68
+    }
+  },
+  "meta": {
+    "vol": 4,
+    "idref": "Section0006.xhtml",
+    "annotation_paragraphs": 0,
+    "footnote_count": 4,
+    "roman": "CCXL"
+  }
+}

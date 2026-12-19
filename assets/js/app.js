@@ -50,7 +50,8 @@
     expandedBook: null,
     fontStep: 1,
     search: { book: "", genre: "", chapter: "", full: false, q: "" },
-    archive: { book: "", chapter: "", genre: "", q: "", limit: 60 }
+    archive: { book: "", chapter: "", genre: "", q: "", limit: 60 },
+    showOriginal: false
   };
   var ARCHIVE_PAGE = 60;
   try {
@@ -1367,6 +1368,98 @@
     Object.keys(add).forEach(function (k) { dst[k] = add[k]; });
   });
 
+  var PITRE_STRINGS = {
+    en: {
+      beforeShelfHead: "The five collections",
+      beforeStand: "The sources behind the fairy tale, now including Sicily: Straparola’s Le piacevoli notti, Basile’s Lo cunto de li cunti, Perrault’s Histoires ou contes du temps passé, the Brothers Grimm’s Kinder- und Hausmärchen and Giuseppe Pitrè’s Fiabe, novelle e racconti popolari siciliani, with the Sicilian original, current Italian and the site’s languages.",
+      beforeText: "Five foundational collections and 646 tales, from Renaissance Italy and Sicily to the Brothers Grimm — with Pitrè’s Sicilian originals and current Italian versions.",
+      beforePresentP1: "Before Lang gathers the collections that prepared the ground for Andrew Lang’s coloured fairy books: Giovanni Francesco Straparola’s Le piacevoli notti (1550–1553), Giambattista Basile’s Lo cunto de li cunti (1634–1636), Charles Perrault’s Histoires ou contes du temps passé (1697), Jacob and Wilhelm Grimm’s Kinder- und Hausmärchen (1812–1857) and Giuseppe Pitrè’s Fiabe, novelle e racconti popolari siciliani (1875). Pitrè’s 300 Sicilian tales were translated first into current Italian and then from Italian into the other five site languages.",
+      beforePresentP2: "The section holds 646 tales in six languages. Every tale has its own reader, summary, classification and search entry; Pitrè’s tales also offer the original Sicilian text, together with the curator’s variants, cross-references and lexical notes in Italian. The sidebar on these pages shows only the five Before Lang collections, so this shelf can be read on its own.",
+      beforePresentP3: "The source texts are public domain. The translations were prepared for this site with Meta Muse Ember 1.1 (minimal reasoning) and editorially revised with Gemini 3.1 Flash Lite via OpenRouter. Pitrè’s source comes from Liber Liber / Progetto Manuzio. Use Search to look across the whole library, or open a collection below and begin reading.",
+      homeHead: "Forty-nine books, one reading room.",
+      homeStand: "Andrew Lang’s colour fairy books, The Arabian Nights, the twelve companion volumes, the five Before Lang collections and the nineteen Beyond Lang collections, read side by side in six languages.",
+      homeContents: "The twenty-five books of Andrew and Leonora Lang — the twelve colour fairy books, The Arabian Nights and the twelve Other Tales volumes — the five foundational Before Lang collections (Straparola, Basile, Perrault, Grimm and Pitrè) and the nineteen Beyond Lang collections. Every tale is here in English, Italian, French, German, Spanish and Portuguese: 2,342 entries, with illustrations from the original editions and three volumes kept as PDF scans.",
+      sourceText: "The Lang books come from Project Gutenberg eBooks of the Longmans editions, with covers and title pages scanned from early Longmans editions; their companion translations were prepared for this site. The Before Lang collections come from Project Gutenberg, Wikisource and Liber Liber / Progetto Manuzio (Straparola, Basile, Perrault, Grimm, Pitrè); Pitrè’s Sicilian text comes from the Liber Liber edition, with his original variants, cross-references and notes in Italian. Translations were prepared with Meta Muse Ember 1.1 (minimal reasoning) and editorially revised with Gemini 3.1 Flash Lite via OpenRouter. The Beyond Lang collections come from Project Gutenberg, Wikisource, the Internet Archive and the Internet Sacred Text Archive. Book years are first publication years.",
+      originalText: "Original Sicilian",
+      curatorNotes: "Curator’s notes (original Italian)"
+    },
+    it: {
+      beforeShelfHead: "Le cinque raccolte",
+      beforeStand: "Le fonti dietro la fiaba, ora anche dalla Sicilia: Le piacevoli notti di Straparola, Lo cunto de li cunti di Basile, gli Histoires ou contes du temps passé di Perrault, i Kinder- und Hausmärchen dei fratelli Grimm e le Fiabe, novelle e racconti popolari siciliani di Giuseppe Pitrè, con l’originale siciliano, la versione in italiano corrente e le altre lingue del sito.",
+      beforeText: "Cinque raccolte fondative e 646 fiabe, dall’Italia rinascimentale e dalla Sicilia ai fratelli Grimm — con gli originali siciliani di Pitrè e la versione in italiano corrente.",
+      beforePresentP1: "Before Lang riunisce le raccolte che hanno preparato il terreno ai libri colorati di Andrew Lang: Le piacevoli notti di Giovanni Francesco Straparola (1550–1553), Lo cunto de li cunti di Giambattista Basile (1634–1636), gli Histoires ou contes du temps passé di Charles Perrault (1697), i Kinder- und Hausmärchen di Jacob e Wilhelm Grimm (1812–1857) e le Fiabe, novelle e racconti popolari siciliani di Giuseppe Pitrè (1875). Le 300 fiabe siciliane di Pitrè sono state tradotte prima in italiano corrente e poi dall’italiano nelle altre cinque lingue del sito.",
+      beforePresentP2: "La sezione raccoglie 646 fiabe in sei lingue. Ogni fiaba ha il proprio lettore, sommario, classificazione e voce di ricerca; le fiabe di Pitrè offrono anche il testo originale siciliano, insieme alle varianti, ai riscontri e alle note lessicali del curatore in italiano. La barra laterale di queste pagine mostra solo le cinque raccolte Before Lang, così lo scaffale si può leggere da solo.",
+      beforePresentP3: "I testi fonte sono di pubblico dominio. Le traduzioni sono state preparate per questo sito con Meta Muse Ember 1.1 (ragionamento minimo) e riviste editorialmente con Gemini 3.1 Flash Lite via OpenRouter. Il testo di Pitrè proviene da Liber Liber / Progetto Manuzio. Usa Cerca per cercare in tutta la biblioteca, oppure apri una raccolta qui sotto e inizia a leggere.",
+      homeHead: "Quarantanove libri, una sola sala di lettura.",
+      homeStand: "I libri colorati di fiabe di Andrew Lang, Le mille e una notte, i dodici volumi compagni, le cinque raccolte Before Lang e le diciannove raccolte Beyond Lang, letti fianco a fianco in sei lingue.",
+      homeContents: "I venticinque libri di Andrew e Leonora Lang — i dodici libri colorati, Le mille e una notte e i dodici volumi delle Altre storie — le cinque raccolte fondative Before Lang (Straparola, Basile, Perrault, Grimm e Pitrè) e le diciannove raccolte Beyond Lang. Ogni fiaba è qui in inglese, italiano, francese, tedesco, spagnolo e portoghese: 2.342 voci, con le illustrazioni delle edizioni originali e tre volumi in scansione PDF.",
+      sourceText: "I libri di Lang vengono dagli eBook del Progetto Gutenberg delle edizioni Longmans, con copertine e pagine del titolo scansionate da antiche edizioni Longmans; le traduzioni compagne sono state preparate per questo sito. Le raccolte Before Lang provengono da Project Gutenberg, Wikisource e Liber Liber / Progetto Manuzio (Straparola, Basile, Perrault, Grimm, Pitrè); il testo siciliano di Pitrè proviene dall’edizione Liber Liber, con varianti, riscontri e note originali del curatore in italiano. Le traduzioni sono state preparate con Meta Muse Ember 1.1 (ragionamento minimo) e riviste editorialmente con Gemini 3.1 Flash Lite via OpenRouter. Le raccolte Beyond Lang provengono da Project Gutenberg, Wikisource, Internet Archive e Internet Sacred Text Archive. Gli anni indicati sono gli anni di prima pubblicazione.",
+      originalText: "Originale siciliano",
+      curatorNotes: "Note del curatore (testo originale in italiano)"
+    },
+    fr: {
+      beforeShelfHead: "Les cinq recueils",
+      beforeStand: "Les sources derrière le conte, désormais aussi de Sicile : Les Nuits plaisantes de Straparola, Le Conte des contes de Basile, les Histoires ou contes du temps passé de Perrault, les Kinder- und Hausmärchen des frères Grimm et les Fiabe, novelle e racconti popolari siciliani de Giuseppe Pitrè, avec l’original sicilien, la version en italien courant et les langues du site.",
+      beforeText: "Cinq recueils fondateurs et 646 contes, de l’Italie de la Renaissance et de la Sicile aux frères Grimm — avec les originaux siciliens de Pitrè et leur version en italien courant.",
+      beforePresentP1: "Before Lang réunit les recueils qui ont préparé le terrain aux livres de fées en couleurs d’Andrew Lang : Le piacevoli notti de Giovanni Francesco Straparola (1550–1553), Lo cunto de li cunti de Giambattista Basile (1634–1636), les Histoires ou contes du temps passé de Charles Perrault (1697), les Kinder- und Hausmärchen de Jacob et Wilhelm Grimm (1812–1857) et les Fiabe, novelle e racconti popolari siciliani de Giuseppe Pitrè (1875). Les 300 contes siciliens de Pitrè ont été traduits d’abord en italien courant, puis de l’italien vers les cinq autres langues du site.",
+      beforePresentP2: "La section réunit 646 contes en six langues. Chaque conte a son lecteur, son résumé, sa classification et son entrée de recherche ; les contes de Pitrè offrent aussi le texte sicilien original, avec les variantes, les rapprochements et les notes lexicales du curateur en italien. La barre latérale de ces pages n’affiche que les cinq recueils Before Lang, afin que ce rayon se lise seul.",
+      beforePresentP3: "Les textes sources sont du domaine public. Les traductions ont été préparées pour ce site avec Meta Muse Ember 1.1 (raisonnement minimal) et révisées éditorialement avec Gemini 3.1 Flash Lite via OpenRouter. Le texte de Pitrè provient de Liber Liber / Progetto Manuzio. Utilisez Recherche pour parcourir toute la bibliothèque, ou ouvrez un recueil ci-dessous et commencez à lire.",
+      homeHead: "Quarante-neuf livres, une seule salle de lecture.",
+      homeStand: "Les livres de fées en couleurs d’Andrew Lang, « The Arabian Nights », les douze volumes complémentaires, les cinq recueils Before Lang et les dix-neuf recueils Beyond Lang, à lire côte à côte en six langues.",
+      homeContents: "Les vingt-cinq livres d’Andrew et Leonora Lang — les douze livres de fées en couleurs, Les Mille et Une Nuits et les douze volumes d’Autres contes — les cinq recueils fondateurs Before Lang (Straparola, Basile, Perrault, Grimm et Pitrè) et les dix-neuf recueils Beyond Lang. Chaque conte est ici en anglais, italien, français, allemand, espagnol et portugais : 2 342 entrées, avec les illustrations des éditions originales et trois volumes conservés en PDF.",
+      sourceText: "Les livres de Lang proviennent des eBooks Project Gutenberg des éditions Longmans, avec des couvertures et pages de titre numérisées d’anciennes éditions Longmans ; leurs traductions d’accompagnement ont été préparées pour ce site. Les recueils Before Lang proviennent de Project Gutenberg, Wikisource et Liber Liber / Progetto Manuzio (Straparola, Basile, Perrault, Grimm, Pitrè) ; le texte sicilien de Pitrè provient de l’édition Liber Liber, avec ses variantes, rapprochements et notes originales en italien. Les traductions ont été préparées avec Meta Muse Ember 1.1 (raisonnement minimal) et révisées par Gemini 3.1 Flash Lite via OpenRouter. Les recueils Beyond Lang proviennent de Project Gutenberg, Wikisource, Internet Archive et Internet Sacred Text Archive. Les années des livres sont celles de leur première publication.",
+      originalText: "Original sicilien",
+      curatorNotes: "Notes du curateur (texte original en italien)"
+    },
+    de: {
+      beforeShelfHead: "Die fünf Sammlungen",
+      beforeStand: "Die Quellen hinter dem Märchen, nun auch aus Sizilien: Straparolas Le piacevoli notti, Basiles Lo cunto de li cunti, Perraults Histoires ou contes du temps passé, die Kinder- und Hausmärchen der Brüder Grimm und Giuseppe Pitrès Fiabe, novelle e racconti popolari siciliani — mit dem sizilianischen Original, der aktuellen italienischen Fassung und den Sprachen der Seite.",
+      beforeText: "Fünf grundlegende Sammlungen und 646 Märchen, vom Italien der Renaissance und von Sizilien bis zu den Brüdern Grimm — mit Pitrès sizilianischen Originalen und der italienischen Fassung.",
+      beforePresentP1: "Before Lang versammelt die Sammlungen, die den Boden für Andrew Langs bunte Märchenbücher bereitet haben: Giovanni Francesco Straparolas Le piacevoli notti (1550–1553), Giambattista Basiles Lo cunto de li cunti (1634–1636), Charles Perraults Histoires ou contes du temps passé (1697), Jacob und Wilhelm Grimms Kinder- und Hausmärchen (1812–1857) und Giuseppe Pitrès Fiabe, novelle e racconti popolari siciliani (1875). Pitrès 300 sizilianische Märchen wurden zuerst ins heutige Italienisch und dann aus dem Italienischen in die fünf anderen Sprachen der Seite übersetzt.",
+      beforePresentP2: "Der Abschnitt umfasst 646 Märchen in sechs Sprachen. Jedes Märchen hat seinen eigenen Leser, eine Zusammenfassung, eine Klassifikation und einen Sucheintrag; Pitrès Märchen bieten zusätzlich den sizilianischen Originaltext sowie die Varianten, Vergleiche und Wortnotizen des Herausgebers auf Italienisch. Die Seitenleiste dieser Seiten zeigt nur die fünf Before-Lang-Sammlungen, sodass dieses Regal für sich gelesen werden kann.",
+      beforePresentP3: "Die Quellentexte sind gemeinfrei. Die Übersetzungen wurden für diese Seite mit Meta Muse Ember 1.1 (minimales Denken) erstellt und redaktionell mit Gemini 3.1 Flash Lite via OpenRouter überarbeitet. Pitrès Text stammt aus Liber Liber / Progetto Manuzio. Nutzen Sie die Suche für die ganze Bibliothek oder öffnen Sie eine Sammlung unten und beginnen Sie zu lesen.",
+      homeHead: "Neunundvierzig Bücher, ein Lesesaal.",
+      homeStand: "Die farbigen Märchenbücher von Andrew Lang, The Arabian Nights, die zwölf Begleitbände, die fünf Before-Lang-Sammlungen und die neunzehn Beyond-Lang-Sammlungen, Seite an Seite in sechs Sprachen gelesen.",
+      homeContents: "Die fünfundzwanzig Bücher von Andrew und Leonora Lang — die zwölf bunten Märchenbücher, Die Geschichten aus Tausendundeiner Nacht und die zwölf Bände der Anderen Erzählungen — die fünf grundlegenden Before-Lang-Sammlungen (Straparola, Basile, Perrault, Grimm und Pitrè) und die neunzehn Beyond-Lang-Sammlungen. Jedes Märchen gibt es hier auf Englisch, Italienisch, Französisch, Deutsch, Spanisch und Portugiesisch: 2.342 Einträge, mit den Illustrationen der Originalausgaben und drei Bänden als PDF-Scans.",
+      sourceText: "Die Lang-Bücher stammen aus Project-Gutenberg-eBooks der Longmans-Ausgaben, mit Umschlägen und Titelseiten aus Scans früher Longmans-Ausgaben; ihre Begleitübersetzungen wurden für diese Seite erstellt. Die Before-Lang-Sammlungen stammen aus Project Gutenberg, Wikisource und Liber Liber / Progetto Manuzio (Straparola, Basile, Perrault, Grimm, Pitrè); Pitrès sizilianischer Text stammt aus der Liber-Liber-Ausgabe, mit seinen originalen Varianten, Vergleichen und Notizen auf Italienisch. Die Übersetzungen wurden mit Meta Muse Ember 1.1 (minimales Denken) erstellt und redaktionell mit Gemini 3.1 Flash Lite via OpenRouter überarbeitet. Die Beyond-Lang-Sammlungen stammen aus Project Gutenberg, Wikisource, dem Internet Archive und dem Internet Sacred Text Archive. Die Buchjahre sind die Jahre der Erstveröffentlichung.",
+      originalText: "Sizilianisches Original",
+      curatorNotes: "Anmerkungen des Herausgebers (italienischer Originaltext)"
+    },
+    es: {
+      beforeShelfHead: "Las cinco colecciones",
+      beforeStand: "Las fuentes detrás del cuento, ahora también de Sicilia: Las noches placenteras de Straparola, El cuento de los cuentos de Basile, las Historias o cuentos del tiempo pasado de Perrault, los Cuentos de niños y del hogar de los hermanos Grimm y las Fiabe, novelle e racconti popolari siciliani de Giuseppe Pitrè, con el original siciliano, la versión en italiano actual y las lenguas del sitio.",
+      beforeText: "Cinco colecciones fundacionales y 646 cuentos, de la Italia renacentista y Sicilia a los hermanos Grimm — con los originales sicilianos de Pitrè y su versión en italiano actual.",
+      beforePresentP1: "Before Lang reúne las colecciones que prepararon el terreno para los libros de hadas de colores de Andrew Lang: Le piacevoli notti de Giovanni Francesco Straparola (1550–1553), Lo cunto de li cunti de Giambattista Basile (1634–1636), las Histoires ou contes du temps passé de Charles Perrault (1697), los Kinder- und Hausmärchen de Jacob y Wilhelm Grimm (1812–1857) y las Fiabe, novelle e racconti popolari siciliani de Giuseppe Pitrè (1875). Los 300 cuentos sicilianos de Pitrè se tradujeron primero al italiano actual y luego del italiano a las otras cinco lenguas del sitio.",
+      beforePresentP2: "La sección reúne 646 cuentos en seis lenguas. Cada cuento tiene su propio lector, resumen, clasificación y entrada de búsqueda; los cuentos de Pitrè ofrecen también el texto original siciliano, junto con las variantes, concordancias y notas léxicas del curador en italiano. La barra lateral de estas páginas solo muestra las cinco colecciones Before Lang, para que este estante se pueda leer por separado.",
+      beforePresentP3: "Los textos fuente son de dominio público. Las traducciones se prepararon para este sitio con Meta Muse Ember 1.1 (razonamiento mínimo) y se revisaron editorialmente con Gemini 3.1 Flash Lite a través de OpenRouter. El texto de Pitrè procede de Liber Liber / Progetto Manuzio. Usa Buscar para recorrer toda la biblioteca o abre una colección abajo y empieza a leer.",
+      homeHead: "Cuarenta y nueve libros, una sola sala de lectura.",
+      homeStand: "Los libros de hadas de colores de Andrew Lang, Las mil y una noches, los doce volúmenes compañeros, las cinco colecciones Before Lang y las diecinueve colecciones Beyond Lang, leídos juntos en seis lenguas.",
+      homeContents: "Los veinticinco libros de Andrew y Leonora Lang — los doce libros de hadas de colores, Las mil y una noches y los doce volúmenes de Otros cuentos — las cinco colecciones fundacionales Before Lang (Straparola, Basile, Perrault, Grimm y Pitrè) y las diecinueve colecciones Beyond Lang. Cada cuento está aquí en inglés, italiano, francés, alemán, español y portugués: 2.342 entradas, con las ilustraciones de las ediciones originales y tres volúmenes en PDF.",
+      sourceText: "Los libros de Lang proceden de los eBooks de Project Gutenberg de las ediciones Longmans, con cubiertas y portadas escaneadas de antiguas ediciones Longmans; sus traducciones compañeras se prepararon para este sitio. Las colecciones Before Lang proceden de Project Gutenberg, Wikisource y Liber Liber / Progetto Manuzio (Straparola, Basile, Perrault, Grimm, Pitrè); el texto siciliano de Pitrè procede de la edición de Liber Liber, con sus variantes, concordancias y notas originales en italiano. Las traducciones se prepararon con Meta Muse Ember 1.1 (razonamiento mínimo) y se revisaron editorialmente con Gemini 3.1 Flash Lite a través de OpenRouter. Las colecciones Beyond Lang proceden de Project Gutenberg, Wikisource, Internet Archive e Internet Sacred Text Archive. Los años de los libros son los de su primera publicación.",
+      originalText: "Original siciliano",
+      curatorNotes: "Notas del curador (texto original en italiano)"
+    },
+    pt: {
+      beforeShelfHead: "As cinco coleções",
+      beforeStand: "As fontes por trás do conto, agora também da Sicília: As Noites Agradáveis de Straparola, O Conto dos Contos de Basile, as Histórias ou Contos do Tempo Passado de Perrault, os Contos para a Infância e para a Casa dos irmãos Grimm e as Fiabe, novelle e racconti popolari siciliani de Giuseppe Pitrè, com o original siciliano, a versão em italiano atual e as línguas do site.",
+      beforeText: "Cinco coleções fundadoras e 646 contos, da Itália renascentista e da Sicília aos irmãos Grimm — com os originais sicilianos de Pitrè e a versão em italiano atual.",
+      beforePresentP1: "Before Lang reúne as coleções que prepararam o terreno para os livros de fadas coloridos de Andrew Lang: Le piacevoli notti de Giovanni Francesco Straparola (1550–1553), Lo cunto de li cunti de Giambattista Basile (1634–1636), as Histoires ou contes du temps passé de Charles Perrault (1697), os Kinder- und Hausmärchen de Jacob e Wilhelm Grimm (1812–1857) e as Fiabe, novelle e racconti popolari siciliani de Giuseppe Pitrè (1875). Os 300 contos sicilianos de Pitrè foram traduzidos primeiro para italiano atual e depois do italiano para as outras cinco línguas do site.",
+      beforePresentP2: "A seção reúne 646 contos em seis línguas. Cada conto tem o seu leitor, resumo, classificação e entrada de pesquisa; os contos de Pitrè oferecem também o texto original siciliano, com as variantes, confrontos e notas lexicais do curador em italiano. A barra lateral destas páginas mostra apenas as cinco coleções Before Lang, para que esta prateleira possa ser lida por si só.",
+      beforePresentP3: "Os textos fuente são de domínio público. As traduções foram preparadas para este site com Meta Muse Ember 1.1 (raciocínio mínimo) e revistas editorialmente com Gemini 3.1 Flash Lite através do OpenRouter. O texto de Pitrè provém da Liber Liber / Progetto Manuzio. Usa Pesquisar para percorrer toda a biblioteca, ou abre uma coleção abaixo e começa a ler.",
+      homeHead: "Quarenta e nove livros, uma só sala de leitura.",
+      homeStand: "Os livros de fadas coloridos de Andrew Lang, As Mil e Uma Noites, os doze volumes companheiros, as cinco coleções Before Lang e as dezanove coleções Beyond Lang, lidos lado a lado em seis línguas.",
+      homeContents: "Os vinte e cinco livros de Andrew e Leonora Lang — os doze livros de fadas coloridos, As Mil e Uma Noites e os doze volumes de Outros Contos — as cinco coleções fundadoras Before Lang (Straparola, Basile, Perrault, Grimm e Pitrè) e as dezanove coleções Beyond Lang. Cada conto está aqui em inglês, italiano, francês, alemão, espanhol e português: 2 342 entradas, com as ilustrações das edições originais e três volumes em PDF.",
+      sourceText: "Os livros de Lang vêm dos eBooks do Project Gutenberg das edições Longmans, com capas e páginas de título digitalizadas de antigas edições Longmans; as suas traduções companheiras foram preparadas para este site. As coleções Before Lang vêm do Project Gutenberg, Wikisource e Liber Liber / Progetto Manuzio (Straparola, Basile, Perrault, Grimm, Pitrè); o texto siciliano de Pitrè vem da edição Liber Liber, com as suas variantes, confrontos e notas originais em italiano. As traduções foram preparadas com Meta Muse Ember 1.1 (raciocínio mínimo) e revistas editorialmente com Gemini 3.1 Flash Lite através do OpenRouter. As coleções Beyond Lang vêm do Project Gutenberg, Wikisource, Internet Archive e Internet Sacred Text Archive. Os anos dos livros são os da primeira publicação.",
+      originalText: "Original siciliano",
+      curatorNotes: "Notas do curador (texto original em italiano)"
+    }
+  };
+  Object.keys(PITRE_STRINGS).forEach(function (lc) {
+    var add = PITRE_STRINGS[lc];
+    var dst = STR[lc] || (STR[lc] = {});
+    Object.keys(add).forEach(function (k) { dst[k] = add[k]; });
+  });
+
   function t(key) { return (STR[state.lang] && STR[state.lang][key]) || STR.en[key] || key; }
   function otherLang() { return state.lang === "en" ? "it" : "en"; }
   function esc(s) {
@@ -1465,6 +1558,7 @@
   function setLang(lang, keepScroll) {
     if (LANGS.indexOf(lang) === -1) return;
     var st = viewer ? viewer.scrollTop : 0;
+    state.showOriginal = false;
     state.lang = lang;
     try { window.localStorage.setItem("tales-lang", lang); } catch (e) { /* ignore */ }
     applyStaticStrings();
@@ -1493,6 +1587,28 @@
       document.body.appendChild(script);
     });
     return loadPromises[key];
+  }
+
+  var annotationPromises = {};
+  function getAnnotations(bid) {
+    return (window.TALES_ANNOTATIONS && window.TALES_ANNOTATIONS[bid]) || null;
+  }
+  function loadAnnotations(bid) {
+    var cached = getAnnotations(bid);
+    if (cached) return Promise.resolve(cached);
+    if (annotationPromises[bid]) return annotationPromises[bid];
+    annotationPromises[bid] = new Promise(function (resolve, reject) {
+      var script = document.createElement("script");
+      script.src = "data/books/" + encodeURIComponent(bid) + "/annotations.js";
+      script.onload = function () {
+        var data = getAnnotations(bid);
+        if (data) resolve(data);
+        else { delete annotationPromises[bid]; reject(new Error("Annotations missing")); }
+      };
+      script.onerror = function () { delete annotationPromises[bid]; reject(new Error("Annotations failed")); };
+      document.body.appendChild(script);
+    });
+    return annotationPromises[bid];
   }
 
   function parseRoute() {
@@ -2290,7 +2406,7 @@
       + '<div class="figure-cell"><div class="figure-num">' + books.length + '</div><div class="figure-label">' + esc(t("beforeStatCollections")) + '</div></div>'
       + '<div class="figure-cell"><div class="figure-num">' + fmtNum(tales) + '</div><div class="figure-label">' + esc(t("beforeStatTales")) + '</div></div>'
       + '<div class="figure-cell"><div class="figure-num">6</div><div class="figure-label">' + esc(t("beforeStatLanguages")) + '</div></div>'
-      + '<div class="figure-cell"><div class="figure-num" style="font-size:clamp(1.9rem,2.4vw,2.7rem);line-height:1.15;padding-top:0.35rem">1550–1857</div><div class="figure-label">' + esc(t("beforeStatYears")) + '</div></div>'
+      + '<div class="figure-cell"><div class="figure-num" style="font-size:clamp(1.9rem,2.4vw,2.7rem);line-height:1.15;padding-top:0.35rem">1550–1875</div><div class="figure-label">' + esc(t("beforeStatYears")) + '</div></div>'
       + '</section>'
       + '<section class="section-block before-present"><div class="section-head opens"><h2>' + esc(t("beforePresentHead")) + '</h2></div>'
       + '<div class="essay-body"><p>' + esc(t("beforePresentP1")) + '</p><p>' + esc(t("beforePresentP2")) + '</p><p>' + esc(t("beforePresentP3")) + '</p></div></section>'
@@ -2423,6 +2539,7 @@
       + '<button type="button" data-font-step="-1" aria-label="' + esc(t("decrease")) + '" ' + (state.fontStep === 0 ? "disabled" : "") + '>A−</button>'
       + '<button type="button" data-font-step="1" aria-label="' + esc(t("increase")) + '" ' + (state.fontStep === FONT_SIZES.length - 1 ? "disabled" : "") + '>A+</button>'
       + '</span>'
+      + (book.sourceLang ? '<button type="button" class="btn btn--secondary btn--small original-toggle" data-original-toggle aria-pressed="' + (state.showOriginal ? "true" : "false") + '">' + esc(t("originalText")) + '</button>' : "")
       + '<a class="btn btn--secondary btn--small" href="#/book/' + esc(book.id) + '">' + esc(t("contentsWord")) + '</a>'
       + '</span><div class="progress-track" aria-hidden="true"><div class="progress-bar" id="progressBar"></div></div></div>';
   }
@@ -2452,7 +2569,54 @@
       + '</p></header>'
       + '<div class="story-summary" id="storySummary" hidden></div>'
       + '<div role="tabpanel" id="storyPanel" aria-labelledby="tab-' + state.lang + '"><p class="loading-note">' + esc(t("loading")) + '</p></div>'
+      + '<div class="story-annotations" id="storyAnnotations" hidden></div>'
       + storyNav(book, story) + '</article>';
+  }
+
+  function originalStoryTitle(story) {
+    return (story.title && (story.title.scn || story.title.it)) || storyTitle(story);
+  }
+
+  function updateReaderHeader(book, story, useOriginal) {
+    var h1 = document.querySelector(".reader-head h1");
+    if (h1) h1.textContent = useOriginal ? originalStoryTitle(story) : storyTitle(story);
+    var mspan = document.querySelector(".reader-meta span");
+    if (mspan) {
+      var w = useOriginal ? (story.words && story.words.scn) : (story.words && (story.words[state.lang] || story.words.en));
+      mspan.textContent = fmtNum(w || 0) + " " + t("words");
+    }
+    var toggle = document.querySelector("[data-original-toggle]");
+    if (toggle) toggle.setAttribute("aria-pressed", useOriginal ? "true" : "false");
+  }
+
+  function fillReaderPanel(book, story, lang, useOriginal) {
+    return loadBook(book.id, lang).then(function (data) {
+      if (state.route.name !== "read" || state.route.bid !== book.id || state.route.slug !== story.slug) return;
+      var html = data.stories ? data.stories[story.slug] : "";
+      var panel = document.getElementById("storyPanel");
+      if (!panel) return;
+      if (typeof html !== "string") throw new Error("Story content missing");
+      panel.innerHTML = '<div class="story-body" lang="' + lang + '">' + html + '</div>';
+      panel.querySelectorAll("a.fig-zoom").forEach(function (a) {
+        a.setAttribute("aria-label", t("openIllustration"));
+      });
+      updateReaderHeader(book, story, useOriginal);
+      updateProgress();
+    });
+  }
+
+  function renderAnnotations(book, story) {
+    var box = document.getElementById("storyAnnotations");
+    if (!box) return;
+    if (!book.hasAnnotations) { box.hidden = true; return; }
+    loadAnnotations(book.id).then(function (map) {
+      if (state.route.name !== "read" || state.route.bid !== book.id || state.route.slug !== story.slug) return;
+      var html = map[story.slug] || "";
+      if (!html.trim()) { box.innerHTML = ""; box.hidden = true; return; }
+      box.innerHTML = '<details class="curator-notes"><summary>' + esc(t("curatorNotes")) + '</summary>'
+        + '<div class="story-body notes-body" lang="it">' + html + '</div></details>';
+      box.hidden = false;
+    }).catch(function () { box.hidden = true; });
   }
 
   function renderReader(bid, slug) {
@@ -2464,16 +2628,8 @@
     if (book.pdf) { renderBook(bid); return; }
     view.innerHTML = renderReaderSkeleton(book, story);
     updateProgress();
-    loadBook(bid, state.lang).then(function (data) {
+    fillReaderPanel(book, story, state.lang, false).then(function () {
       if (state.route.name !== "read" || state.route.bid !== bid || state.route.slug !== slug) return;
-      var html = data.stories ? data.stories[slug] : "";
-      var panel = document.getElementById("storyPanel");
-      if (!panel) return;
-      if (typeof html !== "string") throw new Error("Story content missing");
-      panel.innerHTML = '<div class="story-body" lang="' + state.lang + '">' + html + '</div>';
-      panel.querySelectorAll("a.fig-zoom").forEach(function (a) {
-        a.setAttribute("aria-label", t("openIllustration"));
-      });
       fillReaderSummary(book, story);
       updateProgress();
     }).catch(function () {
@@ -2481,6 +2637,7 @@
       var panel = document.getElementById("storyPanel");
       if (panel) panel.innerHTML = '<p class="error-note">' + esc(t("loadError")) + ' <button type="button" class="btn btn--primary btn--small" data-retry>' + esc(t("retry")) + '</button></p>';
     });
+    renderAnnotations(book, story);
   }
 
   function renderNotFound() {
@@ -2642,7 +2799,7 @@
     {
      "head": "Counts, grouping and small print",
      "paras": [
-      "This reader holds 2,042 entries: 952 in the Lang library — the 472 of the thirteen opening books, 381 in the nine Other Tales volumes and 99 more in the three PDF volumes that close this section — 744 in the nineteen Beyond Lang collections and 346 in the four Before Lang collections. That number is a reading count, not a claim about the printed contents pages. In the Project Gutenberg Yellow eBook, fourteen tales are printed under three headings with no separate heading anchor. They are separated here under their own titles, the Donkey Cabbage, the Wizard King and the rest, so that the sidebar promises no more than it can open.",
+      "This reader holds 2,342 entries: 952 in the Lang library — the 472 of the thirteen opening books, 381 in the nine Other Tales volumes and 99 more in the three PDF volumes that close this section — 744 in the nineteen Beyond Lang collections and 646 in the five Before Lang collections. That number is a reading count, not a claim about the printed contents pages. In the Project Gutenberg Yellow eBook, fourteen tales are printed under three headings with no separate heading anchor. They are separated here under their own titles, the Donkey Cabbage, the Wizard King and the rest, so that the sidebar promises no more than it can open.",
       "In the Arabian Nights, the seven voyages of Sindbad keep their own entries, as they are printed. Two frame discussions, a preface and a contents list, stay out of the tale count. Texts come from Project Gutenberg eBooks. Covers and title pages are Internet Archive scans of early Longmans editions, except the Blue and Red covers preserved in their eBooks. The Italian, French, German, Spanish and Portuguese tales are the companion translations of the same English stories, tale for tale."
      ]
     }
@@ -2804,7 +2961,7 @@
     {
      "head": "Conteggi, raggruppamenti e caratteri piccoli",
      "paras": [
-      "Questo lettore contiene 2.042 voci: 952 nella biblioteca Lang — le 472 dei tredici libri iniziali, 381 nei nove volumi delle Altre storie e 99 nei tre volumi PDF che chiudono questa sezione — 744 nelle diciannove raccolte Beyond Lang e 346 nelle quattro raccolte Before Lang. Quel numero è un conteggio di lettura, non una pretesa sugli indici a stampa. Nell'eBook giallo del Progetto Gutenberg, quattordici fiabe sono stampate sotto tre titoli senza un'ancora separata. Qui sono separate con i loro titoli, Il cavolo dell'asino, Il re mago e le altre, così che la barra laterale non prometta più di quanto possa aprire.",
+      "Questo lettore contiene 2.342 voci: 952 nella biblioteca Lang — le 472 dei tredici libri iniziali, 381 nei nove volumi delle Altre storie e 99 nei tre volumi PDF che chiudono questa sezione — 744 nelle diciannove raccolte Beyond Lang e 646 nelle cinque raccolte Before Lang. Quel numero è un conteggio di lettura, non una pretesa sugli indici a stampa. Nell'eBook giallo del Progetto Gutenberg, quattordici fiabe sono stampate sotto tre titoli senza un'ancora separata. Qui sono separate con i loro titoli, Il cavolo dell'asino, Il re mago e le altre, così che la barra laterale non prometta più di quanto possa aprire.",
       "Ne Le mille e una notte, i sette viaggi di Sindbad conservano le loro voci, come sono stampati. Una prefazione e un indice restano fuori dal conteggio delle fiabe. I testi vengono dagli eBook del Progetto Gutenberg. Copertine e pagine del titolo sono scansioni dell'Internet Archive di edizioni Longmans antiche, tranne le copertine blu e rossa conservate nei loro eBook. Le fiabe italiane, francesi, tedesche, spagnole e portoghesi sono le traduzioni compagne delle stesse storie inglesi, fiaba per fiaba."
      ]
     }
@@ -2966,7 +3123,7 @@
     {
      "head": "Chiffres, regroupement et petits caractères",
      "paras": [
-      "Ce lecteur comprend 2 042 entrées : 952 dans la bibliothèque Lang — les 472 des treize livres d’ouverture, 381 dans les neuf volumes « Other Tales » et 99 de plus dans les trois volumes PDF qui ferment cette section — 744 dans les dix-neuf recueils Beyond Lang et 346 dans les quatre recueils Before Lang. Ce nombre est un compte de lecture, non une affirmation sur les sommaires imprimés. Dans le livre numérique « Yellow » de Project Gutenberg, quatorze contes sont imprimés sous trois rubriques sans ancre de rubrique distincte. Ils sont ici séparés sous leurs propres titres, « Donkey Cabbage », « Wizard King » et les autres, afin que la barre latérale ne promette pas plus qu’elle ne peut ouvrir.",
+      "Ce lecteur comprend 2 342 entrées : 952 dans la bibliothèque Lang — les 472 des treize livres d’ouverture, 381 dans les neuf volumes « Other Tales » et 99 de plus dans les trois volumes PDF qui ferment cette section — 744 dans les dix-neuf recueils Beyond Lang et 646 dans les cinq recueils Before Lang. Ce nombre est un compte de lecture, non une affirmation sur les sommaires imprimés. Dans le livre numérique « Yellow » de Project Gutenberg, quatorze contes sont imprimés sous trois rubriques sans ancre de rubrique distincte. Ils sont ici séparés sous leurs propres titres, « Donkey Cabbage », « Wizard King » et les autres, afin que la barre latérale ne promette pas plus qu’elle ne peut ouvrir.",
       "Dans « Les Mille et Une Nuits », les sept voyages de Sindbad conservent leurs propres entrées, comme dans l’édition imprimée. Deux discussions d’encadrement, une préface et une table des matières restent exclues du compte des contes. Les textes proviennent des livres numériques Project Gutenberg. Les couvertures et pages de titre sont des numérisations Internet Archive d’anciennes éditions Longmans, à l’exception des couvertures « Blue » et « Red » conservées dans leurs livres numériques. Les contes italiens, français, allemands, espagnols et portugais sont les traductions d’accompagnement des mêmes histoires anglaises, conte pour conte."
      ]
     }
@@ -3128,7 +3285,7 @@
     {
      "head": "Zählungen, Gruppierung und Kleingedrucktes",
      "paras": [
-      "Dieses Lesebuch enthält 2.042 Einträge: 952 in der Lang-Bibliothek — die 472 der dreizehn einleitenden Bücher, 381 in den neun Bänden der Other Tales und 99 weitere in den drei PDF-Bänden, die diesen Abschnitt abschließen — 744 in den neunzehn Beyond-Lang-Sammlungen und 346 in den vier Before-Lang-Sammlungen. Diese Zahl ist eine Lesezählung, kein Anspruch über die gedruckten Inhaltsseiten. Im Project Gutenberg Yellow eBook sind vierzehn Erzählungen unter drei Überschriften ohne eigenen Anker für die Überschrift gedruckt. Sie sind hier unter ihren eigenen Titeln getrennt, the Donkey Cabbage, the Wizard King und die Übrigen, damit die Seitenleiste nicht mehr verspricht, als sie öffnen kann.",
+      "Dieses Lesebuch enthält 2.342 Einträge: 952 in der Lang-Bibliothek — die 472 der dreizehn einleitenden Bücher, 381 in den neun Bänden der Other Tales und 99 weitere in den drei PDF-Bänden, die diesen Abschnitt abschließen — 744 in den neunzehn Beyond-Lang-Sammlungen und 646 in den fünf Before-Lang-Sammlungen. Diese Zahl ist eine Lesezählung, kein Anspruch über die gedruckten Inhaltsseiten. Im Project Gutenberg Yellow eBook sind vierzehn Erzählungen unter drei Überschriften ohne eigenen Anker für die Überschrift gedruckt. Sie sind hier unter ihren eigenen Titeln getrennt, the Donkey Cabbage, the Wizard King und die Übrigen, damit die Seitenleiste nicht mehr verspricht, als sie öffnen kann.",
       "In den Arabian Nights behalten die sieben Reisen des Sindbad ihre eigenen Einträge, so wie sie gedruckt sind. Zwei Rahmengespräche, ein Vorwort und ein Inhaltsverzeichnis bleiben von der Erzählungszählung ausgeschlossen. Die Texte stammen aus Project Gutenberg eBooks. Umschläge und Titelseiten sind Internet Archive Scans früher Longmans Ausgaben, mit Ausnahme der in ihren eBooks erhaltenen Blue und Red Umschläge. Die italienischen, französischen, deutschen, spanischen und portugiesischen Erzählungen sind die begleitenden Übersetzungen derselben englischen Geschichten, Erzählung für Erzählung."
      ]
     }
@@ -3290,7 +3447,7 @@
     {
      "head": "Recuentos, agrupación y letra pequeña",
      "paras": [
-      "Este lector contiene 2.042 entradas: 952 en la biblioteca Lang — las 472 de los trece libros iniciales, 381 en los nueve volúmenes de Other Tales y 99 más en los tres volúmenes en PDF que cierran esta sección — 744 en las diecinueve colecciones Beyond Lang y 346 en las cuatro colecciones Before Lang. Esa cifra es un recuento de lectura, no una afirmación sobre los índices impresos. En el eBook Yellow de Project Gutenberg, catorce cuentos aparecen impresos bajo tres encabezamientos sin ancla separada para el encabezamiento. Aquí se separan bajo sus propios títulos, Donkey Cabbage, Wizard King y los demás, para que el menú lateral no prometa más de lo que puede abrir.",
+      "Este lector contiene 2.342 entradas: 952 en la biblioteca Lang — las 472 de los trece libros iniciales, 381 en los nueve volúmenes de Other Tales y 99 más en los tres volúmenes en PDF que cierran esta sección — 744 en las diecinueve colecciones Beyond Lang y 646 en las cinco colecciones Before Lang. Esa cifra es un recuento de lectura, no una afirmación sobre los índices impresos. En el eBook Yellow de Project Gutenberg, catorce cuentos aparecen impresos bajo tres encabezamientos sin ancla separada para el encabezamiento. Aquí se separan bajo sus propios títulos, Donkey Cabbage, Wizard King y los demás, para que el menú lateral no prometa más de lo que puede abrir.",
       "En Arabian Nights, los siete viajes de Sindbad conservan sus propias entradas, tal como aparecen impresos. Dos discusiones del marco, un prefacio y un índice de contenidos quedan fuera del recuento de cuentos. Los textos proceden de los eBooks de Project Gutenberg. Las cubiertas y portadas son escaneos de Internet Archive de las primeras ediciones de Longmans, excepto las cubiertas Blue y Red conservadas en sus eBooks. Los cuentos italianos, franceses, alemanes, españoles y portugueses son las traducciones complementarias de las mismas historias inglesas, cuento por cuento."
      ]
     }
@@ -3452,7 +3609,7 @@
     {
      "head": "Contagens, agrupamento e letras pequenas",
      "paras": [
-      "Este leitor contém 2.042 entradas: 952 na biblioteca Lang — as 472 dos treze livros iniciais, 381 nos nove volumes Other Tales e mais 99 nos três volumes PDF que encerram esta secção — 744 nas dezanove coleções Beyond Lang e 346 nas quatro coleções Before Lang. Esse número é uma contagem de leitura, não uma afirmação sobre as páginas de índice impressas. No eBook Yellow do Project Gutenberg, catorze contos surgem impressos sob três títulos sem âncora separada para o título. Estão aqui separados sob os seus próprios títulos, the Donkey Cabbage, the Wizard King e os restantes, para que a barra lateral não prometa mais do que consegue abrir.",
+      "Este leitor contém 2.342 entradas: 952 na biblioteca Lang — as 472 dos treze livros iniciais, 381 nos nove volumes Other Tales e mais 99 nos três volumes PDF que encerram esta secção — 744 nas dezanove coleções Beyond Lang e 646 nas cinco coleções Before Lang. Esse número é uma contagem de leitura, não uma afirmação sobre as páginas de índice impressas. No eBook Yellow do Project Gutenberg, catorze contos surgem impressos sob três títulos sem âncora separada para o título. Estão aqui separados sob os seus próprios títulos, the Donkey Cabbage, the Wizard King e os restantes, para que a barra lateral não prometa mais do que consegue abrir.",
       "Em Arabian Nights, as sete viagens de Sindbad mantêm as suas próprias entradas, tal como estão impressas. Duas discussões de enquadramento, um prefácio e uma lista de conteúdos ficam fora da contagem dos contos. Os textos provêm dos eBooks do Project Gutenberg. As capas e as folhas de rosto são digitalizações do Internet Archive de edições antigas da Longmans, exceto as capas Blue e Red preservadas nos seus eBooks. Os contos italianos, franceses, alemães, espanhóis e portugueses são as traduções companheiras das mesmas histórias inglesas, conto por conto."
      ]
     }
@@ -3530,6 +3687,7 @@
 
   function renderRoute(opts) {
     opts = opts || {};
+    state.showOriginal = false;
     state.route = parseRoute();
     document.title = documentTitleForRoute(state.route);
     if (state.route.name === "book" || state.route.name === "read") state.expandedBook = state.route.bid;
@@ -3608,6 +3766,21 @@
     document.addEventListener("click", function (event) {
       var bgBtn = event.target.closest("[data-bg-choice]");
       if (bgBtn) { applyBg(bgBtn.getAttribute("data-bg-choice")); return; }
+      var origBtn = event.target.closest("[data-original-toggle]");
+      if (origBtn) {
+        if (state.route.name !== "read" || !state.route.bid || !state.route.slug) return;
+        var ob = bookById(state.route.bid);
+        var os = null;
+        if (ob) ob.stories.forEach(function (x) { if (x.slug === state.route.slug) os = x; });
+        if (!ob || !os || !ob.sourceLang) return;
+        state.showOriginal = !state.showOriginal;
+        var useOrig = state.showOriginal;
+        fillReaderPanel(ob, os, useOrig ? ob.sourceLang : state.lang, useOrig).catch(function () {
+          state.showOriginal = false;
+          fillReaderPanel(ob, os, state.lang, false);
+        });
+        return;
+      }
       var langBtn = event.target.closest("[data-lang-choice]");
       if (langBtn) {
         event.preventDefault();

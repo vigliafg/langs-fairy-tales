@@ -1,0 +1,90 @@
+{
+  "status": "translated-v1",
+  "book": "pitre",
+  "order": 241,
+  "slug": "241-la-seggia-di-lu-turcu",
+  "source_language": "scn",
+  "source": {
+    "scn": "Giuseppe Pitrè, Fiabe, novelle e racconti popolari siciliani (1875), Liber Liber / Progetto Manuzio",
+    "it": "Traduzione italiana corrente dal siciliano"
+  },
+  "titles": {
+    "scn": "La sèggia di lu turcu",
+    "en": "The Turk's Chair",
+    "it": "La sedia del turco",
+    "fr": "La chaise du Turc",
+    "de": "Der Stuhl des Türken",
+    "es": "La silla del turco",
+    "pt": "A cadeira do turco"
+  },
+  "contents": {
+    "scn": "<p>'Nta sta sèggia s'hannu truvatu ossa antichi e muniti. Vonnu diri ca un turcu ddocu era 'n qualità di Re, e 'nta ssa petra si cci assittava.</p>\n<p>Salaparuta.</p>",
+    "en": "<p>Ancient bones and coins have been found in this chair. They say a Turk once held court there as a king and that he used to sit upon that stone.</p><p>Salaparuta.</p>",
+    "it": "<p>In questa sedia sono state ritrovate ossa antiche e monete. Dicono che un turco vi stesse in qualità di re e che su quella pietra si sedesse.</p><p>Salaparuta.</p>",
+    "fr": "<p>Dans cette chaise, on a retrouvé des ossements anciens et des pièces de monnaie. On raconte qu'un Turc y régnait en roi et qu'il s'asseyait sur cette pierre.</p><p>Salaparuta.</p>",
+    "de": "<p>In diesem Stuhl wurden alte Knochen und Münzen gefunden. Man sagt, ein Türke habe dort als König geherrscht und auf jenem Stein gesessen.</p><p>Salaparuta.</p>",
+    "es": "<p>En esta silla se han encontrado huesos antiguos y monedas. Dicen que un turco estuvo allí en calidad de rey y que se sentaba sobre aquella piedra.</p><p>Salaparuta.</p>",
+    "pt": "<p>Nesta cadeira encontraram-se ossos antigos e moedas. Dizem que um turco ali vivia como rei e que se sentava sobre aquela pedra.</p><p>Salaparuta.</p>"
+  },
+  "annotations": {
+    "it": "<h3>VARIANTI E RISCONTRI</h3>\n<p>A' piedi del Monte Erice è anche un luogo detto Seggiu, ove corre voce che si fermasse Giordano figlio di Ruggiero andando contro i Saraceni di Erice verso il 1076.</p>\n<h3>Note</h3>\n<p>251. Raccontata da Pietro Loría, soprannominato Bònchiaro.</p>"
+  },
+  "stats": {
+    "scn": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 28
+    },
+    "en": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 31
+    },
+    "it": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 28
+    },
+    "fr": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 29
+    },
+    "de": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 24
+    },
+    "es": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 28
+    },
+    "pt": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 23
+    }
+  },
+  "meta": {
+    "vol": 4,
+    "idref": "Section0006.xhtml",
+    "annotation_paragraphs": 1,
+    "footnote_count": 1,
+    "roman": "CCXLI"
+  }
+}

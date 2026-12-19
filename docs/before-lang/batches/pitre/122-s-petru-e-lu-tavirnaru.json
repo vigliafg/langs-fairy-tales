@@ -1,0 +1,90 @@
+{
+  "status": "translated-v1",
+  "book": "pitre",
+  "order": 122,
+  "slug": "122-s-petru-e-lu-tavirnaru",
+  "source_language": "scn",
+  "source": {
+    "scn": "Giuseppe Pitrè, Fiabe, novelle e racconti popolari siciliani (1875), Liber Liber / Progetto Manuzio",
+    "it": "Traduzione italiana corrente dal siciliano"
+  },
+  "titles": {
+    "scn": "S. Petru e lu tavirnaru",
+    "en": "Saint Peter and the Innkeeper",
+    "it": "San Pietro e l'oste",
+    "fr": "Saint Pierre et l'aubergiste",
+    "de": "Sankt Petrus und der Wirt",
+    "es": "San Pedro y el tabernero",
+    "pt": "São Pedro e o taberneiro"
+  },
+  "contents": {
+    "scn": "<p>'Na vota s'arriccunta ca Gesu Cristu java caminannu cu l'Apostuli soi pi cummèrtiri li genti, e jennu 'nta li citati si firmava e poi sicutava lu sò caminu. A ddi tempi lu vinu si vinnía a varrili, e a l'Apostuli tanticchiedda di sciroppu di Viola cci piacía. Adunca Gesu Cristu urdinau a San Petru di jiri a vinu: e chiddu senza farisillu diri du' voti cci iju. Li tavirnara sunnu fàusi tutti: e comu l'Apostulu trasíu pi lu vinu, lu tavirnaru si lu misi a'mmusciunari dicènnucci: – «Cumpari Petru, tastati di chistu; viditi com'è; manciativi sta pizzuddu di finocchiu, e accussì vi piaci megghiu.» Pigghiau S. Petru e si manciau lu finocchiu, e poi tastau lu vinu. – «Eh! di chistu m'aviti a dari, cumpari, ca mi piaci.» Lu tavirnaru, ca nun vulía àutru, spinoccia e cci jinchi lu varrili di ddu vinu. San Petru si lu carricò 'n coddu, e si nni iju nni lu sò Maistru. Camina camina: – «Chi vinu, Maistru! 'un n'avemu vivutu mai, cu prisunzioni.» Scàrrica, e lu Maistru lu tasta: – «Eh! Petru, Petru! ti facisti 'nfinucchiari.» «Chi diciti veru, Maistru? vegna ccà quantu lu tastu arreri.» Iju pi tastari, e vitti ca era vinu spuntu 'un avennu cchiù la vucca cu lu finocchiu.</p>\n<p>E lu Maistru cci mannau a n'àutru Apostulu, pi accussì aviri vinu bonu. E di ddocu nni veni ca quannu s'havi a tastari lu vinu pi vìdiri s'è bonu, nun s'havi a manciari finocchiu.</p>\n<p>Palermo.</p>",
+    "en": "<p>It is said that once upon a time, Jesus Christ was walking with his Apostles to convert the people, and as they went from town to town, he would stop and then continue on his way. In those days, wine was sold by the barrel, and the Apostles were fond of a drop of violet syrup. So, Jesus Christ ordered Saint Peter to go and fetch some wine, and he, without needing to be told twice, went off. Innkeepers are all deceitful; as soon as the Apostle entered to get the wine, the innkeeper began to wheedle him, saying: – \"Friend Peter, taste this; see how it is; eat this little piece of fennel, and you will like it all the more.\" Saint Peter took it and ate the fennel, and then tasted the wine. – \"Eh! You must give me some of this, friend, for I like it.\" The innkeeper, who wanted nothing more, drew the wine and filled his barrel. Saint Peter hoisted it onto his shoulder and went back to his Master. As he walked along, he said: – \"What wine, Master! We have never drunk the like of it, I assure you.\" He set it down, and the Master tasted it: – \"Eh! Peter, Peter! You have been fennel-tricked.\" – \"Do you truly mean it, Master? Come here, let me taste it again.\" He went to taste it, and saw that it was sour wine, for his mouth was no longer altered by the fennel.</p><p>And the Master sent another Apostle to get some good wine. And that is why, when one must taste wine to see if it is good, one should not eat fennel.</p><p>Palermo.</p>",
+    "it": "<p>Una volta si racconta che Gesù Cristo andava camminando con i suoi Apostoli per convertire la gente, e andando nelle città si fermava e poi proseguiva il suo cammino. A quei tempi il vino si vendeva a barili, e agli Apostoli un goccio di sciroppo di viola piaceva. Dunque Gesù Cristo ordinò a San Pietro di andare a prendere il vino: e quello, senza farsi dire due volte, ci andò. Gli osti sono tutti falsi: e come l'Apostolo entrò per il vino, l'oste si mise a circuirlo dicendogli: – «Compare Pietro, assaggiate di questo; vedete com'è; mangiatevi questo pezzetto di finocchio, e così vi piacerà di più.» Prese San Pietro e si mangiò il finocchio, e poi assaggiò il vino. – «Eh! di questo me ne dovete dare, compare, che mi piace.» L'oste, che non voleva altro, spillò e gli riempì il barile di quel vino. San Pietro se lo caricò in spalla e se ne andò dal suo Maestro. Cammina cammina: – «Che vino, Maestro! Non ne abbiamo mai bevuto uno simile, ve lo assicuro.» Scarica, e il Maestro lo assaggia: – «Eh! Pietro, Pietro! Ti sei fatto infinocchiare.» – «Che dite davvero, Maestro? Venga qua che lo assaggio di nuovo.» Andò per assaggiare, e vide che era vino spuntato, non avendo più la bocca alterata dal finocchio.</p><p>E il Maestro mandò un altro Apostolo, per avere così vino buono. E di qui viene che quando si deve assaggiare il vino per vedere se è buono, non si deve mangiare finocchio.</p><p>Palermo.</p>",
+    "fr": "<p>On raconte qu'une fois, Jésus-Christ cheminait avec ses Apôtres pour convertir les gens ; il s'arrêtait dans les villes, puis reprenait sa route. En ce temps-là, le vin se vendait au tonneau, et les Apôtres ne dédaignaient pas un petit coup de sirop de violette. Jésus-Christ ordonna donc à saint Pierre d'aller chercher du vin : et celui-ci, sans se le faire dire deux fois, s'y rendit. Les aubergistes sont tous des faux jetons : à peine l'Apôtre fut-il entré pour le vin, que l'aubergiste se mit à le circonvenir en lui disant : – « Compère Pierre, goûtez donc celui-ci ; voyez comme il est ; mangez ce petit morceau de fenouil, et il vous paraîtra encore meilleur. » Saint Pierre prit le fenouil, le mangea, puis goûta le vin. – « Eh ! compère, il faut m'en donner de celui-là, il me plaît bien. » L'aubergiste, qui ne demandait pas mieux, tira le vin et lui remplit le tonneau. Saint Pierre le chargea sur son épaule et s'en retourna vers son Maître. En chemin : – « Quel vin, Maître ! Nous n'en avons jamais bu de pareil, je vous l'assure. » Il décharge, et le Maître le goûte : – « Eh ! Pierre, Pierre ! Tu t'es fait enfirouiller. » – « Que dites-vous là, Maître ? Venez, que je le goûte à nouveau. » Il alla pour goûter, et vit que c'était du vin tourné, car il n'avait plus la bouche altérée par le fenouil.</p><p>Le Maître envoya alors un autre Apôtre, afin d'avoir du bon vin. Et c'est de là que vient, quand on doit goûter le vin pour voir s'il est bon, qu'il ne faut pas manger de fenouil.</p><p>Palerme.</p>",
+    "de": "<p>Es wird erzählt, dass Jesus Christus einst mit seinen Aposteln umherzog, um die Menschen zu bekehren; wenn sie in eine Stadt kamen, hielten sie dort an und zogen dann weiter ihres Weges. Zu jener Zeit wurde der Wein in Fässern verkauft, und die Apostel mochten gern einen Schluck Veilchensirup. Da befahl Jesus Christus dem heiligen Petrus, Wein zu holen, und der machte sich, ohne dass man es ihm zweimal sagen musste, sogleich auf den Weg. Wirte sind allesamt falsch: Kaum war der Apostel wegen des Weins eingetreten, begann der Wirt, ihn einzulullen, und sagte zu ihm: – „Gevatter Petrus, kostet doch einmal davon; seht nur, wie er ist; esst dieses Stückchen Fenchel dazu, dann wird er euch noch besser schmecken.“ Der heilige Petrus nahm den Fenchel, aß ihn und kostete dann den Wein. – „Ei! Davon müsst Ihr mir geben, Gevatter, der schmeckt mir.“ Der Wirt, der nur darauf gewartet hatte, zapfte den Wein und füllte ihm das Fass voll. Der heilige Petrus lud es sich auf die Schulter und ging zu seinem Meister zurück. Unterwegs sprach er: – „Was für ein Wein, Meister! Einen solchen haben wir noch nie getrunken, das versichere ich Euch.“ Er lud das Fass ab, und der Meister kostete: – „Ei, Petrus, Petrus! Da hat man dich wohl mit Fenchel genarrt.“ – „Sagt Ihr das im Ernst, Meister? Kommt her, ich will ihn noch einmal kosten.“ Er ging, um zu kosten, und sah, dass es saurer Wein war, da sein Mund nicht mehr vom Fenchel betäubt war.</p><p>Da schickte der Meister einen anderen Apostel, um guten Wein zu bekommen. Und daher kommt es, dass man keinen Fenchel essen darf, wenn man Wein kosten will, um zu prüfen, ob er gut ist.</p><p>Palermo.</p>",
+    "es": "<p>Se cuenta que una vez Jesucristo iba caminando con sus Apóstoles para convertir a la gente, y al ir por las ciudades se detenía y luego proseguía su camino. En aquellos tiempos el vino se vendía por barriles, y a los Apóstoles les gustaba un traguito de jarabe de violeta. Así que Jesucristo le ordenó a San Pedro que fuera a buscar vino; y él, sin que se lo dijeran dos veces, fue. Los taberneros son todos unos falsos: y apenas entró el Apóstol por el vino, el tabernero se puso a engatusarlo diciéndole: – «Compadre Pedro, pruebe de este; vea cómo está; cómase este pedacito de hinojo, y así le gustará más». San Pedro tomó y se comió el hinojo, y luego probó el vino. – «¡Eh! De este me tiene que dar, compadre, que me gusta». El tabernero, que no quería otra cosa, abrió el grifo y le llenó el barril de aquel vino. San Pedro se lo cargó al hombro y se fue con su Maestro. Camina que camina: – «¡Qué vino, Maestro! Nunca hemos bebido uno semejante, se lo aseguro». Descarga, y el Maestro lo prueba: – «¡Eh! Pedro, Pedro. Te han dado hinojo por liebre». – «¿Qué dice de verdad, Maestro? Venga aquí que lo pruebo de nuevo». Fue a probar, y vio que era vino picado, al no tener ya la boca alterada por el hinojo.</p><p>Y el Maestro mandó a otro Apóstol, para conseguir así vino bueno. Y de aquí viene que, cuando se debe probar el vino para ver si es bueno, no se debe comer hinojo.</p><p>Palermo.</p>",
+    "pt": "<p>Conta-se que, uma vez, Jesus Cristo ia caminhando com os seus Apóstolos para converter o povo e, passando pelas cidades, parava e depois prosseguia o seu caminho. Naqueles tempos, o vinho vendia-se a barris e aos Apóstolos um golinho de xarope de violeta agradava. Então, Jesus Cristo ordenou a São Pedro que fosse buscar vinho: e ele, sem se fazer dizer duas vezes, lá foi. Os taberneiros são todos falsos: e, mal o Apóstolo entrou para pedir o vinho, o taberneiro pôs-se a rodeá-lo, dizendo-lhe: – «Compadre Pedro, prove disto; veja como é; coma este pedacinho de funcho e assim lhe saberá melhor.» São Pedro pegou e comeu o funcho, e depois provou o vinho. – «Eh! Disto tem de me dar, compadre, que me agrada.» O taberneiro, que não queria outra coisa, tirou o vinho e encheu-lhe o barril. São Pedro pô-lo ao ombro e foi ter com o seu Mestre. Caminha, caminha: – «Que vinho, Mestre! Nunca bebemos um semelhante, asseguro-vos.» Descarrega o barril e o Mestre prova-o: – «Eh! Pedro, Pedro! Deixaste-te infinochear.» – «Que diz a sério, Mestre? Venha cá que o provo de novo.» Foi provar e viu que era vinho picado, já não tendo a boca alterada pelo funcho.</p><p>E o Mestre mandou outro Apóstolo, para conseguir assim vinho bom. E daqui vem que, quando se deve provar o vinho para ver se é bom, não se deve comer funcho.</p><p>Palermo.</p>"
+  },
+  "annotations": {
+    "it": "<h3>Note</h3>\n<p>88. Viola, nome di un negoziante di vino, presso S. Niccolò Tolentino in Palermo.</p>\n<p>89. Ammusciunari, corbellare, cogliere in inganno negoziando.</p>\n<p>90. Spinucciari, spillare, e dicesi delle botti, dei barili ecc.</p>\n<p>91. 'Nfinucchiari, infinocchiare, ingannare. Su questa voce è fondata la presente fola; alla quale dee aver guardato chi nell' Unità della lingua di Firenze, an. IV n. 10, 15 maggio 1873: Esercizio lessicografico-comparato, scrivea: « 'Nfinocchiari. Questo verbo è stato formato dal fatto di venditori di vino al minuto, i quali danno a mangiare il finocchio a chi compra il vino, per non far così sentir loro i difetti del medesimo. Consimile spiegazione ne dà Pico Luri Di Vassano (Ludovico Passarini) nel suo Saggio di modi proverbiali ecc., n. 11, pag. 24 e 25.</p>\n<p>92. Spuntu, spunto, infortito.</p>\n<p>93. Raccontata dalla mia domestica Francesca Deodato.</p>"
+  },
+  "stats": {
+    "scn": {
+      "paragraphs": 3,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 241
+    },
+    "en": {
+      "paragraphs": 3,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 276
+    },
+    "it": {
+      "paragraphs": 3,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 248
+    },
+    "fr": {
+      "paragraphs": 3,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 259
+    },
+    "de": {
+      "paragraphs": 3,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 282
+    },
+    "es": {
+      "paragraphs": 3,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 261
+    },
+    "pt": {
+      "paragraphs": 3,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 232
+    }
+  },
+  "meta": {
+    "vol": 3,
+    "idref": "Section0017",
+    "annotation_paragraphs": 0,
+    "footnote_count": 6,
+    "roman": "CXXII"
+  }
+}

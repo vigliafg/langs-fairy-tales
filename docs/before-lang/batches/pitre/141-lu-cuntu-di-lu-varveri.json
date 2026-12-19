@@ -1,0 +1,90 @@
+{
+  "status": "translated-v1",
+  "book": "pitre",
+  "order": 141,
+  "slug": "141-lu-cuntu-di-lu-varveri",
+  "source_language": "scn",
+  "source": {
+    "scn": "Giuseppe Pitrè, Fiabe, novelle e racconti popolari siciliani (1875), Liber Liber / Progetto Manuzio",
+    "it": "Traduzione italiana corrente dal siciliano"
+  },
+  "titles": {
+    "scn": "Lu cuntu di lu varveri",
+    "en": "The Barber's Tale",
+    "it": "Il racconto del barbiere",
+    "fr": "Le conte du barbier",
+    "de": "Die Geschichte vom Barbier",
+    "es": "El cuento del barbero",
+    "pt": "O conto do barbeiro"
+  },
+  "contents": {
+    "scn": "<p>'Na vota si cunta e s'arriccunta ca cc'era un varveri... Mittìtivi boni, ca vi lu cuntu arreri.</p>\n<p>Borgetto.</p>",
+    "en": "<p>They say, and they keep on saying, that once there was a barber... Make yourselves comfortable, for I shall tell it to you again.</p><p>Borgetto.</p>",
+    "it": "<p>Una volta si racconta e si torna a raccontare che c'era un barbiere... Mettetevi comodi, che ve lo racconto di nuovo.</p><p>Borgetto.</p>",
+    "fr": "<p>Il était une fois, et l'on ne se lasse pas de le redire, un barbier... Installez-vous bien, je vais vous le raconter à nouveau.</p><p>Borgetto.</p>",
+    "de": "<p>Es wird erzählt und immer wieder erzählt, dass es einmal einen Barbier gab... Macht es euch bequem, ich erzähle es euch noch einmal.</p><p>Borgetto.</p>",
+    "es": "<p>Se cuenta y se vuelve a contar que una vez hubo un barbero... Pónganse cómodos, que se lo cuento de nuevo.</p><p>Borgetto.</p>",
+    "pt": "<p>Conta-se e volta-se a contar que, uma vez, havia um barbeiro... Acomodai-vos, que vo-lo conto de novo.</p><p>Borgetto.</p>"
+  },
+  "annotations": {
+    "it": "<h3>VARIANTI E RISCONTRI</h3>\n<p>Di questo scherzo c'è una variante siciliana con altri scherzi bambineschi simili in Pitrè, Canti pop. sic., vol. II, pag. 32, nota 2. Il giuoco 790 è questo:</p>\n<p>«'Na vota cc'era un baggiu, e tirava tri carrini: un carrinu di vinu, un carrinu di pani, e un carrinu di cumpanaggiu... E 'na vota cc'era un baggiu.»</p>\n<p>Noto.</p>\n<p>Ecco altri scherzi per far star buoni i bambini.</p>\n<p>– «'Na vota cc'era un re, un papa e un nanu... Stu re, stu papa e stu nanu…» (E si comincia sempre da capo).</p>\n<p>Palermo.</p>\n<p>'Na vota s'arriccunta Cascavaddu cu la junta.</p>\n<p>Palermo.</p>\n<p>'Na vota cc'era un vicchiareddu, Chi scupava lu pagghiareddu E asciò un tirdinareddu, S'accattò lu cavadduzzu, Lu cavadduzzu era cacatu, A la facci tua ca lu vulisti cuntatu.</p>\n<p>Palermo.</p>\n<p>'Na vota cc'era un Re e 'na Riggina. Stu Re e sta Riggina Facia 'nta la tina; La tina era sfunnata, Facia 'nta la pignata; La pignata era rutta, facia 'nta la tò vucca.</p>\n<p>Palermo.</p>\n<p>In Bovino (Capitanata) dicono:</p>\n<p>Ce staiv' 'na vota 'Nu viecchio e 'na vecchia, Sopra 'nu mont'... Statte citt', ce mo' te l'accont'.</p>\n<p>In Napoli, del pari:</p>\n<p>'Nce stava 'na vota, 'Nu viecchio e 'na vecchia 'Ncopp' a 'nu monte.... Statte zitte, ca mo' te lu conto.</p>\n<p>In Milano similmente:</p>\n<p>Ona volta gh'era on omm Apôs al domm, Cont el gerllett in spalla... Ma tasìi s'hoo de cuntàlla!</p>\n<p>(vedi Imbriani, Novellaja milanese, n. VIII, e nota 3).</p>\n<p>In Como varia così:</p>\n<p>Gh'eva ôna völta ôn om Ch'el stava appôs al dom Cônt on sciôppet in spala Hò de cüntàla?</p>\n<p>In Toscana si ripete:</p>\n<p>La novella dello stento Che dura molto tempo, Se volete che ve la dica ve la dirò.</p>\n<p>(Vedi Fanfani, Vocabolario dell'uso toscano, alla voce Novella ).</p>\n<p>Nelle provincie venete dicono:</p>\n<p>La storia del Sior Intento Che dura molto tempo, Che mai no se destriga: Volè che ve la diga?</p>\n<p>(Vedi G. B. Bolza, Canzoni popolari comasche, n. 14, e l'annotazione 8. – Vienna 1867)</p>\n<p>SERIE SECONDA.</p>"
+  },
+  "stats": {
+    "scn": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 18
+    },
+    "en": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 25
+    },
+    "it": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 22
+    },
+    "fr": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 25
+    },
+    "de": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 24
+    },
+    "es": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 22
+    },
+    "pt": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 18
+    }
+  },
+  "meta": {
+    "vol": 3,
+    "idref": "Section0036",
+    "annotation_paragraphs": 28,
+    "footnote_count": 0,
+    "roman": "CXLI"
+  }
+}

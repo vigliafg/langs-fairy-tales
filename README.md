@@ -1,73 +1,72 @@
 # The Lang Fairy Books · I libri delle fate di Andrew Lang
 
-A bilingual English/Italian website with twenty-five books by Andrew and
-Leonora Blanche Lang: the twelve colour Fairy Books (1889–1910) and *The
-Arabian Nights Entertainments* (1898), plus the twelve companion volumes of
-the **Other Tales** section (1891–1913) — *The Blue Poetry Book*, *The True
-Story Book*, *The Red True Story Book*, *The Animal Story Book*, *The Red
-Book of Animal Stories*, *The Book of Romance*, *The Red Romance Book*,
-*The Book of Princes and Princesses*, *The Red Book of Heroes*, *The All
-Sorts of Stories Book*, *The Book of Saints and Heroes* and *The Strange
-Story Book* — read tale by tale in both languages (952 entries, 417
-interior illustrations). The last three volumes are faithful PDF scans of
-the original editions, opened in the browser PDF viewer.
+A bilingual English/Italian static website with **49 books** and **2,342
+entries** in six site languages (English, Italian, French, German, Spanish
+and Portuguese), plus Giuseppe Pitrè's original Sicilian texts:
 
-The site also has a **Beyond Lang** section with nineteen public-domain
-collections outside Lang's twenty-five books: *The Chinese Fairy Book*
-(1921), *Korean Folk Tales* (1913), *Czechoslovak Fairy Tales* (1919), *The
-Laughing Prince* (1921), *Mighty Mikko* (1922), *Where Animals Talk* (1912),
-*A Chinese Wonder Book* (1919), *The Shoemaker's Apron* (1920), *The Swedish
-Fairy Book* (1921), *Filipino Popular Tales* (1921), *The Jewish Fairy
-Book* (1920), *Forty-Four Turkish Fairy Tales* (1913), *Tibetan Folk Tales*
-(1925), *The Myths of Mexico & Peru* (1913), *Australian Legendary Tales*
-(1896), *Rumanian Bird and Beast Stories* (1915), *Japanese Fairy Tales*
-(1908), *The Danish Fairy Book* (1922) and *West African Folk-Tales* (1917).
-The section has its own
-sidebar listing only its own books and tales; its 744 tales are translated
-into all six site languages (2,042 entries in total across 48 books).
+- **Andrew Lang and the Lang library** — twenty-five books by Andrew and
+  Leonora Blanche Lang: the twelve colour Fairy Books (1889–1910), *The
+  Arabian Nights Entertainments* (1898) and the twelve companion volumes of
+  the **Other Tales** section (1891–1913), 952 entries and 417 interior
+  illustrations. The last three volumes are faithful PDF scans of the
+  original editions, opened in the browser PDF viewer.
+- **Before Lang** — five foundational collections behind the literary fairy
+  tale, with their own sidebar: Giovanni Francesco Straparola's *Le
+  piacevoli notti* (1550–1553, 75 favole), Giambattista Basile's *Lo cunto de
+  li cunti / Pentamerone* (1634–1636, 50 fiabe), Charles Perrault's
+  *Histoires ou contes du temps passé* (1697, 11 texts), Jacob and Wilhelm
+  Grimm's *Kinder- und Hausmärchen* (1812–1857, 200 tales and 10 legends) and
+  Giuseppe Pitrè's *Fiabe, novelle e racconti popolari siciliani* (1875, 300
+  tales). That is 646 entries. Pitrè's tales are available in the original
+  Sicilian, in current Italian and in the five other site languages, with
+  the curator's *Varianti e riscontri* and lexical notes in Italian. The
+  section sidebar shows only these five collections on the section, book and
+  reader pages.
+- **Beyond Lang** — nineteen public-domain collections outside Lang's
+  twenty-five books, 744 tales, with their own sidebar: *The Chinese Fairy
+  Book* (1921), *Korean Folk Tales* (1913), *Czechoslovak Fairy Tales*
+  (1919), *The Laughing Prince* (1921), *Mighty Mikko* (1922), *Where Animals
+  Talk* (1912), *A Chinese Wonder Book* (1919), *The Shoemaker's Apron*
+  (1920), *The Swedish Fairy Book* (1921), *Filipino Popular Tales* (1921),
+  *The Jewish Fairy Book* (1920), *Forty-Four Turkish Fairy Tales* (1913),
+  *Tibetan Folk Tales* (1925), *The Myths of Mexico & Peru* (1913),
+  *Australian Legendary Tales* (1896), *Rumanian Bird and Beast Stories*
+  (1915), *Japanese Fairy Tales* (1908), *The Danish Fairy Book* (1922) and
+  *West African Folk-Tales* (1917).
 
-The site also has a **Before Lang** section with four foundational
-collections behind the fairy tale: Giovanni Francesco Straparola's *Le
-piacevoli notti* (1550–1553, 75 favole), Giambattista Basile's *Lo cunto de
-li cunti / Pentamerone* (1634–1636, 50 fiabe), Charles Perrault's *Histoires
-ou contes du temps passé* (1697, 11 texts) and Jacob and Wilhelm Grimm's
-*Kinder- und Hausmärchen* (1812–1857, 200 tales and 10 legends). Its 346
-tales are translated into all six site languages (2,042 entries and 48
-books in total) and have their own sidebar, which shows only the four
-Before Lang collections on the section, book and reader pages.
+Sito statico bilingue inglese/italiano con **49 libri** e **2.342 voci** in
+sei lingue del sito (inglese, italiano, francese, tedesco, spagnolo e
+portoghese), più i testi originali siciliani di Giuseppe Pitrè:
 
-Sito bilingue inglese/italiano con venticinque libri di Andrew e Leonora
-Blanche Lang: i dodici libri colorati (1889–1910) e *Le mille e una notte*
-(1898), più i dodici volumi compagni della sezione **Altre storie**
-(1891–1913), letti voce per voce in entrambe le lingue (952 voci,
-417 illustrazioni nel testo). Gli ultimi tre volumi sono scansioni PDF
-fedeli delle edizioni originali, aperte nel visualizzatore PDF del browser.
-
-Il sito include inoltre la sezione **Before Lang**, con quattro raccolte
-fondative alle origini della fiaba letteraria: *Le piacevoli notti* di
-Giovanni Francesco Straparola (1550–1553, 75 favole), *Lo cunto de li cunti /
-Pentamerone* di Giambattista Basile (1634–1636, 50 fiabe), *Histoires ou
-contes du temps passé* di Charles Perrault (1697, 11 testi) e *Kinder- und
-Hausmärchen* di Jacob e Wilhelm Grimm (1812–1857, 200 fiabe e 10 leggende).
-Le 346 fiabe sono tradotte in tutte e sei le lingue del sito (2.042 voci e
-48 libri in totale) e hanno una propria barra laterale, che mostra solo le
-quattro raccolte Before Lang nelle pagine della sezione, dei libri e del
-lettore.
-
-Il sito include inoltre la sezione **Beyond Lang**, con diciannove raccolte di
-pubblico dominio esterne ai venticinque libri di Lang: *The Chinese Fairy
-Book* (1921), *Korean Folk Tales* (1913), *Czechoslovak Fairy Tales* (1919),
-*The Laughing Prince* (1921), *Mighty Mikko* (1922), *Where Animals Talk*
-(1912), *A Chinese Wonder Book* (1919), *The Shoemaker's Apron* (1920),
-*The Swedish Fairy Book* (1921), *Filipino Popular Tales* (1921), *The
-Jewish Fairy Book* (1920), *Forty-Four Turkish Fairy Tales* (1913), *Tibetan
-Folk Tales* (1925), *The Myths of Mexico & Peru* (1913), *Australian
-Legendary Tales* (1896), *Rumanian Bird and Beast Stories* (1915),
-*Japanese Fairy Tales* (1908), *The Danish Fairy Book* (1922) e *West African
-Folk-Tales* (1917). La
-sezione ha una propria barra laterale con il solo indice dei propri libri e
-delle proprie fiabe; le 744 fiabe sono tradotte in tutte e sei le lingue del
-sito (2.042 voci in totale in 48 libri).
+- **Andrew Lang e la biblioteca Lang** — venticinque libri di Andrew e
+  Leonora Blanche Lang: i dodici libri colorati (1889–1910), *Le mille e una
+  notte* (1898) e i dodici volumi compagni della sezione **Altre storie**
+  (1891–1913), 952 voci e 417 illustrazioni nel testo. Gli ultimi tre volumi
+  sono scansioni PDF fedeli delle edizioni originali, aperte nel
+  visualizzatore PDF del browser.
+- **Before Lang** — cinque raccolte fondative alle origini della fiaba
+  letteraria, con una propria barra laterale: *Le piacevoli notti* di
+  Giovanni Francesco Straparola (1550–1553, 75 favole), *Lo cunto de li cunti
+  / Pentamerone* di Giambattista Basile (1634–1636, 50 fiabe), *Histoires ou
+  contes du temps passé* di Charles Perrault (1697, 11 testi), *Kinder- und
+  Hausmärchen* di Jacob e Wilhelm Grimm (1812–1857, 200 fiabe e 10 leggende)
+  e *Fiabe, novelle e racconti popolari siciliani* di Giuseppe Pitrè (1875,
+  300 fiabe). In totale 646 voci. Le fiabe di Pitrè sono disponibili nel testo
+  originale siciliano, in italiano corrente e nelle altre cinque lingue del
+  sito, con le *Varianti e riscontri* e le note lessicali del curatore in
+  italiano. La barra laterale mostra solo queste cinque raccolte nelle pagine
+  della sezione, dei libri e del lettore.
+- **Beyond Lang** — diciannove raccolte di pubblico dominio esterne ai
+  venticinque libri di Lang, 744 fiabe, con una propria barra laterale: *The
+  Chinese Fairy Book* (1921), *Korean Folk Tales* (1913), *Czechoslovak
+  Fairy Tales* (1919), *The Laughing Prince* (1921), *Mighty Mikko* (1922),
+  *Where Animals Talk* (1912), *A Chinese Wonder Book* (1919), *The
+  Shoemaker's Apron* (1920), *The Swedish Fairy Book* (1921), *Filipino
+  Popular Tales* (1921), *The Jewish Fairy Book* (1920), *Forty-Four Turkish
+  Fairy Tales* (1913), *Tibetan Folk Tales* (1925), *The Myths of Mexico &
+  Peru* (1913), *Australian Legendary Tales* (1896), *Rumanian Bird and Beast
+  Stories* (1915), *Japanese Fairy Tales* (1908), *The Danish Fairy Book*
+  (1922) e *West African Folk-Tales* (1917).
 
 **Live site / Sito pubblicato:** https://vigliafg.github.io/langs-fairy-tales/
 
@@ -82,7 +81,9 @@ sito (2.042 voci in totale in 48 libri).
   English, Italian, French, German, Spanish and Portuguese, split by book and
   language so the reader loads only the text it needs.
 - `assets/covers/`, `assets/images/` — covers, title pages and interior
-  illustrations, including the new Beyond Lang covers.
+  illustrations, including the new Before Lang and Beyond Lang covers.
+- `data/books/pitre/{scn,annotations}.js` — Pitrè’s original Sicilian texts
+  and the curator’s Italian apparatus.
 - `tales/` — the EPUB books, in English and Italian (22 books in both
   languages, plus the two combined Coloured/Arabian Nights volumes).
 - `assets/pdf/` — faithful PDF scans from the Internet Archive of the
@@ -110,9 +111,14 @@ The Before Lang collections come from public-domain editions on Project
 Gutenberg and Wikisource: Straparola from Wikisource (edition Rua) and
 Project Gutenberg; Basile from Project Gutenberg (#77385–#77386); Perrault
 from Wikisource (1697 and 1902 editions) and Project Gutenberg; Grimm from
-Wikisource (1857 edition). Their six-language translations were produced for
-this site with Meta Muse Ember 1.1 via OpenRouter (minimal reasoning) and
-revised editorially with Gemini 3.1 Flash Lite via OpenRouter. The Before
+Wikisource (1857 edition). Pitrè’s *Fiabe, novelle e racconti popolari
+siciliani* (1875) comes from the Liber Liber / Progetto Manuzio digital
+edition (four volumes, CC BY-NC-SA 4.0 for the digital edition; the original
+1875 work is in the public domain), including the *Varianti e riscontri* and
+footnotes kept as the curator’s Italian apparatus. Pitrè’s tales were
+translated in two stages (Sicilian → current Italian → English, French,
+German, Spanish, Portuguese) with Meta Muse Ember 1.1 (minimal reasoning)
+and editorial revision with Gemini 3.1 Flash Lite via OpenRouter. The Before
 Lang covers are new typographic covers created for this section.
 
 The nineteen Beyond Lang collections come from Project Gutenberg, Wikisource

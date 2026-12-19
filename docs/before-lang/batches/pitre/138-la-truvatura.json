@@ -1,0 +1,90 @@
+{
+  "status": "translated-v1",
+  "book": "pitre",
+  "order": 138,
+  "slug": "138-la-truvatura",
+  "source_language": "scn",
+  "source": {
+    "scn": "Giuseppe Pitrè, Fiabe, novelle e racconti popolari siciliani (1875), Liber Liber / Progetto Manuzio",
+    "it": "Traduzione italiana corrente dal siciliano"
+  },
+  "titles": {
+    "scn": "La truvatura",
+    "en": "The Treasure Trove",
+    "it": "La trovatura",
+    "fr": "Le trésor caché",
+    "de": "Der Schatzfund",
+    "es": "El tesoro escondido",
+    "pt": "O Tesouro Escondido"
+  },
+  "contents": {
+    "scn": "<p>'Na vota cc'era un figghiu di Re; e tantu studiau e si smiduddau, ca si 'nsignau la magaría e l'arti comu sbancari li truvaturi. Un jornu scropi 'na truvatura 'nta un bancu, mittemu a lu Bancu di Ddisisa: – «Oh, dici, ora la sbancu.» Ma pri sbancalla cci vulía ca deci miliuna di miliuna di furmìculi passassiru ad una ad una lu ciumi di Gianquadara (mittemu ca era chistu) supra 'na varcuzza di menza scòrcia di nuci. Lu figghiu di lu Re metti la varcuzza 'nta lu ciumi, e cumenza a fari passari li furmiculi. – E una. E dui. E tri.... – e sècuta ancora accussì.</p>\n<p>Borgetto.</p>",
+    "en": "<p>Once upon a time there was a king's son; he studied and racked his brains so much that he learned magic and the art of breaking open treasure troves. One day he discovered a treasure trove in a bank, let us say at the Banco di Disisa: \"Oh,\" he said, \"now I shall break it open.\" But to break it open, it was required that ten million million ants cross the river of Gianquadara (let us say it was that one) one by one, in a little boat made of half a walnut shell. The king's son placed the little boat in the river and began to ferry the ants across. \"And one. And two. And three...\" and he is still at it to this day.</p><p>Borgetto.</p>",
+    "it": "<p>C'era una volta un figlio di Re; e tanto studiò e si scervellò, che imparò la magia e l'arte di come scassinare le trovature. Un giorno scopre una trovatura in un banco, mettiamo al Banco di Disisa: – «Oh, dice, ora la scassino.» Ma per scassinarla ci voleva che dieci milioni di milioni di formiche passassero una ad una il fiume di Gianquadara (mettiamo che fosse questo) sopra una barchetta di mezza scorza di noce. Il figlio del Re mette la barchetta nel fiume, e comincia a far passare le formiche. – E una. E due. E tre.... – e continua ancora così.</p><p>Borgetto.</p>",
+    "fr": "<p>Il était une fois un fils de Roi ; il étudia et se creusa tant la cervelle qu'il apprit la magie et l'art de forcer les trésors cachés. Un jour, il en découvre un dans un comptoir, disons au comptoir de Disisa : – « Oh, dit-il, maintenant je vais le forcer. » Mais pour le forcer, il fallait que dix millions de millions de fourmis traversent une à une le fleuve de Gianquadara (disons que c'était celui-là) sur une petite barque faite d'une demi-coque de noix. Le fils du Roi met la barque dans le fleuve et commence à faire passer les fourmis. – Et une. Et deux. Et trois... – et il continue encore ainsi.</p><p>Borgetto.</p>",
+    "de": "<p>Es war einmal ein Königssohn; der studierte und grübelte so lange, bis er die Zauberkunst erlernte und wusste, wie man verborgene Schätze hebt. Eines Tages entdeckte er einen solchen Schatz in einer Bank, sagen wir in der Bank von Disisa: »Oh«, sagte er, »den hebe ich jetzt.« Doch um ihn zu heben, mussten zehn Millionen mal Millionen Ameisen eine nach der anderen den Fluss Gianquadara (sagen wir, es war dieser) in einem Boot aus einer halben Nussschale überqueren. Der Königssohn setzte das Boot in den Fluss und begann, die Ameisen hinüberzubringen. »Und eine. Und zwei. Und drei...« – und so macht er noch immer weiter.</p><p>Borgetto.</p>",
+    "es": "<p>Había una vez un hijo de Rey; y tanto estudió y se devanó los sesos, que aprendió la magia y el arte de cómo desenterrar tesoros escondidos. Un día descubre un tesoro en un banco, pongamos en el Banco de Disisa: – «Oh, dice, ahora lo saco». Pero para sacarlo hacía falta que diez millones de millones de hormigas cruzaran una a una el río de Gianquadara (pongamos que fuera este) sobre una barquita hecha con media cáscara de nuez. El hijo del Rey pone la barquita en el río y empieza a hacer pasar a las hormigas. – Y una. Y dos. Y tres... – y sigue todavía así.</p><p>Borgetto.</p>",
+    "pt": "<p>Era uma vez um filho de Rei; e tanto estudou e quebrou a cabeça, que aprendeu a magia e a arte de como desencantar tesouros escondidos. Um dia descobre um tesouro num banco, digamos no Banco de Disisa: – «Oh, diz ele, agora vou desencantá-lo.» Mas para o desencantar era preciso que dez milhões de milhões de formigas atravessassem, uma a uma, o rio de Gianquadara (digamos que fosse este) num barquinho feito de meia casca de noz. O filho do Rei põe o barquinho no rio e começa a fazer passar as formigas. – E uma. E duas. E três... – e continua ainda assim.</p><p>Borgetto.</p>"
+  },
+  "annotations": {
+    "it": "<h3>VARIANTI E RISCONTRI</h3>\n<p>Una novellina simile è nel Novellino, n. XXVI: – «Qui conta d'un novellatore di messere Azzolino.»</p>\n<h3>Note</h3>\n<p>206. Vedi nella presente raccolta Lu Bancu di Ddisisa.</p>\n<p>207. Chi narra qui si ferma e dice: – «Va' stu cuntu lu finemu a la finuta di passari li furmiculi.»</p>\n<p>208. Raccontata da Nina Fedele al Salomone.</p>"
+  },
+  "stats": {
+    "scn": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 105
+    },
+    "en": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 127
+    },
+    "it": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 101
+    },
+    "fr": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 111
+    },
+    "de": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 105
+    },
+    "es": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 108
+    },
+    "pt": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 104
+    }
+  },
+  "meta": {
+    "vol": 3,
+    "idref": "Section0033",
+    "annotation_paragraphs": 1,
+    "footnote_count": 3,
+    "roman": "CXXXVIII"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "status": "translated-v1",
+  "book": "pitre",
+  "order": 255,
+  "slug": "255-pigghia-lu-bon-tempu-e-nflatillu-dintra-dissi-la-soggira-a-la-nora",
+  "source_language": "scn",
+  "source": {
+    "scn": "Giuseppe Pitrè, Fiabe, novelle e racconti popolari siciliani (1875), Liber Liber / Progetto Manuzio",
+    "it": "Traduzione italiana corrente dal siciliano"
+  },
+  "titles": {
+    "scn": "«Pigghia lu bon tempu e 'nflatillu dintra, dissi la sòggira a la nora",
+    "en": "“Take the fine weather and put it inside,” said the mother-in-law to the daughter-in-law",
+    "it": "«Prendi il bel tempo e infilatelo dentro», disse la suocera alla nuora",
+    "fr": "« Prends le beau temps et mets-le dedans », dit la belle-mère à sa bru",
+    "de": "„Nimm das schöne Wetter und steck es dir hinein“, sagte die Schwiegermutter zur Schwiegertochter",
+    "es": "«Coge el buen tiempo y métetelo dentro», dijo la suegra a la nuera",
+    "pt": "«Apanha o bom tempo e mete-o cá dentro», disse a sogra à nora"
+  },
+  "contents": {
+    "scn": "<p>'Na vota la sòggira dissi a la nora: – «Pigghia la bon tempu e 'nfilatillu dintra.» La nora 'un ni capíu nenti ca vinía a diri di stari attenta e di sapìrisi apprufittari di lu beni di Diu; e 'na jurnata, ca era 'na bella jurnata e lu Suli era 'na gioia, acchiana supra lu tettu di la sò casa e accumenza a livari tutti li canali, tantu ca la casa arristò scummigghiata. – «Ah! dissi idda allura; ora sì ca lu bon tempu mi l'haju 'nfilatu tuttu dintra!»</p>\n<p>Palermo.</p>",
+    "en": "<p>Once, a mother-in-law said to her daughter-in-law: – “Take the fine weather and put it inside.” The daughter-in-law did not understand that she meant to be prudent and to know how to make the most of God’s blessings; and one day, when the weather was beautiful and the sun was a joy, she climbed onto the roof of her house and began to remove all the tiles, until the house was left uncovered. – “Ah!” she said then. “Now I have truly put all the fine weather inside!”</p><p>Palermo.</p>",
+    "it": "<p>Una volta la suocera disse alla nuora: – «Prendi il bel tempo e infilatelo dentro.» La nuora non capì che volesse dire di stare attenta e di saper approfittare dei beni di Dio; e un giorno, che era una bella giornata e il sole era una gioia, salì sopra il tetto di casa sua e cominciò a togliere tutte le tegole, tanto che la casa rimase scoperchiata. – «Ah! – disse allora – ora sì che il bel tempo me lo sono infilato tutto dentro!»</p><p>Palermo.</p>",
+    "fr": "<p>Une fois, la belle-mère dit à sa bru : – « Prends le beau temps et mets-le dedans. » La bru ne comprit pas qu’elle voulait dire de faire attention et de savoir profiter des biens de Dieu ; et un jour, alors qu’il faisait un temps superbe et que le soleil était une joie, elle monta sur le toit de sa maison et commença à enlever toutes les tuiles, si bien que la maison resta à découvert. – « Ah ! – dit-elle alors – maintenant oui, le beau temps, je me le suis tout mis dedans ! »</p><p>Palerme.</p>",
+    "de": "<p>Einmal sagte die Schwiegermutter zur Schwiegertochter: – „Nimm das schöne Wetter und steck es dir hinein.“ Die Schwiegertochter verstand nicht, dass sie damit sagen wollte, sie solle achtsam sein und die Gaben Gottes zu nutzen wissen; und eines Tages, als es ein herrlicher Tag war und die Sonne eine wahre Freude, stieg sie auf das Dach ihres Hauses und begann, alle Ziegel abzutragen, bis das Haus völlig unbedeckt war. – „Ah! – sagte sie da – jetzt habe ich mir das schöne Wetter wirklich ganz hineingesteckt!“</p><p>Palermo.</p>",
+    "es": "<p>Una vez la suegra le dijo a la nuera: – «Coge el buen tiempo y métetelo dentro.» La nuera no entendió que quería decir que estuviera atenta y que supiera aprovechar los bienes de Dios; y un día, que hacía un tiempo hermoso y el sol era una alegría, subió al tejado de su casa y empezó a quitar todas las tejas, tanto que la casa quedó destechada. – «¡Ah! – dijo entonces – ¡ahora sí que me he metido todo el buen tiempo dentro!»</p><p>Palermo.</p>",
+    "pt": "<p>Uma vez a sogra disse à nora: – «Apanha o bom tempo e mete-o cá dentro.» A nora não percebeu que ela queria dizer que devia estar atenta e saber aproveitar os bens de Deus; e um dia, em que estava um tempo excelente e o sol era uma alegria, subiu ao telhado da sua casa e começou a tirar todas as telhas, de tal modo que a casa ficou destelhada. – «Ah! – disse então – agora sim, que o bom tempo o meti todo cá dentro!»</p><p>Palermo.</p>"
+  },
+  "annotations": {
+    "it": "<h3>Note</h3>\n<p>299. Raccontata da Rosa Brusca. Piuttosto che spiegazione del proverbio Pigghia lu bon tempu e 'nfilatillu dintra, questa tradizione è un aneddoto scherzevole a cui il proverbio stesso richiama.</p>"
+  },
+  "stats": {
+    "scn": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 88
+    },
+    "en": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 87
+    },
+    "it": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 82
+    },
+    "fr": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 89
+    },
+    "de": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 83
+    },
+    "es": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 82
+    },
+    "pt": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 85
+    }
+  },
+  "meta": {
+    "vol": 4,
+    "idref": "Section0007.xhtml",
+    "annotation_paragraphs": 0,
+    "footnote_count": 1,
+    "roman": "CCLV"
+  }
+}

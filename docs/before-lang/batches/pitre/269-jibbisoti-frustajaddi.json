@@ -1,0 +1,90 @@
+{
+  "status": "translated-v1",
+  "book": "pitre",
+  "order": 269,
+  "slug": "269-jibbisoti-frustajaddi",
+  "source_language": "scn",
+  "source": {
+    "scn": "Giuseppe Pitrè, Fiabe, novelle e racconti popolari siciliani (1875), Liber Liber / Progetto Manuzio",
+    "it": "Traduzione italiana corrente dal siciliano"
+  },
+  "titles": {
+    "scn": "Jibbisoti, frustajaddi",
+    "en": "The Gibbisoti, Rooster-Whippers",
+    "it": "Gibbisoti, frustagalli",
+    "fr": "Les Gibbisoti, fouette-coqs",
+    "de": "Die Gibbisoten, die Hahnenpeitscher",
+    "es": "Gibbisoti, azota-gallos",
+    "pt": "Gibbisoti, açoita-galos"
+  },
+  "contents": {
+    "scn": "<p>'Na vota si riccunta ca a Jibbisu un jaddu chi c'era non cantò, e tutti li Jibbisoti sicutaru a dòrmiri sina a tardu. A ura di menzujornu si risbigghiaru e vittinu chi lu jaddu non aveva cantatu e ci aveva fattu perdiri la matinata. Chi fannu? lu pigghianu e lu 'ttaccanu supra un sceccu e lu mèntinu a frustari pi' tuttu lu paisi, sina chi po' annaru unni lu Giudici. Pi chistu li Jibbisoti si dicinu frustajaddi; e quannu a Missina veni unu di chisti di Jibbisu nui Missinisi ci dicemu: – « O Peppi, cantau lu jaddu?»</p>\n<p>Messina.</p>",
+    "en": "<p>They say that once in Gibbisu, a rooster failed to crow, and all the Gibbisoti slept on until late in the day. When they finally woke at noon, they saw that the rooster had not crowed and had caused them to lose the whole morning. What did they do? They caught him, tied him onto a donkey, and paraded him through the entire village to be whipped, before finally taking him before the Judge. That is why the Gibbisoti are called rooster-whippers; and whenever one of these folk from Gibbisu comes to Messina, we Messinesi say to him: – «O Peppi, did the rooster crow?»</p><p>Messina.</p>",
+    "it": "<p>Una volta si racconta che a Gibbisu un gallo che c'era non cantò, e tutti i Gibbisoti continuarono a dormire fino a tardi. All'ora di mezzogiorno si svegliarono e videro che il gallo non aveva cantato e gli aveva fatto perdere la mattinata. Che fanno? Lo prendono, lo legano sopra un asino e lo portano a frustare per tutto il paese, finché poi andarono dal Giudice. Per questo i Gibbisoti si chiamano frustagalli; e quando a Messina viene uno di questi di Gibbisu, noi messinesi gli diciamo: – «O Peppi, cantò il gallo?»</p><p>Messina.</p>",
+    "fr": "<p>On raconte qu'une fois, à Gibbisu, le coq ne chanta point, et tous les Gibbisoti continuèrent à dormir jusqu'à une heure avancée. À midi, ils se réveillèrent et virent que le coq n'avait pas chanté, leur faisant ainsi perdre la matinée. Que font-ils ? Ils le saisissent, l'attachent sur un âne et le mènent à travers tout le village pour le faire fouetter, avant d'aller trouver le Juge. C'est pour cette raison que les Gibbisoti sont appelés fouette-coqs ; et quand l'un de ces gens de Gibbisu vient à Messine, nous autres Messinois, nous lui disons : – « Oh Peppi, le coq a-t-il chanté ? »</p><p>Messine.</p>",
+    "de": "<p>Es wird erzählt, dass einst in Gibbisu ein Hahn nicht krähte, und alle Gibbisoten schliefen bis spät in den Tag hinein. Zur Mittagsstunde wachten sie auf, merkten, dass der Hahn nicht gekräht hatte und ihnen so den Vormittag verdorben hatte. Was tun sie? Sie packen ihn, binden ihn auf einen Esel und führen ihn durch das ganze Dorf, um ihn auszupeitschen, bis sie schließlich zum Richter gingen. Deshalb nennt man die Gibbisoten Hahnenpeitscher; und wenn einer von diesen aus Gibbisu nach Messina kommt, sagen wir Messinesen zu ihm: – «O Peppi, hat der Hahn gekräht?»</p><p>Messina.</p>",
+    "es": "<p>Se cuenta que una vez, en Gibbisu, un gallo que había no cantó, y todos los Gibbisoti siguieron durmiendo hasta tarde. Al mediodía se despertaron y vieron que el gallo no había cantado y les había hecho perder la mañana. ¿Qué hacen? Lo cogen, lo atan sobre un asno y lo llevan a azotar por todo el pueblo, hasta que luego fueron ante el juez. Por eso a los Gibbisoti se les llama azota-gallos; y cuando a Mesina viene uno de estos de Gibbisu, nosotros los mesineses le decimos: – «Oye, Peppi, ¿cantó el gallo?»</p><p>Mesina.</p>",
+    "pt": "<p>Conta-se que, uma vez, em Gibbisu, um galo que lá havia não cantou, e todos os Gibbisoti continuaram a dormir até tarde. À hora do meio-dia acordaram e viram que o galo não tinha cantado e lhes tinha feito perder a manhã. Que fazem? Pegam nele, amarram-no em cima de um burro e levam-no a açoitar por toda a terra, até que depois foram ter com o Juiz. Por isso os Gibbisoti chamam-se açoita-galos; e quando chega a Messina um destes de Gibbisu, nós, messineses, dizemos-lhe: – «Ó Peppi, cantou o galo?»</p><p>Messina.</p>"
+  },
+  "annotations": {
+    "it": "<h3>Note</h3>\n<p>357. L'ebbi da un pescatore indirizzandomi verso la contrada detta il Paradiso.</p>"
+  },
+  "stats": {
+    "scn": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 97
+    },
+    "en": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 105
+    },
+    "it": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 93
+    },
+    "fr": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 101
+    },
+    "de": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 95
+    },
+    "es": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 95
+    },
+    "pt": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 92
+    }
+  },
+  "meta": {
+    "vol": 4,
+    "idref": "Section0007.xhtml",
+    "annotation_paragraphs": 0,
+    "footnote_count": 1,
+    "roman": "CCLXIX"
+  }
+}

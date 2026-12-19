@@ -23,7 +23,7 @@ from bs4 import BeautifulSoup
 ROOT = Path('/home/vigliafg/Documenti/GitHub/langs-fairy-tales')
 BATCH = ROOT / 'docs/before-lang/batches'
 LANGS = ['en', 'it', 'fr', 'de', 'es', 'pt']
-SECTIONS = ['straparola', 'basile', 'perrault', 'grimm']
+SECTIONS = ['straparola', 'basile', 'perrault', 'grimm', 'pitre']
 
 BOOK_META = {
     'straparola': {
@@ -56,6 +56,19 @@ BOOK_META = {
         'origin': 'French · Charles Perrault, Histoires ou contes du temps passé (1697)',
         'source': 'Before Lang · Project Gutenberg / Wikisource',
     },
+    'pitre': {
+        'order': 124, 'year': 1875, 'cover': 'assets/covers/before-pitre.svg',
+        'title': {
+            'en': 'Fairy Tales, Novellas and Popular Sicilian Stories',
+            'it': 'Fiabe, novelle e racconti popolari siciliani',
+            'fr': 'Contes, nouvelles et récits populaires siciliens',
+            'de': 'Sizilianische Märchen, Novellen und Volkserzählungen',
+            'es': 'Cuentos, novelas y relatos populares sicilianos',
+            'pt': 'Contos, Novelas e Histórias Populares Sicilianas',
+        },
+        'origin': 'Italian · Giuseppe Pitrè, Fiabe novelle e racconti popolari siciliani (1875)',
+        'source': 'Before Lang · Liber Liber / Progetto Manuzio',
+    },
     'grimm': {
         'order': 123, 'year': 1812, 'cover': 'assets/covers/before-grimm.svg',
         'title': {
@@ -68,7 +81,7 @@ BOOK_META = {
     },
 }
 
-EXPECTED = {'straparola': 75, 'basile': 50, 'perrault': 11, 'grimm': 210}
+EXPECTED = {'straparola': 75, 'basile': 50, 'perrault': 11, 'grimm': 210, 'pitre': 300}
 
 
 def log(*a):
@@ -153,6 +166,9 @@ def load_batches(collection, expected_count):
                 raise RuntimeError(f'{collection}/{it.get("slug")}: missing title {lang}')
             if not isinstance(c, str) or not c.strip():
                 raise RuntimeError(f'{collection}/{it.get("slug")}: missing content {lang}')
+        if collection == 'pitre':
+            if not (it.get('titles') or {}).get('scn') or not (it.get('contents') or {}).get('scn'):
+                raise RuntimeError(f'pitre/{it.get("slug")}: missing original scn text')
     return items
 
 
@@ -208,6 +224,8 @@ def generate_covers():
          ['HISTOIRES', 'OU CONTES', 'DU TEMPS', 'PASSÉ'], 'Mother Goose · 1697', '1697', '11 testi'),
         ('before-grimm.svg', '#2f6b4f', 'IV', 'JACOB &amp; WILHELM GRIMM',
          ['KINDER- UND', 'HAUSMÄRCHEN'], 'Children’s and Household Tales', '1812–1857', '200 fiabe + 10 leggende'),
+        ('before-pitre.svg', '#5d3f72', 'V', 'GIUSEPPE PITRÈ',
+         ['FIABE, NOVELLE', 'E RACCONTI', 'POPOLARI SICILIANI'], 'Sicilian Folk Tales', '1875', '300 fiabe'),
     ]
     for fn, accent, label, author, lines, sub, year, note in specs:
         p = ROOT / 'assets/covers' / fn
@@ -343,6 +361,9 @@ def main():
                     w = word_count(batch['contents'][lc])
                 words[lc] = w
             sid = f"{coll}-{n:02d}"
+            if coll == 'pitre':
+                title['scn'] = batch['titles']['scn']
+                words['scn'] = ((batch.get('stats') or {}).get('scn') or {}).get('words') or word_count(batch['contents']['scn'])
             stories.append({
                 'n': n, 'id': sid, 'slug': slug, 'title': title,
                 'words': words, 'figures': 0,
@@ -356,7 +377,7 @@ def main():
                 'origin': meta['origin'],
                 'source': meta['source'],
                 'genre': 'fairytale',
-                'tags': ['magic'],
+                'tags': (['magic', 'humour'] if coll == 'pitre' else ['magic']),
             }
         book = {
             'id': coll,
@@ -371,6 +392,9 @@ def main():
             'figures': 0,
             'stories': stories,
         }
+        if coll == 'pitre':
+            book['sourceLang'] = 'scn'
+            book['hasAnnotations'] = True
         new_books.append(book)
         # write data/books/<coll>/<lang>.js
         for lc in LANGS:
@@ -383,6 +407,24 @@ def main():
                     f'window.TALES_BOOKS["{coll}"]["{lc}"] = '
                     + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n')
             out.write_text(text, encoding='utf-8')
+        if coll == 'pitre':
+            scn_map = {b['slug']: b['contents']['scn'] for b in all_batches[coll]}
+            scn_data = {'id': coll, 'lang': 'scn', 'stories': scn_map, 'preface': None}
+            p = ROOT / 'data/books/pitre/scn.js'
+            p.parent.mkdir(parents=True, exist_ok=True)
+            p.write_text(
+                'window.TALES_BOOKS = window.TALES_BOOKS || {};\n'
+                'window.TALES_BOOKS["pitre"] = window.TALES_BOOKS["pitre"] || {};\n'
+                'window.TALES_BOOKS["pitre"]["scn"] = ' + json.dumps(scn_data, ensure_ascii=False, separators=(',', ':')) + ';\n',
+                encoding='utf-8')
+            ann_map = {b['slug']: (b.get('annotations') or {}).get('it', '') for b in all_batches[coll]
+                       if (b.get('annotations') or {}).get('it', '').strip()}
+            ap = ROOT / 'data/books/pitre/annotations.js'
+            ap.write_text(
+                'window.TALES_ANNOTATIONS = window.TALES_ANNOTATIONS || {};\n'
+                'window.TALES_ANNOTATIONS["pitre"] = ' + json.dumps(ann_map, ensure_ascii=False, separators=(',', ':')) + ';\n',
+                encoding='utf-8')
+            log('wrote pitre scn.js + annotations.js', len(scn_map), len(ann_map))
         log('wrote data/books/' + coll, len(stories), 'stories')
 
     # library merge (chronological ordering not required but keep existing order and append)

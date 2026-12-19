@@ -1,0 +1,90 @@
+{
+  "status": "translated-v1",
+  "book": "pitre",
+  "order": 191,
+  "slug": "191-chiddu-di-la-scummissa",
+  "source_language": "scn",
+  "source": {
+    "scn": "Giuseppe Pitrè, Fiabe, novelle e racconti popolari siciliani (1875), Liber Liber / Progetto Manuzio",
+    "it": "Traduzione italiana corrente dal siciliano"
+  },
+  "titles": {
+    "scn": "Chiddu di la scummissa",
+    "en": "The Bet",
+    "it": "Quello della scommessa",
+    "fr": "L'histoire du pari",
+    "de": "Der mit der Wette",
+    "es": "El de la apuesta",
+    "pt": "O da aposta"
+  },
+  "contents": {
+    "scn": "<p>'Na vota cci fu un gran matri-Fulippa, ca 'un avennu comu quasàrisi, iju nn'ôn scarparu pi jirisi a pigghiari un paru di scarpi. 'Nsaja chisti, 'nsaja chiddi, nni truvò un paru chi cci assittavanu 'na galantaria.</p>\n<p>Nna 'na vutata d'occhi jetta c'un sàutu fora la putia e si nni fuj cu li scarpi misi. Lu mastru comu lu vidi fùijri si cci jetta d'appressu gridannu: – «Affirratilu! ca li scarpi m'arrubbau! affirratilu!....» Li genti lu stavanu affirrannu, ma chiddu, prontu, dici: – «Lassatimi jiri, ca scummissa è!....» E dicennu chistu li genti lu lassaru passari cridennu ca era 'na scummissa di cu' sapia curriri cchiù assai. E lu poviru scarparu arristau curnutu e vastuniatu.</p>\n<p>Palermo.</p>",
+    "en": "<p>Once there was a great rascal who, having nothing to wear, went to a shoemaker's to get himself a pair of shoes. He tried this pair and that, until he found a pair that fitted him to perfection.</p><p>In the blink of an eye, he leapt out of the shop and took to his heels with the shoes on his feet. The master, seeing him flee, chased after him shouting: – \"Stop him! He has stolen my shoes! Stop him!...\" The people were about to catch him, but the rascal, quick-witted, cried out: – \"Let me pass, it is a bet!\" Hearing this, the people let him go, believing it was a wager on who could run the fastest. And the poor shoemaker was left cheated and empty-handed.</p><p>Palermo.</p>",
+    "it": "<p>Una volta c'era un gran mariuolo che, non avendo come vestirsi, andò da un calzolaio per prendersi un paio di scarpe. Prova queste, prova quelle, ne trovò un paio che gli stavano a meraviglia.</p><p>In un batter d'occhio fece un salto fuori dalla bottega e se la diede a gambe con le scarpe ai piedi. Il maestro, come lo vide fuggire, gli si buttò dietro gridando: – «Afferratelo! Che le scarpe mi ha rubato! Afferratelo!...» La gente lo stava per fermare, ma quello, pronto, disse: – «Lasciatemi andare, che è una scommessa!...» E dicendo così la gente lo lasciò passare, credendo che fosse una scommessa su chi sapesse correre più forte. E il povero calzolaio restò cornuto e mazziato.</p><p>Palermo.</p>",
+    "fr": "<p>Il était une fois un grand fripon qui, n'ayant pas de quoi se vêtir, alla chez un cordonnier pour se prendre une paire de chaussures. Essaie celles-ci, essaie celles-là, il en trouva une paire qui lui allait à merveille.</p><p>En un clin d'œil, il fit un bond hors de la boutique et détala avec les chaussures aux pieds. Le maître, en le voyant fuir, se lança à sa poursuite en criant : – « Attrapez-le ! Il m'a volé mes chaussures ! Attrapez-le !... » Les gens étaient sur le point de l'arrêter, mais lui, prompt, dit : – « Laissez-moi passer, c'est un pari !... » Et en disant cela, les gens le laissèrent passer, croyant qu'il s'agissait d'un pari pour savoir qui courait le plus vite. Et le pauvre cordonnier en fut pour ses frais, berné et dépouillé.</p><p>Palerme.</p>",
+    "de": "<p>Es war einmal ein großer Spitzbube, der, weil er nichts anzuziehen hatte, zu einem Schuster ging, um sich ein Paar Schuhe zu holen. Er probierte diese, probierte jene, bis er ein Paar fand, das ihm wie angegossen passte.</p><p>Im Nu machte er einen Satz aus der Werkstatt und nahm mit den Schuhen an den Füßen Reißaus. Der Meister, als er ihn fliehen sah, stürzte hinter ihm her und schrie: – „Haltet ihn! Er hat mir die Schuhe gestohlen! Haltet ihn!...“ Die Leute wollten ihn schon aufhalten, doch der Bursche rief geistesgegenwärtig: – „Lasst mich laufen, es ist eine Wette!...“ Und weil er das sagte, ließen ihn die Leute passieren, in dem Glauben, es sei eine Wette, wer am schnellsten laufen könne. Und der arme Schuster blieb der Angeschmierte.</p><p>Palermo.</p>",
+    "es": "<p>Había una vez un gran bribón que, como no tenía qué ponerse, fue a casa de un zapatero para hacerse con un par de zapatos. Prueba estos, prueba aquellos, encontró un par que le quedaban de maravilla.</p><p>En un abrir y cerrar de ojos dio un salto fuera de la tienda y salió pitando con los zapatos puestos. El maestro, al verlo huir, se lanzó tras él gritando: – «¡Agarradlo! ¡Que me ha robado los zapatos! ¡Agarradlo!...» La gente estaba a punto de detenerlo, pero él, muy listo, dijo: – «¡Dejadme pasar, que es una apuesta!...» Y al decir esto la gente lo dejó seguir, creyendo que era una apuesta sobre quién corría más rápido. Y el pobre zapatero se quedó cornudo y apaleado.</p><p>Palermo.</p>",
+    "pt": "<p>Era uma vez um grande malandro que, não tendo com que se vestir, foi a um sapateiro para arranjar um par de sapatos. Prova estes, prova aqueles, encontrou um par que lhe assentava às mil maravilhas.</p><p>Num abrir e fechar de olhos deu um salto para fora da loja e pôs-se a fugir com os sapatos nos pés. O mestre, ao vê-lo fugir, lançou-se atrás dele a gritar: – «Agarrem-no! Que me roubou os sapatos! Agarrem-no!...» A gente estava para o deter, mas ele, pronto, disse: – «Deixem-me passar, que é uma aposta!...» E, dizendo isto, a gente deixou-o seguir, crendo que fosse uma aposta sobre quem corria mais depressa. E o pobre sapateiro ficou a ver navios e ainda por cima escarnecido.</p><p>Palermo.</p>"
+  },
+  "annotations": {
+    "it": "<h3>VARIANTI E RISCONTRI</h3>\n<p>È tal quale nell' Utile col dolce del P. Casalicchio, cent. III, dec. VI, arg. 4. Altra molto analoga è nello stesso libro, I, IX, 8, ed anche III, IV, 6, la quale è quasi la stessa d'un'altra del Cesari.</p>\n<h3>Note</h3>\n<p>801. Quasàrisi, calzarsi.</p>\n<p>802. Prova queste scarpe, prova quelle.</p>\n<p>803. E così il povero calzolaio restò col danno e il malanno.</p>\n<p>804. Raccontata da Francesca Amato.</p>"
+  },
+  "stats": {
+    "scn": {
+      "paragraphs": 3,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 113
+    },
+    "en": {
+      "paragraphs": 3,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 127
+    },
+    "it": {
+      "paragraphs": 3,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 118
+    },
+    "fr": {
+      "paragraphs": 3,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 129
+    },
+    "de": {
+      "paragraphs": 3,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 127
+    },
+    "es": {
+      "paragraphs": 3,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 123
+    },
+    "pt": {
+      "paragraphs": 3,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 122
+    }
+  },
+  "meta": {
+    "vol": 3,
+    "idref": "Section0086",
+    "annotation_paragraphs": 1,
+    "footnote_count": 4,
+    "roman": "CXCI"
+  }
+}

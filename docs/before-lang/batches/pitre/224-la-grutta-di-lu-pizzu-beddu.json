@@ -1,0 +1,90 @@
+{
+  "status": "translated-v1",
+  "book": "pitre",
+  "order": 224,
+  "slug": "224-la-grutta-di-lu-pizzu-beddu",
+  "source_language": "scn",
+  "source": {
+    "scn": "Giuseppe Pitrè, Fiabe, novelle e racconti popolari siciliani (1875), Liber Liber / Progetto Manuzio",
+    "it": "Traduzione italiana corrente dal siciliano"
+  },
+  "titles": {
+    "scn": "La Grutta di lu Pizzu Beddu",
+    "en": "The Cave of Pizzo Bello",
+    "it": "La Grotta del Pizzo Bello",
+    "fr": "La Grotte du Pizzo Bello",
+    "de": "Die Höhle vom Pizzo Bello",
+    "es": "La cueva del Pizzo Bello",
+    "pt": "A Gruta do Pizzo Bello"
+  },
+  "contents": {
+    "scn": "<p>A tempu di li Saracini ficiru sta granni grutta nni la cuntrata di lu Pizzu; e siccuomu era sta grutta la principali risidenza di li Saracini, chi tutti li megliu tisori ch'avìanu l'ammucciavanu ddà, si dici chi esisti ancora st'oru ammucciatu chi nun si può pigliari, pricchì jè guardata di li spirdi 'n forma di crasti. Pricciò 'ntra la billizza di lu munti e 'ntra li stissi tisori chi fuôru ammucciati ddà, cci dicinu Pizzu Bellu.</p>\n<p>Casteltermini.</p>",
+    "en": "<p>Back in the days of the Saracens, they dug this great cave in the Pizzo district; and since this cave was the Saracens' main dwelling, where they hid all their finest treasures, it is said that this hidden gold still remains and cannot be taken, for it is guarded by spirits in the shape of rams. And so, between the beauty of the mountain and the very treasures that were hidden there, they call it Pizzo Bello.</p><p>Casteltermini.</p>",
+    "it": "<p>Ai tempi dei Saraceni scavarono questa grande grotta nella contrada del Pizzo; e siccome questa grotta era la principale residenza dei Saraceni, che tutti i migliori tesori che avevano li nascondevano lì, si dice che esista ancora quest'oro nascosto che non si può prendere, perché è custodito da spiriti in forma di montoni. Perciò, tra la bellezza del monte e gli stessi tesori che furono nascosti lì, lo chiamano Pizzo Bello.</p><p>Casteltermini.</p>",
+    "fr": "<p>Au temps des Sarrasins, ils creusèrent cette grande grotte dans la contrée du Pizzo ; et comme cette grotte était la principale résidence des Sarrasins, qui y cachaient tous leurs meilleurs trésors, on dit que cet or caché existe encore et qu'on ne peut le prendre, car il est gardé par des esprits sous forme de béliers. C'est pourquoi, entre la beauté du mont et les trésors mêmes qui y furent cachés, on l'appelle Pizzo Bello.</p><p>Casteltermini.</p>",
+    "de": "<p>Zu Zeiten der Sarazenen gruben diese jene große Höhle in der Gegend des Pizzo; und da diese Höhle der Hauptsitz der Sarazenen war, die dort all ihre besten Schätze verbargen, sagt man, dass dieses verborgene Gold noch immer existiere und nicht genommen werden könne, weil es von Geistern in Gestalt von Widdern bewacht wird. Darum nennt man ihn wegen der Schönheit des Berges und eben jener Schätze, die dort verborgen wurden, Pizzo Bello.</p><p>Casteltermini.</p>",
+    "es": "<p>En tiempos de los sarracenos excavaron esta gran cueva en la contrada del Pizzo; y como esta cueva era la principal residencia de los sarracenos, que allí escondían todos sus mejores tesoros, se dice que todavía existe ese oro oculto que no se puede tomar, porque está custodiado por espíritus en forma de carneros. Por eso, entre la belleza del monte y los mismos tesoros que allí fueron escondidos, lo llaman Pizzo Bello.</p><p>Casteltermini.</p>",
+    "pt": "<p>Nos tempos dos Sarracenos, escavaram esta grande gruta na contrada do Pizzo; e como esta gruta era a principal residência dos Sarracenos, que ali escondiam todos os melhores tesouros que possuíam, diz-se que ainda existe esse ouro escondido que não se pode alcançar, porque é guardado por espíritos em forma de carneiros. Por isso, entre a beleza do monte e os próprios tesouros que ali foram escondidos, chamam-lhe Pizzo Bello.</p><p>Casteltermini.</p>"
+  },
+  "annotations": {
+    "it": "<h3>Note</h3>\n<p>168. Pricchì, ecc. perchè è guardata dagli spiriti che sono sotto forma di montoni.</p>\n<p>169. Raccontata da Vincenzo Palermo, e fatta raccogliere dal Di Giovanni. La tradizione si riattacca all'altra col titolo: Curaggiu Don Menna!</p>"
+  },
+  "stats": {
+    "scn": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 77
+    },
+    "en": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 78
+    },
+    "it": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 72
+    },
+    "fr": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 76
+    },
+    "de": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 74
+    },
+    "es": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 74
+    },
+    "pt": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 71
+    }
+  },
+  "meta": {
+    "vol": 4,
+    "idref": "Section0006.xhtml",
+    "annotation_paragraphs": 0,
+    "footnote_count": 2,
+    "roman": "CCXXIV"
+  }
+}

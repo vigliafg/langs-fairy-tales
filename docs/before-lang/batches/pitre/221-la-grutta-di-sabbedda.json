@@ -1,0 +1,90 @@
+{
+  "status": "translated-v1",
+  "book": "pitre",
+  "order": 221,
+  "slug": "221-la-grutta-di-sabbedda",
+  "source_language": "scn",
+  "source": {
+    "scn": "Giuseppe Pitrè, Fiabe, novelle e racconti popolari siciliani (1875), Liber Liber / Progetto Manuzio",
+    "it": "Traduzione italiana corrente dal siciliano"
+  },
+  "titles": {
+    "scn": "La Grutta di Sabbedda",
+    "en": "The Cave of Sabbedda",
+    "it": "La Grotta di Sabbedda",
+    "fr": "La Grotte de Sabbedda",
+    "de": "Die Grotte der Sabbedda",
+    "es": "La Gruta de Sabbedda",
+    "pt": "A Gruta de Sabbedda"
+  },
+  "contents": {
+    "scn": "<p>Dici ca cc'eranu 'na vuota quattru picciuttieddi, una cchiù biedda di 'n'àutra; ma la cchiù biedda era una chi si chiamava Sabbedda. Un picciuottu azzappaturi la 'ncuitava, ma idda nun cci dava còcciu, ca era viera buona. Lu picciuottu chi fa? 'n vidiennu ca Sabbedda 'un nni vulia sèntiri nenti, 'na jurnata la pustiau fuora lu paisi. Comu idda passau, iddu cci fu di supra e cuomu idda cci fici risistenza, iddu pi la rabbia cci cassau lu cori, e la vurdicau nni 'na grutta vicinu. E pi chissu la grutta si chiama la Grutta di Sabbedda.</p>\n<p>Capaci.</p>",
+    "en": "<p>They say there were once four girls, each more beautiful than the last; but the most beautiful of all was one named Sabbedda. A young farmhand courted her, but she would not heed him, for she was truly good. And what did the lad do? Seeing that Sabbedda would have nothing to do with him, one day he lay in wait for her outside the village. As she passed by, he set upon her, and because she resisted him, in his rage he tore out her heart and threw her into a nearby cave. And that is why the cave is called the Cave of Sabbedda.</p><p>Capaci.</p>",
+    "it": "<p>Si dice che c'erano una volta quattro ragazze, una più bella dell'altra; ma la più bella era una che si chiamava Sabbedda. Un ragazzo zappatore la corteggiava, ma lei non gli dava retta, perché era davvero buona. Il ragazzo che fa? Vedendo che Sabbedda non ne voleva sapere niente, un giorno la aspettò fuori dal paese. Come lei passò, lui le fu addosso e, siccome lei gli fece resistenza, lui per la rabbia le strappò il cuore e la buttò in una grotta vicina. E per questo la grotta si chiama la Grotta di Sabbedda.</p><p>Capaci.</p>",
+    "fr": "<p>On raconte qu'il y avait autrefois quatre jeunes filles, toutes plus belles les unes que les autres ; mais la plus belle de toutes s'appelait Sabbedda. Un jeune laboureur la courtisait, mais elle ne lui prêtait aucune attention, car elle était vraiment bonne. Que fait le garçon ? Voyant que Sabbedda ne voulait rien savoir, un jour il l'attendit à la sortie du village. Au moment où elle passait, il se jeta sur elle et, comme elle lui résistait, il lui arracha le cœur de rage et la jeta dans une grotte voisine. C'est pour cela que la grotte s'appelle la Grotte de Sabbedda.</p><p>Capaci.</p>",
+    "de": "<p>Es heißt, es waren einmal vier Mädchen, eines schöner als das andere; doch das schönste von allen war eine, die Sabbedda hieß. Ein junger Knecht machte ihr den Hof, aber sie wollte nichts von ihm wissen, denn sie war ein herzensgutes Mädchen. Was aber tat der Bursche? Als er sah, dass Sabbedda sich ihm nicht fügen wollte, lauerte er ihr eines Tages vor dem Dorf auf. Kaum kam sie vorbei, stürzte er sich auf sie, und weil sie sich wehrte, riss er ihr vor Wut das Herz aus der Brust und warf sie in eine nahe gelegene Höhle. Und deshalb nennt man diese Höhle heute die Grotte der Sabbedda.</p><p>Capaci.</p>",
+    "es": "<p>Se cuenta que había una vez cuatro muchachas, cada cual más bella que la otra; pero la más hermosa era una que se llamaba Sabbedda. Un joven labrador la cortejaba, pero ella no le hacía caso, pues era realmente buena. ¿Qué hace el muchacho? Al ver que Sabbedda no quería saber nada de él, un día la esperó a las afueras del pueblo. En cuanto ella pasó, se le echó encima y, como ella le opuso resistencia, él, lleno de rabia, le arrancó el corazón y la arrojó a una gruta cercana. Y por eso la gruta se llama la Gruta de Sabbedda.</p><p>Capaci.</p>",
+    "pt": "<p>Diz-se que havia uma vez quatro raparigas, cada uma mais bela do que a outra; mas a mais bela de todas chamava-se Sabbedda. Um rapaz, que era cavador, cortejava-a, mas ela não lhe dava ouvidos, pois era verdadeiramente boa. O rapaz, que faz ele? Vendo que Sabbedda não queria saber de nada, um dia esperou por ela fora da aldeia. Quando ela passou, ele lançou-se-lhe em cima e, como ela lhe fez resistência, ele, de raiva, arrancou-lhe o coração e atirou-a para uma gruta ali perto. E é por isso que a gruta se chama a Gruta de Sabbedda.</p><p>Capaci.</p>"
+  },
+  "annotations": {
+    "it": "<h3>Note</h3>\n<p>159. Ma essa non gli dava retta.</p>\n<p>160. Egli per la rabbia le trafisse il cuore, e la sepellì in una grotta vicina.</p>\n<p>161. Raccontatami da Angela Smiraglia. Altre grotte sono in vicinanza di Capaci, come la Grutta di la pagghia, che è, dicono, grande quanto un bosco, e se ne servono come magazzino di paglia; la Grutta di la za Minica, avente questo nome da una povera donna stata scannata dai Saraceni.</p>"
+  },
+  "stats": {
+    "scn": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 98
+    },
+    "en": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 107
+    },
+    "it": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 96
+    },
+    "fr": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 103
+    },
+    "de": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 110
+    },
+    "es": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 104
+    },
+    "pt": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 100
+    }
+  },
+  "meta": {
+    "vol": 4,
+    "idref": "Section0006.xhtml",
+    "annotation_paragraphs": 0,
+    "footnote_count": 3,
+    "roman": "CCXXI"
+  }
+}

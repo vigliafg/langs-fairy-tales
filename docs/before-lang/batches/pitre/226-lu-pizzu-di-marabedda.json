@@ -1,0 +1,90 @@
+{
+  "status": "translated-v1",
+  "book": "pitre",
+  "order": 226,
+  "slug": "226-lu-pizzu-di-marabedda",
+  "source_language": "scn",
+  "source": {
+    "scn": "Giuseppe Pitrè, Fiabe, novelle e racconti popolari siciliani (1875), Liber Liber / Progetto Manuzio",
+    "it": "Traduzione italiana corrente dal siciliano"
+  },
+  "titles": {
+    "scn": "Lu pizzu di Marabedda",
+    "en": "The Peak of Marabedda",
+    "it": "Il Pizzo di Marabedda",
+    "fr": "Le Pic de Marabedda",
+    "de": "Die Marabedda-Spitze",
+    "es": "El Pico de Marabedda",
+    "pt": "O Pico de Marabedda"
+  },
+  "contents": {
+    "scn": "<p>Cc'eranu du' frati chi jianu a fari ddisa; si chiamavanu tuttidui Marabeddi. Mittènnusi a sciarriarisi 'n capu sta muntagna, un frati curpisci all'àutru frati e lu sdirrubba di lu pizzu appinninu. Chiddu si prisuìju; la Giustizia dipo' lu pigghiau e cci feci la cunnanna chi miritava. Di ddocu nni vinni ca ssa muntagna si chiama lu Pizzu di Marabedda.</p>\n<p>Borgetto.</p>",
+    "en": "<p>There were two brothers who went to gather wood; both were named Marabeddi. As they fell to quarrelling at the top of this mountain, one brother struck the other and sent him tumbling down the sheer cliff. The one who had struck him was seized with fear; Justice later caught up with him and dealt him the punishment he deserved. Ever since, that mountain has been called the Peak of Marabedda.</p><p>Borgetto.</p>",
+    "it": "<p>C'erano due fratelli che andavano a fare legna; si chiamavano entrambi Marabeddi. Mettendosi a litigare in cima a questa montagna, un fratello colpisce l'altro e lo fa precipitare giù dal picco scosceso. Quello si spaventò; la Giustizia dopo lo prese e gli inflisse la condanna che meritava. Da allora quella montagna si chiama il Pizzo di Marabedda.</p><p>Borgetto.</p>",
+    "fr": "<p>Il y avait deux frères qui allaient chercher du bois ; ils s'appelaient tous deux Marabeddi. En se disputant au sommet de cette montagne, l'un des frères frappa l'autre et le fit tomber du pic escarpé. Le coupable prit peur ; la Justice finit par le rattraper et lui infligea la peine qu'il méritait. Depuis ce jour, cette montagne s'appelle le Pic de Marabedda.</p><p>Borgetto.</p>",
+    "de": "<p>Es waren einmal zwei Brüder, die gingen in den Wald, um Holz zu holen; sie hießen beide Marabeddi. Als sie oben auf diesem Berg in Streit gerieten, schlug der eine Bruder den anderen und stieß ihn den steilen Abhang hinunter. Da erschrak er sehr; die Gerechtigkeit aber holte ihn ein und verhängte über ihn die Strafe, die er verdient hatte. Seit jener Zeit heißt dieser Berg die Marabedda-Spitze.</p><p>Borgetto.</p>",
+    "es": "<p>Había dos hermanos que iban a buscar leña; ambos se llamaban Marabeddi. Poniéndose a pelear en la cima de aquella montaña, un hermano golpeó al otro y lo hizo despeñarse por el pico escarpado. El otro se asustó; la Justicia lo prendió después y le impuso la condena que merecía. Desde entonces, aquella montaña se llama el Pico de Marabedda.</p><p>Borgetto.</p>",
+    "pt": "<p>Havia dois irmãos que iam buscar lenha; chamavam-se ambos Marabeddi. Ao discutirem no cimo desta montanha, um irmão empurrou o outro e fê-lo cair pelo pico escarpado abaixo. O outro ficou aterrado; a Justiça acabou por o apanhar e infligiu-lhe a pena que merecia. Desde então, aquela montanha chama-se o Pico de Marabedda.</p><p>Borgetto.</p>"
+  },
+  "annotations": {
+    "it": "<h3>VARIANTI E RISCONTRI</h3>\n<p>In S. Giuseppe Jato sotto questo stesso titolo mi è stato raccontato che Marabedda (negli atti pubblici antichi detta Maria Bella ) era una donna bellissima, la quale saliva la montagna a cavallo per andare al suo castello.</p>\n<p>È probabile che tanto questa quanto la tradizione del testo sieno trasformazioni di cosa che riguardi l'antico castello di Marabut.</p>\n<h3>Note</h3>\n<p>173. Fari ddisa, raccogliere ampelodesmo.</p>\n<p>174. Quello si fuggì, cioè si rese latitante.</p>\n<p>175. Raccontatami da Vincenzo Rappa.</p>"
+  },
+  "stats": {
+    "scn": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 60
+    },
+    "en": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 72
+    },
+    "it": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 58
+    },
+    "fr": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 63
+    },
+    "de": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 69
+    },
+    "es": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 61
+    },
+    "pt": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 54
+    }
+  },
+  "meta": {
+    "vol": 4,
+    "idref": "Section0006.xhtml",
+    "annotation_paragraphs": 2,
+    "footnote_count": 3,
+    "roman": "CCXXVI"
+  }
+}

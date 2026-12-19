@@ -1,0 +1,90 @@
+{
+  "status": "translated-v1",
+  "book": "pitre",
+  "order": 239,
+  "slug": "239-la-stramula-di-lu-corvu",
+  "source_language": "scn",
+  "source": {
+    "scn": "Giuseppe Pitrè, Fiabe, novelle e racconti popolari siciliani (1875), Liber Liber / Progetto Manuzio",
+    "it": "Traduzione italiana corrente dal siciliano"
+  },
+  "titles": {
+    "scn": "La stràmula di lu corvu",
+    "en": "The Crow's Puddle",
+    "it": "La pozzanghera del corvo",
+    "fr": "La flaque du corbeau",
+    "de": "Die Rabenpfütze",
+    "es": "El charco del cuervo",
+    "pt": "A poça do corvo"
+  },
+  "contents": {
+    "scn": "<p>Sta stràmula è 'na piccula brivaturedda, unni cci vannu a vìvirì li corvi, e tutti sorti d'aceddi, pirchì quannu chiuovi si cci arricogghi l'acqua. Sutta di sta stràmula cc'è 'na grutta, ca cc'è vurdicatu un santu ciacerdutu. Dici ca l'ammazzaru a tiempi antichi li Saracini; pirchì iddi ammazzavanu a cu' era era, senza piatà.</p>\n<p>Capaci.</p>",
+    "en": "<p>This puddle is a small hollow where crows and birds of every kind go to drink, for when it rains, the water gathers there. Beneath this puddle lies a cave, where a holy priest is buried. They say that in ancient times the Saracens killed him, for they would strike down anyone they came across, without mercy.</p><p>Capaci.</p>",
+    "it": "<p>Questa pozzanghera è una piccola conca, dove vanno a bere i corvi e uccelli di ogni sorta, perché quando piove vi si raccoglie l'acqua. Sotto questa pozzanghera c'è una grotta, dove è sepolto un santo sacerdote. Dicono che lo uccisero in tempi antichi i Saraceni; perché essi uccidevano chiunque capitasse, senza pietà.</p><p>Capaci.</p>",
+    "fr": "<p>Cette flaque est une petite cuvette où viennent boire les corbeaux et les oiseaux de toute sorte, car, quand il pleut, l'eau s'y rassemble. Sous cette flaque se trouve une grotte où est enterré un saint prêtre. On raconte que les Sarrasins le tuèrent aux temps anciens, car ils massacraient sans pitié quiconque passait par là.</p><p>Capaci.</p>",
+    "de": "<p>Diese Pfütze ist eine kleine Mulde, in der die Raben und Vögel aller Art ihren Durst stillen, denn wenn es regnet, sammelt sich dort das Wasser. Unter dieser Pfütze liegt eine Grotte, in der ein heiliger Priester begraben ist. Man erzählt sich, dass ihn in alten Zeiten die Sarazenen erschlugen; denn sie töteten jeden, der ihnen in die Hände fiel, ohne jedes Erbarmen.</p><p>Capaci.</p>",
+    "es": "<p>Este charco es una pequeña hondonada, adonde van a beber los cuervos y pájaros de toda clase, pues cuando llueve se recoge allí el agua. Debajo de este charco hay una gruta, donde está sepultado un santo sacerdote. Dicen que lo mataron en tiempos antiguos los sarracenos; porque ellos mataban a cualquiera que se les cruzara, sin piedad.</p><p>Capaci.</p>",
+    "pt": "<p>Esta poça é uma pequena bacia, onde vão beber os corvos e aves de toda a espécie, pois quando chove a água ali se acumula. Debaixo desta poça há uma gruta, onde está sepultado um santo sacerdote. Dizem que o mataram em tempos antigos os Sarracenos; porque eles matavam quem quer que aparecesse, sem piedade.</p><p>Capaci.</p>"
+  },
+  "annotations": {
+    "it": "<h3>Note</h3>\n<p>243. Brivaturedda, dim. di brivatura, abbeveratoio.</p>\n<p>244. E vi è sepellito un santo sacerdote.</p>\n<p>245. Raccontata da Angela Smiraglia.</p>"
+  },
+  "stats": {
+    "scn": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 55
+    },
+    "en": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 58
+    },
+    "it": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 53
+    },
+    "fr": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 57
+    },
+    "de": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 64
+    },
+    "es": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 59
+    },
+    "pt": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 56
+    }
+  },
+  "meta": {
+    "vol": 4,
+    "idref": "Section0006.xhtml",
+    "annotation_paragraphs": 0,
+    "footnote_count": 3,
+    "roman": "CCXXXIX"
+  }
+}

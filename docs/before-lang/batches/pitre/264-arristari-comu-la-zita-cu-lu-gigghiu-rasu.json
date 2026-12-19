@@ -1,0 +1,90 @@
+{
+  "status": "translated-v1",
+  "book": "pitre",
+  "order": 264,
+  "slug": "264-arristari-comu-la-zita-cu-lu-gigghiu-rasu",
+  "source_language": "scn",
+  "source": {
+    "scn": "Giuseppe Pitrè, Fiabe, novelle e racconti popolari siciliani (1875), Liber Liber / Progetto Manuzio",
+    "it": "Traduzione italiana corrente dal siciliano"
+  },
+  "titles": {
+    "scn": "Arristari comu la zita cu lu gigghiu rasu",
+    "en": "Left Like the Betrothed with the Shaved Lily",
+    "it": "Restare come la fidanzata col giglio raso",
+    "fr": "Rester comme la fiancée au lis rasé",
+    "de": "Dastehen wie die Braut mit der geschorenen Lilie",
+    "es": "Quedar como la novia con el lirio rasurado",
+    "pt": "Ficar como a noiva com o lírio rapado"
+  },
+  "contents": {
+    "scn": "<p>Si dici 'ccusì pirchì anticamenti dici ca 'nna picciotta comu si facía zita s'avía a ràdiri lu gìgghiu, e chistu era signu ca la picciotta era pigghiata, e nuddu cci putía aviri pritinzioni supra d'idda.</p>\n<p>Ora fingemu lu casu ca lu matrimoniu si lassava, la zita comu arristava? arristava cu lu gigghiu rasu, e cu' 'un lu vulía sapiri 'un lu sapía ca 'unn era cchiú zita; e chista 'unn avía cchiù facci di cumpariri.</p>\n<p>Di tannu 'n poi quannu unu arresta 'nta 'na cosa cu li manu 'mmanu e scurnatu, si dici ca arristau comu la zita cu lu gigghiu rasu.</p>\n<p>Salaparuta.</p>",
+    "en": "<p>This is said because, in olden times, it is told that when a girl became betrothed, she had to shave her lily, and this was a sign that the girl was spoken for and no one could lay claim to her.</p><p>Now, imagine the case where the marriage fell through: how was the betrothed left? She was left with the shaved lily, and those who did not care to know remained unaware that she was no longer betrothed; and she no longer had the face to appear in public.</p><p>From then on, when someone is left in a situation empty-handed and disgraced, it is said that they have been left like the betrothed with the shaved lily.</p><p>Salaparuta.</p>",
+    "it": "<p>Si dice così perché anticamente si narra che una ragazza, quando si fidanzava, doveva radersi il giglio, e questo era segno che la ragazza era impegnata e nessuno poteva avere pretese su di lei.</p><p>Ora, immaginiamo il caso in cui il matrimonio saltasse: la fidanzata come restava? Restava col giglio raso, e chi non voleva saperlo non sapeva che non era più fidanzata; e questa non aveva più faccia di comparire in pubblico.</p><p>Da allora in poi, quando uno resta in una situazione con le mani in mano e scornato, si dice che è rimasto come la fidanzata col giglio raso.</p><p>Salaparuta.</p>",
+    "fr": "<p>On dit cela parce qu'autrefois, raconte-t-on, une jeune fille, lorsqu'elle se fiançait, devait se raser le lis, et c'était le signe que la jeune fille était promise et que personne ne pouvait plus prétendre à elle.</p><p>Or, imaginons le cas où le mariage tombait à l'eau : la fiancée, comment restait-elle ? Elle restait avec le lis rasé, et ceux qui ne voulaient rien savoir ignoraient qu'elle n'était plus fiancée ; elle n'osait alors plus se montrer en public.</p><p>Depuis lors, quand quelqu'un se retrouve dans une situation les mains vides et penaud, on dit qu'il est resté comme la fiancée au lis rasé.</p><p>Salaparuta.</p>",
+    "de": "<p>So sagt man, weil man sich erzählt, dass ein Mädchen in alten Zeiten, wenn es sich verlobte, sich die Lilie scheren musste; das war das Zeichen, dass das Mädchen vergeben war und niemand Ansprüche auf sie erheben durfte.</p><p>Nun stellen wir uns den Fall vor, dass die Hochzeit platzte: Wie blieb die Braut dann zurück? Sie blieb mit der geschorenen Lilie zurück, und wer es nicht wissen wollte, wusste nicht, dass sie nicht mehr verlobt war; und sie konnte sich vor Scham nicht mehr in der Öffentlichkeit blicken lassen.</p><p>Seitdem sagt man, wenn einer in einer Lage mit leeren Händen und beschämt dasteht, er sei dagestanden wie die Braut mit der geschorenen Lilie.</p><p>Salaparuta.</p>",
+    "es": "<p>Se dice así porque antiguamente se cuenta que una muchacha, cuando se comprometía, debía rasurarse el lirio, y esto era señal de que la muchacha estaba comprometida y nadie podía tener pretensiones sobre ella.</p><p>Ahora, imaginemos el caso en que la boda se viniera abajo: ¿cómo quedaba la novia? Quedaba con el lirio rasurado, y quien no quería saberlo no sabía que ya no estaba comprometida; y esta ya no tenía cara para presentarse en público.</p><p>Desde entonces, cuando uno queda en una situación con las manos vacías y burlado, se dice que ha quedado como la novia con el lirio rasurado.</p><p>Salaparuta.</p>",
+    "pt": "<p>Diz-se assim porque antigamente conta-se que uma rapariga, quando ficava noiva, tinha de rapar o lírio, e isto era sinal de que a rapariga estava comprometida e ninguém podia ter pretensões sobre ela.</p><p>Ora, imaginemos o caso em que o casamento fosse por água abaixo: a noiva como ficava? Ficava com o lírio rapado, e quem não soubesse não sabia que ela já não era noiva; e esta já não tinha cara para aparecer em público.</p><p>Desde então, quando alguém fica numa situação de mãos a abanar e desfeiteado, diz-se que ficou como a noiva com o lírio rapado.</p><p>Salaparuta.</p>"
+  },
+  "annotations": {
+    "it": "<h3>VARIANTI E RISCONTRI</h3>\n<p>Questa stessa tradizione trovasi riassunta in una nota del vol. I.</p>\n<h3>Note</h3>\n<p>331. Lo raccolsi da un uomo di Salaparuta.</p>"
+  },
+  "stats": {
+    "scn": {
+      "paragraphs": 4,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 103
+    },
+    "en": {
+      "paragraphs": 4,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 118
+    },
+    "it": {
+      "paragraphs": 4,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 102
+    },
+    "fr": {
+      "paragraphs": 4,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 102
+    },
+    "de": {
+      "paragraphs": 4,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 114
+    },
+    "es": {
+      "paragraphs": 4,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 103
+    },
+    "pt": {
+      "paragraphs": 4,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 100
+    }
+  },
+  "meta": {
+    "vol": 4,
+    "idref": "Section0007.xhtml",
+    "annotation_paragraphs": 1,
+    "footnote_count": 1,
+    "roman": "CCLXIV"
+  }
+}

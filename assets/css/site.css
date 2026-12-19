@@ -62,7 +62,7 @@ html[data-theme="notte"] {
 [data-book="yellow"] { --book-accent: var(--book-yellow); }
 [data-book="pink"], [data-book="perrault"] { --book-accent: var(--book-pink); }
 [data-book="grey"], [data-book="truestory"] { --book-accent: var(--book-grey); }
-[data-book="violet"], [data-book="laughingprince"], [data-book="rumanian"] { --book-accent: var(--book-violet); }
+[data-book="violet"], [data-book="laughingprince"], [data-book="rumanian"], [data-book="pitre"] { --book-accent: var(--book-violet); }
 [data-book="crimson"], [data-book="redtruestory"], [data-book="heroes"], [data-book="turkish44"], [data-book="japanesefairy"] { --book-accent: var(--book-crimson); }
 [data-book="brown"], [data-book="redanimal"], [data-book="filipino"], [data-book="australian"] { --book-accent: var(--book-brown); }
 [data-book="orange"], [data-book="whereanimalstalk"], [data-book="chinesewonder"], [data-book="westafricanfolktales"] { --book-accent: var(--book-orange); }
@@ -1023,3 +1023,28 @@ small, figcaption, th, nav, label, .btn, .tag, .label-face {
 .archive-more { margin-top: var(--space-lg); display: flex; justify-content: center; }
 #view h1:focus { outline: none; }
 .sidebar:focus { outline: none; }
+
+
+/* Before Lang · Pitrè original text toggle and curator annotations */
+.original-toggle[aria-pressed="true"] {
+  background: var(--book-tint, var(--color-paper-2));
+  border-color: var(--book-rule, var(--color-ink));
+  color: var(--color-ink);
+}
+.story-annotations { margin-top: var(--space-lg); }
+.curator-notes {
+  border-top: var(--rule-heavy) solid var(--book-rule, var(--color-ink));
+  background: var(--color-paper-2);
+  padding: var(--space-md);
+}
+.curator-notes summary {
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--book-ink, var(--color-accent));
+  font-size: var(--text-md);
+}
+.curator-notes summary:hover { text-decoration: underline; }
+.curator-notes .notes-body { margin-top: var(--space-md); font-size: 0.92em; color: var(--color-ink-2); }
+.curator-notes .notes-body h3 { font-size: var(--text-lg); margin: var(--space-md) 0 var(--space-2xs); }
+.curator-notes .notes-body p { margin-bottom: var(--space-xs); }

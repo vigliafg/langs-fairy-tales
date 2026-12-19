@@ -1,0 +1,90 @@
+{
+  "status": "translated-v1",
+  "book": "pitre",
+  "order": 244,
+  "slug": "244-oni",
+  "source_language": "scn",
+  "source": {
+    "scn": "Giuseppe Pitrè, Fiabe, novelle e racconti popolari siciliani (1875), Liber Liber / Progetto Manuzio",
+    "it": "Traduzione italiana corrente dal siciliano"
+  },
+  "titles": {
+    "scn": "χöni",
+    "en": "Coni",
+    "it": "Coni",
+    "fr": "Coni",
+    "de": "Coni",
+    "es": "Coni",
+    "pt": "Coni"
+  },
+  "contents": {
+    "scn": "<p>Questa valle è tra le montagne La Cumeta e Malanuci vicino la Piana de' Greci. È una voragine profondissima destinata ad inghiottire certi disgraziati. Nella notte vi sono fantasmi, spettri, mal'ombre e spiriti che fanno la ridda; ecco perchè le madri proibiscono a' figli di passarvi anche di giorno. I colombi selvatici vi fanno i loro nidi, e i cacciatori con grave pericolo della vita vi si calano legati pel tronco. Questi cacciatori per lo più son coloro che nacquero nei giorni di venerdì e di San Paolo, che son giorni ne' quali si nasce forti, robusti e invulnerabili.</p>\n<p>Piana de' Greci.</p>",
+    "en": "<p>This valley lies between the mountains of La Cumeta and Malanuci, near Piana degli Albanesi. It is a deep, gaping chasm destined to swallow up the unfortunate. At night, ghosts, spectres, evil shades, and spirits gather there to dance in a ring; that is why mothers forbid their children from passing by, even in the light of day. Wild pigeons build their nests within, and hunters, at the grave peril of their lives, lower themselves down by ropes tied about their waists. These hunters are, for the most part, men born on a Friday or on the feast of Saint Paul, for those are days that grant a man strength, hardiness, and invulnerability.</p><p>Piana degli Albanesi.</p>",
+    "it": "<p>Questa valle si trova tra le montagne La Cumeta e Malanuci, vicino alla Piana degli Albanesi. È una voragine profondissima destinata a inghiottire certi disgraziati. Nella notte vi sono fantasmi, spettri, mal'ombre e spiriti che fanno la ridda; ecco perché le madri proibiscono ai figli di passarvi anche di giorno. I colombi selvatici vi fanno i loro nidi e i cacciatori, con grave pericolo della vita, vi si calano legati per il tronco. Questi cacciatori per lo più sono coloro che nacquero nei giorni di venerdì e di San Paolo, che sono giorni nei quali si nasce forti, robusti e invulnerabili.</p><p>Piana degli Albanesi.</p>",
+    "fr": "<p>Cette vallée se trouve entre les montagnes La Cumeta et Malanuci, près de Piana degli Albanesi. C'est un gouffre très profond destiné à engloutir certains malheureux. La nuit, il y a des fantômes, des spectres, des mauvaises ombres et des esprits qui y mènent grand tapage ; voilà pourquoi les mères interdisent à leurs enfants d'y passer, même de jour. Les pigeons sauvages y font leurs nids et les chasseurs, au péril de leur vie, s'y descendent attachés par le tronc. Ces chasseurs sont pour la plupart ceux qui sont nés un vendredi ou le jour de la Saint-Paul, car ce sont des jours où l'on naît fort, robuste et invulnérable.</p><p>Piana degli Albanesi.</p>",
+    "de": "<p>Dieses Tal liegt zwischen den Bergen La Cumeta und Malanuci, nahe der Piana degli Albanesi. Es ist ein abgrundtiefer Schlund, dazu bestimmt, so manchen Unglücklichen zu verschlingen. In der Nacht treiben dort Gespenster, Spukgestalten, böse Schatten und Geister ihren Reigen; darum verbieten die Mütter ihren Kindern, selbst am Tage dort hindurchzugehen. Die wilden Tauben bauen dort ihre Nester, und die Jäger lassen sich, unter Lebensgefahr, am Rumpf festgebunden hinab. Diese Jäger sind meist jene, die an einem Freitag oder am Tag des heiligen Paulus geboren wurden, denn an solchen Tagen kommt man stark, kräftig und unverwundbar zur Welt.</p><p>Piana degli Albanesi.</p>",
+    "es": "<p>Este valle se encuentra entre las montañas La Cumeta y Malanuci, cerca de la Piana degli Albanesi. Es una sima profundísima destinada a engullir a ciertos desgraciados. Por la noche hay fantasmas, espectros, malas sombras y espíritus que arman el aquelarre; por eso las madres prohíben a sus hijos pasar por allí ni siquiera de día. Las palomas silvestres hacen allí sus nidos y los cazadores, con grave peligro de su vida, descienden atados por el tronco. Estos cazadores son, en su mayoría, los que nacieron en viernes o en el día de San Pablo, pues son días en los que se nace fuerte, robusto e invulnerable.</p><p>Piana degli Albanesi.</p>",
+    "pt": "<p>Este vale situa-se entre as montanhas La Cumeta e Malanuci, perto da Piana degli Albanesi. É uma voragem profundíssima destinada a engolir certos desgraçados. De noite, há fantasmas, espectros, más sombras e espíritos que fazem a roda; eis por que as mães proíbem os filhos de lá passar, mesmo de dia. Os pombos bravos fazem ali os seus ninhos e os caçadores, com grave perigo de vida, descem lá atados pelo tronco. Estes caçadores são, na sua maioria, aqueles que nasceram nas sextas-feiras e no dia de São Paulo, que são dias em que se nasce forte, robusto e invulnerável.</p><p>Piana degli Albanesi.</p>"
+  },
+  "annotations": {
+    "it": ""
+  },
+  "stats": {
+    "scn": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 102
+    },
+    "en": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 116
+    },
+    "it": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 104
+    },
+    "fr": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 113
+    },
+    "de": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 101
+    },
+    "es": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 110
+    },
+    "pt": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 103
+    }
+  },
+  "meta": {
+    "vol": 4,
+    "idref": "Section0006.xhtml",
+    "annotation_paragraphs": 0,
+    "footnote_count": 0,
+    "roman": "CCXLIV"
+  }
+}

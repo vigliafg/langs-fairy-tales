@@ -1,0 +1,90 @@
+{
+  "status": "translated-v1",
+  "book": "pitre",
+  "order": 212,
+  "slug": "212-lu-scogghiu-di-lu-malu-cunsigghiu",
+  "source_language": "scn",
+  "source": {
+    "scn": "Giuseppe Pitrè, Fiabe, novelle e racconti popolari siciliani (1875), Liber Liber / Progetto Manuzio",
+    "it": "Traduzione italiana corrente dal siciliano"
+  },
+  "titles": {
+    "scn": "Lu Scogghiu di lu malu cunsigghiu",
+    "en": "The Rock of Ill Counsel",
+    "it": "Lo Scoglio del mal consiglio",
+    "fr": "L'Écueil du mauvais conseil",
+    "de": "Der Felsen des bösen Rates",
+    "es": "El Peñón del mal consejo",
+    "pt": "O Rochedo do Mau Conselho"
+  },
+  "contents": {
+    "scn": "<p>Signuri, 'nca dici ca nni ssu scogghiu vinía Pròcita a fari cunsigghiu cu li so' baruna pi fari lu Vèspiru Sicilianu: cci javanu a natuni, e nuddu ddà li sintía, e parravanu a sò commudu: comu di fattu lu Vèspiru cci arriniscíu, e a li Francisi l'ammazzaru a tutti. E pi chissu, dici, ca si cunsigghiavanu comu ammazzari a li Francisi, si chiama lu Scogghiu di lu malu cunsigghiu.</p>\n<p>Trapani.</p>",
+    "en": "<p>Gentlemen, it is said that Procida used to come to this rock to take counsel with his barons to organize the Sicilian Vespers: they would swim out to it, for no one could hear them there and they could speak at their ease; and indeed, the Vespers succeeded, and they killed every last Frenchman. And for this reason, they say, because they took counsel there on how to kill the French, it is called the Rock of Ill Counsel.</p><p>Trapani.</p>",
+    "it": "<p>Signori, si dice che su questo scoglio venisse Procida a fare consiglio con i suoi baroni per organizzare il Vespro Siciliano: ci andavano a nuoto, nessuno lì li sentiva e parlavano a loro comodo; come di fatto il Vespro riuscì, e i Francesi li ammazzarono tutti. E per questo, si dice, dato che si consigliavano su come ammazzare i Francesi, si chiama lo Scoglio del mal consiglio.</p><p>Trapani.</p>",
+    "fr": "<p>Messieurs, on raconte que c'est sur cet écueil que Procida venait tenir conseil avec ses barons pour organiser les Vêpres siciliennes : ils s'y rendaient à la nage, personne ne pouvait les entendre et ils parlaient à leur aise ; et de fait, les Vêpres réussirent et ils tuèrent tous les Français. C'est pourquoi, dit-on, puisqu'ils y complotaient la mort des Français, on l'appelle l'Écueil du mauvais conseil.</p><p>Trapani.</p>",
+    "de": "<p>Meine Herren, es heißt, dass Procida auf diesen Felsen kam, um sich mit seinen Baronen zu beraten und die Sizilianische Vesper zu planen: Sie schwammen dorthin, wo sie niemand hören konnte, und sprachen ganz nach ihrem Belieben. Und tatsächlich gelang die Vesper, und sie erschlugen alle Franzosen. Weil sie sich dort also berieten, wie man die Franzosen umbringen könne, so sagt man, heißt er der Felsen des bösen Rates.</p><p>Trapani.</p>",
+    "es": "<p>Señores, se cuenta que a este peñón venía Procida a reunirse con sus barones para organizar las Vísperas sicilianas: iban a nado, nadie allí los oía y hablaban a sus anchas; y como, en efecto, las Vísperas salieron bien y a los franceses los mataron a todos, se dice que, por haberse aconsejado allí sobre cómo acabar con ellos, se llama el Peñón del mal consejo.</p><p>Trapani.</p>",
+    "pt": "<p>Senhores, conta-se que era neste rochedo que Procida vinha reunir-se com os seus barões para organizar as Vésperas Sicilianas: iam lá a nado, ninguém os ouvia e falavam à vontade; e como as Vésperas resultaram, de facto, e mataram os Franceses todos. E por isso, diz-se, uma vez que ali se aconselhavam sobre como matar os Franceses, que se chama o Rochedo do Mau Conselho.</p><p>Trapani.</p>"
+  },
+  "annotations": {
+    "it": "<h3>Note</h3>\n<p>98. Vi andavano a nuoto.</p>\n<p>99. Raccolto da Salomone-Marino dalla bocca d'un popolano.</p>"
+  },
+  "stats": {
+    "scn": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 70
+    },
+    "en": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 80
+    },
+    "it": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 68
+    },
+    "fr": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 67
+    },
+    "de": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 70
+    },
+    "es": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 67
+    },
+    "pt": {
+      "paragraphs": 2,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 66
+    }
+  },
+  "meta": {
+    "vol": 4,
+    "idref": "Section0006.xhtml",
+    "annotation_paragraphs": 0,
+    "footnote_count": 2,
+    "roman": "CCXII"
+  }
+}

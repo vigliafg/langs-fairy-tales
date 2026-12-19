@@ -1,0 +1,90 @@
+{
+  "status": "translated-v1",
+  "book": "pitre",
+  "order": 228,
+  "slug": "228-li-vertuli-di-la-muntagna-di-la-fera",
+  "source_language": "scn",
+  "source": {
+    "scn": "Giuseppe Pitrè, Fiabe, novelle e racconti popolari siciliani (1875), Liber Liber / Progetto Manuzio",
+    "it": "Traduzione italiana corrente dal siciliano"
+  },
+  "titles": {
+    "scn": "Li vèrtuli di la muntagna di la fera",
+    "en": "The Saddlebags of the Mountain of the Fair",
+    "it": "Le bisacce della montagna della fiera",
+    "fr": "Les besaces de la montagne de la foire",
+    "de": "Die Satteltaschen vom Berg der Messe",
+    "es": "Las alforjas de la montaña de la feria",
+    "pt": "As alforjas da montanha da feira"
+  },
+  "contents": {
+    "scn": "<p>A lu latu di l'âtra parti di la muntagna di la fera cc'è 'ncantati un paru di vèrtuli di munita d'oru, vèrtuli di Prizzi, e pi putirisi pigghiari cc'èni tri migghia di via distanti: du' migghia di chianura, e un migghiu di muntagna. Havi a purtari un biccheri d'acqua chinu, p'ansìna a ddu puntu ca si trovanu li vèrtuli senza fàrinni jittari nudda sbrizza. E allura si sbanca stu bancu di dinari.</p>\n<p>Cci pò spuntari unu a'cchianari stu biccheri d'acqua chinu senza jittàrinni 'na sbrizza?</p>\n<p>Borgetto.</p>",
+    "en": "<p>On the other side of the Mountain of the Fair, there lies an enchanted pair of saddlebags filled with gold coins—the saddlebags of Prizzi—and to reach them, one must travel three miles: two miles of flat land and one mile of mountain. You must carry a glass filled to the brim with water all the way to where the saddlebags are kept, without spilling so much as a single drop. Only then will you break the bank and claim the treasure.</p><p>Is there anyone who could manage to carry that full glass of water all the way up without spilling a drop?</p><p>Borgetto.</p>",
+    "it": "<p>Dall'altro lato della montagna della fiera ci sono incantate un paio di bisacce di monete d'oro, bisacce di Prizzi, e per poterle prendere ci sono tre miglia di strada: due miglia di pianura e un miglio di montagna. Bisogna portare un bicchiere d'acqua pieno, fino al punto in cui si trovano le bisacce, senza farne cadere nemmeno una goccia. E allora si sbanca questo banco di denaro.</p><p>Ci può riuscire qualcuno a portare su questo bicchiere d'acqua pieno senza farne cadere una goccia?</p><p>Borgetto.</p>",
+    "fr": "<p>De l'autre côté de la montagne de la foire, il y a une paire de besaces de pièces d'or ensorcelées, les besaces de Prizzi, et pour pouvoir les prendre, il y a trois milles de chemin : deux milles de plaine et un mille de montagne. Il faut porter un verre d'eau plein, jusqu'à l'endroit où se trouvent les besaces, sans en faire tomber une seule goutte. Et alors, on rafle ce trésor.</p><p>Quelqu'un peut-il réussir à porter là-haut ce verre d'eau plein sans en faire tomber une goutte ?</p><p>Borgetto.</p>",
+    "de": "<p>Auf der anderen Seite des Berges der Messe liegen verzaubert ein paar Satteltaschen voller Goldmünzen, die Taschen von Prizzi, und um sie an sich zu nehmen, muss man drei Meilen Weg zurücklegen: zwei Meilen in der Ebene und eine Meile am Berg. Man muss ein volles Glas Wasser bis zu der Stelle tragen, an der die Taschen liegen, ohne auch nur einen Tropfen zu verschütten. Und dann räumt man diesen Schatz ab.</p><p>Kann es jemand schaffen, dieses volle Glas Wasser hinaufzubringen, ohne einen Tropfen zu verschütten?</p><p>Borgetto.</p>",
+    "es": "<p>Al otro lado de la montaña de la feria hay encantadas un par de alforjas de monedas de oro, las alforjas de Prizzi, y para poder cogerlas hay tres millas de camino: dos millas de llano y una milla de montaña. Hay que llevar un vaso de agua lleno hasta el punto donde se encuentran las alforjas, sin que se derrame ni una sola gota. Y entonces se vacía ese banco de dinero.</p><p>¿Puede alguien lograr llevar ese vaso de agua lleno hasta arriba sin que se derrame ni una gota?</p><p>Borgetto.</p>",
+    "pt": "<p>Do outro lado da montanha da feira estão encantadas umas alforjas de moedas de ouro, as alforjas de Prizzi, e para as poder apanhar há três milhas de caminho: duas milhas de planície e uma milha de montanha. É preciso levar um copo de água cheio, até ao ponto onde se encontram as alforjas, sem deixar cair nem uma gota. E então ganha-se este tesouro.</p><p>Haverá alguém que consiga levar este copo de água cheio sem deixar cair uma gota?</p><p>Borgetto.</p>"
+  },
+  "annotations": {
+    "it": "<h3>VARIANTI E RISCONTRI</h3>\n<p>In altra versione di Borgetto, queste bisacce incantate stanno dentro una grotta e appese a una pertica insieme a un fucile, una giberna e altri attrezzi da caccia.</p>\n<p>La tradizione che un tesoro nascosto e incantato, il quale si può solo vincere con lo stesso mezzo del bicchiere d'acqua portato ben colmo in palma di mano per tutta la salita, corre in Palermo, e si riferisce a una grotta del Monte Pellegrino, detta Grutta di lu tisoru.</p>\n<h3>Note</h3>\n<p>183. Vèrtuli di Prizzi, sono specie di bisacce di felpa che si fanno in Prizzi.</p>\n<p>184. P'ansìna o pi 'nsina o p'affina, fino a.</p>\n<p>185. Sbrizza, goccia.</p>\n<p>186. Raccontatami da Vincenzo Rappa.</p>"
+  },
+  "stats": {
+    "scn": {
+      "paragraphs": 3,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 86
+    },
+    "en": {
+      "paragraphs": 3,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 105
+    },
+    "it": {
+      "paragraphs": 3,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 84
+    },
+    "fr": {
+      "paragraphs": 3,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 89
+    },
+    "de": {
+      "paragraphs": 3,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 87
+    },
+    "es": {
+      "paragraphs": 3,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 92
+    },
+    "pt": {
+      "paragraphs": 3,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 81
+    }
+  },
+  "meta": {
+    "vol": 4,
+    "idref": "Section0006.xhtml",
+    "annotation_paragraphs": 2,
+    "footnote_count": 4,
+    "roman": "CCXXVIII"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "status": "translated-v1",
+  "book": "pitre",
+  "order": 187,
+  "slug": "187-la-mugghieri-babba",
+  "source_language": "scn",
+  "source": {
+    "scn": "Giuseppe Pitrè, Fiabe, novelle e racconti popolari siciliani (1875), Liber Liber / Progetto Manuzio",
+    "it": "Traduzione italiana corrente dal siciliano"
+  },
+  "titles": {
+    "scn": "La mugghieri babba",
+    "en": "The Foolish Wife",
+    "it": "La moglie sciocca",
+    "fr": "La femme sotte",
+    "de": "Die törichte Frau",
+    "es": "La esposa tonta",
+    "pt": "A mulher tola"
+  },
+  "contents": {
+    "scn": "<p>Cera 'na vota un maritu e 'na mugghieri. La mugghieri avía la fadetta sfardata, e nun facía àutru chi accunnuliari. Lu maritu vidiennu chissu, pinsau di giustu di purtaricci na fadetta nova. La mugghieri allura misi a pizziari lu drappu novu, e misi a ripizzari la fadetta vecchia, quantu cchiù megghiu la putía 'ntaccuniari. S'arricugghíu lu maritu, e idda tutta priata curríu a scuntrallu purtànnuci la fadetta 'ntaccuniata, dicennu: – «Viditi 'nsocchi haju fattu?» E vulía fattu lu preu. Quannu lu maritu vitti ca sminnau la fadetta nova pi la vecchia, ci detti tanti lignati ca la lassau cchiù morta ca viva!</p>\n<p>Favula ditta, favula scritta,</p>\n<p>Diciti la vostra, ca la mia è ditta.</p>\n<p>Polizzi-Generosa.</p>",
+    "en": "<p>Once upon a time there lived a husband and his wife. The wife had a skirt so worn that she did nothing but patch it. Seeing this, the husband thought it best to bring her a new one. The wife then set to cutting up the new cloth and used it to patch the old skirt, mending it as best she could. When the husband returned, she ran to meet him, all pleased with herself, and showed him the patched skirt, saying: – \"See what I have done?\" She expected to be praised. But when the husband saw that she had ruined the new skirt for the sake of the old one, he gave her such a beating that he left her more dead than alive!</p><p>Tale told, tale written,</p><p>Say your own, for mine is told.</p><p>Polizzi-Generosa.</p>",
+    "it": "<p>C'era una volta un marito e una moglie. La moglie aveva la gonna logora e non faceva altro che rattopparla. Il marito, vedendo questo, pensò bene di portarle una gonna nuova. La moglie allora si mise a tagliare il drappo nuovo e si mise a rattoppare la gonna vecchia, quanto meglio poteva rammendarla. Tornò il marito e lei, tutta contenta, corse a incontrarlo mostrandogli la gonna rattoppata, dicendo: – «Vedete che cosa ho fatto?» E voleva essere lodata. Quando il marito vide che aveva rovinato la gonna nuova per quella vecchia, le diede tante legnate che la lasciò più morta che viva!</p><p>Fiaba detta, fiaba scritta,</p><p>Dite la vostra, che la mia è detta.</p><p>Polizzi-Generosa.</p>",
+    "fr": "<p>Il était une fois un mari et sa femme. La femme avait la jupe usée et ne faisait rien d'autre que la rapiécer. Le mari, voyant cela, jugea bon de lui apporter une jupe neuve. La femme alors se mit à couper l'étoffe neuve et se mit à rapiécer la vieille jupe, du mieux qu'elle pouvait la raccommoder. Le mari revint et elle, toute contente, courut à sa rencontre en lui montrant la jupe rapiécée, en disant : – « Voyez ce que j'ai fait ? » Et elle voulait être félicitée. Quand le mari vit qu'elle avait gâché la jupe neuve pour la vieille, il lui donna tant de coups qu'il la laissa plus morte que vive !</p><p>Conte dit, conte écrit,</p><p>Dites la vôtre, que la mienne est dite.</p><p>Polizzi-Generosa.</p>",
+    "de": "<p>Es war einmal ein Mann und seine Frau. Die Frau hatte einen abgetragenen Rock und tat nichts anderes, als ihn immer wieder zu flicken. Der Mann sah das und dachte sich, er wolle ihr einen neuen Rock bringen. Die Frau aber machte sich daran, den neuen Stoff zu zerschneiden, und flickte damit den alten Rock, so gut sie ihn eben ausbessern konnte. Der Mann kam zurück, und sie lief ganz vergnügt zu ihm, um ihm den geflickten Rock zu zeigen, und sagte: – „Seht nur, was ich gemacht habe!“ Und sie wollte dafür gelobt werden. Als der Mann sah, dass sie den neuen Rock für den alten verdorben hatte, gab er ihr so viele Prügel, dass er sie mehr tot als lebendig zurückließ!</p><p>Märchen erzählt, Märchen geschrieben,</p><p>Sagt nun das Eure, denn meins ist geschrieben.</p><p>Polizzi-Generosa.</p>",
+    "es": "<p>Había una vez un marido y una mujer. La mujer tenía la falda gastada y no hacía más que ponerle remiendos. El marido, al verlo, pensó que sería bueno llevarle una falda nueva. La mujer entonces se puso a cortar la tela nueva y se puso a remendar la falda vieja, lo mejor que pudo. Volvió el marido y ella, muy contenta, corrió a su encuentro mostrándole la falda remendada, diciendo: – «¿Veis lo que he hecho?». Y esperaba que la alabara. Cuando el marido vio que había estropeado la falda nueva por la vieja, le dio tal paliza que la dejó más muerta que viva.</p><p>Cuento dicho, cuento escrito,</p><p>decid el vuestro, que el mío ya está dicho.</p><p>Polizzi-Generosa.</p>",
+    "pt": "<p>Era uma vez um marido e uma mulher. A mulher tinha a saia gasta e não fazia outra coisa senão remendá-la. O marido, vendo isto, lembrou-se de lhe trazer uma saia nova. A mulher então pôs-se a cortar o pano novo e pôs-se a remendar a saia velha, o melhor que podia. Voltou o marido e ela, toda contente, correu ao seu encontro mostrando-lhe a saia remendada, dizendo: – «Vejam o que eu fiz?» E queria ser elogiada. Quando o marido viu que ela tinha estragado a saia nova por causa da velha, deu-lhe tanta pancada que a deixou mais morta do que viva!</p><p>Conto dito, conto escrito,</p><p>Dizei a vossa, que a minha está dita.</p><p>Polizzi-Generosa.</p>"
+  },
+  "annotations": {
+    "it": "<h3>Note</h3>\n<p>667. La sottana stracciata.</p>\n<p>668. Accunnuliari, o 'ncunnuliari, rappezzare.</p>\n<p>669. La moglie allora si pose a tagliare in pezzi il drappo nuovo.</p>\n<p>670. 'Ntaccuniari, rattoppare.</p>\n<p>671. Raccolta dal Sig. Gialongo.</p>"
+  },
+  "stats": {
+    "scn": {
+      "paragraphs": 4,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 114
+    },
+    "en": {
+      "paragraphs": 4,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 137
+    },
+    "it": {
+      "paragraphs": 4,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 114
+    },
+    "fr": {
+      "paragraphs": 4,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 126
+    },
+    "de": {
+      "paragraphs": 4,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 135
+    },
+    "es": {
+      "paragraphs": 4,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 119
+    },
+    "pt": {
+      "paragraphs": 4,
+      "poems": 0,
+      "stanza_lines": 0,
+      "headings": 0,
+      "words": 116
+    }
+  },
+  "meta": {
+    "vol": 3,
+    "idref": "Section0082",
+    "annotation_paragraphs": 0,
+    "footnote_count": 5,
+    "roman": "CLXXXVII"
+  }
+}
