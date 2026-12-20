@@ -194,7 +194,7 @@ Ogni scheda indica la **mediazione** (nessuna, consigliata, necessaria) e i **co
 
 Risultato della guida: **113 testi in fascia A, 723 in fascia B, 487 in fascia C, 781 in fascia D, 139 in fascia E**; 303 senza mediazione, 1.397 con mediazione consigliata, 543 con mediazione necessaria. Ogni scheda resta in stato di proposta finché non sarà confermata da revisori umani; segnalazioni e correzioni sono benvenute.
 
-Le schede sono proposte automatiche, non ancora revisionate da una persona. Un controllo incrociato automatico indipendente sulle 38 voci di fascia E ha trovato accordo sulla fascia in 29 casi su 38 e sulla mediazione in 35 su 38 (non è revisione umana). Dal lettore puoi segnalare o contestare una scheda; la coda di revisione pubblica è disponibile come <a href="data/review-queue.csv">CSV</a> e le segnalazioni si raccolgono su <a href="https://github.com/vigliafg/langs-fairy-tales/issues">GitHub</a>.
+Le schede sono proposte automatiche, non ancora revisionate da una persona. Un controllo incrociato automatico indipendente su tutte le 139 voci di fascia E ha trovato accordo sulla fascia in 87 casi su 139 (62,6%) e sulla mediazione in 132 su 139 (95,0%); su un campione stratificato di 48 voci A–D l’accordo è stato di 32 su 48 per la fascia (66,7%) e 38 su 48 per la mediazione (79,2%). I 74 casi discordanti sono segnalati come da rivedere (non è revisione umana). Dal lettore puoi segnalare o contestare una scheda; la coda di revisione pubblica è disponibile come <a href="data/review-queue.csv">CSV</a> e le segnalazioni si raccolgono su <a href="https://github.com/vigliafg/langs-fairy-tales/issues">GitHub</a>.
 
 ## 12. Metodo, limiti, verifiche, apertura
 

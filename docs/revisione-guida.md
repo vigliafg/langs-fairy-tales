@@ -23,9 +23,9 @@ Le 2.243 schede di `data/reading-guidance.js` (46 libri: 13 libri colorati, 9 Ot
 
 La coda CSV assegna una priorità:
 
-- **alta (519 voci)**: fascia E, oppure fascia D con mediazione necessaria, oppure crudeltà/sessualità 3; le 9 voci con controllo incrociato discordante sono tutte in questa fascia;
-- **media (841 voci)**: fascia D, mediazione necessaria, o fascia C con contenuti forti;
-- **bassa (883 voci)**: restanti.
+- **alta (539 voci)**: fascia E, oppure fascia D con mediazione necessaria, oppure crudeltà/sessualità 3, oppure controllo incrociato discordante;
+- **media (834 voci)**: fascia D, mediazione necessaria, o fascia C con contenuti forti;
+- **bassa (870 voci)**: restanti.
 
 Si consiglia di partire dalle voci ad alta priorità e dai confini B/C e D/E.
 
@@ -40,7 +40,12 @@ Si consiglia di partire dalle voci ad alta priorità e dai confini B/C e D/E.
 
 ## Controllo incrociato automatico
 
-In assenza di revisori umani è stato avviato un **controllo incrociato automatico indipendente** su tutte le 38 voci di fascia E allora classificate (libri colorati e Other Tales): un secondo modello riclassifica il testo completo senza vedere la scheda esistente. Risultato: **accordo sulla fascia in 29 casi su 38** (76,3%), **accordo sulla mediazione in 35 su 38** (92,1%); 9 voci discordanti sono state marcate con priorità alta nel campo `crossCheck` e nella coda CSV. Il risultato è dichiarato come **controllo algoritmico, non revisione umana**. Il controllo incrociato delle voci di fascia E di Beyond Lang e di Before Lang resta da fare.
+In assenza di revisori umani è stato eseguito un **controllo incrociato automatico indipendente** su **tutte le 139 voci di fascia E** e su un **campione stratificato di 48 voci A–D**: un secondo modello riclassifica il testo completo senza vedere la scheda esistente. Risultati:
+- **Fascia E (139)**: accordo sulla fascia **87/139 (62,6%)**, accordo sulla mediazione **132/139 (95,0%)**.
+- **Campione A–D (48)**: accordo sulla fascia **32/48 (66,7%)**, accordo sulla mediazione **38/48 (79,2%)**.
+- **74 schede discordanti** complessive, segnate con `crossCheck.agreement = false`, priorità alta e motivo «Controllo incrociato discordante» nella coda CSV.
+
+Il risultato è dichiarato come **controllo algoritmico, non revisione umana**. I disaccordi riguardano soprattutto i confini D/E (la seconda lettura tende a scegliere D dove la prima ha scelto E) e alcuni confini B/C e C/D.
 
 ## Trasparenza
 

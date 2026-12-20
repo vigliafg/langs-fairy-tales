@@ -197,7 +197,7 @@ Each entry gives the mediation (none, recommended, required) and the content int
 
 Guide result: 113 texts in band A, 723 in band B, 487 in band C, 781 in band D, 139 in band E ; 303 with no mediation, 1,397 with recommended mediation, 543 with required mediation. Every entry remains a proposal until human reviewers confirm it; reports and corrections are welcome.
 
-The entries are automatic proposals, not yet reviewed by a person. An independent automated cross-check on the 38 band E entries found agreement on the band in 29 cases out of 38 and on mediation in 35 out of 38 (not human review). In the reader you can report or challenge an entry; the public review queue is available as CSV and reports are collected on GitHub .
+The entries are automatic proposals, not yet reviewed by a person. An independent automated cross-check on all 139 band E entries found agreement on the band in 87 cases out of 139 (62.6%) and on mediation in 132 out of 139 (95.0%); on a stratified sample of 48 A–D entries, agreement was 32 out of 48 for the band (66.7%) and 38 out of 48 for mediation (79.2%). The 74 disagreeing entries are flagged for review (not human review). In the reader you can report or challenge an entry; the public review queue is available as CSV and reports are collected on GitHub .
 
 ## Method, limits, verifications, openness
 
