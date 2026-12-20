@@ -88,15 +88,36 @@ const G_BANDS = { A: "bandA", B: "bandB", C: "bandC", D: "bandD", E: "bandE" };
 const G_MEDS = { nessuna: "mediationNone", consigliata: "mediationAdvised", necessaria: "mediationRequired" };
 function guidanceFor(bookId, slug) { return GUIDANCE[bookId + "/" + slug] || null; }
 function guidanceForBook(bookId) { return Object.keys(GUIDANCE).some((k) => k.startsWith(bookId + "/")); }
+function bandParts(lc, band) {
+  const r = STR[lc];
+  const label = r[G_BANDS[band]] || band;
+  const m = label.match(/^([A-E])\s*·\s*(\d+\+)\s*(.*)$/);
+  const ages = { A: "4+", B: "6+", C: "8+", D: "11+", E: "14+" };
+  return { code: m ? m[1] : band, age: m ? m[2] : (ages[band] || ""), desc: m ? m[3] : label };
+}
+function ageBadgeStatic(lc, band, sizeCls) {
+  const p = bandParts(lc, band);
+  return `<span class="age-badge${sizeCls ? " " + sizeCls : ""}" data-band="${esc(band)}"><span class="age-badge-code">${esc(p.code)}</span><span class="age-badge-age">${esc(p.age)}</span></span>`;
+}
 function guidanceMini(lc, g) {
   const r = STR[lc];
-  return `<span class="c-guide">${esc(r[G_BANDS[g.ageBand]] || g.ageBand)} · ${esc(r.mediationLabel)}: ${esc(r[G_MEDS[g.mediation]] || g.mediation)}</span>`;
+  const p = bandParts(lc, g.ageBand);
+  return `<span class="c-guide" data-mediation="${esc(g.mediation)}">${ageBadgeStatic(lc, g.ageBand)}<span class="c-guide-copy"><span class="c-guide-band">${esc(p.desc)}</span><span class="c-guide-med">${esc(r.mediationLabel)}: ${esc(r[G_MEDS[g.mediation]] || g.mediation)}</span></span></span>`;
 }
-function guidanceLegend(lc) {
+function guidanceLegend(lc, book) {
   const r = STR[lc];
-  const bands = ["A", "B", "C", "D", "E"].map((b) => `<li>${esc(r[G_BANDS[b]])}</li>`).join("");
-  const meds = ["nessuna", "consigliata", "necessaria"].map((m) => esc(r[G_MEDS[m]])).join(" · ");
-  return `<details class="guidance-box book-guidance"><summary><span class="guidance-title">${esc(r.readingGuideTitle)}</span> · ${esc(r.guidancePilotNote)}</summary><div class="guidance-body"><p><strong>${esc(r.bandLabel)}</strong></p><ul>${bands}</ul><p><strong>${esc(r.mediationLabel)}</strong>: ${meds}</p></div></details>`;
+  const counts = { A: 0, B: 0, C: 0, D: 0, E: 0 };
+  let total = 0;
+  (book.stories || []).forEach((s) => {
+    const g = guidanceFor(book.id, s.slug);
+    if (g && counts[g.ageBand] !== undefined) { counts[g.ageBand]++; total++; }
+  });
+  if (!total) return "";
+  const cells = ["A", "B", "C", "D", "E"].map((b) => {
+    const p = bandParts(lc, b);
+    return `<span class="age-cell age-cell--static">${ageBadgeStatic(lc, b)}<span class="age-cell-count">${counts[b]}</span><span class="age-cell-desc">${esc(p.desc)}</span></span>`;
+  }).join("");
+  return `<section class="book-age-panel" aria-label="${esc(r.guidanceByAgeTitle)}"><div class="book-age-head"><p class="book-age-title">${esc(r.guidanceByAgeTitle)}</p><p class="book-age-hint">${esc(r.guidanceByAgeHint)}</p></div><div class="book-age-grid">${cells}</div><div class="book-age-foot"><p>${esc(r.guidanceLegendIntro)}</p><p>${esc(r.guidancePilotNote)}</p><p>${esc(r.mediationLabel)}: ${esc(r.mediationNone)} / ${esc(r.mediationAdvised)} / ${esc(r.mediationRequired)}</p></div></section>`;
 }
 const STR = extractObject("STR");
 for (const name of ["BEFORE_STRINGS", "PITRE_STRINGS", "PRESENTATION_UI_STRINGS"]) {
@@ -669,7 +690,7 @@ function bookBody(lc, book) {
       ${book.gid ? `<div><dt>${esc(r.sourceEbook)}</dt><dd><a href="https://www.gutenberg.org/ebooks/${book.gid}" rel="noopener noreferrer">Project Gutenberg #${book.gid}</a></dd></div>` : ""}
     </dl>
     ${book.pdf ? `<p class="project-note">${esc(r.guidanceUnavailablePdf)}</p>` : `<p class="project-note">${esc(r.projectVersionNote)} <a href="${esc(routeRel(lc, "presentation"))}">${esc(r.trustMethodLink)}</a></p>`}
-    ${guidanceForBook(book.id) ? guidanceLegend(lc) : ""}
+    ${guidanceForBook(book.id) ? guidanceLegend(lc, book) : ""}
     <div class="seo-alt-titles"><p class="label-face">${esc(SEO_UI[lc].altTitles)}</p><ul>${altTitles}</ul></div>
   </div>
 </section>

@@ -166,6 +166,11 @@
   "coverHead": "The covers",
   "coverText": "The Lang books show their early covers or title pages, scanned from Longmans editions; the Beyond Lang volumes carry new covers made for this section. Most Lang volumes also include Henry J. Ford's interior illustrations.",
   "readingGuideTitle": "Reading guide",
+  "guidanceByAgeTitle": "Reading age of the tales",
+  "guidanceByAgeHint": "Choose a band to see matching tales in the contents.",
+  "guidanceAllBands": "All bands",
+  "guidanceLegendIntro": "Each tale has its own entry: age band, mediation and content.",
+
   "bandLabel": "Band",
   "bandA": "A · 4+ early childhood",
   "bandB": "B · 6+ first reading",
@@ -407,6 +412,11 @@
   "coverHead": "Le copertine",
   "coverText": "I libri di Lang mostrano le loro antiche copertine o pagine del titolo, scansionate da edizioni Longmans; i volumi Beyond Lang hanno nuove copertine create per questa sezione. La maggior parte dei volumi di Lang include anche le illustrazioni interne di Henry J. Ford.",
   "readingGuideTitle": "Guida di lettura",
+  "guidanceByAgeTitle": "Età di lettura delle fiabe",
+  "guidanceByAgeHint": "Scegli una fascia per vedere le fiabe corrispondenti nell’indice.",
+  "guidanceAllBands": "Tutte le fasce",
+  "guidanceLegendIntro": "Ogni fiaba ha la propria scheda: fascia di età, mediazione e contenuti.",
+
   "bandLabel": "Fascia",
   "bandA": "A · 4+ prima infanzia",
   "bandB": "B · 6+ prime letture",
@@ -647,6 +657,11 @@
   "coverHead": "Les couvertures",
   "coverText": "Les livres de Lang montrent leur couverture ou page de titre d’époque, numérisée d’après une édition Longmans ; les volumes Beyond Lang ont de nouvelles couvertures créées pour cette section. La plupart des volumes de Lang reprennent aussi les illustrations intérieures d’Henry J. Ford.",
   "readingGuideTitle": "Guide de lecture",
+  "guidanceByAgeTitle": "Âge de lecture des contes",
+  "guidanceByAgeHint": "Choisissez un niveau pour voir les contes correspondants dans le sommaire.",
+  "guidanceAllBands": "Tous les niveaux",
+  "guidanceLegendIntro": "Chaque conte a sa propre fiche : niveau, médiation et contenus.",
+
   "bandLabel": "Niveau",
   "bandA": "A · 4+ petite enfance",
   "bandB": "B · 6+ premières lectures",
@@ -888,6 +903,11 @@
   "coverHead": "Die Einbände",
   "coverText": "Die Lang-Bände zeigen ihre frühen Cover oder Titelseiten aus Longmans-Ausgaben; die Beyond-Lang-Bände tragen neue, für diesen Abschnitt gestaltete Cover. Die meisten Lang-Bände enthalten zudem die Innenillustrationen von Henry J. Ford.",
   "readingGuideTitle": "Lesehinweis",
+  "guidanceByAgeTitle": "Lesealter der Märchen",
+  "guidanceByAgeHint": "Wählen Sie eine Stufe, um passende Märchen im Inhalt zu sehen.",
+  "guidanceAllBands": "Alle Stufen",
+  "guidanceLegendIntro": "Jedes Märchen hat seinen eigenen Eintrag: Stufe, Begleitung und Inhalte.",
+
   "bandLabel": "Stufe",
   "bandA": "A · 4+ frühe Kindheit",
   "bandB": "B · 6+ erste Lektüre",
@@ -1129,6 +1149,11 @@
   "coverHead": "Las portadas",
   "coverText": "Los libros de Lang muestran su portada o portadilla original, escaneada de una edición de Longmans; los volúmenes Beyond Lang llevan nuevas portadas creadas para esta sección. La mayoría de los volúmenes de Lang incluyen también las ilustraciones interiores de Henry J. Ford.",
   "readingGuideTitle": "Guía de lectura",
+  "guidanceByAgeTitle": "Edad de lectura de los cuentos",
+  "guidanceByAgeHint": "Elige una franja para ver los cuentos correspondientes en el índice.",
+  "guidanceAllBands": "Todas las franjas",
+  "guidanceLegendIntro": "Cada cuento tiene su propia ficha: franja, mediación y contenidos.",
+
   "bandLabel": "Franja",
   "bandA": "A · 4+ primera infancia",
   "bandB": "B · 6+ primeras lecturas",
@@ -1370,6 +1395,11 @@
   "coverHead": "As capas",
   "coverText": "Os livros de Lang mostram a sua capa ou página de rosto inicial, digitalizada a partir de uma edição da Longmans; os volumes Beyond Lang têm novas capas criadas para esta secção. A maioria dos volumes de Lang inclui também as ilustrações interiores de Henry J. Ford.",
   "readingGuideTitle": "Guia de leitura",
+  "guidanceByAgeTitle": "Idade de leitura dos contos",
+  "guidanceByAgeHint": "Escolhe uma faixa para ver os contos correspondentes no índice.",
+  "guidanceAllBands": "Todas as faixas",
+  "guidanceLegendIntro": "Cada conto tem a sua própria ficha: faixa, mediação e conteúdos.",
+
   "bandLabel": "Faixa",
   "bandA": "A · 4+ primeira infância",
   "bandB": "B · 6+ primeiras leituras",
@@ -2814,8 +2844,22 @@
     return parts.join(" · ");
   }
 
+  var BAND_AGES = { A: "4+", B: "6+", C: "8+", D: "11+", E: "14+" };
+  function bandParts(band) {
+    var label = t(GUIDANCE_BANDS[band] || band);
+    var m = label.match(/^([A-E])\s*·\s*(\d+\+)\s*(.*)$/);
+    return { code: m ? m[1] : (band || ""), age: m ? m[2] : (BAND_AGES[band] || ""), desc: m ? m[3] : label };
+  }
+  function ageBadgeHtml(g, sizeCls) {
+    if (!g) return "";
+    var p = bandParts(g.ageBand);
+    return '<span class="age-badge' + (sizeCls ? ' ' + sizeCls : '') + '" data-band="' + esc(g.ageBand || "") + '">'
+      + '<span class="age-badge-code">' + esc(p.code) + '</span>'
+      + '<span class="age-badge-age">' + esc(p.age) + '</span></span>';
+  }
   function guidanceHtml(g, bookId, slug) {
     if (!g) return "";
+    var p = bandParts(g.ageBand);
     var noteObj = g.note || {};
     var noteLang = noteObj[state.lang] ? state.lang : (noteObj.en ? "en" : (noteObj.it ? "it" : ""));
     var note = noteLang ? noteObj[noteLang] : "";
@@ -2825,10 +2869,21 @@
     if (r.complessita) meta.push(t("guidanceComplexity") + ": " + t({ semplice: "cxSemplice", media: "cxMedia", complessa: "cxComplessa" }[r.complessita] || r.complessita));
     if (r.tempo_lettura) meta.push(t("guidanceTime") + ": ~" + r.tempo_lettura + " " + t("minUnit"));
     if (g.ending) meta.push(t("guidanceEnding") + ": " + t({ lieto: "endLieto", agrodolce: "endAgrodolce", tragico: "endTragico", aperto: "endAperto" }[g.ending] || g.ending));
-    var html = '<details class="guidance-box"><summary><span class="guidance-title">' + esc(t("readingGuideTitle")) + ':</span> ' + esc(guidanceSummary(g)) + '</summary><div class="guidance-body">';
-    if (note) html += '<p' + (noteLang && noteLang !== state.lang ? ' lang="' + noteLang + '"' : '') + '>' + esc(note) + '</p>';
-    if (meta.length) html += '<p class="guidance-meta">' + esc(meta.join(" · ")) + '</p>';
-    html += '<p class="guidance-status">' + esc(t("guidancePilotNote")) + '</p>';
+    var tags = [];
+    GUIDANCE_TAGS.forEach(function (pair) {
+      var n = g.scores && g.scores[pair[0]] || 0;
+      if (n > 0) tags.push('<li class="tag-chip" data-level="' + n + '"><span>' + esc(t(pair[1])) + '</span><b>' + n + '</b></li>');
+    });
+    var medClass = g.mediation === "necessaria" ? " is-required" : (g.mediation === "consigliata" ? " is-advised" : " is-none");
+    var html = '<section class="story-guide-card" aria-labelledby="storyGuideTitle">'
+      + '<div class="story-guide-top"><div class="story-guide-age">' + ageBadgeHtml(g, "age-badge--lg")
+      + '<div><p class="story-guide-title" id="storyGuideTitle">' + esc(t("readingGuideTitle")) + '</p>'
+      + '<p class="story-guide-band">' + esc(p.desc) + '</p></div></div>'
+      + '<p class="mediation-chip' + medClass + '"><span>' + esc(t("mediationLabel")) + '</span><strong>' + esc(t(GUIDANCE_MEDIATIONS[g.mediation] || g.mediation)) + '</strong></p></div>';
+    if (note) html += '<p class="story-guide-note"' + (noteLang && noteLang !== state.lang ? ' lang="' + noteLang + '"' : '') + '>' + esc(note) + '</p>';
+    if (tags.length) html += '<ul class="story-guide-tags">' + tags.join("") + '</ul>';
+    if (meta.length) html += '<p class="story-guide-meta">' + esc(meta.join(" · ")) + '</p>';
+    html += '<div class="story-guide-foot"><p class="guidance-status">' + esc(t("guidancePilotNote")) + '</p>';
     if (g.crossCheck) html += '<p class="guidance-status">' + esc(t(g.crossCheck.agreement ? "guidanceCrossAgree" : "guidanceCrossDiffer")) + '</p>';
     if (bookId && slug) {
       var issueTitle = "Revisione guida di lettura: " + bookId + "/" + slug;
@@ -2836,26 +2891,51 @@
       var reportUrl = TRUST_REPORT_URL + "/new?title=" + encodeURIComponent(issueTitle) + "&body=" + encodeURIComponent(issueBody);
       html += '<p class="guidance-report"><a href="' + reportUrl + '" target="_blank" rel="noopener noreferrer">' + esc(t("guidanceReportLink")) + '</a></p>';
     }
-    html += '</div></details>';
+    html += '</div></section>';
     return html;
   }
 
   function guidanceMini(g) {
     if (!g) return "";
-    return '<span class="c-guide">' + esc(t(GUIDANCE_BANDS[g.ageBand] || g.ageBand) + ' · ' + t("mediationLabel") + ': ' + t(GUIDANCE_MEDIATIONS[g.mediation] || g.mediation)) + '</span>';
+    var p = bandParts(g.ageBand);
+    return '<span class="c-guide" data-mediation="' + esc(g.mediation) + '">'
+      + ageBadgeHtml(g)
+      + '<span class="c-guide-copy"><span class="c-guide-band">' + esc(p.desc) + '</span>'
+      + '<span class="c-guide-med">' + esc(t("mediationLabel")) + ': ' + esc(t(GUIDANCE_MEDIATIONS[g.mediation] || g.mediation)) + '</span></span></span>';
   }
 
   function guidanceBadgeHtml(g) {
     if (!g) return "";
-    return '<span class="badge badge--guide">' + esc(t("readingGuideTitle") + ": " + t(GUIDANCE_BANDS[g.ageBand] || g.ageBand) + " · " + t(GUIDANCE_MEDIATIONS[g.mediation] || g.mediation)) + '</span>';
+    return '<span class="badge badge--guide">' + ageBadgeHtml(g) + ' <span>' + esc(t(GUIDANCE_MEDIATIONS[g.mediation] || g.mediation)) + '</span></span>';
   }
 
-  function guidanceLegendHtml() {
-    var bands = ["A", "B", "C", "D", "E"].map(function (b) { return '<li>' + esc(t(GUIDANCE_BANDS[b])) + '</li>'; }).join("");
-    var meds = ["nessuna", "consigliata", "necessaria"].map(function (m) { return esc(t(GUIDANCE_MEDIATIONS[m])); }).join(" · ");
-    return '<details class="guidance-box book-guidance"><summary><span class="guidance-title">' + esc(t("readingGuideTitle")) + '</span> · ' + esc(t("guidancePilotNote")) + '</summary>'
-      + '<div class="guidance-body"><p><strong>' + esc(t("bandLabel")) + '</strong></p><ul>' + bands + '</ul>'
-      + '<p><strong>' + esc(t("mediationLabel")) + '</strong>: ' + meds + '</p></div></details>';
+  function bookAgeCounts(book) {
+    var counts = { A: 0, B: 0, C: 0, D: 0, E: 0 }, total = 0;
+    book.stories.forEach(function (s) {
+      var g = guidanceFor(book.id, s.slug);
+      if (g && counts[g.ageBand] !== undefined) { counts[g.ageBand]++; total++; }
+    });
+    return total ? counts : null;
+  }
+
+  function bookAgeOverviewHtml(book) {
+    var counts = bookAgeCounts(book);
+    if (!counts) return "";
+    var cells = ["A", "B", "C", "D", "E"].map(function (b) {
+      var p = bandParts(b);
+      return '<button type="button" class="age-cell" data-book-band="' + b + '" aria-pressed="false">'
+        + ageBadgeHtml({ ageBand: b })
+        + '<span class="age-cell-count">' + counts[b] + '</span>'
+        + '<span class="age-cell-desc">' + esc(p.desc) + '</span></button>';
+    }).join("");
+    return '<section class="book-age-panel" aria-label="' + esc(t("guidanceByAgeTitle")) + '">'
+      + '<div class="book-age-head"><p class="book-age-title">' + esc(t("guidanceByAgeTitle")) + '</p>'
+      + '<p class="book-age-hint">' + esc(t("guidanceByAgeHint")) + '</p></div>'
+      + '<div class="book-age-grid">' + cells + '</div>'
+      + '<div class="book-age-foot"><p>' + esc(t("guidanceLegendIntro")) + '</p>'
+      + '<p>' + esc(t("guidancePilotNote")) + '</p>'
+      + '<p>' + esc(t("mediationLabel")) + ': ' + esc(t("mediationNone")) + ' / ' + esc(t("mediationAdvised")) + ' / ' + esc(t("mediationRequired")) + '</p>'
+      + '<button type="button" class="age-reset" data-book-band="all">' + esc(t("guidanceAllBands")) + '</button></div></section>';
   }
 
   function projectNoteHtml() {
@@ -3105,10 +3185,11 @@
       + (book.pdf ? '<div><dt>' + esc(t("format")) + '</dt><dd>' + esc(t("pdfScan")) + '</dd></div>' : "")
       + (gid ? '<div><dt>' + esc(t("sourceEbook")) + '</dt><dd>' + gid + '</dd></div>' : "")
       + '</dl>' + (book.pdf ? '<p class="project-note">' + esc(t("guidanceUnavailablePdf")) + '</p>' : projectNoteHtml())
-      + (guidanceForBook(book.id) ? guidanceLegendHtml() : "")
+      + (guidanceForBook(book.id) ? bookAgeOverviewHtml(book) : "")
       + '</div></section>'
       + '<section class="preface-section" id="bookPreface" hidden></section>'
-      + '<section><div class="section-head opens" style="margin-top:3rem"><h2>' + esc(t("contentsWord")) + '</h2></div><div class="contents-rows">';
+      + '<section id="bookContents"><div class="section-head opens" style="margin-top:3rem"><h2>' + esc(t("contentsWord")) + '</h2>'
+      + '<p class="book-filter-bar" id="bookFilterBar" hidden></p></div><div class="contents-rows">';
     book.stories.forEach(function (story) {
       if (book.pdf) {
         html += '<a class="contents-row" href="' + esc(book.pdf) + '#page=' + story.pdfPage + '" target="_blank" rel="noopener noreferrer">'
@@ -3118,9 +3199,10 @@
         return;
       }
       var words = story.words ? (story.words[state.lang] || story.words.en || 0) : 0;
-      html += '<a class="contents-row" href="#/read/' + esc(book.id) + '/' + encodeURIComponent(story.slug) + '">'
+      var guide = guidanceFor(book.id, story.slug);
+      html += '<a class="contents-row" data-guide-band="' + esc(guide ? guide.ageBand : "") + '" href="#/read/' + esc(book.id) + '/' + encodeURIComponent(story.slug) + '">'
         + '<span class="c-num num">' + String(story.n).padStart(2, "0") + '</span>'
-        + '<span><span class="c-title">' + esc(storyTitle(story)) + '</span><span class="c-peer" lang="' + otherLang() + '">' + esc(peerStoryTitle(story)) + '</span>' + guidanceMini(guidanceFor(book.id, story.slug)) + '</span>'
+        + '<span><span class="c-title">' + esc(storyTitle(story)) + '</span><span class="c-peer" lang="' + otherLang() + '">' + esc(peerStoryTitle(story)) + '</span>' + guidanceMini(guide) + '</span>'
         + '<span class="c-words num">' + fmtNum(words) + ' ' + esc(t("words")) + '</span></a>';
     });
     html += '</div></section>' + footerNote() + '</div>';
@@ -4766,6 +4848,34 @@
         renderSidebar();
         var again = document.querySelector('[data-book-toggle="' + bid + '"]');
         if (again) again.focus();
+        return;
+      }
+      var ageBtn = event.target.closest("[data-book-band]");
+      if (ageBtn) {
+        var bandVal = ageBtn.getAttribute("data-book-band");
+        var rows = view.querySelectorAll(".contents-row[data-guide-band]");
+        if (!rows.length) return;
+        var active = bandVal !== "all" && ageBtn.getAttribute("aria-pressed") === "true";
+        var nextBand = (bandVal === "all" || active) ? "all" : bandVal;
+        rows.forEach(function (r) {
+          r.hidden = nextBand !== "all" && r.getAttribute("data-guide-band") !== nextBand;
+        });
+        view.querySelectorAll(".age-cell").forEach(function (b) {
+          b.setAttribute("aria-pressed", nextBand !== "all" && b.getAttribute("data-book-band") === nextBand ? "true" : "false");
+        });
+        var filterBar = document.getElementById("bookFilterBar");
+        if (filterBar) {
+          if (nextBand === "all") { filterBar.hidden = true; filterBar.innerHTML = ""; }
+          else {
+            var bandText = bandParts(nextBand);
+            filterBar.hidden = false;
+            filterBar.innerHTML = '<span>' + esc(bandText.code + ' ' + bandText.age + ' ' + bandText.desc) + '</span> <button type="button" class="age-reset" data-book-band="all">' + esc(t("guidanceAllBands")) + '</button>';
+          }
+        }
+        if (bandVal !== "all") {
+          var contentsSection = document.getElementById("bookContents");
+          if (contentsSection) contentsSection.scrollIntoView({ block: "start" });
+        }
         return;
       }
       var fontBtn = event.target.closest("[data-font-step]");
