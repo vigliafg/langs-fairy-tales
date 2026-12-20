@@ -51,8 +51,8 @@
     route: { name: "home" },
     expandedBook: null,
     fontStep: 1,
-    search: { book: "", genre: "", chapter: "", full: false, q: "" },
-    archive: { book: "", chapter: "", genre: "", q: "", limit: 60 },
+    search: { book: "", genre: "", chapter: "", band: "", mediation: "", full: false, q: "" },
+    archive: { book: "", chapter: "", genre: "", band: "", mediation: "", q: "", limit: 60 },
     showOriginal: false
   };
   var ARCHIVE_PAGE = 60;
@@ -185,7 +185,15 @@
   "tagAlcol": "Alcohol and substances",
   "tagStereotipi": "Period stereotypes",
   "tagMorale": "Morality and punishment",
-  "guidancePilotNote": "Pilot — editorial proposal awaiting human review.",
+  "guidancePilotNote": "Automatic proposal — not yet reviewed by a person.",
+  "filterBand": "Band",
+  "filterMediation": "Mediation",
+  "bandNone": "Unclassified",
+  "guidanceReportLink": "Report or challenge this entry",
+  "guidanceUnavailablePdf": "Reading guide unavailable: scanned volume, text not classified.",
+  "guidanceCrossAgree": "Automated cross-check: agrees (not human review).",
+  "guidanceCrossDiffer": "Automated cross-check: disagrees — to be reviewed (not human review).",
+
   "guidanceLength": "Length",
   "guidanceTime": "Read-aloud time",
   "guidanceComplexity": "Complexity",
@@ -418,7 +426,15 @@
   "tagAlcol": "Alcol e sostanze",
   "tagStereotipi": "Stereotipi d’epoca",
   "tagMorale": "Morale e punizione",
-  "guidancePilotNote": "Pilota — proposta editoriale in attesa di revisione umana.",
+  "guidancePilotNote": "Proposta automatica — non ancora revisionata da una persona.",
+  "filterBand": "Fascia",
+  "filterMediation": "Mediazione",
+  "bandNone": "Non classificata",
+  "guidanceReportLink": "Segnala o contesta questa scheda",
+  "guidanceUnavailablePdf": "Guida di lettura non disponibile: volume in scansione, testo non classificato.",
+  "guidanceCrossAgree": "Controllo incrociato automatico: concorde (non è revisione umana).",
+  "guidanceCrossDiffer": "Controllo incrociato automatico: discordante — da rivedere (non è revisione umana).",
+
   "guidanceLength": "Lunghezza",
   "guidanceTime": "Lettura ad alta voce",
   "guidanceComplexity": "Complessità",
@@ -650,7 +666,15 @@
   "tagAlcol": "Alcool et substances",
   "tagStereotipi": "Stéréotypes d’époque",
   "tagMorale": "Morale et punition",
-  "guidancePilotNote": "Pilote — proposition éditoriale en attente de révision humaine.",
+  "guidancePilotNote": "Proposition automatique — pas encore révisée par une personne.",
+  "filterBand": "Niveau",
+  "filterMediation": "Médiation",
+  "bandNone": "Non classé",
+  "guidanceReportLink": "Signaler ou contester cette fiche",
+  "guidanceUnavailablePdf": "Guide de lecture indisponible : volume numérisé, texte non classé.",
+  "guidanceCrossAgree": "Contrôle croisé automatique : concordant (pas une révision humaine).",
+  "guidanceCrossDiffer": "Contrôle croisé automatique : discordant — à revoir (pas une révision humaine).",
+
   "guidanceLength": "Longueur",
   "guidanceTime": "Lecture à voix haute",
   "guidanceComplexity": "Complexité",
@@ -883,7 +907,15 @@
   "tagAlcol": "Alkohol und Substanzen",
   "tagStereotipi": "Zeittypische Stereotype",
   "tagMorale": "Moral und Strafe",
-  "guidancePilotNote": "Pilot — redaktioneller Vorschlag, der noch auf eine menschliche Prüfung wartet.",
+  "guidancePilotNote": "Automatischer Vorschlag — noch nicht von einer Person geprüft.",
+  "filterBand": "Stufe",
+  "filterMediation": "Begleitung",
+  "bandNone": "Nicht klassifiziert",
+  "guidanceReportLink": "Diesen Eintrag melden oder anfechten",
+  "guidanceUnavailablePdf": "Lesehinweis nicht verfügbar: gescannter Band, Text nicht klassifiziert.",
+  "guidanceCrossAgree": "Automatischer Abgleich: übereinstimmend (keine menschliche Prüfung).",
+  "guidanceCrossDiffer": "Automatischer Abgleich: abweichend — zu prüfen (keine menschliche Prüfung).",
+
   "guidanceLength": "Länge",
   "guidanceTime": "Vorlesezeit",
   "guidanceComplexity": "Komplexität",
@@ -1116,7 +1148,15 @@
   "tagAlcol": "Alcohol y sustancias",
   "tagStereotipi": "Estereotipos de época",
   "tagMorale": "Moral y castigo",
-  "guidancePilotNote": "Piloto — propuesta editorial pendiente de revisión humana.",
+  "guidancePilotNote": "Propuesta automática — aún no revisada por una persona.",
+  "filterBand": "Franja",
+  "filterMediation": "Mediación",
+  "bandNone": "Sin clasificar",
+  "guidanceReportLink": "Informar o impugnar esta ficha",
+  "guidanceUnavailablePdf": "Guía de lectura no disponible: volumen escaneado, texto sin clasificar.",
+  "guidanceCrossAgree": "Control cruzado automático: coincidente (no es revisión humana).",
+  "guidanceCrossDiffer": "Control cruzado automático: discrepante — a revisar (no es revisión humana).",
+
   "guidanceLength": "Longitud",
   "guidanceTime": "Lectura en voz alta",
   "guidanceComplexity": "Complejidad",
@@ -1349,7 +1389,15 @@
   "tagAlcol": "Álcool e substâncias",
   "tagStereotipi": "Estereótipos de época",
   "tagMorale": "Moral e punição",
-  "guidancePilotNote": "Piloto — proposta editorial a aguardar revisão humana.",
+  "guidancePilotNote": "Proposta automática — ainda não revista por uma pessoa.",
+  "filterBand": "Faixa",
+  "filterMediation": "Mediação",
+  "bandNone": "Não classificado",
+  "guidanceReportLink": "Comunicar ou contestar esta ficha",
+  "guidanceUnavailablePdf": "Guia de leitura indisponível: volume digitalizado, texto não classificado.",
+  "guidanceCrossAgree": "Controlo cruzado automático: concordante (não é revisão humana).",
+  "guidanceCrossDiffer": "Controlo cruzado automático: discordante — a rever (não é revisão humana).",
+
   "guidanceLength": "Extensão",
   "guidanceTime": "Leitura em voz alta",
   "guidanceComplexity": "Complexidade",
@@ -2201,6 +2249,8 @@
     var sb = document.getElementById("pageSearchBook");
     var sg = document.getElementById("pageSearchGenre");
     var sc = document.getElementById("pageSearchChapter");
+    var sband = document.getElementById("pageSearchBand");
+    var smed = document.getElementById("pageSearchMediation");
     if (!sb || !sg || !sc) return;
     var allOpt = '<option value="">' + esc(t("allOption")) + '</option>';
     sb.innerHTML = allOpt + sortedBooks().map(function (b) {
@@ -2212,6 +2262,16 @@
     sc.innerHTML = allOpt + ["animal","magic","religious","realistic","ogre","anecdote","formula"].map(function (c) {
       return '<option value="' + esc(c) + '"' + (state.search.chapter === c ? " selected" : "") + '>' + esc(keyLabel("ch", c)) + '</option>';
     }).join("");
+    if (sband) {
+      sband.innerHTML = allOpt + ["A", "B", "C", "D", "E"].map(function (b) {
+        return '<option value="' + b + '"' + (state.search.band === b ? " selected" : "") + '>' + esc(t(GUIDANCE_BANDS[b])) + '</option>';
+      }).join("") + '<option value="none"' + (state.search.band === "none" ? " selected" : "") + '>' + esc(t("bandNone")) + '</option>';
+    }
+    if (smed) {
+      smed.innerHTML = allOpt + ["nessuna", "consigliata", "necessaria"].map(function (m) {
+        return '<option value="' + m + '"' + (state.search.mediation === m ? " selected" : "") + '>' + esc(t(GUIDANCE_MEDIATIONS[m])) + '</option>';
+      }).join("");
+    }
   }
   function renderSearchChips() {
     var el = document.getElementById("pageSearchChips");
@@ -2223,12 +2283,11 @@
   }
   function resetSearchFilters() {
     state.search.book = ""; state.search.genre = ""; state.search.chapter = "";
-    var sb = document.getElementById("pageSearchBook");
-    var sg = document.getElementById("pageSearchGenre");
-    var sc = document.getElementById("pageSearchChapter");
-    if (sb) sb.value = "";
-    if (sg) sg.value = "";
-    if (sc) sc.value = "";
+    state.search.band = ""; state.search.mediation = "";
+    ["pageSearchBook", "pageSearchGenre", "pageSearchChapter", "pageSearchBand", "pageSearchMediation"].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) el.value = "";
+    });
   }
 
   function loadAux() {
@@ -2442,7 +2501,7 @@
     cfg = cfg || {};
     var p = parseSearchQuery(raw);
     var useFull = !!cfg.full || p.textTerms.length > 0;
-    var hasFilters = !!(cfg.book || cfg.genre || cfg.chapter || Object.keys(p.filters).length);
+    var hasFilters = !!(cfg.book || cfg.genre || cfg.chapter || cfg.band || cfg.mediation || Object.keys(p.filters).length);
     var fullWords = [];
     p.free.concat(p.textTerms).forEach(function (term) {
       wordsOf(term).forEach(function (w) { if (w && fullWords.indexOf(w) === -1) fullWords.push(w); });
@@ -2455,6 +2514,12 @@
         if (cfg.book && doc.book.id !== cfg.book) return;
         if (cfg.chapter && (doc.cls.chapter || "") !== cfg.chapter) return;
         if (cfg.genre && (doc.cls.genre || "") !== cfg.genre) return;
+        if (cfg.band || cfg.mediation) {
+          var gd = guidanceFor(doc.book.id, doc.story.slug);
+          if (cfg.band === "none") { if (gd) return; }
+          else if (cfg.band && (!gd || gd.ageBand !== cfg.band)) return;
+          if (cfg.mediation && (!gd || gd.mediation !== cfg.mediation)) return;
+        }
         var filterKeys = Object.keys(p.filters);
         for (var fi = 0; fi < filterKeys.length && ok; fi++) {
           var fk = filterKeys[fi];
@@ -2519,7 +2584,7 @@
           + '<span class="r-title">' + esc(storyTitle(doc.story)) + '</span>'
           + '<span class="r-other" lang="' + otherLang() + '">' + esc(peerStoryTitle(doc.story)) + '</span>'
           + (sm.text ? '<span class="r-summary"' + (sm.lang !== state.lang ? ' lang="' + sm.lang + '"' : '') + '>' + esc(sm.text) + '</span>' : '')
-          + '<span class="r-badges">' + classBadgesHtml(doc.cls, false) + '</span>'
+          + '<span class="r-badges">' + classBadgesHtml(doc.cls, false) + guidanceBadgeHtml(guidanceFor(doc.book.id, doc.story.slug)) + '</span>'
           + '<span class="r-action">' + esc(doc.book.pdf ? t("openPdf") : t("readTale")) + ' <span aria-hidden="true">→</span></span>'
           + '</button>';
       });
@@ -2532,14 +2597,14 @@
     if (!resultsEl) return;
     if (!searchDocs) { loadAux().then(function () { renderPageSearch(); }); return; }
     var q = state.search.q || "";
-    var hasFilters = !!(state.search.book || state.search.genre || state.search.chapter);
+    var hasFilters = !!(state.search.book || state.search.genre || state.search.chapter || state.search.band || state.search.mediation);
     if (!q.trim() && !hasFilters) {
       resultsEl.innerHTML = '<p class="empty-note">' + esc(t("searchEmptyHint")) + '</p>';
       return;
     }
     var mySeq = ++searchSeq;
     resultsEl.innerHTML = '<p class="search-count">' + esc(t("searchLoading")) + '</p>';
-    performSearch(q, { full: state.search.full, book: state.search.book, genre: state.search.genre, chapter: state.search.chapter }).then(function (html) {
+    performSearch(q, { full: state.search.full, book: state.search.book, genre: state.search.genre, chapter: state.search.chapter, band: state.search.band, mediation: state.search.mediation }).then(function (html) {
       if (mySeq !== searchSeq) return;
       resultsEl.innerHTML = html;
     });
@@ -2574,6 +2639,8 @@
       + '<label>' + esc(t("filterBook")) + '<select id="pageSearchBook"></select></label>'
       + '<label>' + esc(t("filterGenre")) + '<select id="pageSearchGenre"></select></label>'
       + '<label>' + esc(t("filterChapter")) + '<select id="pageSearchChapter"></select></label>'
+      + '<label>' + esc(t("filterBand")) + '<select id="pageSearchBand"></select></label>'
+      + '<label>' + esc(t("filterMediation")) + '<select id="pageSearchMediation"></select></label>'
       + '</div></div>'
       + '<p class="search-count" id="pageSearchStatus" role="status"></p>'
       + '<div class="search-results search-results--page" id="pageSearchResults" aria-live="polite"></div>'
@@ -2627,6 +2694,12 @@
       if (f.book && doc.book.id !== f.book) return false;
       if (f.chapter && (doc.cls.chapter || "") !== f.chapter) return false;
       if (f.genre && (doc.cls.genre || "") !== f.genre) return false;
+      if (f.band || f.mediation) {
+        var gd = guidanceFor(doc.book.id, doc.story.slug);
+        if (f.band === "none") { if (gd) return false; }
+        else if (f.band && (!gd || gd.ageBand !== f.band)) return false;
+        if (f.mediation && (!gd || gd.mediation !== f.mediation)) return false;
+      }
       if (f.q && normalize(f.q)) {
         var qterms = normalize(f.q).split(/\s+/).filter(Boolean);
         for (var i = 0; i < qterms.length; i++) {
@@ -2653,7 +2726,7 @@
         + '<h2 class="archive-title"><a ' + resultTarget(doc) + '>' + esc(storyTitle(doc.story)) + '</a></h2>'
         + '<p class="archive-peer" lang="' + otherLang() + '">' + esc(peerStoryTitle(doc.story)) + '</p>'
         + '<p class="summary-text"' + (sm.lang !== state.lang ? ' lang="' + sm.lang + '"' : '') + '>' + esc(sm.text) + '</p>'
-        + '<div class="class-badges">' + classBadgesHtml(doc.cls, true) + '</div>'
+        + '<div class="class-badges">' + classBadgesHtml(doc.cls, true) + guidanceBadgeHtml(guidanceFor(doc.book.id, doc.story.slug)) + '</div>'
         + '<p class="archive-actions"><a class="archive-link" ' + resultTarget(doc) + '>' + esc(t("openBook")) + '</a></p>'
         + '</article>';
     });
@@ -2686,6 +2759,12 @@
       var genreOptions = '<option value="">' + esc(t("allOption")) + '</option>' + Object.keys(genreVals).sort().map(function (g) {
         return '<option value="' + esc(g) + '"' + (state.archive.genre === g ? " selected" : "") + '>' + esc(keyLabel("genre", g)) + '</option>';
       }).join("");
+      var bandOptions = '<option value="">' + esc(t("allOption")) + '</option>' + ["A", "B", "C", "D", "E"].map(function (b) {
+        return '<option value="' + b + '"' + (state.archive.band === b ? " selected" : "") + '>' + esc(t(GUIDANCE_BANDS[b])) + '</option>';
+      }).join("") + '<option value="none"' + (state.archive.band === "none" ? " selected" : "") + '>' + esc(t("bandNone")) + '</option>';
+      var medOptions = '<option value="">' + esc(t("allOption")) + '</option>' + ["nessuna", "consigliata", "necessaria"].map(function (m) {
+        return '<option value="' + m + '"' + (state.archive.mediation === m ? " selected" : "") + '>' + esc(t(GUIDANCE_MEDIATIONS[m])) + '</option>';
+      }).join("");
       view.innerHTML = '<div class="page-archive"><section class="hero opens"><h1>' + esc(t("summariesHead")) + '</h1>'
         + '<p class="standfirst">' + esc(t("summariesStand")) + '</p></section>'
         + '<div class="archive-search-row"><label for="archiveSearch">' + esc(t("searchLabel")) + '</label>'
@@ -2694,6 +2773,8 @@
         + '<label>' + esc(t("filterBook")) + '<select id="archiveBook">' + bookOptions + '</select></label>'
         + '<label>' + esc(t("filterChapter")) + '<select id="archiveChapter">' + chapterOptions + '</select></label>'
         + '<label>' + esc(t("filterGenre")) + '<select id="archiveGenre">' + genreOptions + '</select></label>'
+        + '<label>' + esc(t("filterBand")) + '<select id="archiveBand">' + bandOptions + '</select></label>'
+        + '<label>' + esc(t("filterMediation")) + '<select id="archiveMediation">' + medOptions + '</select></label>'
         + '</div><p class="search-count" id="archiveCount" role="status"></p><div class="archive-grid" id="archiveGrid"></div>'
         + '<div class="archive-more"><button type="button" class="btn btn--secondary btn--small" id="archiveMore" hidden></button></div></div>';
       updateArchiveGrid();
@@ -2733,7 +2814,7 @@
     return parts.join(" · ");
   }
 
-  function guidanceHtml(g) {
+  function guidanceHtml(g, bookId, slug) {
     if (!g) return "";
     var noteObj = g.note || {};
     var noteLang = noteObj[state.lang] ? state.lang : (noteObj.en ? "en" : (noteObj.it ? "it" : ""));
@@ -2747,13 +2828,26 @@
     var html = '<details class="guidance-box"><summary><span class="guidance-title">' + esc(t("readingGuideTitle")) + ':</span> ' + esc(guidanceSummary(g)) + '</summary><div class="guidance-body">';
     if (note) html += '<p' + (noteLang && noteLang !== state.lang ? ' lang="' + noteLang + '"' : '') + '>' + esc(note) + '</p>';
     if (meta.length) html += '<p class="guidance-meta">' + esc(meta.join(" · ")) + '</p>';
-    html += '<p class="guidance-status">' + esc(t("guidancePilotNote")) + '</p></div></details>';
+    html += '<p class="guidance-status">' + esc(t("guidancePilotNote")) + '</p>';
+    if (g.crossCheck) html += '<p class="guidance-status">' + esc(t(g.crossCheck.agreement ? "guidanceCrossAgree" : "guidanceCrossDiffer")) + '</p>';
+    if (bookId && slug) {
+      var issueTitle = "Revisione guida di lettura: " + bookId + "/" + slug;
+      var issueBody = "Scheda: " + bookId + "/" + slug + "\nFascia proposta: " + g.ageBand + "\nMediazione: " + g.mediation + "\n\nSegnalazione (età, contenuto, motivo):\n";
+      var reportUrl = TRUST_REPORT_URL + "/new?title=" + encodeURIComponent(issueTitle) + "&body=" + encodeURIComponent(issueBody);
+      html += '<p class="guidance-report"><a href="' + reportUrl + '" target="_blank" rel="noopener noreferrer">' + esc(t("guidanceReportLink")) + '</a></p>';
+    }
+    html += '</div></details>';
     return html;
   }
 
   function guidanceMini(g) {
     if (!g) return "";
     return '<span class="c-guide">' + esc(t(GUIDANCE_BANDS[g.ageBand] || g.ageBand) + ' · ' + t("mediationLabel") + ': ' + t(GUIDANCE_MEDIATIONS[g.mediation] || g.mediation)) + '</span>';
+  }
+
+  function guidanceBadgeHtml(g) {
+    if (!g) return "";
+    return '<span class="badge badge--guide">' + esc(t("readingGuideTitle") + ": " + t(GUIDANCE_BANDS[g.ageBand] || g.ageBand) + " · " + t(GUIDANCE_MEDIATIONS[g.mediation] || g.mediation)) + '</span>';
   }
 
   function guidanceLegendHtml() {
@@ -3010,7 +3104,7 @@
       + (book.pdf ? "" : '<div><dt>' + esc(t("inText")) + '</dt><dd>' + (book.figures || 0) + '</dd></div>')
       + (book.pdf ? '<div><dt>' + esc(t("format")) + '</dt><dd>' + esc(t("pdfScan")) + '</dd></div>' : "")
       + (gid ? '<div><dt>' + esc(t("sourceEbook")) + '</dt><dd>' + gid + '</dd></div>' : "")
-      + '</dl>' + (book.pdf ? "" : projectNoteHtml())
+      + '</dl>' + (book.pdf ? '<p class="project-note">' + esc(t("guidanceUnavailablePdf")) + '</p>' : projectNoteHtml())
       + (guidanceForBook(book.id) ? guidanceLegendHtml() : "")
       + '</div></section>'
       + '<section class="preface-section" id="bookPreface" hidden></section>'
@@ -3128,7 +3222,7 @@
       + '<p class="reader-peer" lang="' + otherLang() + '">' + esc(peerStoryTitle(story)) + '</p>'
       + '<p class="reader-meta"><span>' + fmtNum(story.words ? (story.words[state.lang] || story.words.en || 0) : 0) + ' ' + esc(t("words")) + '</span>'
       + (story.figures ? '<span>' + story.figures + ' ' + esc(story.figures === 1 ? t("figure") : t("figures")) + '</span>' : "")
-      + '</p>' + projectNoteHtml() + guidanceHtml(guidanceFor(book.id, story.slug)) + '</header>'
+      + '</p>' + projectNoteHtml() + guidanceHtml(guidanceFor(book.id, story.slug), book.id, story.slug) + '</header>'
       + '<div class="story-summary" id="storySummary" hidden></div>'
       + '<div role="tabpanel" id="storyPanel" aria-labelledby="tab-' + state.lang + '"><p class="loading-note">' + esc(t("loading")) + '</p></div>'
       + '<div class="story-annotations" id="storyAnnotations" hidden></div>'
@@ -4838,10 +4932,14 @@
       if (el.id === "archiveBook") { state.archive.book = el.value; state.archive.limit = ARCHIVE_PAGE; updateArchiveGrid(); }
       else if (el.id === "archiveChapter") { state.archive.chapter = el.value; state.archive.limit = ARCHIVE_PAGE; updateArchiveGrid(); }
       else if (el.id === "archiveGenre") { state.archive.genre = el.value; state.archive.limit = ARCHIVE_PAGE; updateArchiveGrid(); }
+      else if (el.id === "archiveBand") { state.archive.band = el.value; state.archive.limit = ARCHIVE_PAGE; updateArchiveGrid(); }
+      else if (el.id === "archiveMediation") { state.archive.mediation = el.value; state.archive.limit = ARCHIVE_PAGE; updateArchiveGrid(); }
       else if (el.id === "pageSearchFull") { state.search.full = el.checked; renderPageSearch(); }
       else if (el.id === "pageSearchBook") { state.search.book = el.value; renderPageSearch(); }
       else if (el.id === "pageSearchGenre") { state.search.genre = el.value; renderPageSearch(); }
       else if (el.id === "pageSearchChapter") { state.search.chapter = el.value; renderPageSearch(); }
+      else if (el.id === "pageSearchBand") { state.search.band = el.value; renderPageSearch(); }
+      else if (el.id === "pageSearchMediation") { state.search.mediation = el.value; renderPageSearch(); }
     });
     document.addEventListener("input", function (event) {
       var el = event.target;

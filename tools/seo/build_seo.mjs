@@ -668,7 +668,7 @@ function bookBody(lc, book) {
       ${book.pdf ? `<div><dt>${esc(r.format || "Format")}</dt><dd>PDF</dd></div>` : ""}
       ${book.gid ? `<div><dt>${esc(r.sourceEbook)}</dt><dd><a href="https://www.gutenberg.org/ebooks/${book.gid}" rel="noopener noreferrer">Project Gutenberg #${book.gid}</a></dd></div>` : ""}
     </dl>
-    ${book.pdf ? "" : `<p class="project-note">${esc(r.projectVersionNote)} <a href="${esc(routeRel(lc, "presentation"))}">${esc(r.trustMethodLink)}</a></p>`}
+    ${book.pdf ? `<p class="project-note">${esc(r.guidanceUnavailablePdf)}</p>` : `<p class="project-note">${esc(r.projectVersionNote)} <a href="${esc(routeRel(lc, "presentation"))}">${esc(r.trustMethodLink)}</a></p>`}
     ${guidanceForBook(book.id) ? guidanceLegend(lc) : ""}
     <div class="seo-alt-titles"><p class="label-face">${esc(SEO_UI[lc].altTitles)}</p><ul>${altTitles}</ul></div>
   </div>
