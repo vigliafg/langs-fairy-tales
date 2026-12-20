@@ -161,6 +161,11 @@ Italian texts are the companion translations prepared for this collection
 (the Other Tales text volumes were translated with the Noesis ebook
 translator engine).
 
+The dedication, preface and introduction of *The Blue Fairy Book* (1889)
+come from the Wikisource transcription of the 1889 Longmans edition and are
+included on the book page in all six site languages; the long introduction is
+kept in a collapsed disclosure above the contents.
+
 The Before Lang collections come from public-domain editions on Project
 Gutenberg and Wikisource: Straparola from Wikisource (edition Rua) and
 Project Gutenberg; Basile from Project Gutenberg (#77385–#77386); Perrault

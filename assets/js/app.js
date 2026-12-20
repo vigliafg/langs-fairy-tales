@@ -1476,6 +1476,20 @@
     Object.keys(add).forEach(function (k) { dst[k] = add[k]; });
   });
 
+  var FRONTMATTER_UI_STRINGS = {
+    en: { dedication: "Dedication", introduction: "Introduction", notes: "Notes" },
+    it: { dedication: "Dedica", introduction: "Introduzione", notes: "Note" },
+    fr: { dedication: "Dédicace", introduction: "Introduction", notes: "Notes" },
+    de: { dedication: "Widmung", introduction: "Einleitung", notes: "Anmerkungen" },
+    es: { dedication: "Dedicatoria", introduction: "Introducción", notes: "Notas" },
+    pt: { dedication: "Dedicatória", introduction: "Introdução", notes: "Notas" }
+  };
+  Object.keys(FRONTMATTER_UI_STRINGS).forEach(function (lc) {
+    var add = FRONTMATTER_UI_STRINGS[lc];
+    var dst = STR[lc] || (STR[lc] = {});
+    Object.keys(add).forEach(function (k) { dst[k] = add[k]; });
+  });
+
   function t(key) { return (STR[state.lang] && STR[state.lang][key]) || STR.en[key] || key; }
   function otherLang() { return state.lang === "en" ? "it" : "en"; }
   function esc(s) {
@@ -2678,10 +2692,33 @@
       if (state.route.name !== "book" || state.route.bid !== book.id) return;
       var pf = data.preface;
       var sec = document.getElementById("bookPreface");
-      if (!sec || !pf || !pf.html) return;
-      sec.innerHTML = '<div class="section-head opens"><h2>' + esc(t("preface")) + '</h2></div>'
-        + '<p class="reader-meta" style="margin-bottom:1rem"><span>' + fmtNum(pf.words) + ' ' + esc(t("words")) + '</span></p>'
-        + '<div class="story-body preface-body" lang="' + state.lang + '">' + pf.html + '</div>';
+      if (!sec || !pf) return;
+      if (pf.html) {
+        sec.innerHTML = '<div class="section-head opens"><h2>' + esc(t("preface")) + '</h2></div>'
+          + '<p class="reader-meta" style="margin-bottom:1rem"><span>' + fmtNum(pf.words) + ' ' + esc(t("words")) + '</span></p>'
+          + '<div class="story-body preface-body" lang="' + state.lang + '">' + pf.html + '</div>';
+        sec.hidden = false;
+        return;
+      }
+      var front = [];
+      if (pf.dedication && pf.dedication.html) {
+        front.push('<section class="book-dedication"><div class="section-head opens"><h2>' + esc(t("dedication")) + '</h2></div>'
+          + '<div class="story-body dedication-body" lang="' + state.lang + '">' + pf.dedication.html + '</div></section>');
+      }
+      if (pf.preface && pf.preface.html) {
+        front.push('<section class="book-preface"><div class="section-head opens"><h2>' + esc(t("preface")) + '</h2></div>'
+          + '<p class="reader-meta" style="margin-bottom:1rem"><span>' + fmtNum(pf.preface.words || 0) + ' ' + esc(t("words")) + '</span></p>'
+          + '<div class="story-body preface-body" lang="' + state.lang + '">' + pf.preface.html + '</div></section>');
+      }
+      if (pf.introduction && pf.introduction.html) {
+        front.push('<details class="book-introduction" id="bookIntroduction"><summary><span class="introduction-title">' + esc(t("introduction")) + '</span>'
+          + '<span class="introduction-meta">' + fmtNum(pf.introduction.words || 0) + ' ' + esc(t("words")) + '</span></summary>'
+          + '<div class="introduction-body story-body preface-body" lang="' + state.lang + '">' + pf.introduction.html
+          + (pf.introduction.notes_html ? '<div class="frontmatter-notes"><p class="notes-label">' + esc(t("notes")) + '</p>' + pf.introduction.notes_html + '</div>' : '')
+          + '</div></details>');
+      }
+      if (!front.length) return;
+      sec.innerHTML = front.join('');
       sec.hidden = false;
     }).catch(function () { /* the contents still show if the data file cannot load */ });
   }

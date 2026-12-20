@@ -1,6 +1,6 @@
 # Contesto di ripresa — The Lang Folktale Library / Before Lang
 
-Ultimo aggiornamento: 19 dicembre 2026.
+Ultimo aggiornamento: 20 dicembre 2026.
 
 ## 1. Progetto
 
@@ -13,6 +13,7 @@ Sito statico bilingue/multilingue in `/home/vigliafg/Documenti/GitHub/langs-fair
 ### Stato editoriale attuale del sito
 
 - 49 libri: 25 Lang (13 Coloured + 12 Other Tales) + 5 Before Lang (Straparola, Basile, Perrault, Grimm, Pitrè) + 19 Beyond Lang.
+- *The Blue Fairy Book*: pagina libro arricchita con dedica in poesia, prefazione e introduzione lunga (quest'ultima in `<details>` chiuso di default) in tutte e sei le lingue (`data/books/blue/<lang>.js`).
 - 2.342 voci totali, 6 lingue (`en`, `it`, `fr`, `de`, `es`, `pt`) + originale siciliano `scn` per Pitrè, 417 illustrazioni.
 - Sezione Before Lang integrata: rotta `#/before`, sidebar dedicata, 646 testi (346 + 300 Pitrè) tradotti/indicizzati; Pitrè ha originale siciliano, italiano corrente, altre 5 lingue e annotazioni del curatore in italiano.
 - Sezioni con sidebar dedicata:
