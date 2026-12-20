@@ -26,8 +26,9 @@ and Portuguese), plus Giuseppe Pitrè's original Sicilian texts:
   languages: a library of folktales rather than authors, the Lang nucleus,
   Before Lang and Beyond Lang, the difference between folktales and literary
   fairy tales, narrative structure and character relations after Propp,
-  Greimas and Jung, translation as structural transmission, and the 2026
-  linguistic level. The section has its own sidebar with the ten chapters.
+  Greimas and Jung, translation as structural transmission, the 2026
+  linguistic level, and who the site is for. The section has its own sidebar
+  with the eleven chapters.
 - **Beyond Lang** — nineteen public-domain collections outside Lang's
   twenty-five books, 744 tales, with their own sidebar: *The Chinese Fairy
   Book* (1921), *Korean Folk Tales* (1913), *Czechoslovak Fairy Tales*
@@ -66,8 +67,9 @@ portoghese), più i testi originali siciliani di Giuseppe Pitrè:
   progetto in sei lingue: una biblioteca di racconti, non di autori; il nucleo
   Lang, Before Lang e Beyond Lang; differenza fra folktales e fiabe d’autore;
   struttura, personaggi e relazioni (Propp, Greimas, Jung); la traduzione
-  come trasferimento strutturale; il livello linguistico del 2026. La sezione
-  ha una propria barra laterale con i dieci capitoli.
+  come trasferimento strutturale; il livello linguistico del 2026; a chi si
+  rivolge il sito. La sezione ha una propria barra laterale con gli undici
+  capitoli.
 - **Beyond Lang** — diciannove raccolte di pubblico dominio esterne ai
   venticinque libri di Lang, 744 fiabe, con una propria barra laterale: *The
   Chinese Fairy Book* (1921), *Korean Folk Tales* (1913), *Czechoslovak

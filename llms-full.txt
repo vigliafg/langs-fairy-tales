@@ -8,7 +8,7 @@ Presentation of the project The Lang Folktale Library
 
 # A library of tales, not of authors
 
-**Thesis.** This site is not a gallery of authors. It is a library of tales that pass from mouth to mouth, from curator to curator, from language to language. What we hold firm is not the sentence, but the living structure of the tale: characters, relationships, evolution, sequences, motifs, and narrative function.
+**Thesis.** This site is not a gallery of authors. It is a library of tales that pass from mouth to mouth, from curator to curator, from language to language. The folktale belongs first of all to an oral tradition: at its core is a structure of characters, relationships, evolutions, sequences, motifs, and narrative functions — a form of human thinking and acting. What we hold firm is not the sentence, but this living structure; it is, however, the primary level chosen by the project, not the whole tale: language, style, voice, and values belong to the story and must be preserved with human judgement.
 
 ## What this site is
 
@@ -35,9 +35,11 @@ The difference is not one of quality, but of nature of the text :
 - translating a folktale means making the same plot, the same characters, and the same functions pass from one language to another;
 - translating a literary fairy tale also means rendering an author's style, and therefore the main bond of fidelity shifts from structure to voice.
 
+The historical collections that fix folktales — Basile, Perrault, Grimm, Lang, Pitrè — are in turn works with style, ideology, and editorial choices: their voice matters and must not be erased. For this reason, the site declares itself faithful to the curator's variant and distinguishes structure (primary) from language and style (secondary but real).
+
 For this reason, the site limits itself rigorously to folktales and to the historical collections that transmitted or fixed them — including the great curators and intermediaries such as Straparola, Basile, and Perrault, studied as passages in the chain, not as owners of a narrative world. Adding a literary fairy tale would mean changing the criterion: one would no longer compare versions of the same tale, but different works. Here, instead, every title, every variant, every translation serves to show what remains of a story when it changes language.
 
-It is a declared limit, and it is the reason for its strength. The Lang Folktale Library is the most important multilingual collection in the world of folktales : 2,342 entries in six languages, the Lang core, five Before Lang collections, and nineteen Beyond Lang collections, readable, searchable, and comparable on the same shelf.
+It is a declared limit, and it is the reason for its strength. The Lang Folktale Library brings together 2,342 entries in six languages — the Lang core, five Before Lang collections, and nineteen Beyond Lang collections — readable, searchable, and comparable on the same shelf. The extent and comparability of the corpus must not be confused with a claim to completeness or critical excellence: the project offers an infrastructure for reading and comparison, not a canon.
 
 ## The core: Andrew Lang and his collections
 
@@ -61,7 +63,7 @@ The Beyond Lang section completes the map: nineteen collections from China, Kore
 
 The five Before Lang collections and the nineteen Beyond Lang collections tell the same thing: the fairy tale does not exist as a single original; it exists as a chain of versions . Each curator fixes a variant, adapts it to his times, his readers, his language, and adds a level: notes, variants, parallels, and prefaces.
 
-## The fairy tale is not a text: it is a structure
+## The folktale is first of all a structure, not just a text
 
 A fairy tale was born to be told, not to be read word by word in a critical edition. Before becoming a book, it travelled for centuries by voice: changing names, places, objects, and accents, but preserving its essential joints — who sets out, what must be done, who helps or hinders, and how the story resolves.
 
@@ -69,7 +71,9 @@ A fairy tale was born to be told, not to be read word by word in a critical edit
 - **Curator's edition:** It fixes a variant, orders it, and accompanies it with notes and variants: it is already a historical adaptation.
 - **Translation:** It transfers the same narrative structure into another language; it does not produce a new original.
 
-Writing is a support, not the essence. When Pitrè records a tale in Palermo or the Grimms fix a German variant, they do not “save the fairy tale in itself”: they save a photograph of a version , with the adaptation of the curator, of the time, and of the culture to which the curator speaks. Pitrè's notes and the Grimms' variants clearly show that the tale is alive and mobile: the same story returns with a different ending, with an extra character, or with an adapted moral.
+Structure is first of all a lens of analysis: a model built to compare different texts, not the entire meaning that a community attributes to its own tale. Propp's functions arise from a specific corpus, and their extension to other traditions is a working hypothesis; the Jungian reading is an interpretive grid, not empirical proof. For this reason, the site speaks of a primary, not exclusive, structure: orality is also voice, rhythm, performance, and collective occasion; curators and their styles are part of the work; human values do not float above languages, but also live in their verbal fabric.
+
+Writing is a support, not the whole essence. When Pitrè records a tale in Palermo or the Grimms fix a German variant, they do not “save the fairy tale in itself”: they save a photograph of a version , with the adaptation of the curator, of the time, and of the culture to which the curator speaks. Pitrè's notes and the Grimms' variants clearly show that the tale is alive and mobile: the same story returns with a different ending, with an extra character, or with an adapted moral.
 
 The first great structural answer comes from Vladimir Propp . In Morphology of the Folktale (1928) he shows that fairy tales of magic share a grammar: characters change names, countries, and appearances, but their actions — the functions — are constant and recur in the same order. Propp identifies thirty-one functions (from prohibition and its violation to the test, the gift of the magical object, the struggle, recognition, and the wedding) and seven spheres of action (hero, villain, donor, helper, princess and her father, dispatcher, false hero). The fairy tale is therefore not a set of random episodes: it is a morphology , a form that can be described even when language and faces change. And it is for this reason that a Sicilian variant, a German one, and a Russian one can be recognized as the same story.
 
@@ -79,7 +83,7 @@ Beside the structural gaze stands that of Carl Gustav Jung . For Jung, fairy tal
 
 For this reason, the fairy tale is at once structure and gallery : it is a structure of plots and relationships that can be studied, and a showcase of the deepest archetypes of human consciousness — the king, the ogre, the fairy, the stepmother, the youngest, the persecuted maiden, the faithful companion, the traitor — figures that cross centuries, languages, and continents and continue to speak to us because they embody recurring human positions: the need for protection, the fear of being devoured, deception, the passage to adulthood, and the search for one's place in the world.
 
-In the course of the plot, the character is never static: he is put to the test, changes stature, goes through a loss, a recognition, a revenge, a reconciliation. The fairy tale is the tale of a transformation : the structure is not only the order of events, but the path that leads someone from one state to another. And the relationships between characters are the engine of this path: the helper's gift, the opponent's obstacle, the pact with the sender, the exchange with the magical object. For this reason, preserving a fairy tale does not mean preserving a text: it means preserving a system of relationships, an evolution, and a way of being in the world.
+In the course of the plot, the character is never static: he is put to the test, changes stature, goes through a loss, a recognition, a revenge, a reconciliation. The fairy tale is the tale of a transformation : the structure is not only the order of events, but the path that leads someone from one state to another. And the relationships between characters are the engine of this path: the helper's gift, the opponent's obstacle, the pact with the sender, the exchange with the magical object. For this reason, preserving a fairy tale does not mean preserving a text alone: it means preserving a system of relationships, an evolution, a way of being in the world, without erasing the language and the voice that express it.
 
 For this reason, the bond of fidelity of the site's translations is the structure of the tale , not the verbal surface:
 
@@ -91,24 +95,32 @@ For this reason, the bond of fidelity of the site's translations is the structur
 - the verses and nursery rhymes, when they are part of the tale;
 - the variants and adaptations already made by the curator of the source version.
 
-The language changes. The structure of the story remains recognizable. A translation can walk with its own words, but it cannot change who desires, who hinders, who helps, who changes, nor the meaning of the passage the characters undergo. Because translating a fairy tale means making its plot, its evolution, and its gallery of human figures arrive intact.
+The language changes. The structure of the story remains recognizable. A translation can walk with its own words, but it cannot change who desires, who hinders, who helps, who changes, nor the meaning of the passage the characters undergo. Translating a fairy tale means making its plot, its evolution, and its gallery of human figures arrive, declaring what of language and voice cannot be entirely transferred.
 
-## Translating a fairy tale is not a stylistic exercise
+Structural fidelity is necessary, not sufficient. For historical redactions with high stylistic density — Basile's Baroque prose, Perrault's verse moralities, the Grimms' writing, Lang's adaptation, Pitrè's notes — voice, rhythm, ambiguity, and context matter as much as the skeleton. The site produces versions for reading and comparison: it does not replace the work, the critical edition, or the performative experience of orality.
+
+Philological research remains possible because the originals and sources are accessible; however, the translations generated by the same system are not independent testimonies of the oral tradition and must be used as tools for exploration, not as definitive proof.
+
+## Translating a folktale is not only a stylistic exercise
 
 A classic literary translation asks to imitate an author's voice: the period, the lexicon, the stylistic patina. But the fairy tale does not live by an author's signature: it lives by a plot that crosses cultures. For this reason, the site treats translation as a transfer of narrative structure , not as an exercise in stylistic imitation.
 
 This does not mean indifference to language. It means changing the priority:
 
-- primary : that the story remains the same story, readable, alive, without censorship, without omissions, without interchangeable characters;
-- secondary : stylistic colour, the rhythm of the sentence, the choice of synonym, rhyme — important, but in the service of structure and meaning.
+- primary : that the story remains the same story, readable and alive, without censorship or intentional omissions, without interchangeable characters; the actual absence of omissions and normalizations is a matter of verification and measurement;
+- secondary : stylistic colour, the rhythm of the sentence, the choice of synonym, rhyme — real and important, but in the service of structure and meaning.
 
 The curator is an intermediate level: we must be faithful to his version — the version of the edition we are reading — not to an “oral original” that we do not possess. If Perrault softens or moralizes, the translation must render that Perrault. If Pitrè records a Sicilian variant with notes and parallels, the translation must render that variant, not a normalized and “cleaned” version for the modern reader.
+
+The collections are also works: if Perrault moralizes or Basile writes in Baroque style, that level must be respected as part of the variant, not dissolved into a neutral language. For this reason, structural control is accompanied by editorial revision and quality checks, and our translations remain declared versions.
+
+Structural fidelity is primary but is not enough on its own to guarantee aesthetic or cultural quality: measurements, documented native-speaker review, and loss reports are needed. The site declares these limits and considers them outstanding obligations, not already certified results.
 
 ## The linguistic level of 2026
 
 For centuries, the bottleneck of translation was the linguistic code : the lexical and syntactic competence needed to pass from one language to another. Today, this is no longer so.
 
-The language models achieved in 2026 have an interlinguistic encoding competence that makes machine translation sufficient for the transfer of the linguistic code . A human translator is no longer needed to transform a Sicilian or Neapolitan sentence into English, German, French, Spanish, or Portuguese: the machine can do it with sufficient precision and coherence.
+The language models achieved in 2026 have an interlinguistic encoding competence that makes machine translation sufficient for the transfer of the linguistic code . This does not by itself prove that aesthetic, cultural, and community quality is guaranteed: the machine transfers the code under the constraint of structure, but quality must be verified with explicit criteria, public measurements, and documented human review. For the linguistic passage alone, a human translator is no longer necessary to transform a Sicilian or Neapolitan sentence into English, German, French, Spanish, or Portuguese; editorial judgement, however, remains human.
 
 Human work then shifts level:
 
@@ -116,14 +128,16 @@ Human work then shifts level:
 - extraction of structure : chapters, paragraphs, verses, apparatuses, notes;
 - translation : the linguistic passage, entrusted to a model;
 - control of structure : verification that nothing has disappeared, that verses remain verses, that paragraphs coincide;
-- editorial revision : a final pass on meaning, tone, and readability;
+- editorial revision : a final pass on meaning, tone, and readability, with documented native-speaker review and the power to correct or reject the batch;
 - publication : the text becomes an entry in the reader, comparable with the other languages.
 
-On the site, the translator is Meta Muse Ember 1.1 ; editorial revision is entrusted to Gemini 3.1 Flash Lite . For Pitrè, the path is even more explicit: first Sicilian → current Italian, then current Italian → the other five languages. Transparency is part of the method: the machine is an instrument of linguistic transfer, not the author of the project. Editorial responsibility remains with whoever selects, organizes, controls, and compares.
+On the site, the translator is Meta Muse Ember 1.1 ; editorial revision is entrusted to Gemini 3.1 Flash Lite . For Pitrè, the path is even more explicit: first Sicilian → current Italian, then current Italian → the other five languages. Transparency is part of the method: the machine is an instrument of linguistic transfer, not the author of the project. Editorial responsibility remains with whoever selects, organizes, controls, and compares. Structure checks are declared for each batch; public reports, error metrics, and the register of human revisions are among the outstanding obligations described in the section “Method, limits, verifications, openness”.
 
 ## The work done
 
 Today's project is the sum of three layers.
+
+To the shelf data is added the measure of the corpus: about 24.8 million words in the narrative texts in six languages (of which about 20.5 million are non-English), plus about 0.27 million words of Pitrè's original Sicilian; each entry is comparable in 15 language pairs (35,130 entry-pair-language combinations).
 
 - 49 books ;
 - 2,342 entries ;
@@ -153,9 +167,21 @@ We want a reader in English, Italian, French, German, Spanish, or Portuguese to 
 - cross the curators' variants without losing the plot;
 - use the site as a tool for study, for reading, and for public restitution.
 
-A library of tales, not of authors. A library that holds together the Lang core, what precedes it and what follows it, and that uses translation not to imitate a voice, but to make a story travel.
+A library of tales, not of authors. A library that holds together the Lang core, what precedes it and what follows it, and that uses translation not to imitate a voice, but to make a story travel, with declared and verifiable versions, without claiming integral equivalence.
 
-## Method, limits, openness
+## Who the site is for
+
+The site is addressed first of all to general readers in six languages — English, Italian, French, German, Spanish, and Portuguese — including those who do not know the original language. It is intended for families, children, teachers and schools, students and scholars of folklore, narratology, anthropology, and translation, curators and translators, and for communities wishing to find and circulate their own stories.
+
+- reading and circulation of folktales in several languages;
+- comparison between variants and traditions;
+- teaching and outreach;
+- exploratory research on motifs, structures, and values;
+- public restitution of oral and dialectal heritage.
+
+It is not a critical edition and is not intended for those seeking a philological apparatus, integral aesthetic or performative equivalence, or an independent testimony of oral tradition without returning to the sources. The translations are declared versions of the project: they serve to read, compare, and guide research, not to speak for source communities without consultation.
+
+## Method, limits, verifications, openness
 
 - The texts are in the public domain or come from freely accessible editions (Project Gutenberg, Wikisource, Liber Liber / Progetto Manuzio, Internet Archive, Internet Sacred Text Archive).
 - The translations are versions of the project , not critical editions: they serve to read and compare, as they were produced and controlled.
@@ -163,7 +189,13 @@ A library of tales, not of authors. A library that holds together the Lang core,
 - The translations were produced with language models and editorially revised; each batch went through structure checks.
 - The site is a work in evolution: new collections, corrections, and reports can be added without betraying the founding principle.
 
-> Fairy tales are not the property of whoever writes them, but of whoever tells them and whoever knows how to recognize them when they return. This site holds them together, in several languages, without asking them to renounce what they are: a plot that travels.
+Declared limits. Structural fidelity is primary but not sufficient: the folktale is not only structure; language, style, voice, ambiguity, performance, and cultural context are not reducible to the skeleton. The machine has no lived experience and no moral responsibility; editorial responsibility remains human and must translate into documented decisions, not into nominal validation. The Sicilian → Italian → other languages pivot is a declared mediation, with the risk of standardization and error propagation; the original remains published but does not cancel the loss. The translations generated by the same system are not independent testimonies of the oral tradition; philological research returns to the sources.
+
+Verifications and conditions. So that quality is demonstrated and not merely promised, the project adopts as public and verifiable conditions: (1) transparency about tools, sources, chains of mediation, and the status of the versions; (2) effective human editorial responsibility, with the power to correct or reject batches; (3) structural verification for each batch; (4) declared use as project versions; (5) preservation and visibility of the originals; (6) corrigibility and traceability; (7) scope limited to folktales. To these are added the outstanding obligations: (8) public quality audit with measured rates of errors, omissions, and normalizations; (9) documented native-speaker review with a record of decisions; (10) loss reports and a list of untranslatable elements; (11) dedicated checks on Pitrè's pivot; (12) governance and consultation of the source communities; (13) pluralism of alternatives and traceability of the source language for each collection.
+
+Openness. The site is a work in evolution: new collections, corrections, and reports can be added without betraying the founding principle. The method is a situated pragmatic choice, not the only way to translate: selective human translation, collaborative editions, use of the machine as a draft subjected to expert native-speaker review, and funded projects remain legitimate and complementary alternatives. This site offers an infrastructure for access and comparison, not a claim to the integral transferability of the work or of the voice of communities.
+
+> Folktales are not the property of whoever writes them, but of whoever tells them and whoever knows how to recognize them when they return. This site holds them together, in several languages, with declared and verifiable versions, knowing that what travels is first of all their structure and that every voice, every style, and every community remain part of what must be preserved.
 
 ## Catalog of books
 
