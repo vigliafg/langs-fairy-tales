@@ -28,7 +28,7 @@ and Portuguese), plus Giuseppe Pitrè's original Sicilian texts:
   fairy tales, narrative structure and character relations after Propp,
   Greimas and Jung, translation as structural transmission, the 2026
   linguistic level, who the site is for, and the reading guide for Lang’s
-  collections. The section has its own sidebar with the twelve chapters.
+  collections and Beyond Lang. The section has its own sidebar with the twelve chapters.
 - **Beyond Lang** — nineteen public-domain collections outside Lang's
   twenty-five books, 744 tales, with their own sidebar: *The Chinese Fairy
   Book* (1921), *Korean Folk Tales* (1913), *Czechoslovak Fairy Tales*
@@ -68,8 +68,8 @@ portoghese), più i testi originali siciliani di Giuseppe Pitrè:
   Lang, Before Lang e Beyond Lang; differenza fra folktales e fiabe d’autore;
   struttura, personaggi e relazioni (Propp, Greimas, Jung); la traduzione
   come trasferimento strutturale; il livello linguistico del 2026; a chi si
-  rivolge il sito; la guida di lettura per le raccolte di Lang. La sezione
-  ha una propria barra laterale con i dodici capitoli.
+  rivolge il sito; la guida di lettura per le raccolte di Lang e Beyond Lang.
+  La sezione ha una propria barra laterale con i dodici capitoli.
 - **Beyond Lang** — diciannove raccolte di pubblico dominio esterne ai
   venticinque libri di Lang, 744 fiabe, con una propria barra laterale: *The
   Chinese Fairy Book* (1921), *Korean Folk Tales* (1913), *Czechoslovak

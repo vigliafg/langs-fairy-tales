@@ -209,14 +209,14 @@ File separato: `data/reading-guidance.js` (caricato dal sito senza modificare i 
 
 ---
 
-## 10. Esito dell'estensione alle raccolte di Lang
+## 10. Esito dell'estensione alle raccolte di Lang e di Beyond Lang
 
-La tassonomia è applicata in `data/reading-guidance.js` a **853 testi delle raccolte di Lang**: le **472 fiabe dei tredici libri colorati** e i **381 testi delle Other Tales** (9 libri con testo integrale: poesia, racconti storici, animali, romance, principi, eroi, storie strane). Restano **non classificati i 3 volumi PDF** (99 voci: Red Animal 46, All Sorts 30, Saints 23), privi di testo integrale nel repository e in attesa di OCR o lettura manuale. Tutte le schede sono in stato `proposta` (proposte editoriali in attesa di revisione umana).
+La tassonomia è applicata in `data/reading-guidance.js` a **1.597 testi**: le **472 fiabe dei tredici libri colorati**, i **381 testi delle Other Tales** (9 libri con testo integrale) e i **744 testi delle 19 raccolte Beyond Lang**. Restano **non classificati i 3 volumi PDF** (99 voci: Red Animal 46, All Sorts 30, Saints 23) e le **5 raccolte Before Lang** (646 voci). Tutte le schede sono in stato `proposta` (proposte editoriali in attesa di revisione umana).
 
-Distribuzione complessiva (853 testi):
+Distribuzione complessiva (1.597 testi):
 
-- **Fasce**: A 36 · B 238 · C 187 · D 354 · E 38
-- **Mediazione**: nessuna 114 · consigliata 551 · necessaria 188
+- **Fasce**: A 78 · B 525 · C 346 · D 576 · E 72
+- **Mediazione**: nessuna 211 · consigliata 1026 · necessaria 360
 
 ### Libri colorati (472)
 
@@ -274,6 +274,36 @@ Note specifiche delle Other Tales:
 - `truestory` e `redtruestory`: racconti storici non-fiction; segnalati come tali nelle note, con attenzione a guerra, morte, schiavitù e stereotipi coloniali. `truestory/25-the-outdoor-world` è in realtà una pagina pubblicitaria con note, segnalata nella scheda.
 - `princes`, `heroes`, `strange`: biografie e racconti storici o fantastici, con fasce prudenziali per violenza e temi religiosi.
 - **Volumi PDF non classificati (99 voci)**: `redanimal` 46, `allsorts` 30, `saints` 23 — richiedono OCR/testo o lettura manuale.
+
+### Beyond Lang — 19 raccolte (744)
+
+| Libro | Voci | A | B | C | D | E |
+|---|---:|---:|---:|---:|---:|---:|
+| australian | 31 | 2 | 11 | 8 | 7 | 3 |
+| japanesefairy | 22 | 0 | 6 | 5 | 9 | 2 |
+| whereanimalstalk | 64 | 7 | 18 | 16 | 19 | 4 |
+| koreanfolktales | 53 | 5 | 18 | 13 | 15 | 2 |
+| turkish44 | 44 | 0 | 12 | 7 | 22 | 3 |
+| mexicoperu | 7 | 0 | 0 | 0 | 1 | 6 |
+| rumanian | 126 | 10 | 78 | 19 | 16 | 3 |
+| westafricanfolktales | 36 | 3 | 12 | 11 | 10 | 0 |
+| czechoslovak | 15 | 1 | 6 | 1 | 5 | 2 |
+| chinesewonder | 15 | 0 | 4 | 4 | 6 | 1 |
+| shoemakersapron | 20 | 1 | 4 | 7 | 7 | 1 |
+| jewishfairy | 23 | 0 | 12 | 3 | 7 | 1 |
+| chinesefairy | 74 | 4 | 22 | 16 | 27 | 5 |
+| laughingprince | 14 | 0 | 5 | 3 | 6 | 0 |
+| swedishfairy | 28 | 2 | 10 | 7 | 9 | 0 |
+| filipino | 82 | 3 | 37 | 19 | 23 | 0 |
+| mightymikko | 12 | 0 | 3 | 2 | 6 | 1 |
+| danishfairy | 29 | 2 | 7 | 6 | 14 | 0 |
+| tibetan | 49 | 2 | 22 | 12 | 13 | 0 |
+| **Totale Beyond Lang** | **744** | **42** | **287** | **159** | **222** | **34** |
+
+Note specifiche di Beyond Lang:
+- `mexicoperu` contiene 7 saggi etnografici/storici di Spence (1913), non fiabe: 6 voci in fascia E per sacrifici umani, violenza e stereotipi coloniali.
+- Molte raccolte hanno cornici etnografiche/coloniali d'epoca: `stereotipi` e `sacro_religione` sono segnalati con note di contesto.
+- **Before Lang non classificato (646 voci)**: Straparola 75, Basile 50, Perrault 11, Grimm 210, Pitrè 300.
 
 ---
 
