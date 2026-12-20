@@ -185,7 +185,7 @@ For families and schools. Folktales may contain violence, cruelty, or moral and 
 
 ## Reading guide for families and schools
 
-The site offers a story-by-story editorial reading guide for families, teachers, and readers. The guide covers all 472 tales in Lang’s thirteen coloured books (the twelve Coloured Fairy Books and The Arabian Nights). The entries are editorial proposals awaiting human review : they are not an absolute pedagogical judgement and they do not hide any story.
+The site offers a text-by-text editorial reading guide for families, teachers, and readers. The guide covers 853 texts from Lang’s collections : the 472 tales of the thirteen coloured books and the 381 texts of the Other Tales (poetry, true stories, animal stories, romances, princes, heroes, and strange stories). The three PDF volumes (99 entries) remain unclassified pending reading. The entries are editorial proposals awaiting human review : they are not an absolute pedagogical judgement and they do not hide any text.
 
 - Band A · 4+ early childhood : read aloud, no significant death or violence.
 - Band B · 6+ first reading : mild dangers and fears, resolved.
@@ -195,7 +195,7 @@ The site offers a story-by-story editorial reading guide for families, teachers,
 
 Each entry gives the mediation (none, recommended, required) and the content intensity from 0 to 3: fear, violence, death, cruelty, sexuality, religion and the sacred, alcohol and substances, period stereotypes, morality and punishment. In the reader and on the book page the entry opens on “Why” with a short note, length, and read-aloud time.
 
-Guide result: 9 tales in band A, 131 in band B, 86 in band C, 223 in band D, 23 in band E ; 42 with no mediation, 319 with recommended mediation, 111 with required mediation. Every entry remains a proposal until human reviewers confirm it; reports and corrections are welcome.
+Guide result: 36 texts in band A, 238 in band B, 187 in band C, 354 in band D, 38 in band E ; 114 with no mediation, 551 with recommended mediation, 188 with required mediation. Every entry remains a proposal until human reviewers confirm it; reports and corrections are welcome.
 
 ## Method, limits, verifications, openness
 

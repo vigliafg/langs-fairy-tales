@@ -209,9 +209,16 @@ File separato: `data/reading-guidance.js` (caricato dal sito senza modificare i 
 
 ---
 
-## 10. Esito dell'estensione alle 13 raccolte colorate
+## 10. Esito dell'estensione alle raccolte di Lang
 
-La tassonomia è applicata in `data/reading-guidance.js` a **tutte le 472 fiabe dei tredici libri colorati di Lang**, tutte in stato `proposta` (proposte editoriali in attesa di revisione umana). Distribuzione complessiva:
+La tassonomia è applicata in `data/reading-guidance.js` a **853 testi delle raccolte di Lang**: le **472 fiabe dei tredici libri colorati** e i **381 testi delle Other Tales** (9 libri con testo integrale: poesia, racconti storici, animali, romance, principi, eroi, storie strane). Restano **non classificati i 3 volumi PDF** (99 voci: Red Animal 46, All Sorts 30, Saints 23), privi di testo integrale nel repository e in attesa di OCR o lettura manuale. Tutte le schede sono in stato `proposta` (proposte editoriali in attesa di revisione umana).
+
+Distribuzione complessiva (853 testi):
+
+- **Fasce**: A 36 · B 238 · C 187 · D 354 · E 38
+- **Mediazione**: nessuna 114 · consigliata 551 · necessaria 188
+
+### Libri colorati (472)
 
 - **Fasce**: A 9 · B 131 · C 86 · D 223 · E 23
 - **Mediazione**: nessuna 42 · consigliata 319 · necessaria 111
@@ -246,6 +253,27 @@ Esempi dal libro blu:
 | `blue/06-the-sleeping-beauty-in-the-wood` | E | necessaria | Seconda parte di Perrault con l'orchessa cannibale |
 
 Lezione del pilota: il solo riassunto non basta. Cappuccetto Rosso e *The Bronze Ring* erano stati ipotizzati in fascia B nella prima bozza del documento; la lettura del testo completo ha mostrato morte e violenza che richiedono fascia D. Durante l'estensione è emerso anche che `grey/20-the-story-of-the-three-sons-of-hali` si interrompe a metà frase e prosegue in `grey/21-the-story-of-the-fair-circassians`: le due schede sono state marcate con `ending: aperto` e note specifiche; i testi andranno riallineati in una revisione editoriale. La revisione umana dovrà verificare in particolare i confini B/C e D/E e le note su stereotipi e religione.
+
+### Other Tales — 9 libri testuali (381)
+
+| Libro | Voci | A | B | C | D | E |
+|---|---:|---:|---:|---:|---:|---:|
+| bluepoetry | 153 | 21 | 60 | 37 | 33 | 2 |
+| truestory | 25 | 0 | 3 | 6 | 14 | 2 |
+| redtruestory | 30 | 0 | 3 | 7 | 15 | 5 |
+| animalstory | 65 | 6 | 25 | 25 | 9 | 0 |
+| romance | 19 | 0 | 4 | 1 | 11 | 3 |
+| redromance | 29 | 0 | 4 | 8 | 16 | 1 |
+| princes | 14 | 0 | 0 | 3 | 11 | 0 |
+| heroes | 12 | 0 | 0 | 2 | 8 | 2 |
+| strange | 34 | 0 | 8 | 12 | 14 | 0 |
+| **Totale Other Tales** | **381** | **27** | **107** | **101** | **131** | **15** |
+
+Note specifiche delle Other Tales:
+- `bluepoetry`: 153 poesie, tutte con `versi: true`; la valutazione riguarda temi, intensità emotiva e contenuti, non la struttura di fiaba.
+- `truestory` e `redtruestory`: racconti storici non-fiction; segnalati come tali nelle note, con attenzione a guerra, morte, schiavitù e stereotipi coloniali. `truestory/25-the-outdoor-world` è in realtà una pagina pubblicitaria con note, segnalata nella scheda.
+- `princes`, `heroes`, `strange`: biografie e racconti storici o fantastici, con fasce prudenziali per violenza e temi religiosi.
+- **Volumi PDF non classificati (99 voci)**: `redanimal` 46, `allsorts` 30, `saints` 23 — richiedono OCR/testo o lettura manuale.
 
 ---
 

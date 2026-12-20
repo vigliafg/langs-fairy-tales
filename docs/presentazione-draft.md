@@ -182,7 +182,7 @@ Non è un’edizione critica e non è pensato per chi cerca un apparato filologi
 
 ## 11. Guida di lettura per famiglie e scuole
 
-Il sito offre una guida editoriale fiaba per fiaba, pensata per famiglie, insegnanti e lettori. La guida copre tutte le **472 fiabe dei tredici libri colorati di Lang** (i dodici Coloured Fairy Books e The Arabian Nights). Le schede sono **proposte editoriali in attesa di revisione umana**: non sono un giudizio pedagogico assoluto e non nascondono nessuna storia.
+Il sito offre una guida editoriale testo per testo, pensata per famiglie, insegnanti e lettori. La guida copre **853 testi delle raccolte di Lang**: le 472 fiabe dei tredici libri colorati e i 381 testi delle Other Tales (poesia, racconti veri, storie di animali, romance, principi, eroi e storie strane). I tre volumi PDF (99 voci) restano non classificati in attesa di lettura. Le schede sono **proposte editoriali in attesa di revisione umana**: non sono un giudizio pedagogico assoluto e non nascondono nessun testo.
 
 - **Fascia A · 4+ prima infanzia**: lettura ad alta voce, nessuna morte o violenza rilevante.
 - **Fascia B · 6+ prime letture**: pericoli e paure lievi, risolti.
@@ -192,7 +192,7 @@ Il sito offre una guida editoriale fiaba per fiaba, pensata per famiglie, insegn
 
 Ogni scheda indica la **mediazione** (nessuna, consigliata, necessaria) e i **contenuti** con intensità da 0 a 3: paura, violenza, morte, crudeltà, sessualità, religione e sacro, alcol e sostanze, stereotipi d’epoca, morale e punizione. Nel lettore e nella pagina del libro la scheda si apre su «Perché» con una nota sintetica, lunghezza e tempo di lettura ad alta voce.
 
-Risultato della guida: **9 fiabe in fascia A, 131 in fascia B, 86 in fascia C, 223 in fascia D, 23 in fascia E**; 42 senza mediazione, 319 con mediazione consigliata, 111 con mediazione necessaria. Ogni scheda resta in stato di proposta finché non sarà confermata da revisori umani; segnalazioni e correzioni sono benvenute.
+Risultato della guida: **36 testi in fascia A, 238 in fascia B, 187 in fascia C, 354 in fascia D, 38 in fascia E**; 114 senza mediazione, 551 con mediazione consigliata, 188 con mediazione necessaria. Ogni scheda resta in stato di proposta finché non sarà confermata da revisori umani; segnalazioni e correzioni sono benvenute.
 
 ## 12. Metodo, limiti, verifiche, apertura
 
