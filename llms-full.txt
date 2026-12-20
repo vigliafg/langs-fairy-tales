@@ -185,7 +185,7 @@ For families and schools. Folktales may contain violence, cruelty, or moral and 
 
 ## Reading guide for families and schools
 
-The site offers a text-by-text editorial reading guide for families, teachers, and readers. The guide covers 1,597 texts from Lang’s collections and Beyond Lang : the 472 tales of the thirteen coloured books, the 381 texts of the Other Tales, and the 744 texts of the nineteen Beyond Lang collections. The three PDF volumes (99 entries) and the five Before Lang collections (646 entries) remain unclassified. The entries are editorial proposals awaiting human review : they are not an absolute pedagogical judgement and they do not hide any text.
+The site offers a text-by-text editorial reading guide for families, teachers, and readers. The guide covers 2,243 texts from Lang’s, Before Lang, and Beyond Lang collections : the 472 tales of the thirteen coloured books, the 381 texts of the Other Tales, the 646 entries of the five Before Lang collections, and the 744 texts of the nineteen Beyond Lang collections. Only the three PDF volumes (99 entries) remain unclassified. The entries are editorial proposals awaiting human review : they are not an absolute pedagogical judgement and they do not hide any text.
 
 - Band A · 4+ early childhood : read aloud, no significant death or violence.
 - Band B · 6+ first reading : mild dangers and fears, resolved.
@@ -195,7 +195,7 @@ The site offers a text-by-text editorial reading guide for families, teachers, a
 
 Each entry gives the mediation (none, recommended, required) and the content intensity from 0 to 3: fear, violence, death, cruelty, sexuality, religion and the sacred, alcohol and substances, period stereotypes, morality and punishment. In the reader and on the book page the entry opens on “Why” with a short note, length, and read-aloud time.
 
-Guide result: 78 texts in band A, 525 in band B, 346 in band C, 576 in band D, 72 in band E ; 211 with no mediation, 1,026 with recommended mediation, 360 with required mediation. Every entry remains a proposal until human reviewers confirm it; reports and corrections are welcome.
+Guide result: 113 texts in band A, 723 in band B, 487 in band C, 781 in band D, 139 in band E ; 303 with no mediation, 1,397 with recommended mediation, 543 with required mediation. Every entry remains a proposal until human reviewers confirm it; reports and corrections are welcome.
 
 The entries are automatic proposals, not yet reviewed by a person. An independent automated cross-check on the 38 band E entries found agreement on the band in 29 cases out of 38 and on mediation in 35 out of 38 (not human review). In the reader you can report or challenge an entry; the public review queue is available as CSV and reports are collected on GitHub .
 

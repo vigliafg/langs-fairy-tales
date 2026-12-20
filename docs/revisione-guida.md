@@ -2,7 +2,7 @@
 
 **The Lang Folktale Library — come contribuire senza un comitato editoriale formale**
 
-Le 1.597 schede di `data/reading-guidance.js` (41 libri: 13 libri colorati, 9 Other Tales testuali, 19 raccolte Beyond Lang) sono **proposte automatiche** (`status: "proposta"`): non sono state revisionate da persone. Restano non classificate le 5 raccolte Before Lang (646 voci) e i 3 volumi PDF (99 voci). Chiunque — insegnante, genitore, bibliotecario, folklorista, lettore — può segnalare o contestare una scheda.
+Le 2.243 schede di `data/reading-guidance.js` (46 libri: 13 libri colorati, 9 Other Tales testuali, 19 raccolte Beyond Lang, 5 raccolte Before Lang) sono **proposte automatiche** (`status: "proposta"`): non sono state revisionate da persone. Restano non classificate solo le 99 voci dei 3 volumi PDF. Chiunque — insegnante, genitore, bibliotecario, folklorista, lettore — può segnalare o contestare una scheda.
 
 ## Che cosa si può segnalare
 
@@ -23,9 +23,9 @@ Le 1.597 schede di `data/reading-guidance.js` (41 libri: 13 libri colorati, 9 Ot
 
 La coda CSV assegna una priorità:
 
-- **alta (342 voci)**: fascia E, oppure fascia D con mediazione necessaria, oppure crudeltà/sessualità 3; le 9 voci con controllo incrociato discordante sono tutte in questa fascia;
-- **media (631 voci)**: fascia D, mediazione necessaria, o fascia C con contenuti forti;
-- **bassa (624 voci)**: restanti.
+- **alta (519 voci)**: fascia E, oppure fascia D con mediazione necessaria, oppure crudeltà/sessualità 3; le 9 voci con controllo incrociato discordante sono tutte in questa fascia;
+- **media (841 voci)**: fascia D, mediazione necessaria, o fascia C con contenuti forti;
+- **bassa (883 voci)**: restanti.
 
 Si consiglia di partire dalle voci ad alta priorità e dai confini B/C e D/E.
 
@@ -40,7 +40,7 @@ Si consiglia di partire dalle voci ad alta priorità e dai confini B/C e D/E.
 
 ## Controllo incrociato automatico
 
-In assenza di revisori umani è stato avviato un **controllo incrociato automatico indipendente** su tutte le 38 voci di fascia E allora classificate (libri colorati e Other Tales): un secondo modello riclassifica il testo completo senza vedere la scheda esistente. Risultato: **accordo sulla fascia in 29 casi su 38** (76,3%), **accordo sulla mediazione in 35 su 38** (92,1%); 9 voci discordanti sono state marcate con priorità alta nel campo `crossCheck` e nella coda CSV. Il risultato è dichiarato come **controllo algoritmico, non revisione umana**. Il controllo incrociato delle voci di fascia E di Beyond Lang resta da fare.
+In assenza di revisori umani è stato avviato un **controllo incrociato automatico indipendente** su tutte le 38 voci di fascia E allora classificate (libri colorati e Other Tales): un secondo modello riclassifica il testo completo senza vedere la scheda esistente. Risultato: **accordo sulla fascia in 29 casi su 38** (76,3%), **accordo sulla mediazione in 35 su 38** (92,1%); 9 voci discordanti sono state marcate con priorità alta nel campo `crossCheck` e nella coda CSV. Il risultato è dichiarato come **controllo algoritmico, non revisione umana**. Il controllo incrociato delle voci di fascia E di Beyond Lang e di Before Lang resta da fare.
 
 ## Trasparenza
 

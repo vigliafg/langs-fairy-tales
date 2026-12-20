@@ -182,7 +182,7 @@ Non è un’edizione critica e non è pensato per chi cerca un apparato filologi
 
 ## 11. Guida di lettura per famiglie e scuole
 
-Il sito offre una guida editoriale testo per testo, pensata per famiglie, insegnanti e lettori. La guida copre **1.597 testi delle raccolte di Lang e di Beyond Lang**: le 472 fiabe dei tredici libri colorati, i 381 testi delle Other Tales e i 744 testi delle diciannove raccolte Beyond Lang. Restano non classificati i tre volumi PDF (99 voci) e le cinque raccolte Before Lang (646 voci). Le schede sono **proposte editoriali in attesa di revisione umana**: non sono un giudizio pedagogico assoluto e non nascondono nessun testo.
+Il sito offre una guida editoriale testo per testo, pensata per famiglie, insegnanti e lettori. La guida copre **2.243 testi delle raccolte di Lang, Before Lang e Beyond Lang**: le 472 fiabe dei tredici libri colorati, i 381 testi delle Other Tales, le 646 voci delle cinque raccolte Before Lang e i 744 testi delle diciannove raccolte Beyond Lang. Restano non classificati solo i tre volumi PDF (99 voci). Le schede sono **proposte editoriali in attesa di revisione umana**: non sono un giudizio pedagogico assoluto e non nascondono nessun testo.
 
 - **Fascia A · 4+ prima infanzia**: lettura ad alta voce, nessuna morte o violenza rilevante.
 - **Fascia B · 6+ prime letture**: pericoli e paure lievi, risolti.
@@ -192,7 +192,7 @@ Il sito offre una guida editoriale testo per testo, pensata per famiglie, insegn
 
 Ogni scheda indica la **mediazione** (nessuna, consigliata, necessaria) e i **contenuti** con intensità da 0 a 3: paura, violenza, morte, crudeltà, sessualità, religione e sacro, alcol e sostanze, stereotipi d’epoca, morale e punizione. Nel lettore e nella pagina del libro la scheda si apre su «Perché» con una nota sintetica, lunghezza e tempo di lettura ad alta voce.
 
-Risultato della guida: **78 testi in fascia A, 525 in fascia B, 346 in fascia C, 576 in fascia D, 72 in fascia E**; 211 senza mediazione, 1026 con mediazione consigliata, 360 con mediazione necessaria. Ogni scheda resta in stato di proposta finché non sarà confermata da revisori umani; segnalazioni e correzioni sono benvenute.
+Risultato della guida: **113 testi in fascia A, 723 in fascia B, 487 in fascia C, 781 in fascia D, 139 in fascia E**; 303 senza mediazione, 1.397 con mediazione consigliata, 543 con mediazione necessaria. Ogni scheda resta in stato di proposta finché non sarà confermata da revisori umani; segnalazioni e correzioni sono benvenute.
 
 Le schede sono proposte automatiche, non ancora revisionate da una persona. Un controllo incrociato automatico indipendente sulle 38 voci di fascia E ha trovato accordo sulla fascia in 29 casi su 38 e sulla mediazione in 35 su 38 (non è revisione umana). Dal lettore puoi segnalare o contestare una scheda; la coda di revisione pubblica è disponibile come <a href="data/review-queue.csv">CSV</a> e le segnalazioni si raccolgono su <a href="https://github.com/vigliafg/langs-fairy-tales/issues">GitHub</a>.
 

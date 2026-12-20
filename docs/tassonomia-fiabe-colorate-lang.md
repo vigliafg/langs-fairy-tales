@@ -209,14 +209,14 @@ File separato: `data/reading-guidance.js` (caricato dal sito senza modificare i 
 
 ---
 
-## 10. Esito dell'estensione alle raccolte di Lang e di Beyond Lang
+## 10. Esito dell'estensione a tutto il corpus testuale
 
-La tassonomia è applicata in `data/reading-guidance.js` a **1.597 testi**: le **472 fiabe dei tredici libri colorati**, i **381 testi delle Other Tales** (9 libri con testo integrale) e i **744 testi delle 19 raccolte Beyond Lang**. Restano **non classificati i 3 volumi PDF** (99 voci: Red Animal 46, All Sorts 30, Saints 23) e le **5 raccolte Before Lang** (646 voci). Tutte le schede sono in stato `proposta` (proposte editoriali in attesa di revisione umana).
+La tassonomia è applicata in `data/reading-guidance.js` a **2.243 testi**: le **472 fiabe dei tredici libri colorati**, i **381 testi delle Other Tales** (9 libri con testo integrale), i **744 testi delle 19 raccolte Beyond Lang** e le **646 voci delle 5 raccolte Before Lang**. Restano **non classificati solo i 3 volumi PDF** (99 voci: Red Animal 46, All Sorts 30, Saints 23). Tutte le schede sono in stato `proposta` (proposte editoriali in attesa di revisione umana).
 
-Distribuzione complessiva (1.597 testi):
+Distribuzione complessiva (2.243 testi):
 
-- **Fasce**: A 78 · B 525 · C 346 · D 576 · E 72
-- **Mediazione**: nessuna 211 · consigliata 1026 · necessaria 360
+- **Fasce**: A 113 · B 723 · C 487 · D 781 · E 139
+- **Mediazione**: nessuna 303 · consigliata 1397 · necessaria 543
 
 ### Libri colorati (472)
 
@@ -273,6 +273,23 @@ Note specifiche delle Other Tales:
 - `bluepoetry`: 153 poesie, tutte con `versi: true`; la valutazione riguarda temi, intensità emotiva e contenuti, non la struttura di fiaba.
 - `truestory` e `redtruestory`: racconti storici non-fiction; segnalati come tali nelle note, con attenzione a guerra, morte, schiavitù e stereotipi coloniali. `truestory/25-the-outdoor-world` è in realtà una pagina pubblicitaria con note, segnalata nella scheda.
 - `princes`, `heroes`, `strange`: biografie e racconti storici o fantastici, con fasce prudenziali per violenza e temi religiosi.
+- **Before Lang** — 5 raccolte (646; tutte classificate in `data/reading-guidance.js`):
+
+| Libro | Voci | A | B | C | D | E |
+|---|---:|---:|---:|---:|---:|---:|
+| straparola | 75 | 0 | 16 | 8 | 33 | 18 |
+| basile | 50 | 0 | 9 | 8 | 21 | 12 |
+| perrault | 11 | 0 | 2 | 3 | 3 | 3 |
+| grimm | 210 | 15 | 74 | 54 | 56 | 11 |
+| pitre | 300 | 20 | 97 | 68 | 92 | 23 |
+| **Totale Before Lang** | **646** | **35** | **198** | **141** | **205** | **67** |
+
+Note specifiche di Before Lang:
+- `straparola` e `basile` hanno struttura a cornice (notti/giornate) e molti contenuti adulti: D/E frequenti.
+- `perrault` include moralità e testi in versi; 3 voci in E (`01`, `08`, `11`).
+- `grimm` comprende 200 fiabe + 10 leggende; 11 voci in E per crudeltà efferata e antisemitismo marcato; alcune voci in A.
+- `pitre` ha 300 voci siciliane con italiano corrente e note del curatore (le note non fanno parte del racconto); 23 voci in E.
+- **Testi troncati/incompleti segnalati**: `basile/32`, `pitre` alcuni casi; controllare nelle note delle schede.
 - **Volumi PDF non classificati (99 voci)**: `redanimal` 46, `allsorts` 30, `saints` 23 — richiedono OCR/testo o lettura manuale.
 
 ### Beyond Lang — 19 raccolte (744)
