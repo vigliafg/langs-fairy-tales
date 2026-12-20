@@ -178,6 +178,8 @@ Il sito si rivolge anzitutto a lettori comuni in sei lingue — inglese, italian
 
 Non è un’edizione critica e non è pensato per chi cerca un apparato filologico, un’equivalenza estetica o performativa integrale, o una testimonianza indipendente della tradizione orale senza risalire alle fonti. Le traduzioni sono versioni dichiarate del progetto: servono a leggere, confrontare e orientare la ricerca, non a parlare al posto delle comunità di origine senza consultazione.
 
+**Per famiglie e scuole.** Le fiabe possono contenere violenza, crudeltà o temi morali e religiosi: scegliete in base all’età. Per citare una voce indicate «The Lang Folktale Library», il titolo, l’indirizzo della pagina e la data di consultazione. Per segnalare un errore o proporre una correzione: <a href="https://github.com/vigliafg/langs-fairy-tales/issues" target="_blank" rel="noopener noreferrer">apri una segnalazione su GitHub</a>.
+
 ## 11. Metodo, limiti, verifiche, apertura
 
 - I testi sono di pubblico dominio o provengono da edizioni liberamente accessibili (Project Gutenberg, Wikisource, Liber Liber / Progetto Manuzio, Internet Archive, Internet Sacred Text Archive).

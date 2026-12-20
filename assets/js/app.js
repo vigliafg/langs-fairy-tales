@@ -165,6 +165,13 @@
   "shelfText": "The twelve colour books appeared between 1889 and 1910. The Arabian Nights Entertainments, published in 1898, sits between the Pink and Grey books here because that is where it belongs in time.",
   "coverHead": "The covers",
   "coverText": "The Lang books show their early covers or title pages, scanned from Longmans editions; the Beyond Lang volumes carry new covers made for this section. Most Lang volumes also include Henry J. Ford's interior illustrations.",
+  "projectVersionNote": "Project version: translations are machine-made and editorially revised; not a critical edition.",
+  "trustHeading": "Trust and method",
+  "trustMethodLink": "Method, limits and verifications",
+  "trustReportLink": "Report an error or suggest a correction",
+  "trustCitation": "How to cite: The Lang Folktale Library, entry title, page address, date consulted.",
+  "trustPrivacy": "Static site: no advertising, no accounts, no tracking.",
+  "trustContent": "A note for families and schools: folktales may contain violence, cruelty, or moral and religious themes; choose according to age.",
   "sourceTitle": "Sources and credits",
   "sourceText": "The Lang books come from Project Gutenberg eBooks of the Longmans editions, with covers and title pages scanned from early Longmans editions; their Italian, French, German, Spanish and Portuguese texts are companion translations prepared for this site. The Beyond Lang collections come from Project Gutenberg, Wikisource, the Internet Archive and the Internet Sacred Text Archive; their English texts are public domain and their translations were prepared for this site. Book years are first publication years.",
   "langCredit": "Edited by Andrew Lang, with much of the translation and adaptation credited in his prefaces to Leonora Blanche Lang.",
@@ -354,6 +361,13 @@
   "shelfText": "I dodici libri colorati uscirono tra il 1889 e il 1910. Le mille e una notte, pubblicato nel 1898, sta qui tra il libro rosa e il libro grigio perché è questo il suo posto nel tempo.",
   "coverHead": "Le copertine",
   "coverText": "I libri di Lang mostrano le loro antiche copertine o pagine del titolo, scansionate da edizioni Longmans; i volumi Beyond Lang hanno nuove copertine create per questa sezione. La maggior parte dei volumi di Lang include anche le illustrazioni interne di Henry J. Ford.",
+  "projectVersionNote": "Versione del progetto: le traduzioni sono automatiche e riviste editorialmente; non è un’edizione critica.",
+  "trustHeading": "Fiducia e metodo",
+  "trustMethodLink": "Metodo, limiti e verifiche",
+  "trustReportLink": "Segnala un errore o proponi una correzione",
+  "trustCitation": "Come citare: The Lang Folktale Library, titolo della voce, indirizzo della pagina, data di consultazione.",
+  "trustPrivacy": "Sito statico, senza pubblicità, senza account e senza tracciamento.",
+  "trustContent": "Nota per famiglie e scuole: le fiabe possono contenere violenza, crudeltà o temi morali e religiosi; scegliete in base all’età.",
   "sourceTitle": "Fonti e crediti",
   "sourceText": "I libri di Lang vengono dagli eBook del Progetto Gutenberg delle edizioni Longmans, con copertine e pagine del titolo scansionate da antiche edizioni Longmans; i testi italiani, francesi, tedeschi, spagnoli e portoghesi sono traduzioni compagne preparate per questo sito. Le raccolte Beyond Lang provengono da Project Gutenberg, Wikisource, Internet Archive e Internet Sacred Text Archive; i testi inglesi sono di pubblico dominio e le traduzioni sono state preparate per questo sito. Gli anni indicati sono gli anni di prima pubblicazione.",
   "langCredit": "Curati da Andrew Lang, con gran parte della traduzione e dell'adattamento accreditata nelle sue prefazioni a Leonora Blanche Lang.",
@@ -542,6 +556,13 @@
   "shelfText": "Les douze livres en couleurs ont paru entre 1889 et 1910. « The Arabian Nights Entertainments », publié en 1898, se place ici entre le « Pink » et le « Grey » car c’est là sa place chronologique.",
   "coverHead": "Les couvertures",
   "coverText": "Les livres de Lang montrent leur couverture ou page de titre d’époque, numérisée d’après une édition Longmans ; les volumes Beyond Lang ont de nouvelles couvertures créées pour cette section. La plupart des volumes de Lang reprennent aussi les illustrations intérieures d’Henry J. Ford.",
+  "projectVersionNote": "Version du projet : les traductions sont automatiques et révisées éditorialement ; ce n’est pas une édition critique.",
+  "trustHeading": "Confiance et méthode",
+  "trustMethodLink": "Méthode, limites et vérifications",
+  "trustReportLink": "Signaler une erreur ou proposer une correction",
+  "trustCitation": "Comment citer : The Lang Folktale Library, titre de la notice, adresse de la page, date de consultation.",
+  "trustPrivacy": "Site statique : sans publicité, sans compte et sans suivi.",
+  "trustContent": "Note pour les familles et les écoles : les contes peuvent contenir de la violence, de la cruauté ou des thèmes moraux et religieux ; choisissez selon l’âge.",
   "sourceTitle": "Sources et crédits",
   "sourceText": "Les livres de Lang proviennent des eBooks Project Gutenberg des éditions Longmans, avec des couvertures et pages de titre numérisées d’anciennes éditions Longmans ; leurs textes italiens, français, allemands, espagnols et portugais sont des traductions d’accompagnement préparées pour ce site. Les recueils Beyond Lang proviennent de Project Gutenberg, Wikisource, Internet Archive et Internet Sacred Text Archive ; leurs textes anglais sont du domaine public et leurs traductions ont été préparées pour ce site. Les années des livres sont celles de leur première publication.",
   "langCredit": "Édité par Andrew Lang, une grande partie de la traduction et de l’adaptation étant attribuée dans ses préfaces à Leonora Blanche Lang.",
@@ -731,6 +752,13 @@
   "shelfText": "Die zwölf Farbbücher erschienen zwischen 1889 und 1910. Die Arabian Nights Entertainments, 1898 veröffentlicht, steht hier zwischen dem rosa und dem grauen Buch, weil es dort zeitlich hingehört.",
   "coverHead": "Die Einbände",
   "coverText": "Die Lang-Bände zeigen ihre frühen Cover oder Titelseiten aus Longmans-Ausgaben; die Beyond-Lang-Bände tragen neue, für diesen Abschnitt gestaltete Cover. Die meisten Lang-Bände enthalten zudem die Innenillustrationen von Henry J. Ford.",
+  "projectVersionNote": "Projektversion: Die Übersetzungen sind maschinell erstellt und redaktionell überarbeitet; keine kritische Ausgabe.",
+  "trustHeading": "Vertrauen und Methode",
+  "trustMethodLink": "Methode, Grenzen und Prüfungen",
+  "trustReportLink": "Fehler melden oder Korrektur vorschlagen",
+  "trustCitation": "Zitierweise: The Lang Folktale Library, Titel des Eintrags, Seitenadresse, Datum des Zugriffs.",
+  "trustPrivacy": "Statische Website: keine Werbung, keine Konten, kein Tracking.",
+  "trustContent": "Hinweis für Familien und Schulen: Märchen können Gewalt, Grausamkeit oder moralische und religiöse Themen enthalten; wählen Sie altersgerecht aus.",
   "sourceTitle": "Quellen und Nachweise",
   "sourceText": "Die Lang-Bücher stammen aus Project-Gutenberg-eBooks der Longmans-Ausgaben, mit Umschlägen und Titelseiten aus Scans früher Longmans-Ausgaben; ihre italienischen, französischen, deutschen, spanischen und portugiesischen Texte sind für diese Seite erstellte Begleitübersetzungen. Die Beyond-Lang-Sammlungen stammen aus Project Gutenberg, Wikisource, dem Internet Archive und dem Internet Sacred Text Archive; ihre englischen Texte sind gemeinfrei, ihre Übersetzungen wurden für diese Seite erstellt. Die Buchjahre sind die Jahre der Erstveröffentlichung.",
   "langCredit": "Herausgegeben von Andrew Lang, wobei ein Großteil der Übersetzung und Bearbeitung in seinen Vorworten Leonora Blanche Lang zugeschrieben wird.",
@@ -920,6 +948,13 @@
   "shelfText": "Los doce libros de colores aparecieron entre 1889 y 1910. The Arabian Nights Entertainments, publicado en 1898, se sitúa aquí entre los libros Pink y Grey porque ese es el lugar que le corresponde cronológicamente.",
   "coverHead": "Las portadas",
   "coverText": "Los libros de Lang muestran su portada o portadilla original, escaneada de una edición de Longmans; los volúmenes Beyond Lang llevan nuevas portadas creadas para esta sección. La mayoría de los volúmenes de Lang incluyen también las ilustraciones interiores de Henry J. Ford.",
+  "projectVersionNote": "Versión del proyecto: las traducciones son automáticas y revisadas editorialmente; no es una edición crítica.",
+  "trustHeading": "Confianza y método",
+  "trustMethodLink": "Método, límites y verificaciones",
+  "trustReportLink": "Informar de un error o proponer una corrección",
+  "trustCitation": "Cómo citar: The Lang Folktale Library, título de la entrada, dirección de la página, fecha de consulta.",
+  "trustPrivacy": "Sitio estático: sin publicidad, sin cuentas y sin rastreo.",
+  "trustContent": "Nota para familias y escuelas: los cuentos pueden contener violencia, crueldad o temas morales y religiosos; elíjanlos según la edad.",
   "sourceTitle": "Fuentes y créditos",
   "sourceText": "Los libros de Lang proceden de los eBooks de Project Gutenberg de las ediciones de Longmans, con cubiertas y portadas escaneadas de antiguas ediciones de Longmans; sus textos en italiano, francés, alemán, español y portugués son traducciones complementarias preparadas para este sitio. Las colecciones Beyond Lang proceden de Project Gutenberg, Wikisource, Internet Archive e Internet Sacred Text Archive; sus textos ingleses son de dominio público y sus traducciones se prepararon para este sitio. Los años de los libros corresponden a su primera publicación.",
   "langCredit": "Editado por Andrew Lang, quien en sus prefacios atribuye gran parte de la traducción y la adaptación a Leonora Blanche Lang.",
@@ -1109,6 +1144,13 @@
   "shelfText": "Os doze livros coloridos foram publicados entre 1889 e 1910. O Arabian Nights Entertainments, publicado em 1898, surge aqui entre os livros Rosa e Cinzento porque é esse o seu lugar na ordem cronológica.",
   "coverHead": "As capas",
   "coverText": "Os livros de Lang mostram a sua capa ou página de rosto inicial, digitalizada a partir de uma edição da Longmans; os volumes Beyond Lang têm novas capas criadas para esta secção. A maioria dos volumes de Lang inclui também as ilustrações interiores de Henry J. Ford.",
+  "projectVersionNote": "Versão do projeto: as traduções são automáticas e revistas editorialmente; não é uma edição crítica.",
+  "trustHeading": "Confiança e método",
+  "trustMethodLink": "Método, limites e verificações",
+  "trustReportLink": "Comunicar um erro ou propor uma correção",
+  "trustCitation": "Como citar: The Lang Folktale Library, título da entrada, endereço da página, data de consulta.",
+  "trustPrivacy": "Site estático: sem publicidade, sem contas e sem rastreamento.",
+  "trustContent": "Nota para famílias e escolas: os contos podem conter violência, crueldade ou temas morais e religiosos; escolham de acordo com a idade.",
   "sourceTitle": "Fontes e créditos",
   "sourceText": "Os livros de Lang provêm dos eBooks do Project Gutenberg das edições Longmans, com capas e folhas de rosto digitalizadas de antigas edições Longmans; os seus textos em italiano, francês, alemão, espanhol e português são traduções complementares preparadas para este sítio. As coleções Beyond Lang provêm do Project Gutenberg, Wikisource, Internet Archive e Internet Sacred Text Archive; os seus textos ingleses são do domínio público e as traduções foram preparadas para este sítio. Os anos indicados são os anos de primeira publicação.",
   "langCredit": "Editado por Andrew Lang, com grande parte da tradução e adaptação atribuída nos seus prefácios a Leonora Blanche Lang.",
@@ -2436,13 +2478,29 @@
     });
   }
 
+  var TRUST_REPORT_URL = "https://github.com/vigliafg/langs-fairy-tales/issues";
+
+  function projectNoteHtml() {
+    return '<p class="project-note"><span>' + esc(t("projectVersionNote")) + '</span> <a href="#/presentation">' + esc(t("trustMethodLink")) + '</a></p>';
+  }
+
+  function trustFooterHtml() {
+    return '<div class="footer-trust">'
+      + '<p class="footer-trust-title">' + esc(t("trustHeading")) + '</p>'
+      + '<p>' + esc(t("projectVersionNote")) + ' <a href="#/presentation">' + esc(t("trustMethodLink")) + '</a> · <a href="' + TRUST_REPORT_URL + '" target="_blank" rel="noopener noreferrer">' + esc(t("trustReportLink")) + '</a></p>'
+      + '<p>' + esc(t("trustCitation")) + '</p>'
+      + '<p>' + esc(t("trustPrivacy")) + '</p>'
+      + '<p class="footer-trust-advisory">' + esc(t("trustContent")) + '</p>'
+      + '</div>';
+  }
+
   function footerNote() {
     var beyond = routeIsBeyond();
     var before = routeIsBefore();
     var presentation = routeIsPresentation();
     var second = presentation ? esc(t("presentationCredit")) : (before ? esc(t("beforeCredit")) : (beyond ? esc(t("beyondCredit")) : (esc(t("langCredit")) + '<br><span lang="en">Longmans, Green and Co.</span>')));
     return '<footer class="footer-note"><div><strong>' + esc(t("sourceTitle")) + '</strong><br>' + esc(t("sourceText")) + '</div>'
-      + '<div>' + second + '</div></footer>';
+      + '<div>' + second + '</div>' + trustFooterHtml() + '</footer>';
   }
 
   function coverImg(book, cls) {
@@ -2668,7 +2726,7 @@
       + (book.pdf ? "" : '<div><dt>' + esc(t("inText")) + '</dt><dd>' + (book.figures || 0) + '</dd></div>')
       + (book.pdf ? '<div><dt>' + esc(t("format")) + '</dt><dd>' + esc(t("pdfScan")) + '</dd></div>' : "")
       + (gid ? '<div><dt>' + esc(t("sourceEbook")) + '</dt><dd>' + gid + '</dd></div>' : "")
-      + '</dl></div></section>'
+      + '</dl>' + (book.pdf ? "" : projectNoteHtml()) + '</div></section>'
       + '<section class="preface-section" id="bookPreface" hidden></section>'
       + '<section><div class="section-head opens" style="margin-top:3rem"><h2>' + esc(t("contentsWord")) + '</h2></div><div class="contents-rows">';
     book.stories.forEach(function (story) {
@@ -2784,7 +2842,7 @@
       + '<p class="reader-peer" lang="' + otherLang() + '">' + esc(peerStoryTitle(story)) + '</p>'
       + '<p class="reader-meta"><span>' + fmtNum(story.words ? (story.words[state.lang] || story.words.en || 0) : 0) + ' ' + esc(t("words")) + '</span>'
       + (story.figures ? '<span>' + story.figures + ' ' + esc(story.figures === 1 ? t("figure") : t("figures")) + '</span>' : "")
-      + '</p></header>'
+      + '</p>' + projectNoteHtml() + '</header>'
       + '<div class="story-summary" id="storySummary" hidden></div>'
       + '<div role="tabpanel" id="storyPanel" aria-labelledby="tab-' + state.lang + '"><p class="loading-note">' + esc(t("loading")) + '</p></div>'
       + '<div class="story-annotations" id="storyAnnotations" hidden></div>'

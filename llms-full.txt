@@ -181,6 +181,8 @@ The site is addressed first of all to general readers in six languages — Engli
 
 It is not a critical edition and is not intended for those seeking a philological apparatus, integral aesthetic or performative equivalence, or an independent testimony of oral tradition without returning to the sources. The translations are declared versions of the project: they serve to read, compare, and guide research, not to speak for source communities without consultation.
 
+For families and schools. Folktales may contain violence, cruelty, or moral and religious themes: choose according to age. To cite an entry, give “The Lang Folktale Library”, the title, the page address, and the date consulted. To report an error or suggest a correction: open an issue on GitHub .
+
 ## Method, limits, verifications, openness
 
 - The texts are in the public domain or come from freely accessible editions (Project Gutenberg, Wikisource, Liber Liber / Progetto Manuzio, Internet Archive, Internet Sacred Text Archive).

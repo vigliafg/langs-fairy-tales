@@ -377,9 +377,18 @@ function staticHeader(lc, kind, id) {
 }
 function staticFooter(lc, extraCta) {
   const r = STR[lc];
+  const presHref = routeRel(lc, "presentation");
+  const issues = "https://github.com/vigliafg/langs-fairy-tales/issues";
   return `<footer class="footer-note seo-footer">
   <div><strong>${esc(r.sourceTitle)}</strong><br>${esc(r.sourceText)}</div>
   <div><strong>${esc(r.brand)}</strong><br>${esc(r.brandSub)}${extraCta ? `<br><a href="${esc(extraCta.href)}">${esc(extraCta.label)}</a>` : ""}</div>
+  <div class="footer-trust">
+    <p class="footer-trust-title">${esc(r.trustHeading)}</p>
+    <p>${esc(r.projectVersionNote)} <a href="${esc(presHref)}">${esc(r.trustMethodLink)}</a> · <a href="${issues}" target="_blank" rel="noopener noreferrer">${esc(r.trustReportLink)}</a></p>
+    <p>${esc(r.trustCitation)}</p>
+    <p>${esc(r.trustPrivacy)}</p>
+    <p class="footer-trust-advisory">${esc(r.trustContent)}</p>
+  </div>
 </footer>`;
 }
 function headCommon(lc, opts) {
@@ -640,6 +649,7 @@ function bookBody(lc, book) {
       ${book.pdf ? `<div><dt>${esc(r.format || "Format")}</dt><dd>PDF</dd></div>` : ""}
       ${book.gid ? `<div><dt>${esc(r.sourceEbook)}</dt><dd><a href="https://www.gutenberg.org/ebooks/${book.gid}" rel="noopener noreferrer">Project Gutenberg #${book.gid}</a></dd></div>` : ""}
     </dl>
+    ${book.pdf ? "" : `<p class="project-note">${esc(r.projectVersionNote)} <a href="${esc(routeRel(lc, "presentation"))}">${esc(r.trustMethodLink)}</a></p>`}
     <div class="seo-alt-titles"><p class="label-face">${esc(SEO_UI[lc].altTitles)}</p><ul>${altTitles}</ul></div>
   </div>
 </section>
