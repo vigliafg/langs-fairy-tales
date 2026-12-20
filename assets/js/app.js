@@ -2687,12 +2687,31 @@
     });
     html += '</div></section>' + footerNote() + '</div>';
     view.innerHTML = html;
-    if (book.pdf) return;
     loadBook(book.id, state.lang).then(function (data) {
       if (state.route.name !== "book" || state.route.bid !== book.id) return;
       var pf = data.preface;
       var sec = document.getElementById("bookPreface");
       if (!sec || !pf) return;
+      if (pf.sections && pf.sections.length) {
+        var parts = [];
+        pf.sections.forEach(function (part, idx) {
+          if (!part || !part.html) return;
+          var notes = part.notes_html ? '<div class="frontmatter-notes"><p class="notes-label">' + esc(t("notes")) + '</p>' + part.notes_html + '</div>' : '';
+          if (part.collapsible) {
+            parts.push('<details class="book-introduction"' + (idx === 0 ? ' id="bookIntroduction"' : '') + '><summary><span class="introduction-title">' + esc(part.label || t("introduction")) + '</span>'
+              + '<span class="introduction-meta">' + fmtNum(part.words || 0) + ' ' + esc(t("words")) + '</span></summary>'
+              + '<div class="introduction-body story-body preface-body" lang="' + state.lang + '">' + part.html + notes + '</div></details>');
+          } else {
+            parts.push('<section class="book-preface book-frontmatter-section"><div class="section-head opens"><h2>' + esc(part.label || t("preface")) + '</h2></div>'
+              + '<p class="reader-meta" style="margin-bottom:1rem"><span>' + fmtNum(part.words || 0) + ' ' + esc(t("words")) + '</span></p>'
+              + '<div class="story-body preface-body" lang="' + state.lang + '">' + part.html + notes + '</div></section>');
+          }
+        });
+        if (!parts.length) return;
+        sec.innerHTML = parts.join('');
+        sec.hidden = false;
+        return;
+      }
       if (pf.html) {
         sec.innerHTML = '<div class="section-head opens"><h2>' + esc(t("preface")) + '</h2></div>'
           + '<p class="reader-meta" style="margin-bottom:1rem"><span>' + fmtNum(pf.words) + ' ' + esc(t("words")) + '</span></p>'

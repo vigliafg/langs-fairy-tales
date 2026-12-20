@@ -14,6 +14,7 @@ Sito statico bilingue/multilingue in `/home/vigliafg/Documenti/GitHub/langs-fair
 
 - 49 libri: 25 Lang (13 Coloured + 12 Other Tales) + 5 Before Lang (Straparola, Basile, Perrault, Grimm, Pitrè) + 19 Beyond Lang.
 - *The Blue Fairy Book*: pagina libro arricchita con dedica in poesia, prefazione e introduzione lunga (quest'ultima in `<details>` chiuso di default) in tutte e sei le lingue (`data/books/blue/<lang>.js`).
+- Prefazioni, note, premesse e introduzioni presenti nella pagina libro di 48 libri su 49, in tutte e sei le lingue: oltre a Blue, aggiunte per 26 libri (5 Before Lang, 18 Beyond Lang e i 3 volumi PDF `allsorts`, `redanimal`, `saints`); i testi lunghi (Rumanian, Pitrè, Straparola, Grimm, West African, All Sorts) sono in `<details>` chiusi di default. Manca solo *A Chinese Wonder Book* (1919), privo di prefazione nell'edizione originale.
 - 2.342 voci totali, 6 lingue (`en`, `it`, `fr`, `de`, `es`, `pt`) + originale siciliano `scn` per Pitrè, 417 illustrazioni.
 - Sezione Before Lang integrata: rotta `#/before`, sidebar dedicata, 646 testi (346 + 300 Pitrè) tradotti/indicizzati; Pitrè ha originale siciliano, italiano corrente, altre 5 lingue e annotazioni del curatore in italiano.
 - Sezioni con sidebar dedicata:

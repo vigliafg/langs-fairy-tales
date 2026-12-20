@@ -166,6 +166,15 @@ come from the Wikisource transcription of the 1889 Longmans edition and are
 included on the book page in all six site languages; the long introduction is
 kept in a collapsed disclosure above the contents.
 
+Prefaces, notes, forewords and introductions are included for 26 further
+books (Before Lang, Beyond Lang and the three scanned Lang volumes), drawn
+from Project Gutenberg, Wikisource, the Liber Liber edition of Pitrè and
+cleaned OCR from the Internet Archive scans of the illustrated volumes, and
+translated in all six site languages. Long prefatory texts (including those
+of Rumanian Bird and Beast Stories and Pitrè’s first volume) open in collapsed
+disclosures above the contents. *A Chinese Wonder Book* has no preface in its
+1919 edition and therefore none is shown.
+
 The Before Lang collections come from public-domain editions on Project
 Gutenberg and Wikisource: Straparola from Wikisource (edition Rua) and
 Project Gutenberg; Basile from Project Gutenberg (#77385–#77386); Perrault
