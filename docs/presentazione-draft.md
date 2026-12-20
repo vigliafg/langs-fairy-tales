@@ -180,9 +180,9 @@ Non è un’edizione critica e non è pensato per chi cerca un apparato filologi
 
 **Per famiglie e scuole.** Le fiabe possono contenere violenza, crudeltà o temi morali e religiosi: scegliete in base all’età. Per citare una voce indicate «The Lang Folktale Library», il titolo, l’indirizzo della pagina e la data di consultazione. Per segnalare un errore o proporre una correzione: <a href="https://github.com/vigliafg/langs-fairy-tales/issues" target="_blank" rel="noopener noreferrer">apri una segnalazione su GitHub</a>.
 
-## 11. Guida di lettura per famiglie e scuole (pilota)
+## 11. Guida di lettura per famiglie e scuole
 
-Il sito avvia una guida editoriale fiaba per fiaba, pensata per famiglie, insegnanti e lettori. Il pilota copre tutte le **37 fiabe di The Blue Fairy Book**. Le schede sono **proposte editoriali in attesa di revisione umana**: non sono un giudizio pedagogico assoluto e non nascondono nessuna storia.
+Il sito offre una guida editoriale fiaba per fiaba, pensata per famiglie, insegnanti e lettori. La guida copre tutte le **472 fiabe dei tredici libri colorati di Lang** (i dodici Coloured Fairy Books e The Arabian Nights). Le schede sono **proposte editoriali in attesa di revisione umana**: non sono un giudizio pedagogico assoluto e non nascondono nessuna storia.
 
 - **Fascia A · 4+ prima infanzia**: lettura ad alta voce, nessuna morte o violenza rilevante.
 - **Fascia B · 6+ prime letture**: pericoli e paure lievi, risolti.
@@ -192,7 +192,7 @@ Il sito avvia una guida editoriale fiaba per fiaba, pensata per famiglie, insegn
 
 Ogni scheda indica la **mediazione** (nessuna, consigliata, necessaria) e i **contenuti** con intensità da 0 a 3: paura, violenza, morte, crudeltà, sessualità, religione e sacro, alcol e sostanze, stereotipi d’epoca, morale e punizione. Nel lettore e nella pagina del libro la scheda si apre su «Perché» con una nota sintetica, lunghezza e tempo di lettura ad alta voce.
 
-Risultato del pilota: **8 fiabe in fascia B, 8 in fascia C, 20 in fascia D, 1 in fascia E**; 3 senza mediazione, 26 con mediazione consigliata, 8 con mediazione necessaria. Ogni scheda resta in stato di proposta finché non sarà confermata da revisori umani; segnalazioni e correzioni sono benvenute.
+Risultato della guida: **9 fiabe in fascia A, 131 in fascia B, 86 in fascia C, 223 in fascia D, 23 in fascia E**; 42 senza mediazione, 319 con mediazione consigliata, 111 con mediazione necessaria. Ogni scheda resta in stato di proposta finché non sarà confermata da revisori umani; segnalazioni e correzioni sono benvenute.
 
 ## 12. Metodo, limiti, verifiche, apertura
 

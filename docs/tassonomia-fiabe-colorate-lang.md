@@ -151,7 +151,7 @@ File separato: `data/reading-guidance.js` (caricato dal sito senza modificare i 
 ## 7. Regole decisionali
 
 1. **Partire dal tag più alto.** Se `crudelta` = 3 o `sessualita` = 3 → almeno fascia **E**.
-2. **Somma di più fattori.** Due o più tag a 2 in `violenza`, `morte`, `crudelta`, `paura` → almeno **D**.
+2. **Somma di più fattori.** Due o più tag a 2 in `violenza`, `morte`, `crudelta`, `paura` → almeno **D**, salvo il caso specifico morte + violenza a 2 senza crudeltà, che resta almeno **C** secondo la regola 3.
 3. **Morte e violenza a 2** senza crudeltà → almeno **C**, con mediazione consigliata.
 4. **Solo paura a 2** o violenza a 1 → **B** con mediazione consigliata se serve.
 5. **Tutti i tag ≤1**, nessuna morte/violenza, storia breve → **A** o **B** secondo complessità.
@@ -209,11 +209,31 @@ File separato: `data/reading-guidance.js` (caricato dal sito senza modificare i 
 
 ---
 
-## 10. Esito del pilota — The Blue Fairy Book (37 fiabe)
+## 10. Esito dell'estensione alle 13 raccolte colorate
 
-Il pilota è stato applicato in `data/reading-guidance.js` con stato `proposta` per tutte le 37 voci del libro blu. Distribuzione: **B 8, C 8, D 20, E 1, A 0**; mediazione **nessuna 3, consigliata 26, necessaria 8**.
+La tassonomia è applicata in `data/reading-guidance.js` a **tutte le 472 fiabe dei tredici libri colorati di Lang**, tutte in stato `proposta` (proposte editoriali in attesa di revisione umana). Distribuzione complessiva:
 
-Le schede sono visibili nel lettore e nella pagina del libro come proposte editoriali in attesa di revisione umana. Esempi dal pilota:
+- **Fasce**: A 9 · B 131 · C 86 · D 223 · E 23
+- **Mediazione**: nessuna 42 · consigliata 319 · necessaria 111
+
+| Libro | Voci | A | B | C | D | E |
+|---|---:|---:|---:|---:|---:|---:|
+| blue | 37 | 0 | 8 | 8 | 20 | 1 |
+| red | 37 | 1 | 5 | 4 | 24 | 3 |
+| green | 42 | 0 | 16 | 8 | 18 | 0 |
+| yellow | 48 | 2 | 12 | 11 | 22 | 1 |
+| pink | 41 | 0 | 17 | 8 | 11 | 5 |
+| arabian | 34 | 0 | 8 | 3 | 18 | 5 |
+| grey | 35 | 0 | 13 | 5 | 15 | 2 |
+| violet | 35 | 2 | 9 | 6 | 16 | 2 |
+| crimson | 36 | 2 | 5 | 5 | 23 | 1 |
+| brown | 32 | 0 | 10 | 8 | 13 | 1 |
+| orange | 33 | 0 | 8 | 7 | 18 | 0 |
+| olive | 29 | 0 | 10 | 7 | 11 | 1 |
+| lilac | 33 | 2 | 10 | 6 | 14 | 1 |
+| **Totale** | **472** | **9** | **131** | **86** | **223** | **23** |
+
+Esempi dal libro blu:
 
 | Chiave | Fascia | Mediazione | Motivo principale |
 |---|---|---|---|
@@ -225,7 +245,7 @@ Le schede sono visibili nel lettore e nella pagina del libro come proposte edito
 | `blue/29-blue-beard` | D | necessaria | Mogli uccise, stanza insanguinata, minaccia di decapitazione |
 | `blue/06-the-sleeping-beauty-in-the-wood` | E | necessaria | Seconda parte di Perrault con l'orchessa cannibale |
 
-Lezione del pilota: il solo riassunto non basta. Cappuccetto Rosso e *The Bronze Ring* erano stati ipotizzati in fascia B nella prima bozza del documento; la lettura del testo completo ha mostrato morte e violenza che richiedono fascia D. La revisione umana dovrà verificare in particolare i confini B/C e D/E e le note su stereotipi e religione.
+Lezione del pilota: il solo riassunto non basta. Cappuccetto Rosso e *The Bronze Ring* erano stati ipotizzati in fascia B nella prima bozza del documento; la lettura del testo completo ha mostrato morte e violenza che richiedono fascia D. Durante l'estensione è emerso anche che `grey/20-the-story-of-the-three-sons-of-hali` si interrompe a metà frase e prosegue in `grey/21-the-story-of-the-fair-circassians`: le due schede sono state marcate con `ending: aperto` e note specifiche; i testi andranno riallineati in una revisione editoriale. La revisione umana dovrà verificare in particolare i confini B/C e D/E e le note su stereotipi e religione.
 
 ---
 
