@@ -698,6 +698,15 @@ small, figcaption, th, nav, label, .btn, .tag, .label-face {
 .reader-meta span:first-child { border-inline-start: 0; padding-inline-start: 0; }
 .project-note { margin: var(--space-sm) 0 0; padding: var(--space-xs) var(--space-sm); border-inline-start: 2px solid var(--color-accent); background: var(--color-paper-2); color: var(--color-muted); font-size: var(--text-sm); line-height: 1.45; max-width: 68ch; }
 .project-note a { color: var(--color-ink); text-underline-offset: 2px; }
+.guidance-box { margin: var(--space-sm) 0 0; padding: var(--space-xs) var(--space-sm); border: var(--rule-hair) solid var(--color-rule-2); background: var(--color-paper-2); color: var(--color-ink-2); font-size: var(--text-sm); line-height: 1.45; max-width: 72ch; }
+.guidance-box summary { cursor: pointer; list-style-position: inside; }
+.guidance-title { color: var(--color-ink); font-family: var(--font-display); font-weight: 800; }
+.guidance-body { margin-top: var(--space-xs); display: grid; gap: var(--space-xs); }
+.guidance-body p { margin: 0; }
+.guidance-body ul { margin: 0; padding-inline-start: 1.2em; display: grid; gap: 2px; }
+.guidance-meta { color: var(--color-muted); }
+.guidance-status { color: var(--color-muted); font-style: italic; }
+.c-guide { display: block; margin-top: 2px; color: var(--color-muted); font-size: 0.78rem; line-height: 1.35; }
 .story-body {
   font-size: var(--reader-size);
   line-height: 1.68;

@@ -80,6 +80,24 @@ function extractObject(name) {
 
 const LIB = loadWindowFile("data/library.js").TALES_LIBRARY;
 const PRES = loadWindowFile("data/presentation.js").TALES_PRESENTATION;
+const GUIDANCE = fs.existsSync(path.join(ROOT, "data/reading-guidance.js"))
+  ? (loadWindowFile("data/reading-guidance.js").TALES_READING_GUIDANCE || {})
+  : {};
+const G_TAGS = ["paura", "violenza", "morte", "crudelta", "sessualita", "sacro_religione", "alcol_sostanze", "stereotipi", "morale_punizione"];
+const G_BANDS = { A: "bandA", B: "bandB", C: "bandC", D: "bandD", E: "bandE" };
+const G_MEDS = { nessuna: "mediationNone", consigliata: "mediationAdvised", necessaria: "mediationRequired" };
+function guidanceFor(bookId, slug) { return GUIDANCE[bookId + "/" + slug] || null; }
+function guidanceForBook(bookId) { return Object.keys(GUIDANCE).some((k) => k.startsWith(bookId + "/")); }
+function guidanceMini(lc, g) {
+  const r = STR[lc];
+  return `<span class="c-guide">${esc(r[G_BANDS[g.ageBand]] || g.ageBand)} · ${esc(r.mediationLabel)}: ${esc(r[G_MEDS[g.mediation]] || g.mediation)}</span>`;
+}
+function guidanceLegend(lc) {
+  const r = STR[lc];
+  const bands = ["A", "B", "C", "D", "E"].map((b) => `<li>${esc(r[G_BANDS[b]])}</li>`).join("");
+  const meds = ["nessuna", "consigliata", "necessaria"].map((m) => esc(r[G_MEDS[m]])).join(" · ");
+  return `<details class="guidance-box book-guidance"><summary><span class="guidance-title">${esc(r.readingGuideTitle)}</span> · ${esc(r.guidancePilotNote)}</summary><div class="guidance-body"><p><strong>${esc(r.bandLabel)}</strong></p><ul>${bands}</ul><p><strong>${esc(r.mediationLabel)}</strong>: ${meds}</p></div></details>`;
+}
 const STR = extractObject("STR");
 for (const name of ["BEFORE_STRINGS", "PITRE_STRINGS", "PRESENTATION_UI_STRINGS"]) {
   const add = extractObject(name);
@@ -621,9 +639,10 @@ function bookBody(lc, book) {
       : `?lang=${lc}#/read/${book.id}/${encodeURIComponent(s.slug)}`;
     const target = book.pdf ? ' target="_blank" rel="noopener noreferrer"' : "";
     const words = s.words ? (s.words[lc] || s.words.en || 0) : 0;
+    const g = guidanceFor(book.id, s.slug);
     return `<a class="contents-row" href="${esc(href)}"${target}>
   <span class="c-num num">${String(s.n).padStart(2, "0")}</span>
-  <span><span class="c-title">${esc(s.title[lc] || s.title.en)}</span></span>
+  <span><span class="c-title">${esc(s.title[lc] || s.title.en)}</span>${g ? guidanceMini(lc, g) : ""}</span>
   <span class="c-words num">${book.pdf ? `PDF p. ${s.pdfPage}` : `${fmtNum(words, lc)} ${esc(r.words)}`}</span>
 </a>`;
   }).join("\n");
@@ -650,6 +669,7 @@ function bookBody(lc, book) {
       ${book.gid ? `<div><dt>${esc(r.sourceEbook)}</dt><dd><a href="https://www.gutenberg.org/ebooks/${book.gid}" rel="noopener noreferrer">Project Gutenberg #${book.gid}</a></dd></div>` : ""}
     </dl>
     ${book.pdf ? "" : `<p class="project-note">${esc(r.projectVersionNote)} <a href="${esc(routeRel(lc, "presentation"))}">${esc(r.trustMethodLink)}</a></p>`}
+    ${guidanceForBook(book.id) ? guidanceLegend(lc) : ""}
     <div class="seo-alt-titles"><p class="label-face">${esc(SEO_UI[lc].altTitles)}</p><ul>${altTitles}</ul></div>
   </div>
 </section>

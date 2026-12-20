@@ -1,0 +1,249 @@
+# Tassonomia di orientamento alla lettura per le fiabe colorate di Lang
+
+**The Lang Folktale Library — progetto editoriale per famiglie, scuole e lettori**
+
+*Documento di progetto. La tassonomia non è ancora applicata alle schede del sito: definisce criteri, dati e procedura per una guida editoriale fiaba per fiaba.*
+
+---
+
+## 1. Oggetto e principi
+
+La tassonomia riguarda le **fiabe colorate di Lang**:
+
+- **13 libri**: i dodici *Coloured Fairy Books* (Blue, Red, Green, Yellow, Pink, Grey, Violet, Crimson, Brown, Orange, Olive, Lilac) e *The Arabian Nights Entertainments* (1898);
+- **472 voci** (37 Blue, 37 Red, 42 Green, 48 Yellow, 41 Pink, 34 Arabian, 35 Grey, 35 Violet, 36 Crimson, 32 Brown, 33 Orange, 29 Olive, 33 Lilac).
+
+Principi:
+
+1. **Fiaba per fiaba, non libro per libro.** La stessa raccolta contiene storie tenere, avventurose, crudeli, moralistiche o complesse.
+2. **Orientare, non censurare.** Nessuna storia viene nascosta o giudicata di qualità inferiore: si aggiungono indicazioni leggibili, filtrabili e contestabili.
+3. **Non esiste un'età unica.** La tassonomia distingue la **fascia consigliata**, il **bisogno di mediazione adulta** e i **contenuti specifici**.
+4. **Valutazione umana documentata.** Il modello linguistico può preparare una proposta leggendo testo e classificazione, ma la scheda diventa pubblica solo dopo revisione umana con nome, data e stato.
+5. **Trasparenza sui limiti.** Ogni scheda dichiara che si tratta di una valutazione editoriale, non di un verdetto pedagogico universale; lettori, famiglie e insegnanti possono segnalare correzioni.
+6. **Rispetto del testo Lang.** Si valuta la versione effettivamente pubblicata sul sito (il rifacimento di Lang e dei suoi collaboratori), non un originale orale presunto né un'altra edizione dei Grimm o di Perrault. Differenze tra edizioni vanno segnalate nella nota.
+
+---
+
+## 2. Asse principale: fascia di lettura consigliata
+
+Ogni voce riceve **una fascia primaria** (A–E) e un'indicazione di **mediazione** (sezione 3).
+
+| Fascia | Età orientativa | Criteri guida | Esempi-tipo (da verificare in revisione) |
+|---|---|---|---|
+| **A — Prima infanzia** | 4+ con lettura ad alta voce | Racconto breve e lineare; nessuna morte o violenza rilevante; paura assente o lieve e risolta; tono rassicurante; nessun contenuto sessuale o crudele. | Fiabe brevi di animali o di magia lieve |
+| **B — Prime letture** | 6+ con lettura condivisa o inizio autonomia | Pericoli e paure lievi ma risolti; inganno e prove; violenza solo accennata; nessuna brutalità; lunghezza breve-media. | *Prince Hyacinth and the Dear Little Princess*; *Why the Sea Is Salt*; *The Princess on the Glass Hill* |
+| **C — Lettori autonomi** | 8+ | Pericoli reali, punizioni, morte non cruenta, antagonisti minacciosi, tradimenti, morale chiara; lieto fine o giustizia; presenza adulta disponibile per domande. | *East of the Sun and West of the Moon*; *Cinderella*; *Beauty and the Beast*; *Puss in Boots* |
+| **D — Ragazzi** | 11+ con mediazione consigliata o necessaria | Violenza o crudeltà marcate, morte, cannibalismo, mutilazioni, vendette, temi morali complessi, stereotipi storici o riferimenti religiosi da contestualizzare, narrazione lunga o a cornice. | *Hansel and Grettel*; *Blue Beard*; *Little Red Riding Hood* (versione Lang senza lieto fine) |
+| **E — Adolescenti e adulti** | 14+ | Contenuti sessuali o sensuali espliciti, violenza estrema o dettagliata, schiavitù, razzismo/colonialismo marcato, crudeltà gratuita, strutture complesse con storie incastonate. | *The Sleeping Beauty in the Wood* (testo completo di Perrault con la parte dell'orchessa); racconti delle *Arabian Nights* con temi sessuali o violenza |
+
+> Le età sono **orientative**, non prescrittive. Una fiaba D può essere letta a 9 anni con un adulto che contestualizza; una fiaba B può annoiare un lettore di 10 anni. La fascia indica il punto di partenza più prudente.
+
+---
+
+## 3. Mediazione adulta
+
+Campo obbligatorio, indipendente dalla fascia:
+
+- **`nessuna`**: lettura autonoma o ad alta voce senza preparazione particolare.
+- **`consigliata`**: è utile che un adulto presenti il tema o risponda alle domande dopo la lettura.
+- **`necessaria`**: la lettura richiede accompagnamento, spiegazioni e possibilità di interrompere (paura intensa, crudeltà, temi morali o culturali delicati).
+
+La mediazione può essere `necessaria` anche in fascia C per una storia con un episodio spaventoso isolato; non cambia la fascia ma orienta l'uso in classe o in famiglia.
+
+---
+
+## 4. Tag di sensibilità e intensità
+
+Ogni contenuto sensibile riceve un'intensità **0–3**:
+
+- **0**: assente;
+- **1**: accenno o riferimento breve, non centrale, non dettagliato;
+- **2**: presenza chiara, con qualche dettaglio o conseguenza narrativa;
+- **3**: elemento centrale, ripetuto o descritto con forza.
+
+I tag sono pensati per essere **pochi, stabili e traducibili** in tutte e sei le lingue.
+
+| Codice | Etichetta | Che cosa rileva | Note di valutazione |
+|---|---|---|---|
+| `paura` | Paura / atmosfera inquietante | mostri, streghe, orchi, fantasmi, boschi notturni, minacce, suspense | contano atmosfera e ripetizione, non solo la presenza di un mostro |
+| `violenza` | Violenza e pericolo fisico | percosse, ferite, duelli, guerre, inseguimenti, minacce | distinguere violenza comica o istantanea da violenza cruenta |
+| `morte` | Morte | decessi, uccisioni, cadaveri, minacce di morte, morti riparatrici | una morte fuori scena e narrata con delicatezza resta 1–2 |
+| `crudelta` | Crudeltà e atrocità | mutilazioni, cannibalismo, torture, punizioni atroci, vendette efferate | è il tag che spinge più rapidamente verso D/E |
+| `sessualita` | Sessualità e corteggiamento | seduzione, nudità, matrimonio forzato, relazioni sensuali, riferimenti erotici | distinguere fidanzamento cortese (1) da contenuto esplicito (3) |
+| `sacro_religione` | Religione e sacro | Dio, santi, miracoli, riti, morale cristiana, figure religiose | non è un difetto: segnala che serve contesto storico-culturale |
+| `alcol_sostanze` | Alcol e sostanze | vino, ubriachezza, banchetti, sostanze magiche | di solito 1; rilevante per letture molto young |
+| `stereotipi` | Stereotipi e linguaggio d'epoca | etnia, colore, genere, classe, disabilità, lessico coloniale o razzista | richiede nota di contesto; non significa che la storia vada eliminata |
+| `morale_punizione` | Colpa, morale e punizione | colpevoli puniti, morti esemplari, moralità esplicite, crudeltà "giusta" | utile a insegnanti per discutere giustizia e valori |
+| `finale` | Tipo di finale | `lieto`, `agrodolce`, `tragico`, `aperto` | campo descrittivo, non un contenuto sensibile |
+
+### Criteri di intensità
+
+- **Conta come viene raccontato, non solo che cosa accade.** Una morte annunciata in una frase non equivale a una descrizione dettagliata.
+- **Conta la funzione narrativa.** Una punizione del cattivo può essere un elemento morale (tag `morale_punizione`) più che violenza gratuita.
+- **Conta la ripetizione.** Una minaccia che ritorna a ogni episodio pesa più di un episodio isolato.
+- **Conta il pubblico.** Paura, morte e crudeltà sono valutate dal punto di vista di un bambino di 6–10 anni.
+- **Contano i valori del testo.** Non si valuta se la morale piace: si segnala che è presente e può richiedere discussione.
+
+---
+
+## 5. Tag di accessibilità e lettura
+
+Separati dai contenuti sensibili; non sono giudizi di qualità.
+
+| Campo | Valori | Uso |
+|---|---|---|
+| `lunghezza` | `breve` (<1.500 parole), `media` (1.500–4.000), `lunga` (>4.000) | organizzare letture in classe |
+| `complessita` | `semplice`, `media`, `complessa` | sintassi, lessico, strutture |
+| `versi` | `true` / `false` | presenza di filastrocche o parti in versi |
+| `cornice` | `true` / `false` | racconto a cornice o storie incastonate |
+| `registro` | `favolistico`, `avventuroso`, `umoristico`, `moralistico`, `orrorifico`, `sentimentale` | scegliere per tema e tono |
+| `tempo_lettura` | minuti stimati ad alta voce | pianificazione scolastica |
+
+---
+
+## 6. Modello dati proposto
+
+File separato: `data/reading-guidance.js` (caricato dal sito senza modificare i testi), con chiave `libro/slug` uguale a `data/library.js` e `data/classification.js`.
+
+```json
+{
+  "blue/05-little-red-riding-hood": {
+    "ageBand": "B",
+    "mediation": "consigliata",
+    "scores": {
+      "paura": 2,
+      "violenza": 1,
+      "morte": 0,
+      "crudelta": 0,
+      "sessualita": 0,
+      "sacro_religione": 0,
+      "alcol_sostanze": 0,
+      "stereotipi": 0,
+      "morale_punizione": 2
+    },
+    "ending": "lieto",
+    "reading": {
+      "lunghezza": "breve",
+      "complessita": "semplice",
+      "versi": false,
+      "cornice": false,
+      "registro": "favolistico",
+      "tempo_lettura": 5
+    },
+    "note": {
+      "it": "Il lupo minaccia la bambina; nella versione di Lang il pericolo è superato e il lupo viene punito. Adatta a una lettura condivisa con domande sul pericolo e sull'inganno.",
+      "en": "The wolf threatens the child; in Lang's version the danger is overcome and the wolf is punished. Suitable for shared reading with questions about danger and deception."
+    },
+    "status": "proposta",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "version": 1
+  }
+}
+```
+
+- `status`: `proposta` (bozza automatica/editoriale), `revisionata` (approvata da revisore umano), `contestata` (segnalazione aperta), `archiviata`.
+- `reviewedBy` e `reviewedAt` sono obbligatori per `revisionata`.
+- `note` è opzionale per la maggior parte delle voci; le etichette dei tag sono tradotte via interfaccia in tutte e sei le lingue.
+
+---
+
+## 7. Regole decisionali
+
+1. **Partire dal tag più alto.** Se `crudelta` = 3 o `sessualita` = 3 → almeno fascia **E**.
+2. **Somma di più fattori.** Due o più tag a 2 in `violenza`, `morte`, `crudelta`, `paura` → almeno **D**.
+3. **Morte e violenza a 2** senza crudeltà → almeno **C**, con mediazione consigliata.
+4. **Solo paura a 2** o violenza a 1 → **B** con mediazione consigliata se serve.
+5. **Tutti i tag ≤1**, nessuna morte/violenza, storia breve → **A** o **B** secondo complessità.
+6. **Stereotipi a 2–3**: non alzano da soli la fascia, ma impongono mediazione `consigliata` o `necessaria` e nota di contesto.
+7. **Lingua e struttura**: una storia con `cornice` o `lunghezza` lunga in fascia B/C va segnalata per il tempo di lettura, non per il contenuto.
+8. **Versione Lang**: valutare il testo pubblicato sul sito. Se Lang addolcisce o modifica una versione nota, la nota può dirlo.
+
+### Casi limite
+
+- **Punizione del cattivo**: valutare `violenza`/`morte` in base a quanto è dettagliata; registrare sempre `morale_punizione`.
+- **Cannibalismo, mutilazioni, fanciulle imprigionate**: trattarli come `crudelta` 2–3, anche se il tono è favolistico.
+- **Racconti comici o di astuzia**: l'inganno non è violenza; la punizione comica non è crudeltà se non c'è danno fisico.
+- **Arabian Nights**: ogni voce va valutata singolarmente; numerare le storie incastonate e segnalare `cornice: true`.
+- **Stereotipi d'epoca**: descrivere il contenuto senza censurarlo; distinguere tra presenza di un pregiudizio nel testo e invito a condividerlo.
+- **Fiabe con versi o formule**: `versi: true` e nota se la rima fa parte del piacere della lettura.
+
+---
+
+## 8. Procedura editoriale e qualità
+
+### Fase 0 — Calibrazione (1–2 settimane)
+- Redigere una guida di 2 pagine con le definizioni della tassonomia.
+- Selezionare 20 fiabe campione (distribuite tra Blue, Yellow, Arabian, Brown, Lilac; brevi, lunghe, in versi, a cornice).
+- Farle valutare indipendentemente a 2–3 revisori; discutere i disaccordi; fissare esempi condivisi e regole di soglia.
+
+### Fase 1 — Pilota (40–60 voci)
+- Coprire per intero *The Blue Fairy Book* (37 voci) e un campione di *Arabian Nights*.
+- Prima passata: proposta assistita (testo + `classification.js` + `summaries.js`), mai pubblicata senza revisione.
+- Seconda passata: revisione umana (insegnante, genitore, folklorista o bibliotecario).
+- Pubblicazione con badge, nota e pagina «Per famiglie e scuole».
+
+### Fase 2 — Estensione alle 472 voci
+- Lotti per libro (es. Yellow 48, Green 42, Pink 41, ecc.), con priorità alle fiabe più cercate/lette.
+- Doppia revisione per le fasce D/E; revisione singola con campione di controllo per A/B/C.
+- Traduzione delle etichette fisse in sei lingue; note lunghe solo dove servono, in italiano e inglese prima, poi nelle altre lingue.
+
+### Fase 3 — Audit e manutenzione
+- Ricontrollo indipendente del 10% delle schede.
+- Pulsante «Segnala un problema di età/contenuto» collegato al registro correzioni.
+- Revisione annuale delle schede contestate; versionamento delle modifiche.
+- Pubblicazione di un report sintetico: copertura, distribuzione delle fasce, tasso di contestazioni, tempi di correzione.
+
+---
+
+## 9. Integrazione nel sito
+
+1. **Etichetta nella pagina libro e nel lettore**:  
+   `Fascia B · Mediazione consigliata · Paura 2, Violenza 1`  
+   con link «Perché?» che apre la nota e la legenda.
+2. **Chips espandibili** nella scheda di ogni fiaba: `Paura`, `Morte`, `Crudeltà`, `Stereotipi d'epoca`, ecc.
+3. **Filtri nella ricerca e nei sommari**: per fascia (A–E), mediazione (`nessuna`/`consigliata`/`necessaria`), assenza di crudeltà, solo storie brevi, solo «tutte le età».
+4. **Pagina «Per famiglie e scuole»**: legenda, metodo, criteri, come usare i filtri, testi consigliati per fascia, avvertenza che la scelta finale spetta a insegnanti e famiglie.
+5. **Nessuna esclusione di default**: filtro attivo solo se scelto dall'utente; tutte le fiabe restano leggibili.
+6. **Accessibilità**: etichette testuali, non solo colori; badge leggibili da screen reader; `aria-label` descrittivi.
+
+---
+
+## 10. Esito del pilota — The Blue Fairy Book (37 fiabe)
+
+Il pilota è stato applicato in `data/reading-guidance.js` con stato `proposta` per tutte le 37 voci del libro blu. Distribuzione: **B 8, C 8, D 20, E 1, A 0**; mediazione **nessuna 3, consigliata 26, necessaria 8**.
+
+Le schede sono visibili nel lettore e nella pagina del libro come proposte editoriali in attesa di revisione umana. Esempi dal pilota:
+
+| Chiave | Fascia | Mediazione | Motivo principale |
+|---|---|---|---|
+| `blue/05-little-red-riding-hood` | D | necessaria | Nel testo Lang il lupo mangia nonna e bambina, senza salvatore né lieto fine |
+| `blue/01-the-bronze-ring` | D | consigliata | Violenza, morte e crudeltà multiple; lessico razzista d'epoca |
+| `blue/03-east-of-the-sun-and-west-of-the-moon` | C | consigliata | Pericoli reali, lunghezza, riferimenti ai troll e ai «cristiani» |
+| `blue/07-cinderella-or-the-little-glass-slipper` | C | consigliata | Ingiustizia familiare, modello bellezza=bontà; nessuna violenza fisica |
+| `blue/24-hansel-and-grettel` | D | necessaria | Abbandono, paura, strega cannibale |
+| `blue/29-blue-beard` | D | necessaria | Mogli uccise, stanza insanguinata, minaccia di decapitazione |
+| `blue/06-the-sleeping-beauty-in-the-wood` | E | necessaria | Seconda parte di Perrault con l'orchessa cannibale |
+
+Lezione del pilota: il solo riassunto non basta. Cappuccetto Rosso e *The Bronze Ring* erano stati ipotizzati in fascia B nella prima bozza del documento; la lettura del testo completo ha mostrato morte e violenza che richiedono fascia D. La revisione umana dovrà verificare in particolare i confini B/C e D/E e le note su stereotipi e religione.
+
+---
+
+## 11. Criteri di successo
+
+- **Copertura**: 100% delle 472 voci entro la fase 2, con 100% delle fasce D/E riviste da due revisori.
+- **Accordo**: accordo tra revisori ≥ 80% sulla fascia (dopo calibrazione); registrazione dei disaccordi e delle decisioni.
+- **Trasparenza**: ogni scheda pubblica mostra stato, data, revisore (o pseudonimo concordato) e possibilità di segnalazione.
+- **Usabilità**: un genitore o insegnante deve capire in meno di 10 secondi se una storia è adatta, con quale mediazione e perché.
+- **Nessuna censura**: nessuna storia rimossa; i filtri sono scelta dell'utente.
+- **Manutenzione**: ogni segnalazione riceve risposta e, se accolta, una nuova versione tracciata.
+
+---
+
+## 12. Cosa non fare
+
+- Non classificare un intero libro colorato in blocco: i libri sono eterogenei.
+- Non usare solo il riassunto o solo il modello linguistico: il riassunto può omettere episodi crudi o paure; il modello può sbagliare o moralizzare.
+- Non presentare la fascia come giudizio pedagogico assoluto o come qualità letteraria.
+- Non tradurre automaticamente note editoriali delicate senza revisione madrelingua.
+- Non nascondere le storie «scomode»: la fiaba crudele è parte della storia culturale e può essere un'occasione di discussione.

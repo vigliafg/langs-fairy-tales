@@ -180,7 +180,21 @@ Non è un’edizione critica e non è pensato per chi cerca un apparato filologi
 
 **Per famiglie e scuole.** Le fiabe possono contenere violenza, crudeltà o temi morali e religiosi: scegliete in base all’età. Per citare una voce indicate «The Lang Folktale Library», il titolo, l’indirizzo della pagina e la data di consultazione. Per segnalare un errore o proporre una correzione: <a href="https://github.com/vigliafg/langs-fairy-tales/issues" target="_blank" rel="noopener noreferrer">apri una segnalazione su GitHub</a>.
 
-## 11. Metodo, limiti, verifiche, apertura
+## 11. Guida di lettura per famiglie e scuole (pilota)
+
+Il sito avvia una guida editoriale fiaba per fiaba, pensata per famiglie, insegnanti e lettori. Il pilota copre tutte le **37 fiabe di The Blue Fairy Book**. Le schede sono **proposte editoriali in attesa di revisione umana**: non sono un giudizio pedagogico assoluto e non nascondono nessuna storia.
+
+- **Fascia A · 4+ prima infanzia**: lettura ad alta voce, nessuna morte o violenza rilevante.
+- **Fascia B · 6+ prime letture**: pericoli e paure lievi, risolti.
+- **Fascia C · 8+ lettori autonomi**: pericoli reali, punizioni, morte non cruenta.
+- **Fascia D · 11+ ragazzi**: violenza o crudeltà marcate, morte, temi complessi; mediazione consigliata.
+- **Fascia E · 14+ adolescenti e adulti**: contenuti sessuali, violenza estrema, temi storici o culturali forti.
+
+Ogni scheda indica la **mediazione** (nessuna, consigliata, necessaria) e i **contenuti** con intensità da 0 a 3: paura, violenza, morte, crudeltà, sessualità, religione e sacro, alcol e sostanze, stereotipi d’epoca, morale e punizione. Nel lettore e nella pagina del libro la scheda si apre su «Perché» con una nota sintetica, lunghezza e tempo di lettura ad alta voce.
+
+Risultato del pilota: **8 fiabe in fascia B, 8 in fascia C, 20 in fascia D, 1 in fascia E**; 3 senza mediazione, 26 con mediazione consigliata, 8 con mediazione necessaria. Ogni scheda resta in stato di proposta finché non sarà confermata da revisori umani; segnalazioni e correzioni sono benvenute.
+
+## 12. Metodo, limiti, verifiche, apertura
 
 - I testi sono di pubblico dominio o provengono da edizioni liberamente accessibili (Project Gutenberg, Wikisource, Liber Liber / Progetto Manuzio, Internet Archive, Internet Sacred Text Archive).
 - Le traduzioni sono **versioni del progetto**, non edizioni critiche: servono a leggere e comparare, così come sono state prodotte e controllate.

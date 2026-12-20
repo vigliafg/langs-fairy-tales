@@ -165,6 +165,43 @@
   "shelfText": "The twelve colour books appeared between 1889 and 1910. The Arabian Nights Entertainments, published in 1898, sits between the Pink and Grey books here because that is where it belongs in time.",
   "coverHead": "The covers",
   "coverText": "The Lang books show their early covers or title pages, scanned from Longmans editions; the Beyond Lang volumes carry new covers made for this section. Most Lang volumes also include Henry J. Ford's interior illustrations.",
+  "readingGuideTitle": "Reading guide",
+  "bandLabel": "Band",
+  "bandA": "A · 4+ early childhood",
+  "bandB": "B · 6+ first reading",
+  "bandC": "C · 8+ independent readers",
+  "bandD": "D · 11+ older children",
+  "bandE": "E · 14+ teenagers and adults",
+  "mediationLabel": "Mediation",
+  "mediationNone": "none",
+  "mediationAdvised": "recommended",
+  "mediationRequired": "required",
+  "tagPaura": "Fear",
+  "tagViolenza": "Violence",
+  "tagMorte": "Death",
+  "tagCrudelta": "Cruelty",
+  "tagSessualita": "Sexuality",
+  "tagSacro": "Religion and the sacred",
+  "tagAlcol": "Alcohol and substances",
+  "tagStereotipi": "Period stereotypes",
+  "tagMorale": "Morality and punishment",
+  "guidancePilotNote": "Pilot — editorial proposal awaiting human review.",
+  "guidanceLength": "Length",
+  "guidanceTime": "Read-aloud time",
+  "guidanceComplexity": "Complexity",
+  "guidanceEnding": "Ending",
+  "guidanceWhy": "Why",
+  "lenBreve": "short",
+  "lenMedia": "medium",
+  "lenLunga": "long",
+  "cxSemplice": "simple",
+  "cxMedia": "medium",
+  "cxComplessa": "complex",
+  "endLieto": "happy",
+  "endAgrodolce": "bittersweet",
+  "endTragico": "tragic",
+  "endAperto": "open",
+  "minUnit": "min",
   "projectVersionNote": "Project version: translations are machine-made and editorially revised; not a critical edition.",
   "trustHeading": "Trust and method",
   "trustMethodLink": "Method, limits and verifications",
@@ -361,6 +398,43 @@
   "shelfText": "I dodici libri colorati uscirono tra il 1889 e il 1910. Le mille e una notte, pubblicato nel 1898, sta qui tra il libro rosa e il libro grigio perché è questo il suo posto nel tempo.",
   "coverHead": "Le copertine",
   "coverText": "I libri di Lang mostrano le loro antiche copertine o pagine del titolo, scansionate da edizioni Longmans; i volumi Beyond Lang hanno nuove copertine create per questa sezione. La maggior parte dei volumi di Lang include anche le illustrazioni interne di Henry J. Ford.",
+  "readingGuideTitle": "Guida di lettura",
+  "bandLabel": "Fascia",
+  "bandA": "A · 4+ prima infanzia",
+  "bandB": "B · 6+ prime letture",
+  "bandC": "C · 8+ lettori autonomi",
+  "bandD": "D · 11+ ragazzi",
+  "bandE": "E · 14+ adolescenti e adulti",
+  "mediationLabel": "Mediazione",
+  "mediationNone": "nessuna",
+  "mediationAdvised": "consigliata",
+  "mediationRequired": "necessaria",
+  "tagPaura": "Paura",
+  "tagViolenza": "Violenza",
+  "tagMorte": "Morte",
+  "tagCrudelta": "Crudeltà",
+  "tagSessualita": "Sessualità",
+  "tagSacro": "Religione e sacro",
+  "tagAlcol": "Alcol e sostanze",
+  "tagStereotipi": "Stereotipi d’epoca",
+  "tagMorale": "Morale e punizione",
+  "guidancePilotNote": "Pilota — proposta editoriale in attesa di revisione umana.",
+  "guidanceLength": "Lunghezza",
+  "guidanceTime": "Lettura ad alta voce",
+  "guidanceComplexity": "Complessità",
+  "guidanceEnding": "Finale",
+  "guidanceWhy": "Perché",
+  "lenBreve": "breve",
+  "lenMedia": "media",
+  "lenLunga": "lunga",
+  "cxSemplice": "semplice",
+  "cxMedia": "media",
+  "cxComplessa": "complessa",
+  "endLieto": "lieto",
+  "endAgrodolce": "agrodolce",
+  "endTragico": "tragico",
+  "endAperto": "aperto",
+  "minUnit": "min",
   "projectVersionNote": "Versione del progetto: le traduzioni sono automatiche e riviste editorialmente; non è un’edizione critica.",
   "trustHeading": "Fiducia e metodo",
   "trustMethodLink": "Metodo, limiti e verifiche",
@@ -556,6 +630,43 @@
   "shelfText": "Les douze livres en couleurs ont paru entre 1889 et 1910. « The Arabian Nights Entertainments », publié en 1898, se place ici entre le « Pink » et le « Grey » car c’est là sa place chronologique.",
   "coverHead": "Les couvertures",
   "coverText": "Les livres de Lang montrent leur couverture ou page de titre d’époque, numérisée d’après une édition Longmans ; les volumes Beyond Lang ont de nouvelles couvertures créées pour cette section. La plupart des volumes de Lang reprennent aussi les illustrations intérieures d’Henry J. Ford.",
+  "readingGuideTitle": "Guide de lecture",
+  "bandLabel": "Niveau",
+  "bandA": "A · 4+ petite enfance",
+  "bandB": "B · 6+ premières lectures",
+  "bandC": "C · 8+ lecteurs autonomes",
+  "bandD": "D · 11+ préadolescents",
+  "bandE": "E · 14+ adolescents et adultes",
+  "mediationLabel": "Médiation",
+  "mediationNone": "aucune",
+  "mediationAdvised": "conseillée",
+  "mediationRequired": "nécessaire",
+  "tagPaura": "Peur",
+  "tagViolenza": "Violence",
+  "tagMorte": "Mort",
+  "tagCrudelta": "Cruauté",
+  "tagSessualita": "Sexualité",
+  "tagSacro": "Religion et sacré",
+  "tagAlcol": "Alcool et substances",
+  "tagStereotipi": "Stéréotypes d’époque",
+  "tagMorale": "Morale et punition",
+  "guidancePilotNote": "Pilote — proposition éditoriale en attente de révision humaine.",
+  "guidanceLength": "Longueur",
+  "guidanceTime": "Lecture à voix haute",
+  "guidanceComplexity": "Complexité",
+  "guidanceEnding": "Fin",
+  "guidanceWhy": "Pourquoi",
+  "lenBreve": "courte",
+  "lenMedia": "moyenne",
+  "lenLunga": "longue",
+  "cxSemplice": "simple",
+  "cxMedia": "moyenne",
+  "cxComplessa": "complexe",
+  "endLieto": "heureux",
+  "endAgrodolce": "doux-amer",
+  "endTragico": "tragique",
+  "endAperto": "ouvert",
+  "minUnit": "min",
   "projectVersionNote": "Version du projet : les traductions sont automatiques et révisées éditorialement ; ce n’est pas une édition critique.",
   "trustHeading": "Confiance et méthode",
   "trustMethodLink": "Méthode, limites et vérifications",
@@ -752,6 +863,43 @@
   "shelfText": "Die zwölf Farbbücher erschienen zwischen 1889 und 1910. Die Arabian Nights Entertainments, 1898 veröffentlicht, steht hier zwischen dem rosa und dem grauen Buch, weil es dort zeitlich hingehört.",
   "coverHead": "Die Einbände",
   "coverText": "Die Lang-Bände zeigen ihre frühen Cover oder Titelseiten aus Longmans-Ausgaben; die Beyond-Lang-Bände tragen neue, für diesen Abschnitt gestaltete Cover. Die meisten Lang-Bände enthalten zudem die Innenillustrationen von Henry J. Ford.",
+  "readingGuideTitle": "Lesehinweis",
+  "bandLabel": "Stufe",
+  "bandA": "A · 4+ frühe Kindheit",
+  "bandB": "B · 6+ erste Lektüre",
+  "bandC": "C · 8+ selbstständige Leser",
+  "bandD": "D · 11+ Jugendliche",
+  "bandE": "E · 14+ Jugendliche und Erwachsene",
+  "mediationLabel": "Begleitung",
+  "mediationNone": "keine",
+  "mediationAdvised": "empfohlen",
+  "mediationRequired": "erforderlich",
+  "tagPaura": "Angst",
+  "tagViolenza": "Gewalt",
+  "tagMorte": "Tod",
+  "tagCrudelta": "Grausamkeit",
+  "tagSessualita": "Sexualität",
+  "tagSacro": "Religion und Sakrales",
+  "tagAlcol": "Alkohol und Substanzen",
+  "tagStereotipi": "Zeittypische Stereotype",
+  "tagMorale": "Moral und Strafe",
+  "guidancePilotNote": "Pilot — redaktioneller Vorschlag, der noch auf eine menschliche Prüfung wartet.",
+  "guidanceLength": "Länge",
+  "guidanceTime": "Vorlesezeit",
+  "guidanceComplexity": "Komplexität",
+  "guidanceEnding": "Ende",
+  "guidanceWhy": "Warum",
+  "lenBreve": "kurz",
+  "lenMedia": "mittel",
+  "lenLunga": "lang",
+  "cxSemplice": "einfach",
+  "cxMedia": "mittel",
+  "cxComplessa": "komplex",
+  "endLieto": "glücklich",
+  "endAgrodolce": "bitter-süß",
+  "endTragico": "tragisch",
+  "endAperto": "offen",
+  "minUnit": "Min.",
   "projectVersionNote": "Projektversion: Die Übersetzungen sind maschinell erstellt und redaktionell überarbeitet; keine kritische Ausgabe.",
   "trustHeading": "Vertrauen und Methode",
   "trustMethodLink": "Methode, Grenzen und Prüfungen",
@@ -948,6 +1096,43 @@
   "shelfText": "Los doce libros de colores aparecieron entre 1889 y 1910. The Arabian Nights Entertainments, publicado en 1898, se sitúa aquí entre los libros Pink y Grey porque ese es el lugar que le corresponde cronológicamente.",
   "coverHead": "Las portadas",
   "coverText": "Los libros de Lang muestran su portada o portadilla original, escaneada de una edición de Longmans; los volúmenes Beyond Lang llevan nuevas portadas creadas para esta sección. La mayoría de los volúmenes de Lang incluyen también las ilustraciones interiores de Henry J. Ford.",
+  "readingGuideTitle": "Guía de lectura",
+  "bandLabel": "Franja",
+  "bandA": "A · 4+ primera infancia",
+  "bandB": "B · 6+ primeras lecturas",
+  "bandC": "C · 8+ lectores autónomos",
+  "bandD": "D · 11+ preadolescentes",
+  "bandE": "E · 14+ adolescentes y adultos",
+  "mediationLabel": "Mediación",
+  "mediationNone": "ninguna",
+  "mediationAdvised": "recomendada",
+  "mediationRequired": "necesaria",
+  "tagPaura": "Miedo",
+  "tagViolenza": "Violencia",
+  "tagMorte": "Muerte",
+  "tagCrudelta": "Crueldad",
+  "tagSessualita": "Sexualidad",
+  "tagSacro": "Religión y sagrado",
+  "tagAlcol": "Alcohol y sustancias",
+  "tagStereotipi": "Estereotipos de época",
+  "tagMorale": "Moral y castigo",
+  "guidancePilotNote": "Piloto — propuesta editorial pendiente de revisión humana.",
+  "guidanceLength": "Longitud",
+  "guidanceTime": "Lectura en voz alta",
+  "guidanceComplexity": "Complejidad",
+  "guidanceEnding": "Final",
+  "guidanceWhy": "Por qué",
+  "lenBreve": "breve",
+  "lenMedia": "media",
+  "lenLunga": "larga",
+  "cxSemplice": "sencilla",
+  "cxMedia": "media",
+  "cxComplessa": "compleja",
+  "endLieto": "feliz",
+  "endAgrodolce": "agridulce",
+  "endTragico": "trágico",
+  "endAperto": "abierto",
+  "minUnit": "min",
   "projectVersionNote": "Versión del proyecto: las traducciones son automáticas y revisadas editorialmente; no es una edición crítica.",
   "trustHeading": "Confianza y método",
   "trustMethodLink": "Método, límites y verificaciones",
@@ -1144,6 +1329,43 @@
   "shelfText": "Os doze livros coloridos foram publicados entre 1889 e 1910. O Arabian Nights Entertainments, publicado em 1898, surge aqui entre os livros Rosa e Cinzento porque é esse o seu lugar na ordem cronológica.",
   "coverHead": "As capas",
   "coverText": "Os livros de Lang mostram a sua capa ou página de rosto inicial, digitalizada a partir de uma edição da Longmans; os volumes Beyond Lang têm novas capas criadas para esta secção. A maioria dos volumes de Lang inclui também as ilustrações interiores de Henry J. Ford.",
+  "readingGuideTitle": "Guia de leitura",
+  "bandLabel": "Faixa",
+  "bandA": "A · 4+ primeira infância",
+  "bandB": "B · 6+ primeiras leituras",
+  "bandC": "C · 8+ leitores autónomos",
+  "bandD": "D · 11+ pré-adolescentes",
+  "bandE": "E · 14+ adolescentes e adultos",
+  "mediationLabel": "Mediação",
+  "mediationNone": "nenhuma",
+  "mediationAdvised": "recomendada",
+  "mediationRequired": "necessária",
+  "tagPaura": "Medo",
+  "tagViolenza": "Violência",
+  "tagMorte": "Morte",
+  "tagCrudelta": "Crueldade",
+  "tagSessualita": "Sexualidade",
+  "tagSacro": "Religião e sagrado",
+  "tagAlcol": "Álcool e substâncias",
+  "tagStereotipi": "Estereótipos de época",
+  "tagMorale": "Moral e punição",
+  "guidancePilotNote": "Piloto — proposta editorial a aguardar revisão humana.",
+  "guidanceLength": "Extensão",
+  "guidanceTime": "Leitura em voz alta",
+  "guidanceComplexity": "Complexidade",
+  "guidanceEnding": "Final",
+  "guidanceWhy": "Porquê",
+  "lenBreve": "breve",
+  "lenMedia": "média",
+  "lenLunga": "longa",
+  "cxSemplice": "simples",
+  "cxMedia": "média",
+  "cxComplessa": "complexa",
+  "endLieto": "feliz",
+  "endAgrodolce": "agridoce",
+  "endTragico": "trágico",
+  "endAperto": "aberto",
+  "minUnit": "min",
   "projectVersionNote": "Versão do projeto: as traduções são automáticas e revistas editorialmente; não é uma edição crítica.",
   "trustHeading": "Confiança e método",
   "trustMethodLink": "Método, limites e verificações",
@@ -2480,6 +2702,68 @@
 
   var TRUST_REPORT_URL = "https://github.com/vigliafg/langs-fairy-tales/issues";
 
+  var GUIDANCE_TAGS = [
+    ["paura", "tagPaura"], ["violenza", "tagViolenza"], ["morte", "tagMorte"],
+    ["crudelta", "tagCrudelta"], ["sessualita", "tagSessualita"], ["sacro_religione", "tagSacro"],
+    ["alcol_sostanze", "tagAlcol"], ["stereotipi", "tagStereotipi"], ["morale_punizione", "tagMorale"]
+  ];
+  var GUIDANCE_BANDS = { A: "bandA", B: "bandB", C: "bandC", D: "bandD", E: "bandE" };
+  var GUIDANCE_MEDIATIONS = { nessuna: "mediationNone", consigliata: "mediationAdvised", necessaria: "mediationRequired" };
+
+  function guidanceFor(bookId, slug) {
+    var all = window.TALES_READING_GUIDANCE;
+    return (all && all[bookId + "/" + slug]) || null;
+  }
+
+  function guidanceForBook(bookId) {
+    var all = window.TALES_READING_GUIDANCE || {};
+    return Object.keys(all).some(function (k) { return k.indexOf(bookId + "/") === 0; });
+  }
+
+  function guidanceSummary(g) {
+    if (!g) return "";
+    var parts = [t(GUIDANCE_BANDS[g.ageBand] || g.ageBand)];
+    if (g.mediation) parts.push(t("mediationLabel") + ": " + t(GUIDANCE_MEDIATIONS[g.mediation] || g.mediation));
+    var tags = [];
+    GUIDANCE_TAGS.forEach(function (pair) {
+      var n = g.scores && g.scores[pair[0]] || 0;
+      if (n > 0) tags.push(t(pair[1]) + " " + n);
+    });
+    if (tags.length) parts.push(tags.join(" · "));
+    return parts.join(" · ");
+  }
+
+  function guidanceHtml(g) {
+    if (!g) return "";
+    var noteObj = g.note || {};
+    var noteLang = noteObj[state.lang] ? state.lang : (noteObj.en ? "en" : (noteObj.it ? "it" : ""));
+    var note = noteLang ? noteObj[noteLang] : "";
+    var r = g.reading || {};
+    var meta = [];
+    if (r.lunghezza) meta.push(t("guidanceLength") + ": " + t({ breve: "lenBreve", media: "lenMedia", lunga: "lenLunga" }[r.lunghezza] || r.lunghezza));
+    if (r.complessita) meta.push(t("guidanceComplexity") + ": " + t({ semplice: "cxSemplice", media: "cxMedia", complessa: "cxComplessa" }[r.complessita] || r.complessita));
+    if (r.tempo_lettura) meta.push(t("guidanceTime") + ": ~" + r.tempo_lettura + " " + t("minUnit"));
+    if (g.ending) meta.push(t("guidanceEnding") + ": " + t({ lieto: "endLieto", agrodolce: "endAgrodolce", tragico: "endTragico", aperto: "endAperto" }[g.ending] || g.ending));
+    var html = '<details class="guidance-box"><summary><span class="guidance-title">' + esc(t("readingGuideTitle")) + ':</span> ' + esc(guidanceSummary(g)) + '</summary><div class="guidance-body">';
+    if (note) html += '<p' + (noteLang && noteLang !== state.lang ? ' lang="' + noteLang + '"' : '') + '>' + esc(note) + '</p>';
+    if (meta.length) html += '<p class="guidance-meta">' + esc(meta.join(" · ")) + '</p>';
+    html += '<p class="guidance-status">' + esc(t("guidancePilotNote")) + '</p></div></details>';
+    return html;
+  }
+
+  function guidanceMini(g) {
+    if (!g) return "";
+    return '<span class="c-guide">' + esc(t(GUIDANCE_BANDS[g.ageBand] || g.ageBand) + ' · ' + t("mediationLabel") + ': ' + t(GUIDANCE_MEDIATIONS[g.mediation] || g.mediation)) + '</span>';
+  }
+
+  function guidanceLegendHtml() {
+    var bands = ["A", "B", "C", "D", "E"].map(function (b) { return '<li>' + esc(t(GUIDANCE_BANDS[b])) + '</li>'; }).join("");
+    var meds = ["nessuna", "consigliata", "necessaria"].map(function (m) { return esc(t(GUIDANCE_MEDIATIONS[m])); }).join(" · ");
+    return '<details class="guidance-box book-guidance"><summary><span class="guidance-title">' + esc(t("readingGuideTitle")) + '</span> · ' + esc(t("guidancePilotNote")) + '</summary>'
+      + '<div class="guidance-body"><p><strong>' + esc(t("bandLabel")) + '</strong></p><ul>' + bands + '</ul>'
+      + '<p><strong>' + esc(t("mediationLabel")) + '</strong>: ' + meds + '</p></div></details>';
+  }
+
   function projectNoteHtml() {
     return '<p class="project-note"><span>' + esc(t("projectVersionNote")) + '</span> <a href="#/presentation">' + esc(t("trustMethodLink")) + '</a></p>';
   }
@@ -2726,7 +3010,9 @@
       + (book.pdf ? "" : '<div><dt>' + esc(t("inText")) + '</dt><dd>' + (book.figures || 0) + '</dd></div>')
       + (book.pdf ? '<div><dt>' + esc(t("format")) + '</dt><dd>' + esc(t("pdfScan")) + '</dd></div>' : "")
       + (gid ? '<div><dt>' + esc(t("sourceEbook")) + '</dt><dd>' + gid + '</dd></div>' : "")
-      + '</dl>' + (book.pdf ? "" : projectNoteHtml()) + '</div></section>'
+      + '</dl>' + (book.pdf ? "" : projectNoteHtml())
+      + (guidanceForBook(book.id) ? guidanceLegendHtml() : "")
+      + '</div></section>'
       + '<section class="preface-section" id="bookPreface" hidden></section>'
       + '<section><div class="section-head opens" style="margin-top:3rem"><h2>' + esc(t("contentsWord")) + '</h2></div><div class="contents-rows">';
     book.stories.forEach(function (story) {
@@ -2740,7 +3026,7 @@
       var words = story.words ? (story.words[state.lang] || story.words.en || 0) : 0;
       html += '<a class="contents-row" href="#/read/' + esc(book.id) + '/' + encodeURIComponent(story.slug) + '">'
         + '<span class="c-num num">' + String(story.n).padStart(2, "0") + '</span>'
-        + '<span><span class="c-title">' + esc(storyTitle(story)) + '</span><span class="c-peer" lang="' + otherLang() + '">' + esc(peerStoryTitle(story)) + '</span></span>'
+        + '<span><span class="c-title">' + esc(storyTitle(story)) + '</span><span class="c-peer" lang="' + otherLang() + '">' + esc(peerStoryTitle(story)) + '</span>' + guidanceMini(guidanceFor(book.id, story.slug)) + '</span>'
         + '<span class="c-words num">' + fmtNum(words) + ' ' + esc(t("words")) + '</span></a>';
     });
     html += '</div></section>' + footerNote() + '</div>';
@@ -2842,7 +3128,7 @@
       + '<p class="reader-peer" lang="' + otherLang() + '">' + esc(peerStoryTitle(story)) + '</p>'
       + '<p class="reader-meta"><span>' + fmtNum(story.words ? (story.words[state.lang] || story.words.en || 0) : 0) + ' ' + esc(t("words")) + '</span>'
       + (story.figures ? '<span>' + story.figures + ' ' + esc(story.figures === 1 ? t("figure") : t("figures")) + '</span>' : "")
-      + '</p>' + projectNoteHtml() + '</header>'
+      + '</p>' + projectNoteHtml() + guidanceHtml(guidanceFor(book.id, story.slug)) + '</header>'
       + '<div class="story-summary" id="storySummary" hidden></div>'
       + '<div role="tabpanel" id="storyPanel" aria-labelledby="tab-' + state.lang + '"><p class="loading-note">' + esc(t("loading")) + '</p></div>'
       + '<div class="story-annotations" id="storyAnnotations" hidden></div>'
