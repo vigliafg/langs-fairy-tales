@@ -102,4 +102,4 @@
 
 ## Citation guidance
 
-Cite the site as: “The Lang Folktale Library”, https://lang-folktale-library.vigliafg.workers.dev/ (accessed 2026-12-20). For individual tales, cite book title, tale title, language of the version read, and the original source edition named on the book page.
+Cite the site as: “The Lang Folktale Library”, https://lang-folktale-library.vigliafg.workers.dev/ (accessed 2026-12-21). For individual tales, cite book title, tale title, language of the version read, and the original source edition named on the book page.

@@ -198,6 +198,32 @@
   "guidanceUnavailablePdf": "Reading guide unavailable: scanned volume, text not classified.",
   "guidanceCrossAgree": "Automated cross-check: agrees (not human review).",
   "guidanceCrossDiffer": "Automated cross-check: disagrees — to be reviewed (not human review).",
+  "guidanceAgeLabel": "Reading age",
+  "guidanceContentsLabel": "Key content",
+  "guidanceOpen": "Open the guide",
+  "guidanceClose": "Close the guide",
+  "guidanceAutoShort": "Automatic proposal",
+  "guidanceOtherSignals": "more signals in the guide: {n}",
+  "guidanceNoSignals": "No sensitive content",
+  "guidanceProfile": "Content profile",
+  "guidanceIntensity": "Intensity from 0 to 3",
+  "guidanceHowRead": "How it reads",
+  "guidanceForm": "Form",
+  "guidanceRegister": "Register",
+  "guidanceScoreAria": "Intensity {n} on 3.",
+  "guidanceCrossAgreeDiff": "Automated cross-check: agrees on band and mediation; {n} sensitivity scores out of 9 differ. Not human review.",
+  "guidanceCrossAgreeAll": "Automated cross-check: agrees on band, mediation and all 9 sensitivity scores. Not human review.",
+  "guidanceCrossDifferDetail": "Automated cross-check: disagrees (second reading: band {band}, mediation {med}); to be reviewed. Not human review.",
+  "formVerseFrame": "in verse, with a frame",
+  "formVerse": "in verse",
+  "formFrame": "in prose, with a frame",
+  "formProse": "in prose",
+  "regMoralistico": "moralistic",
+  "regUmoristico": "humorous",
+  "regOrrorifico": "macabre",
+  "regFavolistico": "fable-like",
+  "regAvventuroso": "adventurous",
+  "regSentimentale": "sentimental",
 
   "guidanceLength": "Length",
   "guidanceTime": "Read-aloud time",
@@ -444,6 +470,32 @@
   "guidanceUnavailablePdf": "Guida di lettura non disponibile: volume in scansione, testo non classificato.",
   "guidanceCrossAgree": "Controllo incrociato automatico: concorde (non è revisione umana).",
   "guidanceCrossDiffer": "Controllo incrociato automatico: discordante — da rivedere (non è revisione umana).",
+  "guidanceAgeLabel": "Età di lettura",
+  "guidanceContentsLabel": "Contenuti principali",
+  "guidanceOpen": "Apri la guida",
+  "guidanceClose": "Chiudi la guida",
+  "guidanceAutoShort": "Proposta automatica",
+  "guidanceOtherSignals": "altri segnali nella scheda: {n}",
+  "guidanceNoSignals": "Nessun contenuto sensibile",
+  "guidanceProfile": "Profilo dei contenuti",
+  "guidanceIntensity": "Intensità da 0 a 3",
+  "guidanceHowRead": "Come si legge",
+  "guidanceForm": "Forma",
+  "guidanceRegister": "Registro",
+  "guidanceScoreAria": "Intensità {n} su 3.",
+  "guidanceCrossAgreeDiff": "Controllo incrociato automatico: concorde su fascia e mediazione; {n} punteggi di sensibilità su 9 differiscono. Non è revisione umana.",
+  "guidanceCrossAgreeAll": "Controllo incrociato automatico: concorde su fascia, mediazione e tutti i 9 punteggi di sensibilità. Non è revisione umana.",
+  "guidanceCrossDifferDetail": "Controllo incrociato automatico: discordante (seconda lettura: fascia {band}, mediazione {med}); da rivedere. Non è revisione umana.",
+  "formVerseFrame": "in versi, con cornice",
+  "formVerse": "in versi",
+  "formFrame": "in prosa, con cornice",
+  "formProse": "in prosa",
+  "regMoralistico": "moralistico",
+  "regUmoristico": "umoristico",
+  "regOrrorifico": "orrorifico",
+  "regFavolistico": "favolistico",
+  "regAvventuroso": "avventuroso",
+  "regSentimentale": "sentimentale",
 
   "guidanceLength": "Lunghezza",
   "guidanceTime": "Lettura ad alta voce",
@@ -689,6 +741,32 @@
   "guidanceUnavailablePdf": "Guide de lecture indisponible : volume numérisé, texte non classé.",
   "guidanceCrossAgree": "Contrôle croisé automatique : concordant (pas une révision humaine).",
   "guidanceCrossDiffer": "Contrôle croisé automatique : discordant — à revoir (pas une révision humaine).",
+  "guidanceAgeLabel": "Âge de lecture",
+  "guidanceContentsLabel": "Contenus principaux",
+  "guidanceOpen": "Ouvrir le guide",
+  "guidanceClose": "Fermer le guide",
+  "guidanceAutoShort": "Proposition automatique",
+  "guidanceOtherSignals": "autres signaux dans la fiche : {n}",
+  "guidanceNoSignals": "Aucun contenu sensible",
+  "guidanceProfile": "Profil des contenus",
+  "guidanceIntensity": "Intensité de 0 à 3",
+  "guidanceHowRead": "Comment le lire",
+  "guidanceForm": "Forme",
+  "guidanceRegister": "Registre",
+  "guidanceScoreAria": "Intensité {n} sur 3.",
+  "guidanceCrossAgreeDiff": "Contrôle croisé automatique : concordant sur le niveau et la médiation ; {n} scores de sensibilité sur 9 diffèrent. Pas une révision humaine.",
+  "guidanceCrossAgreeAll": "Contrôle croisé automatique : concordant sur le niveau, la médiation et les 9 scores de sensibilité. Pas une révision humaine.",
+  "guidanceCrossDifferDetail": "Contrôle croisé automatique : discordant (seconde lecture : niveau {band}, médiation {med}) ; à revoir. Pas une révision humaine.",
+  "formVerseFrame": "en vers, avec cadre",
+  "formVerse": "en vers",
+  "formFrame": "en prose, avec cadre",
+  "formProse": "en prose",
+  "regMoralistico": "moraliste",
+  "regUmoristico": "humoristique",
+  "regOrrorifico": "horrifique",
+  "regFavolistico": "merveilleux",
+  "regAvventuroso": "aventureux",
+  "regSentimentale": "sentimental",
 
   "guidanceLength": "Longueur",
   "guidanceTime": "Lecture à voix haute",
@@ -935,6 +1013,32 @@
   "guidanceUnavailablePdf": "Lesehinweis nicht verfügbar: gescannter Band, Text nicht klassifiziert.",
   "guidanceCrossAgree": "Automatischer Abgleich: übereinstimmend (keine menschliche Prüfung).",
   "guidanceCrossDiffer": "Automatischer Abgleich: abweichend — zu prüfen (keine menschliche Prüfung).",
+  "guidanceAgeLabel": "Lesealter",
+  "guidanceContentsLabel": "Wichtigste Inhalte",
+  "guidanceOpen": "Hinweis öffnen",
+  "guidanceClose": "Hinweis schließen",
+  "guidanceAutoShort": "Automatischer Vorschlag",
+  "guidanceOtherSignals": "weitere Signale im Hinweis: {n}",
+  "guidanceNoSignals": "Keine sensiblen Inhalte",
+  "guidanceProfile": "Profil der Inhalte",
+  "guidanceIntensity": "Intensität von 0 bis 3",
+  "guidanceHowRead": "Wie es sich liest",
+  "guidanceForm": "Form",
+  "guidanceRegister": "Register",
+  "guidanceScoreAria": "Intensität {n} von 3.",
+  "guidanceCrossAgreeDiff": "Automatischer Abgleich: übereinstimmend bei Stufe und Begleitung; {n} von 9 Sensibilitätswerten weichen ab. Keine menschliche Prüfung.",
+  "guidanceCrossAgreeAll": "Automatischer Abgleich: übereinstimmend bei Stufe, Begleitung und allen 9 Sensibilitätswerten. Keine menschliche Prüfung.",
+  "guidanceCrossDifferDetail": "Automatischer Abgleich: abweichend (zweite Lesung: Stufe {band}, Begleitung {med}); zu prüfen. Keine menschliche Prüfung.",
+  "formVerseFrame": "in Versen, mit Rahmen",
+  "formVerse": "in Versen",
+  "formFrame": "in Prosa, mit Rahmen",
+  "formProse": "in Prosa",
+  "regMoralistico": "moralisierend",
+  "regUmoristico": "humorvoll",
+  "regOrrorifico": "schauerlich",
+  "regFavolistico": "märchenhaft",
+  "regAvventuroso": "abenteuerlich",
+  "regSentimentale": "sentimental",
 
   "guidanceLength": "Länge",
   "guidanceTime": "Vorlesezeit",
@@ -1181,6 +1285,32 @@
   "guidanceUnavailablePdf": "Guía de lectura no disponible: volumen escaneado, texto sin clasificar.",
   "guidanceCrossAgree": "Control cruzado automático: coincidente (no es revisión humana).",
   "guidanceCrossDiffer": "Control cruzado automático: discrepante — a revisar (no es revisión humana).",
+  "guidanceAgeLabel": "Edad de lectura",
+  "guidanceContentsLabel": "Contenidos principales",
+  "guidanceOpen": "Abrir la guía",
+  "guidanceClose": "Cerrar la guía",
+  "guidanceAutoShort": "Propuesta automática",
+  "guidanceOtherSignals": "más señales en la ficha: {n}",
+  "guidanceNoSignals": "Ningún contenido sensible",
+  "guidanceProfile": "Perfil de los contenidos",
+  "guidanceIntensity": "Intensidad de 0 a 3",
+  "guidanceHowRead": "Cómo se lee",
+  "guidanceForm": "Forma",
+  "guidanceRegister": "Registro",
+  "guidanceScoreAria": "Intensidad {n} sobre 3.",
+  "guidanceCrossAgreeDiff": "Control cruzado automático: coincidente en franja y mediación; {n} puntuaciones de sensibilidad de 9 difieren. No es revisión humana.",
+  "guidanceCrossAgreeAll": "Control cruzado automático: coincidente en franja, mediación y las 9 puntuaciones de sensibilidad. No es revisión humana.",
+  "guidanceCrossDifferDetail": "Control cruzado automático: discrepante (segunda lectura: franja {band}, mediación {med}); a revisar. No es revisión humana.",
+  "formVerseFrame": "en verso, con marco",
+  "formVerse": "en verso",
+  "formFrame": "en prosa, con marco",
+  "formProse": "en prosa",
+  "regMoralistico": "moralista",
+  "regUmoristico": "humorístico",
+  "regOrrorifico": "terrorífico",
+  "regFavolistico": "fabuloso",
+  "regAvventuroso": "aventurero",
+  "regSentimentale": "sentimental",
 
   "guidanceLength": "Longitud",
   "guidanceTime": "Lectura en voz alta",
@@ -1427,6 +1557,32 @@
   "guidanceUnavailablePdf": "Guia de leitura indisponível: volume digitalizado, texto não classificado.",
   "guidanceCrossAgree": "Controlo cruzado automático: concordante (não é revisão humana).",
   "guidanceCrossDiffer": "Controlo cruzado automático: discordante — a rever (não é revisão humana).",
+  "guidanceAgeLabel": "Idade de leitura",
+  "guidanceContentsLabel": "Conteúdos principais",
+  "guidanceOpen": "Abrir o guia",
+  "guidanceClose": "Fechar o guia",
+  "guidanceAutoShort": "Proposta automática",
+  "guidanceOtherSignals": "mais sinais na ficha: {n}",
+  "guidanceNoSignals": "Nenhum conteúdo sensível",
+  "guidanceProfile": "Perfil dos conteúdos",
+  "guidanceIntensity": "Intensidade de 0 a 3",
+  "guidanceHowRead": "Como se lê",
+  "guidanceForm": "Forma",
+  "guidanceRegister": "Registo",
+  "guidanceScoreAria": "Intensidade {n} em 3.",
+  "guidanceCrossAgreeDiff": "Controlo cruzado automático: concordante na faixa e na mediação; {n} pontuações de sensibilidade em 9 diferem. Não é revisão humana.",
+  "guidanceCrossAgreeAll": "Controlo cruzado automático: concordante na faixa, na mediação e nas 9 pontuações de sensibilidade. Não é revisão humana.",
+  "guidanceCrossDifferDetail": "Controlo cruzado automático: discordante (segunda leitura: faixa {band}, mediação {med}); a rever. Não é revisão humana.",
+  "formVerseFrame": "em verso, com moldura",
+  "formVerse": "em verso",
+  "formFrame": "em prosa, com moldura",
+  "formProse": "em prosa",
+  "regMoralistico": "moralista",
+  "regUmoristico": "humorístico",
+  "regOrrorifico": "terrorífico",
+  "regFavolistico": "fabulesco",
+  "regAvventuroso": "aventureiro",
+  "regSentimentale": "sentimental",
 
   "guidanceLength": "Extensão",
   "guidanceTime": "Leitura em voz alta",
@@ -2820,6 +2976,17 @@
   ];
   var GUIDANCE_BANDS = { A: "bandA", B: "bandB", C: "bandC", D: "bandD", E: "bandE" };
   var GUIDANCE_MEDIATIONS = { nessuna: "mediationNone", consigliata: "mediationAdvised", necessaria: "mediationRequired" };
+  var GUIDANCE_REGISTERS = {
+    moralistico: "regMoralistico", umoristico: "regUmoristico", orrorifico: "regOrrorifico",
+    favolistico: "regFavolistico", avventuroso: "regAvventuroso", sentimentale: "regSentimentale"
+  };
+  var GUIDANCE_BAND_SEQUENCE = ["A", "B", "C", "D", "E"];
+
+  function tFormat(key, vars) {
+    return t(key).replace(/\{(\w+)\}/g, function (m, k) {
+      return vars && vars[k] != null ? String(vars[k]) : m;
+    });
+  }
 
   function guidanceFor(bookId, slug) {
     var all = window.TALES_READING_GUIDANCE;
@@ -2857,6 +3024,34 @@
       + '<span class="age-badge-code">' + esc(p.code) + '</span>'
       + '<span class="age-badge-age">' + esc(p.age) + '</span></span>';
   }
+  function guidanceMeterHtml(n) {
+    var out = "";
+    for (var i = 0; i < 3; i++) out += '<i' + (i < n ? ' class="is-on"' : '') + '></i>';
+    return out;
+  }
+
+  function guidanceFormText(r) {
+    if (typeof r.versi !== "boolean" && typeof r.cornice !== "boolean") return "";
+    if (r.versi && r.cornice) return t("formVerseFrame");
+    if (r.versi) return t("formVerse");
+    if (r.cornice) return t("formFrame");
+    return t("formProse");
+  }
+
+  function guidanceCrossCheckText(g) {
+    var c = g.crossCheck;
+    if (!c) return "";
+    if (c.agreement) {
+      var d = typeof c.scoreDifferences === "number" ? c.scoreDifferences : null;
+      if (d === 0) return t("guidanceCrossAgreeAll");
+      if (d > 0) return tFormat("guidanceCrossAgreeDiff", { n: d });
+      return t("guidanceCrossAgree");
+    }
+    var band = c.independentAgeBand || g.ageBand || "";
+    var med = c.independentMediation ? t(GUIDANCE_MEDIATIONS[c.independentMediation] || c.independentMediation) : "";
+    return tFormat("guidanceCrossDifferDetail", { band: band, med: med });
+  }
+
   function guidanceHtml(g, bookId, slug) {
     if (!g) return "";
     var p = bandParts(g.ageBand);
@@ -2864,34 +3059,90 @@
     var noteLang = noteObj[state.lang] ? state.lang : (noteObj.en ? "en" : (noteObj.it ? "it" : ""));
     var note = noteLang ? noteObj[noteLang] : "";
     var r = g.reading || {};
-    var meta = [];
-    if (r.lunghezza) meta.push(t("guidanceLength") + ": " + t({ breve: "lenBreve", media: "lenMedia", lunga: "lenLunga" }[r.lunghezza] || r.lunghezza));
-    if (r.complessita) meta.push(t("guidanceComplexity") + ": " + t({ semplice: "cxSemplice", media: "cxMedia", complessa: "cxComplessa" }[r.complessita] || r.complessita));
-    if (r.tempo_lettura) meta.push(t("guidanceTime") + ": ~" + r.tempo_lettura + " " + t("minUnit"));
-    if (g.ending) meta.push(t("guidanceEnding") + ": " + t({ lieto: "endLieto", agrodolce: "endAgrodolce", tragico: "endTragico", aperto: "endAperto" }[g.ending] || g.ending));
-    var tags = [];
-    GUIDANCE_TAGS.forEach(function (pair) {
-      var n = g.scores && g.scores[pair[0]] || 0;
-      if (n > 0) tags.push('<li class="tag-chip" data-level="' + n + '"><span>' + esc(t(pair[1])) + '</span><b>' + n + '</b></li>');
+
+    var allTags = GUIDANCE_TAGS.map(function (pair, index) {
+      var n = (g.scores && Number(g.scores[pair[0]])) || 0;
+      return { key: pair[0], labelKey: pair[1], n: n, index: index };
     });
-    var medClass = g.mediation === "necessaria" ? " is-required" : (g.mediation === "consigliata" ? " is-advised" : " is-none");
-    var html = '<section class="story-guide-card" aria-labelledby="storyGuideTitle">'
-      + '<div class="story-guide-top"><div class="story-guide-age">' + ageBadgeHtml(g, "age-badge--lg")
-      + '<div><p class="story-guide-title" id="storyGuideTitle">' + esc(t("readingGuideTitle")) + '</p>'
-      + '<p class="story-guide-band">' + esc(p.desc) + '</p></div></div>'
-      + '<p class="mediation-chip' + medClass + '"><span>' + esc(t("mediationLabel")) + '</span><strong>' + esc(t(GUIDANCE_MEDIATIONS[g.mediation] || g.mediation)) + '</strong></p></div>';
-    if (note) html += '<p class="story-guide-note"' + (noteLang && noteLang !== state.lang ? ' lang="' + noteLang + '"' : '') + '>' + esc(note) + '</p>';
-    if (tags.length) html += '<ul class="story-guide-tags">' + tags.join("") + '</ul>';
-    if (meta.length) html += '<p class="story-guide-meta">' + esc(meta.join(" · ")) + '</p>';
-    html += '<div class="story-guide-foot"><p class="guidance-status">' + esc(t("guidancePilotNote")) + '</p>';
-    if (g.crossCheck) html += '<p class="guidance-status">' + esc(t(g.crossCheck.agreement ? "guidanceCrossAgree" : "guidanceCrossDiffer")) + '</p>';
+    var activeTags = allTags.filter(function (x) { return x.n > 0; }).sort(function (a, b) {
+      return (b.n - a.n) || (a.index - b.index);
+    });
+    var topTags = activeTags.slice(0, 3);
+    var moreSignals = activeTags.length - topTags.length;
+    var signalSummary = topTags.length
+      ? topTags.map(function (x) { return esc(t(x.labelKey)) + ' <b>' + x.n + '</b>'; }).join(", ")
+      : esc(t("guidanceNoSignals"));
+
+    var gauge = GUIDANCE_BAND_SEQUENCE.map(function (b) {
+      return '<i' + (b === g.ageBand ? ' class="is-on"' : '') + '></i>';
+    }).join("");
+
+    var profileHtml = allTags.map(function (x) {
+      return '<li class="rn-tag" data-level="' + x.n + '">'
+        + '<span class="rn-tag-label">' + esc(t(x.labelKey)) + '</span>'
+        + '<span class="rn-tag-score">' + x.n + '</span>'
+        + '<span class="rn-meter" aria-hidden="true">' + guidanceMeterHtml(x.n) + '</span>'
+        + '<span class="visually-hidden">' + esc(tFormat("guidanceScoreAria", { n: x.n })) + '</span>'
+        + '</li>';
+    }).join("");
+
+    var facts = [];
+    if (r.lunghezza) facts.push([t("guidanceLength"), t({ breve: "lenBreve", media: "lenMedia", lunga: "lenLunga" }[r.lunghezza] || r.lunghezza)]);
+    if (r.complessita) facts.push([t("guidanceComplexity"), t({ semplice: "cxSemplice", media: "cxMedia", complessa: "cxComplessa" }[r.complessita] || r.complessita)]);
+    if (r.tempo_lettura) facts.push([t("guidanceTime"), "~" + r.tempo_lettura + " " + t("minUnit")]);
+    if (g.ending) facts.push([t("guidanceEnding"), t({ lieto: "endLieto", agrodolce: "endAgrodolce", tragico: "endTragico", aperto: "endAperto" }[g.ending] || g.ending)]);
+    var formText = guidanceFormText(r);
+    if (formText) facts.push([t("guidanceForm"), formText]);
+    if (r.registro) facts.push([t("guidanceRegister"), t(GUIDANCE_REGISTERS[r.registro] || r.registro)]);
+    var factsHtml = facts.map(function (f) {
+      return '<div class="rn-fact"><dt>' + esc(f[0]) + '</dt><dd>' + esc(f[1]) + '</dd></div>';
+    }).join("");
+
+    var crossText = guidanceCrossCheckText(g);
+    var provenance = '<p>' + esc(t("guidancePilotNote")) + '</p>';
+    if (crossText) provenance += '<p>' + esc(crossText) + '</p>';
+
+    var html = '<details class="reading-note">'
+      + '<summary class="reading-note__summary">'
+      + '<span class="rn-cell rn-age">'
+      + '<span class="rn-label">' + esc(t("guidanceAgeLabel")) + '</span>'
+      + '<span class="rn-age-line"><strong class="rn-band">' + esc(p.code) + '</strong><span class="rn-age">' + esc(p.age) + '</span>'
+      + '<span class="rn-gauge" aria-hidden="true">' + gauge + '</span></span>'
+      + '<span class="rn-age-desc">' + esc(p.desc) + '</span>'
+      + '</span>'
+      + '<span class="rn-cell rn-med"><span class="rn-label">' + esc(t("mediationLabel")) + '</span><span class="rn-mediation">' + esc(t(GUIDANCE_MEDIATIONS[g.mediation] || g.mediation)) + '</span></span>'
+      + '<span class="rn-cell rn-signals"><span class="rn-label">' + esc(t("guidanceContentsLabel")) + '</span><span class="rn-signal-list">' + signalSummary + '</span>'
+      + (moreSignals > 0 ? '<span class="rn-signal-more">' + esc(tFormat("guidanceOtherSignals", { n: moreSignals })) + '</span>' : '')
+      + '</span>'
+      + '<span class="rn-cell rn-toggle"><span class="rn-toggle-line">'
+      + '<span class="rn-toggle-open">' + esc(t("guidanceOpen")) + '</span>'
+      + '<span class="rn-toggle-close">' + esc(t("guidanceClose")) + '</span>'
+      + '<svg class="rn-chevron" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 5.25 7 9.75l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter"/></svg>'
+      + '</span><span class="rn-proposal">' + esc(t("guidanceAutoShort")) + '</span></span>'
+      + '</summary>'
+      + '<div class="reading-note__panel">'
+      + '<div class="rn-panel-grid">'
+      + '<section class="rn-block rn-why" aria-labelledby="rn-why-title">'
+      + '<h2 class="rn-block-title" id="rn-why-title">' + esc(t("guidanceWhy")) + '</h2>'
+      + (note ? '<p' + (noteLang && noteLang !== state.lang ? ' lang="' + noteLang + '"' : '') + '>' + esc(note) + '</p>' : '')
+      + '</section>'
+      + '<section class="rn-block rn-profile" aria-labelledby="rn-profile-title">'
+      + '<div class="rn-profile-head"><h2 class="rn-block-title" id="rn-profile-title">' + esc(t("guidanceProfile")) + '</h2>'
+      + '<span class="rn-profile-scale">' + esc(t("guidanceIntensity")) + '</span></div>'
+      + '<ul class="rn-profile-grid">' + profileHtml + '</ul>'
+      + '</section>'
+      + '</div>'
+      + (facts.length ? '<section class="rn-block rn-facts" aria-labelledby="rn-facts-title">'
+        + '<h2 class="rn-block-title" id="rn-facts-title">' + esc(t("guidanceHowRead")) + '</h2>'
+        + '<dl class="rn-facts-grid">' + factsHtml + '</dl></section>' : '')
+      + '<div class="rn-foot"><div class="rn-provenance">' + provenance + '</div>';
     if (bookId && slug) {
       var issueTitle = "Revisione guida di lettura: " + bookId + "/" + slug;
       var issueBody = "Scheda: " + bookId + "/" + slug + "\nFascia proposta: " + g.ageBand + "\nMediazione: " + g.mediation + "\n\nSegnalazione (età, contenuto, motivo):\n";
       var reportUrl = TRUST_REPORT_URL + "/new?title=" + encodeURIComponent(issueTitle) + "&body=" + encodeURIComponent(issueBody);
-      html += '<p class="guidance-report"><a href="' + reportUrl + '" target="_blank" rel="noopener noreferrer">' + esc(t("guidanceReportLink")) + '</a></p>';
+      html += '<a class="rn-report" href="' + esc(reportUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(t("guidanceReportLink")) + '</a>';
     }
-    html += '</div></section>';
+    html += '</div></div></details>';
     return html;
   }
 

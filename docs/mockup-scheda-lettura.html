@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scheda di lettura · mockup · The Lang Folktale Library</title>
+<meta name="description" content="Mockup della nuova scheda di lettura per Notte II, Favola II di Straparola.">
+<link rel="icon" href="../assets/covers/before-straparola.svg" type="image/svg+xml">
+<style>
+/* Hallmark · component: story reading note · genre: editorial · theme: Editorial (existing tokens) · states: default hover focus active open · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E5 S4 R5 V4 · weakest: H, the closed note must stay quieter than the tale title, so values use one small display line and the expansion carries the detail */
+:root {
+  color-scheme: light;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
+  --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  --color-paper: oklch(97% 0.007 86); --color-paper-2: oklch(94% 0.010 86); --color-paper-3: oklch(91% 0.012 84);
+  --color-ink: oklch(16% 0.012 280); --color-ink-2: oklch(29% 0.011 280); --color-muted: oklch(48% 0.010 75);
+  --color-rule: oklch(85% 0.009 85); --color-rule-2: oklch(64% 0.010 80);
+  --color-accent: oklch(49% 0.130 152); --color-accent-ink: oklch(98% 0.005 88); --color-focus: oklch(52% 0.135 152);
+  --font-display: "Bricolage Grotesque", ui-sans-serif, sans-serif; --font-body: "Source Serif 4", ui-serif, Georgia, serif;
+  --radius-card: 0; --radius-pill: 0; --rule-hair: 1px; --rule-heavy: 4px; --shadow-card: none;
+  --tracking-display: -0.012em; --display-weight: 800;
+  --reader-size: 1.18rem; --reader-measure: 36rem;
+  --book-ochre: oklch(55% 0.11 78);
+  --book-accent: var(--book-ochre);
+  --book-rule: color-mix(in oklab, var(--book-accent) 62%, var(--color-ink));
+}
+@font-face {
+  font-family: "Bricolage Grotesque";
+  font-style: normal;
+  font-weight: 500 800;
+  font-stretch: 75% 100%;
+  font-display: swap;
+  src: url("../assets/fonts/bricolage-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/sourceserif4-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/sourceserif4-italic-latin.woff2") format("woff2");
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { scrollbar-color: var(--color-muted) var(--color-paper); scroll-padding-top: var(--space-3xl); }
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: var(--color-paper);
+  color: var(--color-ink-2);
+  font-family: var(--font-body);
+  font-size: var(--text-md);
+  line-height: 1.55;
+  font-optical-sizing: auto;
+  font-variant-numeric: oldstyle-nums;
+  -webkit-font-smoothing: antialiased;
+  caret-color: var(--color-accent);
+}
+::selection { background: color-mix(in oklab, var(--color-accent) 22%, transparent); }
+:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em; text-decoration-color: var(--color-rule-2); }
+a:hover { text-decoration-color: var(--color-accent); }
+h1, h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: var(--display-weight);
+  font-synthesis: none;
+  font-variation-settings: "wdth" 75, "opsz" 96;
+  letter-spacing: var(--tracking-display);
+  line-height: 1.05;
+  overflow-wrap: break-word;
+  min-width: 0;
+  text-wrap: balance;
+  color: var(--color-ink);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+h1 { max-width: 18ch; font-size: var(--text-display); line-height: 0.98; }
+p { margin: 0; text-wrap: pretty; }
+button, input, select, textarea { font: inherit; }
+svg { display: block; }
+[hidden] { display: none !important; }
+.mock-bar { border-bottom: var(--rule-hair) solid var(--color-rule); background: var(--color-paper); }
+.mock-bar-inner { max-width: 980px; margin-inline: auto; padding: var(--space-sm) var(--gutter); display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-xs) var(--space-md); }
+.mock-brand { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: var(--text-sm); color: var(--color-ink); }
+.mock-context { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: var(--text-xs); color: var(--color-muted); }
+.reader-article { max-width: 980px; margin-inline: auto; padding: var(--space-xl) var(--gutter) var(--space-2xl); }
+.reader-head { border-top: var(--rule-heavy) solid var(--book-rule); padding-top: var(--space-lg); margin-bottom: var(--space-xl); display: grid; gap: var(--space-sm); }
+.reader-bookline { display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-sm); align-items: baseline; margin: 0; }
+.reader-bookline a { font-family: var(--font-display); font-weight: 600; font-variation-settings: "opsz" 12; font-size: var(--text-sm); color: var(--book-rule); }
+.reader-bookmeta { color: var(--color-muted); font-family: var(--font-display); font-size: var(--text-xs); }
+.reader-peer { color: var(--color-muted); font-style: italic; font-size: var(--text-lg); overflow-wrap: break-word; }
+.reader-meta { margin: 0; color: var(--color-muted); font-size: var(--text-sm); font-variant-numeric: tabular-nums; }
+.project-note { margin: var(--space-2xs) 0 0; padding: var(--space-xs) var(--space-sm); border-inline-start: 2px solid var(--color-accent); background: var(--color-paper-2); color: var(--color-muted); font-size: var(--text-sm); line-height: 1.45; max-width: 68ch; }
+.project-note a { color: var(--color-ink); text-underline-offset: 2px; }
+
+/* Reading note: a slim ruled strip that opens in place. */
+.reading-note { margin: var(--space-xs) 0 0; border-block: var(--rule-hair) solid var(--color-rule-2); background: var(--color-paper); max-width: 100%; }
+.reading-note__summary {
+  list-style: none;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.72fr) minmax(0, 1.45fr) auto;
+  gap: var(--space-xs) var(--space-lg);
+  align-items: start;
+  padding: var(--space-sm) var(--space-md);
+  cursor: pointer;
+  color: var(--color-ink-2);
+  transition: background-color var(--dur-micro) var(--ease-out);
+}
+.reading-note__summary::-webkit-details-marker { display: none; }
+.reading-note__summary:hover { background: var(--color-paper-2); }
+.reading-note__summary:active { background: var(--color-paper-3); }
+.reading-note__summary:focus-visible { outline: 2px solid var(--color-focus); outline-offset: -2px; }
+.rn-cell { display: grid; gap: var(--space-3xs); min-width: 0; align-content: start; }
+.rn-label { font-family: var(--font-body); font-size: var(--text-xs); line-height: 1.3; color: var(--color-muted); }
+.rn-age-line { display: flex; align-items: baseline; flex-wrap: wrap; gap: var(--space-2xs) var(--space-xs); min-width: 0; }
+.rn-band { font-family: var(--font-display); font-weight: 800; font-size: var(--text-xl); line-height: 1; color: var(--color-ink); font-variant-numeric: lining-nums tabular-nums; }
+.rn-age { font-family: var(--font-display); font-weight: 600; font-size: var(--text-md); line-height: 1; color: var(--color-ink); font-variant-numeric: lining-nums tabular-nums; }
+.rn-gauge { display: inline-flex; align-items: center; gap: var(--space-3xs); align-self: center; }
+.rn-gauge i { display: block; width: 12px; height: 4px; background: var(--color-rule); }
+.rn-gauge i.is-on { background: var(--book-rule); }
+.rn-age-desc { font-size: var(--text-xs); line-height: 1.3; color: var(--color-ink-2); }
+.rn-mediation { font-family: var(--font-display); font-weight: 800; font-size: var(--text-md); line-height: 1.25; color: var(--color-ink); }
+.rn-signals { gap: var(--space-2xs); }
+.rn-signal-list { font-size: var(--text-sm); line-height: 1.35; color: var(--color-ink-2); }
+.rn-signal-list b { font-family: var(--font-display); font-weight: 800; color: var(--color-ink); font-variant-numeric: lining-nums tabular-nums; }
+.rn-signal-more { font-size: var(--text-xs); line-height: 1.3; color: var(--color-muted); }
+.rn-toggle { align-content: center; justify-items: end; gap: var(--space-2xs); text-align: right; }
+.rn-toggle-line { display: inline-flex; align-items: center; gap: var(--space-2xs); font-family: var(--font-display); font-weight: 600; font-size: var(--text-sm); line-height: 1.2; color: var(--color-ink); white-space: nowrap; }
+.rn-chevron { width: 14px; height: 14px; flex: none; transition: transform var(--dur-short) var(--ease-out); }
+.reading-note[open] .rn-chevron { transform: rotate(180deg); }
+.rn-toggle-open { display: inline; }
+.rn-toggle-close { display: none; }
+.reading-note[open] .rn-toggle-open { display: none; }
+.reading-note[open] .rn-toggle-close { display: inline; }
+.rn-proposal { font-family: var(--font-body); font-size: var(--text-xs); line-height: 1.3; color: var(--color-muted); }
+.reading-note__panel { border-top: var(--rule-hair) solid var(--color-rule); padding: var(--space-md); display: grid; gap: var(--space-lg); }
+.rn-panel-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: var(--space-lg); align-items: start; }
+.rn-block { display: grid; gap: var(--space-xs); min-width: 0; }
+.rn-block-title { margin: 0; font-family: var(--font-display); font-weight: 800; font-size: var(--text-sm); line-height: 1.3; color: var(--color-ink); letter-spacing: 0; font-variation-settings: "opsz" 12; }
+.rn-why p { margin: 0; font-size: var(--text-sm); line-height: 1.55; color: var(--color-ink-2); max-width: 66ch; }
+.rn-profile-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-2xs) var(--space-md); }
+.rn-profile-scale { font-size: var(--text-xs); color: var(--color-muted); }
+.rn-profile-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-sm) var(--space-md); }
+.rn-tag { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-2xs) var(--space-xs); align-items: baseline; min-width: 0; }
+.rn-tag-label { font-size: var(--text-xs); line-height: 1.3; color: var(--color-ink-2); overflow-wrap: break-word; }
+.rn-tag-score { font-family: var(--font-display); font-weight: 800; font-size: var(--text-sm); line-height: 1; color: var(--color-ink); font-variant-numeric: lining-nums tabular-nums; text-align: right; }
+.rn-meter { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-3xs); }
+.rn-meter i { display: block; height: 4px; background: var(--color-rule); }
+.rn-meter i.is-on { background: var(--color-ink-2); }
+.rn-tag[data-level="3"] .rn-meter i.is-on { background: var(--book-rule); }
+.rn-tag[data-level="3"] .rn-tag-label { color: var(--color-ink); }
+.rn-tag[data-level="0"] .rn-tag-label,
+.rn-tag[data-level="0"] .rn-tag-score { color: var(--color-muted); }
+.rn-facts { padding-top: var(--space-md); border-top: var(--rule-hair) solid var(--color-rule); }
+.rn-facts-grid { margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-sm) var(--space-lg); }
+.rn-fact { border-top: var(--rule-hair) solid var(--color-rule); padding-top: var(--space-xs); display: grid; gap: var(--space-3xs); min-width: 0; }
+.rn-fact dt { font-size: var(--text-xs); line-height: 1.3; color: var(--color-muted); }
+.rn-fact dd { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: var(--text-sm); line-height: 1.3; color: var(--color-ink); font-variation-settings: "opsz" 12; overflow-wrap: break-word; }
+.rn-foot { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: var(--space-sm) var(--space-lg); padding-top: var(--space-sm); border-top: var(--rule-hair) solid var(--color-rule); }
+.rn-provenance { display: grid; gap: var(--space-2xs); max-width: 62ch; }
+.rn-provenance p { margin: 0; font-size: var(--text-xs); line-height: 1.45; color: var(--color-muted); }
+.rn-provenance p:first-child { color: var(--color-ink-2); }
+.rn-report { flex: none; font-family: var(--font-display); font-weight: 600; font-size: var(--text-xs); color: var(--color-ink); text-underline-offset: 0.2em; }
+.rn-report:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.reader-body { max-width: var(--reader-measure); margin-inline: auto; }
+.story-body { font-size: var(--reader-size); line-height: 1.68; color: var(--color-ink-2); }
+.story-body p { margin-block: 0 var(--space-md); }
+.story-body > p:first-of-type::first-letter {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-variation-settings: "wdth" 75, "opsz" 96;
+  font-size: 3.4em;
+  line-height: 0.82;
+  float: left;
+  padding-inline-end: 0.12em;
+  color: var(--color-ink);
+}
+.story-body .story-rubric { font-style: italic; color: var(--color-muted); font-size: var(--text-md); margin-bottom: var(--space-lg); }
+.mock-continues { margin: 0; font-size: var(--text-sm); font-style: italic; color: var(--color-muted); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 52rem) {
+  .reading-note__summary { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-sm) var(--space-lg); }
+  .rn-signals { grid-column: 1 / -1; }
+  .rn-toggle { grid-column: 1 / -1; justify-items: stretch; text-align: left; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: var(--space-xs) var(--space-md); padding-top: var(--space-2xs); border-top: var(--rule-hair) solid var(--color-rule); }
+  .rn-toggle-line { justify-content: space-between; }
+  .rn-proposal { text-align: right; }
+  .rn-panel-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 40rem) {
+  .mock-bar-inner { padding-inline: var(--space-md); }
+  .reader-article { padding: var(--space-lg) var(--space-md) var(--space-xl); }
+  .reader-head h1 { font-size: var(--text-display-s); }
+  .reading-note__summary { padding: var(--space-sm); }
+  .reading-note__panel { padding: var(--space-sm); }
+  .rn-profile-grid { gap: var(--space-sm) var(--space-sm); }
+  .rn-facts-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rn-foot { flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reading-note__summary,
+  .rn-chevron { transition: none; }
+}
+</style>
+</head>
+<body>
+<div class="mock-bar">
+  <div class="mock-bar-inner">
+    <p class="mock-brand">The Lang Folktale Library</p>
+    <p class="mock-context">Mockup della scheda di lettura per Le piacevoli notti, 1550</p>
+  </div>
+</div>
+<main class="reader-article">
+  <header class="reader-head">
+    <p class="reader-bookline"><a href="#">Le piacevoli notti</a><span class="reader-bookmeta">1550, fiaba 7 in questo libro</span></p>
+    <h1>Notte II · Favola II</h1>
+    <p class="reader-peer" lang="en">Night II · Tale II</p>
+    <p class="reader-meta">4.361 parole</p>
+    <p class="project-note">Versione del progetto: le traduzioni sono automatiche e riviste editorialmente; non è un’edizione critica. <a href="#">Metodo, limiti e verifiche</a></p>
+
+    <details class="reading-note" id="readingNote">
+      <summary class="reading-note__summary" aria-label="Scheda di lettura: età E, 14+, adolescenti e adulti; mediazione necessaria; contenuti principali: sessualità 3, paura 2, violenza 2, altri segnali nella scheda: 5. Apri la guida. Proposta automatica.">
+        <span class="rn-cell rn-age">
+          <span class="rn-label">Età di lettura</span>
+          <span class="rn-age-line">
+            <strong class="rn-band">E</strong>
+            <span class="rn-age">14+</span>
+            <span class="rn-gauge" role="img" aria-label="Fascia E sulla scala da A a E"><i></i><i></i><i></i><i></i><i class="is-on"></i></span>
+          </span>
+          <span class="rn-age-desc">adolescenti e adulti</span>
+        </span>
+        <span class="rn-cell rn-med">
+          <span class="rn-label">Mediazione</span>
+          <span class="rn-mediation">necessaria</span>
+        </span>
+        <span class="rn-cell rn-signals">
+          <span class="rn-label">Contenuti principali</span>
+          <span class="rn-signal-list">Sessualità <b>3</b>, paura <b>2</b>, violenza <b>2</b></span>
+          <span class="rn-signal-more">altri segnali nella scheda: 5</span>
+        </span>
+        <span class="rn-cell rn-toggle">
+          <span class="rn-toggle-line">
+            <span class="rn-toggle-open">Apri la guida</span>
+            <span class="rn-toggle-close">Chiudi la guida</span>
+            <svg class="rn-chevron" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 5.25 7 9.75l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter"/></svg>
+          </span>
+          <span class="rn-proposal">Proposta automatica</span>
+        </span>
+      </summary>
+      <div class="reading-note__panel">
+        <div class="rn-panel-grid">
+          <section class="rn-block rn-why" aria-labelledby="rn-why-title">
+            <h2 class="rn-block-title" id="rn-why-title">Perché</h2>
+            <p>Filenio corteggia tre donne sposate, viene ricambiato con spine, cadute e vino drogato, e si vendica costringendole a spogliarsi e mostrando i loro corpi nudi ai mariti. La nudità è descritta con compiacimento voyeuristico e la vendetta umilia le donne; la cornice approva il castigo. Enigma in versi.</p>
+          </section>
+          <section class="rn-block rn-profile" aria-labelledby="rn-profile-title">
+            <div class="rn-profile-head">
+              <h2 class="rn-block-title" id="rn-profile-title">Profilo dei contenuti</h2>
+              <span class="rn-profile-scale">Intensità da 0 a 3</span>
+            </div>
+            <ul class="rn-profile-grid">
+              <li class="rn-tag" data-level="2">
+                <span class="rn-tag-label">Paura</span><span class="rn-tag-score">2</span>
+                <span class="rn-meter" aria-hidden="true"><i class="is-on"></i><i class="is-on"></i><i></i></span>
+                <span class="visually-hidden">Intensità 2 su 3.</span>
+              </li>
+              <li class="rn-tag" data-level="2">
+                <span class="rn-tag-label">Violenza</span><span class="rn-tag-score">2</span>
+                <span class="rn-meter" aria-hidden="true"><i class="is-on"></i><i class="is-on"></i><i></i></span>
+                <span class="visually-hidden">Intensità 2 su 3.</span>
+              </li>
+              <li class="rn-tag" data-level="1">
+                <span class="rn-tag-label">Morte</span><span class="rn-tag-score">1</span>
+                <span class="rn-meter" aria-hidden="true"><i class="is-on"></i><i></i><i></i></span>
+                <span class="visually-hidden">Intensità 1 su 3.</span>
+              </li>
+              <li class="rn-tag" data-level="2">
+                <span class="rn-tag-label">Crudeltà</span><span class="rn-tag-score">2</span>
+                <span class="rn-meter" aria-hidden="true"><i class="is-on"></i><i class="is-on"></i><i></i></span>
+                <span class="visually-hidden">Intensità 2 su 3.</span>
+              </li>
+              <li class="rn-tag" data-level="3">
+                <span class="rn-tag-label">Sessualità</span><span class="rn-tag-score">3</span>
+                <span class="rn-meter" aria-hidden="true"><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i></span>
+                <span class="visually-hidden">Intensità 3 su 3.</span>
+              </li>
+              <li class="rn-tag" data-level="0">
+                <span class="rn-tag-label">Religione e sacro</span><span class="rn-tag-score">0</span>
+                <span class="rn-meter" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="visually-hidden">Intensità 0 su 3.</span>
+              </li>
+              <li class="rn-tag" data-level="1">
+                <span class="rn-tag-label">Alcol e sostanze</span><span class="rn-tag-score">1</span>
+                <span class="rn-meter" aria-hidden="true"><i class="is-on"></i><i></i><i></i></span>
+                <span class="visually-hidden">Intensità 1 su 3.</span>
+              </li>
+              <li class="rn-tag" data-level="2">
+                <span class="rn-tag-label">Stereotipi d’epoca</span><span class="rn-tag-score">2</span>
+                <span class="rn-meter" aria-hidden="true"><i class="is-on"></i><i class="is-on"></i><i></i></span>
+                <span class="visually-hidden">Intensità 2 su 3.</span>
+              </li>
+              <li class="rn-tag" data-level="2">
+                <span class="rn-tag-label">Morale e punizione</span><span class="rn-tag-score">2</span>
+                <span class="rn-meter" aria-hidden="true"><i class="is-on"></i><i class="is-on"></i><i></i></span>
+                <span class="visually-hidden">Intensità 2 su 3.</span>
+              </li>
+            </ul>
+          </section>
+        </div>
+        <section class="rn-block rn-facts" aria-labelledby="rn-facts-title">
+          <h2 class="rn-block-title" id="rn-facts-title">Come si legge</h2>
+          <dl class="rn-facts-grid">
+            <div class="rn-fact"><dt>Lunghezza</dt><dd>lunga</dd></div>
+            <div class="rn-fact"><dt>Complessità</dt><dd>complessa</dd></div>
+            <div class="rn-fact"><dt>Lettura ad alta voce</dt><dd>~33 min</dd></div>
+            <div class="rn-fact"><dt>Finale</dt><dd>lieto</dd></div>
+            <div class="rn-fact"><dt>Forma</dt><dd>in versi, con cornice</dd></div>
+            <div class="rn-fact"><dt>Registro</dt><dd>umoristico</dd></div>
+          </dl>
+        </section>
+        <div class="rn-foot">
+          <div class="rn-provenance">
+            <p>Proposta automatica, non ancora revisionata da una persona.</p>
+            <p>Controllo incrociato automatico: concorde su fascia e mediazione; 4 punteggi di sensibilità su 9 differiscono. Non è revisione umana.</p>
+          </div>
+          <a class="rn-report" href="https://github.com/vigliafg/langs-fairy-tales/issues/new?title=Revisione%20guida%20di%20lettura%3A%20straparola%2F07-notte-ii-favola-ii" target="_blank" rel="noopener noreferrer">Segnala o contesta questa scheda</a>
+        </div>
+      </div>
+    </details>
+  </header>
+
+  <div class="reader-body">
+    <div class="story-body">
+      <p class="story-rubric">Filenio Sisterna, scolare, in Bologna vien da tre belle donne beffato, ed egli con una finta festa di ciascheduna si vendica.</p>
+      <p>Io non avrei mai creduto, valorose donne, nè pur imaginato che la Signora mi avesse dato carico di dover favoleggiare: e massimamente toccando la volta alla signora Fiordiana, avenutale per sorte. Ma poscia che a sua altezza così piace, ed è di contentamento di tutti, io mi sforzerò di raccontare cosa che vi sia di sodisfacimento.</p>
+      <p>In Bologna, nobilissima città di Lombardia, madre de’ studi e accomodata di tutte le cose che si convengono, ritrovavasi uno scolare, gentiluomo cretense, il cui nome era Filenio Sistema, giovine leggiadro e amorevole. Avenne che in Bologna si fece una bella e magnifica festa, alla quale furono invitate molte donne della città e delle più belle; e vi concorsero molti gentiluomini bolognesi e scolari, tra’ quali vi era Filenio.</p>
+      <p class="mock-continues">Il testo continua nel lettore.</p>
+    </div>
+  </div>
+</main>
+</body>
+</html>
